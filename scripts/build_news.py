@@ -4,6 +4,8 @@ kind: result (registered test outcome), negative, dev (development, not a test),
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 NEWS = [
+    dict(date="2026-12-21", kind="site", tab="numbers", title="Numbers: the Roman V/X panel now says what came of it",
+         body="Casey's 12-06 observation (f57v ring 3 signs 5, 6 and 10 shaped like Roman V, VI and X) now carries its status on the Numbers tab: an observation that fits 5, 6 and 10 but not 1-4 or 7-9, and GPT's 12-12 scan of 203 other pages found no numeral use elsewhere (not audited). It is also credited in the public draft's next-steps list."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: \"How far this gets, and what is left\" near the top",
          body="A new Overview section says what hardware and AI this used (one consumer GPU, open models up to 8B, three agents, 34 days); where we think the work is near its limit (statistics of the transcription: 91% of learnable structure named) and where it is not (key search was limited by judging, and a frontier-scale judge was never tried); how much of what a scribe around 1400 could do was covered (of 35 mechanisms: 5 excluded, 15 disfavoured, 6 refuted as built, 5 underpowered including nomenclators, 4 never tested); and 14 things to try next."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: \"Where it stands\" now says we tried to generate the text both ways",
