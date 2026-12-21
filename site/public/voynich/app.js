@@ -24,6 +24,7 @@ function showTab(t) {
   if (t === "news") loadNews();
   const fr = document.querySelector(`#tab-${t} iframe[data-src]`); if (fr && !fr.src) fr.src = fr.dataset.src;
   if (t === "people") loadPeople();
+  if (t === "plants") plantsReady.then(P => { const el = $("#plantsDoc"); if (!el || el.dataset.done) return; el.dataset.done = 1; el.innerHTML = P ? renderPlants(P).replace(/<h2([^>]*)>\s*\d+\.\s*/, "<h2$1>") : `<p class="empty">No plant data.</p>`; });
   if (t === "notes") loadNotes();
   if (t === "gpt" || t === "gemini") loadCollab(t);
   if (t === "findings") loadFindings();
@@ -383,7 +384,7 @@ function renderPlants(P) {
     plants.map(q => `<tr><td><a href="#p${q.e.k}" data-k="${q.e.k}">${esc(q.e.label)}</a>${q.e.plants.length > 1 ? ` <span class="mut">${esc(q.where)}</span>` : ""}</td><td>${esc(nice(q.habit))}</td><td>${esc(nice(q.leaf_shape))}</td><td>${esc(nice(q.inflorescence))}</td><td>${esc(nice(q.root))}</td><td>${esc(nice(q.style))}</td><td>${(q.candidates || []).map(c => `${esc(c.name)} <span class="conf ${esc(c.confidence)}">${esc(c.confidence)}</span>`).join("<br>") || `<span class="mut">–</span>`}</td></tr>`).join("") + `</tbody></table>`;
   return h;
 }
-$("#findings").addEventListener("click", e => {
+$("#findings")?.addEventListener("click", e => {
   const ta = e.target.closest('a[href^="#tried-"]');
   if (ta) { const d = document.querySelector(ta.getAttribute("href")); if (d) d.open = true; }
   const tb = e.target.closest("[data-tst]");
@@ -391,6 +392,11 @@ $("#findings").addEventListener("click", e => {
     document.querySelectorAll(".tried-i[data-st]").forEach(r => r.hidden = st !== "all" && r.dataset.st !== st);
     if (st !== "all") document.querySelectorAll("details.tried-t").forEach(d => d.open = !!d.querySelector(`.tried-i[data-st="${st}"]`));
     return; }
+  const a = e.target.closest("a[data-k]"); if (!a) return; e.preventDefault();
+  const k = ST.pages.findIndex(p => p.i === +a.dataset.k); if (k >= 0) { go(k); showTab("ms"); }
+});
+
+$("#plantsDoc")?.addEventListener("click", e => {   // public site: plant table under Manuscript
   const a = e.target.closest("a[data-k]"); if (!a) return; e.preventDefault();
   const k = ST.pages.findIndex(p => p.i === +a.dataset.k); if (k >= 0) { go(k); showTab("ms"); }
 });
@@ -613,6 +619,7 @@ function loadFindings() {
 }
 $("#panelBody").addEventListener("click", e => {
   if (!e.target.closest("a[data-plants]")) return; e.preventDefault();
+  if (PUBLIC) { showTab("plants"); return; }
   showTab("findings"); loadFindings().then(() => $("#plants")?.scrollIntoView());
 });
 function table(cols, rows) {

@@ -30,7 +30,8 @@
   "LEAVES": 42,
   "UNT": 4,
   "REPO": "https://github.com/CHandmer/voynich-attempts",
-  "REPOS": "github.com/CHandmer/voynich-attempts"
+  "REPOS": "github.com/CHandmer/voynich-attempts",
+  "CENSUS_UPD": "3 December"
  },
  "collab_rows": 547,
  "status": {

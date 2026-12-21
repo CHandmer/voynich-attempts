@@ -157,13 +157,28 @@ nums = dict(NEGL=stl["negative"], VOIDL=stl["void"] + stl["inconclusive"], NL=su
             LANG=f"{1257:,}", TEXTS=f"{1714:,}", DAYS=(datetime.date.fromisoformat(d1) - datetime.date.fromisoformat(d0)).days + 1,
             NGPT=sum(r["by"] == "gpt" for r in inv), NGEM=sum(r["by"] == "gemini" for r in inv), NAUD=sum(bool(r.get("audit_of")) for r in inv), LEAVES=len(LEAF),
             UNT=sum(1 for L in LEAF.values() if L["grade"] == "untested"), REPO=REPO, REPOS=REPO.replace("https://", ""))
+nums["CENSUS_UPD"] = "3 December"   # census.json updated 2026-12-03
 def fill(s): return re.sub(r"\{([A-Z]\w*)\}", lambda m: str(nums.get(m.group(1), m.group(0))), s)
 MSS = {}   # words per section counted on ZL3b (derived counts only; the page does not ship ZL text)
 for _p in json.load(open(R / "site/data/pages.json")):
     for _f, _ls in (_p.get("zl") or {}).items():
         m = MSS.setdefault(_p.get("section", ""), dict(f=0, w=0)); m["f"] += 1
         m["w"] += sum(1 for _l in _ls for _w in re.split(r"[.,\s]+", re.sub(r"<[^>]*>|\[([^:\]]*)[^\]]*\]", lambda q: q.group(1) or ".", _l[2])) if re.fullmatch(r"[a-z?]+", _w))
-D = dict(lede=fill(P["lede"]), tiles=[[fill(a), fill(b)] for a, b in P["tiles"]], status_order=STATUS, status_labels=STL, by_labels=BY,
+# compact census grid for the Overview (Casey 12-21: fold the Census into the front page). Plain labels written for this page;
+# the full pattern text, effect and cell values go in the tooltips. Rows marked SUPERSEDED are left out.
+CLBL = {"G1": "Letters predict the next letter inside a word", "G2": "A letter depends on its place in the word", "W1": "A word repeated immediately", "W2": "Neighbouring words differ by one letter", "W3": "A word's last letter predicts the next word's first", "W4": "Word length follows the previous word's", "W5": "Same word twice in a line", "W6": "Prefix length follows the previous word's", "W7": "Core length follows the previous word's", "W8": "Suffix length follows the previous word's", "W9": "Previous word predicts this word's ending", "W9b": "Same, leaving out identical neighbours", "L1": "First letters depend on place in the line", "L3": "A line's first word differs in length", "L2": "Last letters depend on place in the line", "L4": "A line's last word differs in length", "L5": "A line's word count is tied to its word length", "L6": "A line's end predicts the next line's start", "P1": "Paragraph first lines start with different letters", "P2": "Paragraph first words start with different letters", "P3": "Same, among line-first words only", "Pg1": "Words recur on the same page", "Pg2": "Consecutive pages share vocabulary", "S1": "Pages share vocabulary with their section", "B-hand3": "Pages share vocabulary with the same scribe's pages", "B-lang3": "Pages share vocabulary with same-dialect pages", "B-quire3": "Pages share vocabulary with their quire", "F2": "Facing pages share vocabulary", "Lb1": "Labels reappear in their page's text", "Lb2": "Labels differ in length from text words", "D1": "Words change length around drawings", "D2": "Words change length in narrow lines"}
+CCOLS = [["Bible", "Bible prose", "lang"], ["Verse", "Verse", "lang"], ["Timm", "Timm & Schinner", "gen"], ["Davoid", "dice: avoid repeats", "gen"], ["Dpersev", "dice: persevere", "gen"], ["Ddrift", "dice: drift", "gen"], ["D2tab", "dice: two tables", "gen"], ["DMark", "dice: affix chain (fitted)", "gen"], ["DEdge", "dice: edge chain (fitted)", "gen"], ["D0", "dice: ideal", "gen"], ["Grille", "grille: random table", "gen"], ["GrilleS", "grille: small table", "gen"], ["GrilleL", "grille: large table", "gen"]]
+_C = json.load(open(R / "site/data/census.json")); _cg = []
+for _r in _C["rows"]:
+    if _r["verdict"].startswith("SUPERSEDED"): continue
+    if "cmp" in _r:
+        cells = {}
+        for k, v in _r["cmp"].items():
+            m = re.match(r"(\d+)/(\d+)", v); cells[k] = [int(m.group(1)), int(m.group(2)), "✓" in v, v] if m else [0, 0, False, v]
+        _cg.append(dict(id=_r["id"], label=CLBL[_r["id"]], pattern=_r["pattern"], level=_r["level"], vms=_r["vms"], verdict=_r["verdict"], shown=_r["verdict"].startswith("shown"), cells=cells))
+CENSUS = dict(updated=_C["updated"], cols=CCOLS, rows=_cg,
+              extra=[dict(id=r["id"], pattern=r["pattern"], level=r["level"], verdict=r["verdict"], vms=r["vms"]) for r in _C["rows"] if "cmp" not in r and not r["verdict"].startswith("SUPERSEDED")])
+D = dict(census=CENSUS, lede=fill(P["lede"]), tiles=[[fill(a), fill(b)] for a, b in P["tiles"]], status_order=STATUS, status_labels=STL, by_labels=BY,
          theme_short={"Generators and meaningless-text hypotheses": "Generators, meaningless text", "Labels, drawings and astronomy": "Labels, drawings, astronomy"}, themes=sorted({r["theme"] for r in inv}, key=lambda t: -sum(r["theme"] == t for r in inv)),
          inventory=[dict(k=r["k"], date=r["date"], theme=r["theme"], title=r["title"], method=r.get("method", ""), outcome=r.get("outcome", "") + (f" [Later: {r['later']}]" if r.get("later") else ""),
                          status=r["status"], by=r["by"], aud=bool(r.get("audited")), reg=bool(r.get("registered"))) for r in inv],

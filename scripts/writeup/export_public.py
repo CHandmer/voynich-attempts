@@ -5,7 +5,7 @@ Builds a fresh-history repository from committed files only (git HEAD), on an al
 Left out: agent briefs (CLAUDE.md, GEMINI.md, COLLAB.md, kickoff.txt), the private dashboard (site/ except site/public, server/, tools/),
 reports/*.txt (generated pseudo-texts that are shuffles of source corpora), the HANDOFF note, and anything outside the allowlist.
 Scrub: machine paths become relative, the private dashboard address and host names are replaced; the scan afterwards must find nothing.
--> ~/nvme-8tb-3/VoynichManuscript/public_release (data/public_release), with its own .git and one commit."""
+-> ~/nvme-8tb-3/VoynichManuscript/public_release (data/public_release), whose .git (remote: github.com/CHandmer/voynich-attempts, private until publish) survives rebuilds; each --commit adds one snapshot commit. Push it after checking."""
 import subprocess, pathlib, re, shutil, sys, json
 R = pathlib.Path(__file__).resolve().parents[2]; OUT = R / "data/public_release"
 ALLOW = [r"^scripts/.*\.(py|sh|json|txt|md)$", r"^vms/.*\.py$", r"^grammars/", r"^refdata/", r"^reports/.*\.(json|jsonl|md|tsv|csv)$", r"^NOTES\.md$", r"^site/public/(?!HANDOFF\.md)"]
@@ -48,8 +48,11 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 def main():
     files = subprocess.run(["git", "ls-files"], cwd=R, capture_output=True, text=True, check=True).stdout.split("\n")
     keep = [f for f in files if f and any(re.search(a, f) for a in ALLOW) and not any(re.search(d, f) for d in DENY)]
+    G = OUT.parent / ".public_release_git"   # keep the history (pushed to github.com/CHandmer/voynich-attempts) across rebuilds
+    if (OUT / ".git").exists(): shutil.rmtree(G, ignore_errors=True); shutil.move(OUT / ".git", G)
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir(parents=True); flagged = []; nbytes = 0
+    if G.exists(): shutil.move(G, OUT / ".git")
     for f in keep:
         blob = subprocess.run(["git", "show", f"HEAD:{f}"], cwd=R, capture_output=True, check=True).stdout
         dst = OUT / f; dst.parent.mkdir(parents=True, exist_ok=True)
@@ -74,6 +77,10 @@ def main():
     if "--commit" in sys.argv:
         g = lambda *a: subprocess.run(["git", *a], cwd=OUT, check=True, capture_output=True)
         (OUT / "EXPORT_FLAGS.txt").unlink()
-        g("init", "-q", "-b", "main"); g("add", "-A"); g("-c", "user.name=Voynich agent", "-c", "user.email=noreply@anthropic.com", "commit", "-qm", "Public snapshot of the Voynich project (code, reports, notebook, write-up)")
+        if not (OUT / ".git").exists(): g("init", "-q", "-b", "main")
+        g("add", "-A")
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=OUT).returncode == 0: print("export unchanged"); return
+        src = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=R, capture_output=True, text=True).stdout.strip()
+        g("-c", "user.name=Voynich agent", "-c", "user.email=noreply@anthropic.com", "commit", "-qm", f"Snapshot of the Voynich project (code, reports, notebook, site) from working commit {src}")
 if __name__ == "__main__":
     main()

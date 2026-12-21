@@ -4,6 +4,8 @@ kind: result (registered test outcome), negative, dev (development, not a test),
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 NEWS = [
+    dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: census grid on the front page, retitled \"What we tried so far\"",
+         body="The Overview now carries a compact census grid: 32 patterns, each with whether the Voynich shows it and whether Bible prose, verse and eleven meaningless-text generators share it (only two, both paragraph-start patterns, are shared by languages and no generator). The Findings and Census pages are off the public site; the herbal plant table moved under Manuscript."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft, revision 2: the manuscript up front, credits, and a way to suggest ideas",
          body="The public draft's landing page now opens with a description of the manuscript and a page image. The full experiment list ends with an invitation to suggest something we have not tried (a GitHub issue). The ZL and Takahashi transliterations are credited wherever they appear. The code repository is created, private until the site is published, with the lab notebook scrubbed of personal details."),
     dict(date="2026-12-20", kind="site", tab="notes", title="Word swap now works on any page; public site draft rebuilt on this dashboard",
