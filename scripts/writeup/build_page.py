@@ -208,5 +208,10 @@ t = t.replace("/*DATA*/null", json.dumps(D, ensure_ascii=False, separators=(",",
 for k, v in P["sections"].items(): t = t.replace(f"<!--PROSE:{k}-->", fill(v))
 (OUT / "summary.html").write_text(t)   # the public dashboard shell (build_public_site.py) is index.html and embeds this page
 (R / "site/public/blog/voynich-post.html").write_text(fill((R / "scripts/writeup/blog_template.html").read_text()))
+# email (Casey 12-21: "the first few paragraphs in the email sent out"): title, the post's first three paragraphs, then a link to the page
+_bp = re.findall(r"<p>.*?</p>", (R / "site/public/blog/voynich-post.html").read_text(), re.S)
+(R / "site/public/blog/voynich-email.html").write_text(
+    '<!-- Newsletter email for the Voynich entry (Casey 2026-12-21). Subject: "The Voynich Manuscript: What we tried so far" -->\n<h1>The Voynich Manuscript: What we tried so far</h1>\n'
+    + "\n\n".join(_bp[:3]) + '\n\n<p><a href="https://science.caseyhandmer.com/voynich/">The full write-up, with the manuscript, every experiment and tools to test the text yourself: science.caseyhandmer.com/voynich</a>.</p>\n')
 (R / "site/public/HANDOFF.md").write_text(fill((R / "scripts/writeup/handoff_template.md").read_text()))
 print(json.dumps(dict(nums=nums, coverage=cov, size_kb=len(t) // 1024), indent=0))

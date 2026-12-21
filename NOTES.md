@@ -18180,3 +18180,10 @@ established or why it failed as method; it does not record any proposed readings
 3. **Label/illustration consistency test**: herbal-page and star labels against plant/star identities. Only
    meaningful once a candidate mapping exists. Pre-register the mapping, then score it on held-out labels against a
    permutation null. Cost: small compute; plant ID needs image comparison (moderate).
+
+## RELEASE (2026-12-21, Casey: "Okay publish it at science.caseyhandmer.com/voynich, along with a pane on science.caseyhandmer.com and the first few paragraphs in the email sent out. Blog resolves to the same link but gets an entry. And the title should be "The Voynich Manuscript: What we tried so far"")
+- Title set on the page, tab title, blog entry and email. Draft markers removed.
+- Frozen release copy: ~/nvme-8tb-3/VoynichManuscript/release/voynich-2026-12-21 (voynich/ report dir, 1,114 files, 138 MB; blog/voynich-post.html; blog/voynich-email.html = title + first three paragraphs + link; voynich-tile.png; HANDOFF.md). Later edits to site/public do not touch it.
+- Deploy, pane, blog entry (resolving to the science URL) and newsletter: handed to the WebsiteMigration agent, which runs its own deploy scripts and log. This project does not run them.
+- Code repository github.com/CHandmer/voynich-attempts made public with the release (the page links to it and to its issues page).
+- Blog fix before release: "GPT caught a flaw in a result the lead had reported on 16 December, and we withdrew it" (the flaw was found on 20 December).

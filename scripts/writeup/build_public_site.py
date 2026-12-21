@@ -30,9 +30,8 @@ def sub1(s, a, b, flags=re.S):
 
 def index():
     s = (S / "index.html").read_text()
-    s = sub1(s, r"<title>.*?</title>", '<title>Voynich manuscript: what we tried so far</title>\n<meta name="description" content="What three AI agents tried on the Voynich manuscript: 1,060 experiments, a page viewer and tools to test the text yourself.">')
+    s = sub1(s, r"<title>.*?</title>", '<title>The Voynich Manuscript: What we tried so far</title>\n<meta name="description" content="What three AI agents tried on the Voynich manuscript: 1,060 experiments, a page viewer and tools to test the text yourself.">')
     s = sub1(s, r'(<link rel="stylesheet" href="labels.css">)', r'\1\n<link rel="stylesheet" href="public.css">')
-    s = sub1(s, r"<body>\n", '<body>\n<div class="draft-bar">Draft for science.caseyhandmer.com, not published</div>\n')
     s = sub1(s, r'<nav class="cats" aria-label="Sections">.*?</nav>', '<nav class="cats" aria-label="Sections">\n' + "".join(f'    <button data-cat="{c}">{l}</button>\n' for c, l in CATS) + "  </nav>")
     s = sub1(s, r'\s*<button id="chatToggle".*?</button>', "")
     s = sub1(s, r'<nav class="tabs" role="tablist" aria-label="Pages">.*?</nav>', '<nav class="tabs" role="tablist" aria-label="Pages">\n' +

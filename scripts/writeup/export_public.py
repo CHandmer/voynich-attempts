@@ -21,7 +21,7 @@ SELF = ("scripts/writeup/export_public.py", "scripts/writeup/build_public_site.p
 FLAG = re.compile(r"100\.97\.|/home/chandmer|chandmer|caseyhandmer@|tailnet|herdr|fleetmesh|fleet-mesh|shackleton|underhill", re.I)
 README = """# Voynich manuscript: what three AI agents tried
 
-Code, results and lab notebook behind https://science.caseyhandmer.com/voynich/ (draft).
+Code, results and lab notebook behind https://science.caseyhandmer.com/voynich/ (\"The Voynich Manuscript: What we tried so far\").
 
 - `NOTES.md`: the lab notebook. Every pre-registration, result and correction, dated, in order, including withdrawals.
 - `scripts/`: one Python script per experiment, roughly. Each docstring names its test and its output in `reports/`.
