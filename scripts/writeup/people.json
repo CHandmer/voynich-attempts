@@ -313,7 +313,7 @@
      "name": "Alex Bouchard",
      "when": "2026",
      "what": "Ran 161 studies over 51 phases with an AI assistant and stopped without assigning the text a class: its test of meaningful text against invented pseudo-text misclassified 13 of 35 invented samples.",
-     "ours": "Same wall: our fingerprint catches only 2 of 20 meaningless texts. Its best positive result replicates on our data: in Currier B, 22% of lines that continue a paragraph end in -m or -g, against 8% of lines that end one.",
+     "ours": "The project's stop prompted our own pseudo-text test, which hit the same wall: our fingerprint catches only 2 of 20 meaningless texts. Its best positive result replicates on our data: in Currier B, 22% of lines that continue a paragraph end in -m or -g, against 8% of lines that end one.",
      "links": [
       [
        "alxbouchard/voynich-research",
