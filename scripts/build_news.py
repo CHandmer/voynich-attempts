@@ -4,6 +4,8 @@ kind: result (registered test outcome), negative, dev (development, not a test),
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 NEWS = [
+    dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: \"How far this gets, and what is left\" near the top",
+         body="A new Overview section says what hardware and AI this used (one consumer GPU, open models up to 8B, three agents, 34 days); where we think the work is near its limit (statistics of the transcription: 91% of learnable structure named) and where it is not (key search was limited by judging, and a frontier-scale judge was never tried); how much of what a scribe around 1400 could do was covered (of 35 mechanisms: 5 excluded, 15 disfavoured, 6 refuted as built, 5 underpowered including nomenclators, 4 never tested); and 14 things to try next."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: \"Where it stands\" now says we tried to generate the text both ways",
          body="New paragraph on the Overview, also in the blog: cipher schemes bred by a genetic algorithm over 17 real plaintexts reach 2-7 of 12 statistics (a planted scheme reaches 11), no better than shuffled or gibberish input; fitted meaningless-text generators need 572 settings (Gemini) or 36,000-88,000 bits of tables (ours), a tenth to a fifth of the text's roughly 410,000 bits, and still miss. The sentence \"both predict everything we measured\" became \"neither is ruled out by anything we measured\"."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: census grid on the front page, retitled \"What we tried so far\"",
