@@ -1,0 +1,61 @@
+{
+ "Dstream": {
+  "null": true,
+  "lm": "Latin",
+  "types_mapped": 241,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0044,
+    "held_acc": null,
+    "held_gain": 0.03
+   },
+   {
+    "step": 50,
+    "value": 0.0774,
+    "held_acc": null,
+    "held_gain": 0.0006,
+    "accepted": 17,
+    "minutes": 5.3
+   },
+   {
+    "step": 100,
+    "value": 0.1212,
+    "held_acc": null,
+    "held_gain": -0.0025,
+    "accepted": 30,
+    "minutes": 9.5
+   },
+   {
+    "step": 150,
+    "value": 0.1381,
+    "held_acc": null,
+    "held_gain": 0.0089,
+    "accepted": 39,
+    "minutes": 14.7
+   },
+   {
+    "step": 200,
+    "value": 0.1434,
+    "held_acc": null,
+    "held_gain": 0.0113,
+    "accepted": 42,
+    "minutes": 20.2
+   },
+   {
+    "step": 250,
+    "value": 0.1742,
+    "held_acc": null,
+    "held_gain": 0.0069,
+    "accepted": 50,
+    "minutes": 25.7
+   }
+  ],
+  "held_order_gain": {
+   "rank_start": 0.03,
+   "bigram_only": -0.2801,
+   "climb": 0.0069
+  },
+  "climb_se": 0.0324
+ }
+}

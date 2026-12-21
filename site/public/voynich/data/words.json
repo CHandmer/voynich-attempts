@@ -1,0 +1,1991 @@
+{
+ "n": 34985,
+ "sides": [
+  {
+   "name": "Voynich (our own OCR, EVA letters)",
+   "note": "Spaces as our recogniser read them; words with an unreadable glyph left out. Each word has three examples chosen at random from all its occurrences, whatever the recogniser's confidence, so misreadings are not hidden.",
+   "tokens": 34985,
+   "types": 7379,
+   "top": [
+    [
+     "daiin",
+     791,
+     0.022609689867085895,
+     [
+      {
+       "img": "data/words/0_0.png",
+       "page": "142",
+       "conf": 1.0,
+       "label": "79r"
+      },
+      {
+       "img": "data/words/0_1.png",
+       "page": "156",
+       "conf": 1.0,
+       "label": "86v (part) (part of 85-86 foldout)"
+      },
+      {
+       "img": "data/words/0_2.png",
+       "page": "153",
+       "conf": 1.0,
+       "label": "84v"
+      }
+     ]
+    ],
+    [
+     "ol",
+     518,
+     0.014806345576675718,
+     [
+      {
+       "img": "data/words/1_0.png",
+       "page": "204",
+       "conf": 0.999,
+       "label": "116r"
+      },
+      {
+       "img": "data/words/1_1.png",
+       "page": "147",
+       "conf": 1.0,
+       "label": "81v"
+      },
+      {
+       "img": "data/words/1_2.png",
+       "page": "199",
+       "conf": 1.0,
+       "label": "113v"
+      }
+     ]
+    ],
+    [
+     "chedy",
+     494,
+     0.01412033728740889,
+     [
+      {
+       "img": "data/words/2_0.png",
+       "page": "091",
+       "conf": 0.985,
+       "label": "46v"
+      },
+      {
+       "img": "data/words/2_1.png",
+       "page": "137",
+       "conf": 1.0,
+       "label": "76v"
+      },
+      {
+       "img": "data/words/2_2.png",
+       "page": "200",
+       "conf": 1.0,
+       "label": "114r"
+      }
+     ]
+    ],
+    [
+     "aiin",
+     420,
+     0.0120051450621695,
+     [
+      {
+       "img": "data/words/3_0.png",
+       "page": "177",
+       "conf": 1.0,
+       "label": "100v and 101r"
+      },
+      {
+       "img": "data/words/3_1.png",
+       "page": "200",
+       "conf": 0.999,
+       "label": "114r"
+      },
+      {
+       "img": "data/words/3_2.png",
+       "page": "174",
+       "conf": 0.999,
+       "label": "99r"
+      }
+     ]
+    ],
+    [
+     "shedy",
+     404,
+     0.011547806202658282,
+     [
+      {
+       "img": "data/words/4_0.png",
+       "page": "151",
+       "conf": 1.0,
+       "label": "83v"
+      },
+      {
+       "img": "data/words/4_1.png",
+       "page": "135",
+       "conf": 1.0,
+       "label": "75v"
+      },
+      {
+       "img": "data/words/4_2.png",
+       "page": "140",
+       "conf": 1.0,
+       "label": "78r"
+      }
+     ]
+    ],
+    [
+     "chol",
+     380,
+     0.010861797913391454,
+     [
+      {
+       "img": "data/words/5_0.png",
+       "page": "082",
+       "conf": 0.937,
+       "label": "42r"
+      },
+      {
+       "img": "data/words/5_1.png",
+       "page": "092",
+       "conf": 1.0,
+       "label": "47r"
+      },
+      {
+       "img": "data/words/5_2.png",
+       "page": "183",
+       "conf": 1.0,
+       "label": "103v"
+      }
+     ]
+    ],
+    [
+     "or",
+     365,
+     0.010433042732599686,
+     [
+      {
+       "img": "data/words/6_0.png",
+       "page": "156",
+       "conf": 0.998,
+       "label": "86v (part) (part of 85-86 foldout)"
+      },
+      {
+       "img": "data/words/6_1.png",
+       "page": "136",
+       "conf": 1.0,
+       "label": "76r"
+      },
+      {
+       "img": "data/words/6_2.png",
+       "page": "171",
+       "conf": 0.999,
+       "label": "95v"
+      }
+     ]
+    ],
+    [
+     "chey",
+     345,
+     0.009861369158210662,
+     [
+      {
+       "img": "data/words/7_0.png",
+       "page": "183",
+       "conf": 1.0,
+       "label": "103v"
+      },
+      {
+       "img": "data/words/7_1.png",
+       "page": "085",
+       "conf": 1.0,
+       "label": "43v"
+      },
+      {
+       "img": "data/words/7_2.png",
+       "page": "193",
+       "conf": 1.0,
+       "label": "108v"
+      }
+     ]
+    ],
+    [
+     "ar",
+     317,
+     0.009061026154066029,
+     [
+      {
+       "img": "data/words/8_0.png",
+       "page": "188",
+       "conf": 0.998,
+       "label": "106r"
+      },
+      {
+       "img": "data/words/8_1.png",
+       "page": "155",
+       "conf": 1.0,
+       "label": "85r (part) 86v (part) (part of 85-86 foldout)"
+      },
+      {
+       "img": "data/words/8_2.png",
+       "page": "084",
+       "conf": 0.999,
+       "label": "43r"
+      }
+     ]
+    ],
+    [
+     "qokeedy",
+     302,
+     0.00863227097327426,
+     [
+      {
+       "img": "data/words/9_0.png",
+       "page": "194",
+       "conf": 1.0,
+       "label": "111r"
+      },
+      {
+       "img": "data/words/9_1.png",
+       "page": "183",
+       "conf": 1.0,
+       "label": "103v"
+      },
+      {
+       "img": "data/words/9_2.png",
+       "page": "144",
+       "conf": 1.0,
+       "label": "80r"
+      }
+     ]
+    ],
+    [
+     "qokeey",
+     293,
+     0.0083750178647992,
+     [
+      {
+       "img": "data/words/10_0.png",
+       "page": "204",
+       "conf": 0.999,
+       "label": "116r"
+      },
+      {
+       "img": "data/words/10_1.png",
+       "page": "198",
+       "conf": 1.0,
+       "label": "113r"
+      },
+      {
+       "img": "data/words/10_2.png",
+       "page": "194",
+       "conf": 1.0,
+       "label": "111r"
+      }
+     ]
+    ],
+    [
+     "dar",
+     290,
+     0.008289266828640847,
+     [
+      {
+       "img": "data/words/11_0.png",
+       "page": "177",
+       "conf": 1.0,
+       "label": "100v and 101r"
+      },
+      {
+       "img": "data/words/11_1.png",
+       "page": "190",
+       "conf": 1.0,
+       "label": "107r"
+      },
+      {
+       "img": "data/words/11_2.png",
+       "page": "152",
+       "conf": 1.0,
+       "label": "84r"
+      }
+     ]
+    ],
+    [
+     "qokain",
+     285,
+     0.00814634843504359,
+     [
+      {
+       "img": "data/words/12_0.png",
+       "page": "135",
+       "conf": 1.0,
+       "label": "75v"
+      },
+      {
+       "img": "data/words/12_1.png",
+       "page": "195",
+       "conf": 1.0,
+       "label": "111v"
+      },
+      {
+       "img": "data/words/12_2.png",
+       "page": "149",
+       "conf": 1.0,
+       "label": "82v"
+      }
+     ]
+    ],
+    [
+     "qokedy",
+     273,
+     0.007803344290410176,
+     [
+      {
+       "img": "data/words/13_0.png",
+       "page": "150",
+       "conf": 1.0,
+       "label": "83r"
+      },
+      {
+       "img": "data/words/13_1.png",
+       "page": "198",
+       "conf": 1.0,
+       "label": "113r"
+      },
+      {
+       "img": "data/words/13_2.png",
+       "page": "192",
+       "conf": 1.0,
+       "label": "108r"
+      }
+     ]
+    ],
+    [
+     "shey",
+     264,
+     0.007546091181935115,
+     [
+      {
+       "img": "data/words/14_0.png",
+       "page": "139",
+       "conf": 1.0,
+       "label": "77v"
+      },
+      {
+       "img": "data/words/14_1.png",
+       "page": "204",
+       "conf": 1.0,
+       "label": "116r"
+      },
+      {
+       "img": "data/words/14_2.png",
+       "page": "183",
+       "conf": 1.0,
+       "label": "103v"
+      }
+     ]
+    ],
+    [
+     "qokaiin",
+     257,
+     0.007346005430898956,
+     [
+      {
+       "img": "data/words/15_0.png",
+       "page": "138",
+       "conf": 1.0,
+       "label": "77r"
+      },
+      {
+       "img": "data/words/15_1.png",
+       "page": "195",
+       "conf": 1.0,
+       "label": "111v"
+      },
+      {
+       "img": "data/words/15_2.png",
+       "page": "147",
+       "conf": 1.0,
+       "label": "81v"
+      }
+     ]
+    ],
+    [
+     "s",
+     248,
+     0.007088752322423896,
+     [
+      {
+       "img": "data/words/16_0.png",
+       "page": "123",
+       "conf": 1.0,
+       "label": "68v"
+      },
+      {
+       "img": "data/words/16_1.png",
+       "page": "115",
+       "conf": 1.0,
+       "label": "58v"
+      },
+      {
+       "img": "data/words/16_2.png",
+       "page": "163",
+       "conf": 1.0,
+       "label": "89v (part) and 90r"
+      }
+     ]
+    ],
+    [
+     "dy",
+     241,
+     0.006888666571387737,
+     [
+      {
+       "img": "data/words/17_0.png",
+       "page": "060",
+       "conf": 0.992,
+       "label": "31r"
+      },
+      {
+       "img": "data/words/17_1.png",
+       "page": "044",
+       "conf": 1.0,
+       "label": "23r"
+      },
+      {
+       "img": "data/words/17_2.png",
+       "page": "149",
+       "conf": 1.0,
+       "label": "82v"
+      }
+     ]
+    ],
+    [
+     "dal",
+     216,
+     0.006174074603401458,
+     [
+      {
+       "img": "data/words/18_0.png",
+       "page": "046",
+       "conf": 1.0,
+       "label": "24r"
+      },
+      {
+       "img": "data/words/18_1.png",
+       "page": "141",
+       "conf": 1.0,
+       "label": "78v"
+      },
+      {
+       "img": "data/words/18_2.png",
+       "page": "045",
+       "conf": 1.0,
+       "label": "23v"
+      }
+     ]
+    ],
+    [
+     "y",
+     213,
+     0.006088323567243105,
+     [
+      {
+       "img": "data/words/19_0.png",
+       "page": "071",
+       "conf": 1.0,
+       "label": "36v"
+      },
+      {
+       "img": "data/words/19_1.png",
+       "page": "201",
+       "conf": 0.999,
+       "label": "114v"
+      },
+      {
+       "img": "data/words/19_2.png",
+       "page": "198",
+       "conf": 1.0,
+       "label": "113r"
+      }
+     ]
+    ],
+    [
+     "okaiin",
+     210,
+     0.00600257253108475,
+     [
+      {
+       "img": "data/words/20_0.png",
+       "page": "199",
+       "conf": 1.0,
+       "label": "113v"
+      },
+      {
+       "img": "data/words/20_1.png",
+       "page": "182",
+       "conf": 1.0,
+       "label": "103r"
+      },
+      {
+       "img": "data/words/20_2.png",
+       "page": "079",
+       "conf": 1.0,
+       "label": "40v"
+      }
+     ]
+    ],
+    [
+     "chor",
+     208,
+     0.0059454051736458485,
+     [
+      {
+       "img": "data/words/21_0.png",
+       "page": "083",
+       "conf": 1.0,
+       "label": "42v"
+      },
+      {
+       "img": "data/words/21_1.png",
+       "page": "052",
+       "conf": 1.0,
+       "label": "27r"
+      },
+      {
+       "img": "data/words/21_2.png",
+       "page": "019",
+       "conf": 1.0,
+       "label": "9v"
+      }
+     ]
+    ],
+    [
+     "dain",
+     205,
+     0.005859654137487494,
+     [
+      {
+       "img": "data/words/22_0.png",
+       "page": "192",
+       "conf": 1.0,
+       "label": "108r"
+      },
+      {
+       "img": "data/words/22_1.png",
+       "page": "150",
+       "conf": 1.0,
+       "label": "83r"
+      },
+      {
+       "img": "data/words/22_2.png",
+       "page": "073",
+       "conf": 1.0,
+       "label": "37v"
+      }
+     ]
+    ],
+    [
+     "al",
+     205,
+     0.005859654137487494,
+     [
+      {
+       "img": "data/words/23_0.png",
+       "page": "199",
+       "conf": 1.0,
+       "label": "113v"
+      },
+      {
+       "img": "data/words/23_1.png",
+       "page": "202",
+       "conf": 1.0,
+       "label": "115r"
+      },
+      {
+       "img": "data/words/23_2.png",
+       "page": "187",
+       "conf": 1.0,
+       "label": "105v"
+      }
+     ]
+    ],
+    [
+     "qokal",
+     192,
+     0.0054880663141346295,
+     [
+      {
+       "img": "data/words/24_0.png",
+       "page": "184",
+       "conf": 1.0,
+       "label": "104r"
+      },
+      {
+       "img": "data/words/24_1.png",
+       "page": "148",
+       "conf": 1.0,
+       "label": "82r"
+      },
+      {
+       "img": "data/words/24_2.png",
+       "page": "138",
+       "conf": 1.0,
+       "label": "77r"
+      }
+     ]
+    ],
+    [
+     "shol",
+     179,
+     0.005116478490781764,
+     [
+      {
+       "img": "data/words/25_0.png",
+       "page": "090",
+       "conf": 1.0,
+       "label": "46r"
+      },
+      {
+       "img": "data/words/25_1.png",
+       "page": "161",
+       "conf": 1.0,
+       "label": "88v and 89r"
+      },
+      {
+       "img": "data/words/25_2.png",
+       "page": "075",
+       "conf": 0.995,
+       "label": "38v"
+      }
+     ]
+    ],
+    [
+     "okeey",
+     174,
+     0.004973560097184508,
+     [
+      {
+       "img": "data/words/26_0.png",
+       "page": "194",
+       "conf": 0.999,
+       "label": "111r"
+      },
+      {
+       "img": "data/words/26_1.png",
+       "page": "142",
+       "conf": 1.0,
+       "label": "79r"
+      },
+      {
+       "img": "data/words/26_2.png",
+       "page": "191",
+       "conf": 1.0,
+       "label": "107v"
+      }
+     ]
+    ],
+    [
+     "cheey",
+     172,
+     0.004916392739745605,
+     [
+      {
+       "img": "data/words/27_0.png",
+       "page": "182",
+       "conf": 1.0,
+       "label": "103r"
+      },
+      {
+       "img": "data/words/27_1.png",
+       "page": "196",
+       "conf": 1.0,
+       "label": "112r"
+      },
+      {
+       "img": "data/words/27_2.png",
+       "page": "139",
+       "conf": 1.0,
+       "label": "77v"
+      }
+     ]
+    ],
+    [
+     "cheol",
+     167,
+     0.004773474346148349,
+     [
+      {
+       "img": "data/words/28_0.png",
+       "page": "202",
+       "conf": 1.0,
+       "label": "115r"
+      },
+      {
+       "img": "data/words/28_1.png",
+       "page": "199",
+       "conf": 1.0,
+       "label": "113v"
+      },
+      {
+       "img": "data/words/28_2.png",
+       "page": "139",
+       "conf": 1.0,
+       "label": "77v"
+      }
+     ]
+    ],
+    [
+     "qokar",
+     159,
+     0.00454480491639274,
+     [
+      {
+       "img": "data/words/29_0.png",
+       "page": "066",
+       "conf": 1.0,
+       "label": "34r"
+      },
+      {
+       "img": "data/words/29_1.png",
+       "page": "134",
+       "conf": 1.0,
+       "label": "75r"
+      },
+      {
+       "img": "data/words/29_2.png",
+       "page": "155",
+       "conf": 1.0,
+       "label": "85r (part) 86v (part) (part of 85-86 foldout)"
+      }
+     ]
+    ],
+    [
+     "okain",
+     150,
+     0.004287551807917679,
+     [
+      {
+       "img": "data/words/30_0.png",
+       "page": "203",
+       "conf": 1.0,
+       "label": "115v"
+      },
+      {
+       "img": "data/words/30_1.png",
+       "page": "189",
+       "conf": 1.0,
+       "label": "106v"
+      },
+      {
+       "img": "data/words/30_2.png",
+       "page": "147",
+       "conf": 0.997,
+       "label": "81v"
+      }
+     ]
+    ],
+    [
+     "chy",
+     149,
+     0.004258968129198228,
+     [
+      {
+       "img": "data/words/31_0.png",
+       "page": "056",
+       "conf": 1.0,
+       "label": "29r"
+      },
+      {
+       "img": "data/words/31_1.png",
+       "page": "166",
+       "conf": 0.989,
+       "label": "93r"
+      },
+      {
+       "img": "data/words/31_2.png",
+       "page": "071",
+       "conf": 1.0,
+       "label": "36v"
+      }
+     ]
+    ],
+    [
+     "l",
+     149,
+     0.004258968129198228,
+     [
+      {
+       "img": "data/words/32_0.png",
+       "page": "195",
+       "conf": 1.0,
+       "label": "111v"
+      },
+      {
+       "img": "data/words/32_1.png",
+       "page": "179",
+       "conf": 0.624,
+       "label": "101v (part) and 102r"
+      },
+      {
+       "img": "data/words/32_2.png",
+       "page": "066",
+       "conf": 1.0,
+       "label": "34r"
+      }
+     ]
+    ],
+    [
+     "qoky",
+     147,
+     0.004201800771759325,
+     [
+      {
+       "img": "data/words/33_0.png",
+       "page": "025",
+       "conf": 1.0,
+       "label": "13v"
+      },
+      {
+       "img": "data/words/33_1.png",
+       "page": "204",
+       "conf": 0.999,
+       "label": "116r"
+      },
+      {
+       "img": "data/words/33_2.png",
+       "page": "137",
+       "conf": 1.0,
+       "label": "76v"
+      }
+     ]
+    ],
+    [
+     "r",
+     144,
+     0.004116049735600972,
+     [
+      {
+       "img": "data/words/34_0.png",
+       "page": "174",
+       "conf": 1.0,
+       "label": "99r"
+      },
+      {
+       "img": "data/words/34_1.png",
+       "page": "015",
+       "conf": 1.0,
+       "label": "7v"
+      },
+      {
+       "img": "data/words/34_2.png",
+       "page": "178",
+       "conf": 1.0,
+       "label": "101v (part)"
+      }
+     ]
+    ],
+    [
+     "chdy",
+     142,
+     0.004058882378162069,
+     [
+      {
+       "img": "data/words/35_0.png",
+       "page": "169",
+       "conf": 1.0,
+       "label": "94v and 95r"
+      },
+      {
+       "img": "data/words/35_1.png",
+       "page": "203",
+       "conf": 1.0,
+       "label": "115v"
+      },
+      {
+       "img": "data/words/35_2.png",
+       "page": "018",
+       "conf": 1.0,
+       "label": "9r"
+      }
+     ]
+    ],
+    [
+     "sheey",
+     142,
+     0.004058882378162069,
+     [
+      {
+       "img": "data/words/36_0.png",
+       "page": "148",
+       "conf": 1.0,
+       "label": "82r"
+      },
+      {
+       "img": "data/words/36_1.png",
+       "page": "142",
+       "conf": 1.0,
+       "label": "79r"
+      },
+      {
+       "img": "data/words/36_2.png",
+       "page": "162",
+       "conf": 1.0,
+       "label": "89v (part)"
+      }
+     ]
+    ],
+    [
+     "qol",
+     140,
+     0.004001715020723167,
+     [
+      {
+       "img": "data/words/37_0.png",
+       "page": "151",
+       "conf": 1.0,
+       "label": "83v"
+      },
+      {
+       "img": "data/words/37_1.png",
+       "page": "138",
+       "conf": 1.0,
+       "label": "77r"
+      },
+      {
+       "img": "data/words/37_2.png",
+       "page": "151",
+       "conf": 1.0,
+       "label": "83v"
+      }
+     ]
+    ],
+    [
+     "otedy",
+     140,
+     0.004001715020723167,
+     [
+      {
+       "img": "data/words/38_0.png",
+       "page": "091",
+       "conf": 1.0,
+       "label": "46v"
+      },
+      {
+       "img": "data/words/38_1.png",
+       "page": "192",
+       "conf": 1.0,
+       "label": "108r"
+      },
+      {
+       "img": "data/words/38_2.png",
+       "page": "196",
+       "conf": 1.0,
+       "label": "112r"
+      }
+     ]
+    ],
+    [
+     "chckhy",
+     137,
+     0.003915963984564813,
+     [
+      {
+       "img": "data/words/39_0.png",
+       "page": "182",
+       "conf": 1.0,
+       "label": "103r"
+      },
+      {
+       "img": "data/words/39_1.png",
+       "page": "013",
+       "conf": 1.0,
+       "label": "6v"
+      },
+      {
+       "img": "data/words/39_2.png",
+       "page": "204",
+       "conf": 0.999,
+       "label": "116r"
+      }
+     ]
+    ],
+    [
+     "okal",
+     134,
+     0.00383021294840646,
+     [
+      {
+       "img": "data/words/40_0.png",
+       "page": "190",
+       "conf": 0.999,
+       "label": "107r"
+      },
+      {
+       "img": "data/words/40_1.png",
+       "page": "003",
+       "conf": 0.941,
+       "label": "1v"
+      },
+      {
+       "img": "data/words/40_2.png",
+       "page": "109",
+       "conf": 1.0,
+       "label": "55v"
+      }
+     ]
+    ],
+    [
+     "otaiin",
+     129,
+     0.003687294554809204,
+     [
+      {
+       "img": "data/words/41_0.png",
+       "page": "196",
+       "conf": 1.0,
+       "label": "112r"
+      },
+      {
+       "img": "data/words/41_1.png",
+       "page": "187",
+       "conf": 1.0,
+       "label": "105v"
+      },
+      {
+       "img": "data/words/41_2.png",
+       "page": "115",
+       "conf": 0.999,
+       "label": "58v"
+      }
+     ]
+    ],
+    [
+     "okar",
+     129,
+     0.003687294554809204,
+     [
+      {
+       "img": "data/words/42_0.png",
+       "page": "199",
+       "conf": 0.924,
+       "label": "113v"
+      },
+      {
+       "img": "data/words/42_1.png",
+       "page": "192",
+       "conf": 1.0,
+       "label": "108r"
+      },
+      {
+       "img": "data/words/42_2.png",
+       "page": "065",
+       "conf": 1.0,
+       "label": "33v"
+      }
+     ]
+    ],
+    [
+     "otal",
+     126,
+     0.00360154351865085,
+     [
+      {
+       "img": "data/words/43_0.png",
+       "page": "183",
+       "conf": 1.0,
+       "label": "103v"
+      },
+      {
+       "img": "data/words/43_1.png",
+       "page": "145",
+       "conf": 1.0,
+       "label": "80v"
+      },
+      {
+       "img": "data/words/43_2.png",
+       "page": "094",
+       "conf": 1.0,
+       "label": "48r"
+      }
+     ]
+    ],
+    [
+     "otar",
+     125,
+     0.0035729598399313993,
+     [
+      {
+       "img": "data/words/44_0.png",
+       "page": "198",
+       "conf": 1.0,
+       "label": "113r"
+      },
+      {
+       "img": "data/words/44_1.png",
+       "page": "169",
+       "conf": 1.0,
+       "label": "94v and 95r"
+      },
+      {
+       "img": "data/words/44_2.png",
+       "page": "095",
+       "conf": 1.0,
+       "label": "48v"
+      }
+     ]
+    ],
+    [
+     "saiin",
+     123,
+     0.0035157924824924967,
+     [
+      {
+       "img": "data/words/45_0.png",
+       "page": "180",
+       "conf": 1.0,
+       "label": "102v (part)"
+      },
+      {
+       "img": "data/words/45_1.png",
+       "page": "196",
+       "conf": 1.0,
+       "label": "112r"
+      },
+      {
+       "img": "data/words/45_2.png",
+       "page": "194",
+       "conf": 1.0,
+       "label": "111r"
+      }
+     ]
+    ],
+    [
+     "sho",
+     121,
+     0.0034586251250535945,
+     [
+      {
+       "img": "data/words/46_0.png",
+       "page": "016",
+       "conf": 1.0,
+       "label": "8r"
+      },
+      {
+       "img": "data/words/46_1.png",
+       "page": "007",
+       "conf": 1.0,
+       "label": "3v"
+      },
+      {
+       "img": "data/words/46_2.png",
+       "page": "047",
+       "conf": 1.0,
+       "label": "24v"
+      }
+     ]
+    ],
+    [
+     "o",
+     119,
+     0.003401457767614692,
+     [
+      {
+       "img": "data/words/47_0.png",
+       "page": "194",
+       "conf": 1.0,
+       "label": "111r"
+      },
+      {
+       "img": "data/words/47_1.png",
+       "page": "177",
+       "conf": 1.0,
+       "label": "100v and 101r"
+      },
+      {
+       "img": "data/words/47_2.png",
+       "page": "177",
+       "conf": 1.0,
+       "label": "100v and 101r"
+      }
+     ]
+    ],
+    [
+     "qokey",
+     118,
+     0.0033728740888952407,
+     [
+      {
+       "img": "data/words/48_0.png",
+       "page": "183",
+       "conf": 1.0,
+       "label": "103v"
+      },
+      {
+       "img": "data/words/48_1.png",
+       "page": "080",
+       "conf": 1.0,
+       "label": "41r"
+      },
+      {
+       "img": "data/words/48_2.png",
+       "page": "139",
+       "conf": 1.0,
+       "label": "77v"
+      }
+     ]
+    ],
+    [
+     "lchedy",
+     116,
+     0.0033157067314563385,
+     [
+      {
+       "img": "data/words/49_0.png",
+       "page": "188",
+       "conf": 1.0,
+       "label": "106r"
+      },
+      {
+       "img": "data/words/49_1.png",
+       "page": "192",
+       "conf": 1.0,
+       "label": "108r"
+      },
+      {
+       "img": "data/words/49_2.png",
+       "page": "137",
+       "conf": 1.0,
+       "label": "76v"
+      }
+     ]
+    ]
+   ],
+   "uncovered_share": 0.6722309561240531,
+   "uncovered_tokens": 23518,
+   "unlisted_types": 7329,
+   "hapax": 5095
+  },
+  {
+   "name": "English (A Book of Simples)",
+   "note": "Household receipts, about half medical and half cookery, late 1600s.",
+   "tokens": 34985,
+   "types": 2707,
+   "top": [
+    [
+     "and",
+     1794,
+     0.05127911962269544
+    ],
+    [
+     "it",
+     1705,
+     0.048735172216664284
+    ],
+    [
+     "of",
+     1658,
+     0.047391739316850076
+    ],
+    [
+     "a",
+     1518,
+     0.043390024296126914
+    ],
+    [
+     "the",
+     1317,
+     0.037644704873517225
+    ],
+    [
+     "in",
+     828,
+     0.023667285979705587
+    ],
+    [
+     "them",
+     666,
+     0.019036730027154496
+    ],
+    [
+     "to",
+     642,
+     0.018350721737887665
+    ],
+    [
+     "then",
+     640,
+     0.018293554380448763
+    ],
+    [
+     "take",
+     578,
+     0.01652136629984279
+    ],
+    [
+     "put",
+     524,
+     0.014977847648992425
+    ],
+    [
+     "your",
+     408,
+     0.011662140917536087
+    ],
+    [
+     "as",
+     385,
+     0.01100471630698871
+    ],
+    [
+     "you",
+     345,
+     0.009861369158210662
+    ],
+    [
+     "with",
+     337,
+     0.009632699728455053
+    ],
+    [
+     "or",
+     337,
+     0.009632699728455053
+    ],
+    [
+     "water",
+     302,
+     0.00863227097327426
+    ],
+    [
+     "into",
+     279,
+     0.007974846362726882
+    ],
+    [
+     "be",
+     272,
+     0.0077747606116907245
+    ],
+    [
+     "sugar",
+     258,
+     0.007374589109618408
+    ],
+    [
+     "let",
+     252,
+     0.0072030870373017
+    ],
+    [
+     "half",
+     241,
+     0.006888666571387737
+    ],
+    [
+     "boyle",
+     239,
+     0.006831499213948836
+    ],
+    [
+     "ye",
+     234,
+     0.00668858082035158
+    ],
+    [
+     "pound",
+     234,
+     0.00668858082035158
+    ],
+    [
+     "when",
+     225,
+     0.006431327711876518
+    ],
+    [
+     "on",
+     211,
+     0.006031156209804202
+    ],
+    [
+     "for",
+     210,
+     0.00600257253108475
+    ],
+    [
+     "till",
+     207,
+     0.005916821494926397
+    ],
+    [
+     "all",
+     200,
+     0.005716735743890239
+    ],
+    [
+     "an",
+     196,
+     0.005602401029012434
+    ],
+    [
+     "very",
+     189,
+     0.005402315277976275
+    ],
+    [
+     "make",
+     184,
+     0.005259396884379019
+    ],
+    [
+     "one",
+     169,
+     0.004830641703587252
+    ],
+    [
+     "little",
+     163,
+     0.004659139631270544
+    ],
+    [
+     "will",
+     149,
+     0.004258968129198228
+    ],
+    [
+     "is",
+     144,
+     0.004116049735600972
+    ],
+    [
+     "well",
+     143,
+     0.004087466056881521
+    ],
+    [
+     "fire",
+     143,
+     0.004087466056881521
+    ],
+    [
+     "up",
+     126,
+     0.00360154351865085
+    ],
+    [
+     "out",
+     126,
+     0.00360154351865085
+    ],
+    [
+     "together",
+     123,
+     0.0035157924824924967
+    ],
+    [
+     "they",
+     122,
+     0.0034872088037730454
+    ],
+    [
+     "pint",
+     115,
+     0.003287123052736887
+    ],
+    [
+     "must",
+     113,
+     0.003229955695297985
+    ],
+    [
+     "set",
+     109,
+     0.00311562098042018
+    ],
+    [
+     "if",
+     107,
+     0.0030584536229812777
+    ],
+    [
+     "white",
+     104,
+     0.0029727025868229243
+    ],
+    [
+     "cold",
+     101,
+     0.0028869515506645704
+    ],
+    [
+     "so",
+     98,
+     0.002801200514506217
+    ]
+   ],
+   "uncovered_share": 0.43490067171644986,
+   "uncovered_tokens": 15215,
+   "unlisted_types": 2657,
+   "hapax": 1293
+  },
+  {
+   "name": "Chinese (Journey to the West, 1592)",
+   "note": "Ming-dynasty vernacular novel, original traditional characters. Chinese is written without spaces, so words were split by a segmenter (jieba); a different segmenter would move some counts. Pinyin and short English glosses added.",
+   "tokens": 34985,
+   "types": 11649,
+   "top": [
+    [
+     "道",
+     628,
+     0.01795055023581535,
+     {
+      "pinyin": "dào",
+      "en": "said (in this novel; also: way, Dao)"
+     }
+    ],
+    [
+     "了",
+     464,
+     0.013262826925825354,
+     {
+      "pinyin": "le",
+      "en": "(completed-action particle)"
+     }
+    ],
+    [
+     "我",
+     461,
+     0.013177075889667,
+     {
+      "pinyin": "wǒ",
+      "en": "I; me"
+     }
+    ],
+    [
+     "他",
+     351,
+     0.010032871230527369,
+     {
+      "pinyin": "tā",
+      "en": "he; him"
+     }
+    ],
+    [
+     "你",
+     345,
+     0.009861369158210662,
+     {
+      "pinyin": "nǐ",
+      "en": "you"
+     }
+    ],
+    [
+     "的",
+     321,
+     0.009175360868943832,
+     {
+      "pinyin": "de",
+      "en": "(possessive / attributive particle, like 's)"
+     }
+    ],
+    [
+     "是",
+     279,
+     0.007974846362726882,
+     {
+      "pinyin": "shì",
+      "en": "to be; yes"
+     }
+    ],
+    [
+     "那",
+     274,
+     0.007831927969129626,
+     {
+      "pinyin": "nà",
+      "en": "that; then"
+     }
+    ],
+    [
+     "在",
+     267,
+     0.007631842218093468,
+     {
+      "pinyin": "zài",
+      "en": "at; in; to be at"
+     }
+    ],
+    [
+     "有",
+     262,
+     0.007488923824496212,
+     {
+      "pinyin": "yǒu",
+      "en": "to have; there is"
+     }
+    ],
+    [
+     "與",
+     223,
+     0.006374160354437616,
+     {
+      "pinyin": "yǔ",
+      "en": "and; with; to give"
+     }
+    ],
+    [
+     "又",
+     210,
+     0.00600257253108475,
+     {
+      "pinyin": "yòu",
+      "en": "again; also"
+     }
+    ],
+    [
+     "也",
+     204,
+     0.005831070458768043,
+     {
+      "pinyin": "yě",
+      "en": "also; too"
+     }
+    ],
+    [
+     "去",
+     173,
+     0.004944976418465056,
+     {
+      "pinyin": "qù",
+      "en": "to go"
+     }
+    ],
+    [
+     "來",
+     155,
+     0.004430470201514935,
+     {
+      "pinyin": "lái",
+      "en": "to come"
+     }
+    ],
+    [
+     "將",
+     153,
+     0.004373302844076033,
+     {
+      "pinyin": "jiāng",
+      "en": "to take; will (future)"
+     }
+    ],
+    [
+     "這",
+     148,
+     0.004230384450478777,
+     {
+      "pinyin": "zhè",
+      "en": "this"
+     }
+    ],
+    [
+     "不",
+     148,
+     0.004230384450478777,
+     {
+      "pinyin": "bù",
+      "en": "not"
+     }
+    ],
+    [
+     "見",
+     144,
+     0.004116049735600972,
+     {
+      "pinyin": "jiàn",
+      "en": "to see"
+     }
+    ],
+    [
+     "大聖",
+     143,
+     0.004087466056881521,
+     {
+      "pinyin": "dà shèng",
+      "en": "Great Sage (the Monkey King)"
+     }
+    ],
+    [
+     "悟空",
+     142,
+     0.004058882378162069,
+     {
+      "pinyin": "wù kōng",
+      "en": "Wukong (the Monkey King)"
+     }
+    ],
+    [
+     "就",
+     133,
+     0.0038016292696870088,
+     {
+      "pinyin": "jiù",
+      "en": "then; at once"
+     }
+    ],
+    [
+     "上",
+     129,
+     0.003687294554809204,
+     {
+      "pinyin": "shàng",
+      "en": "up; on; to go up"
+     }
+    ],
+    [
+     "等",
+     120,
+     0.0034300414463341432,
+     {
+      "pinyin": "děng",
+      "en": "to wait; and the others"
+     }
+    ],
+    [
+     "卻",
+     108,
+     0.003087037301700729,
+     {
+      "pinyin": "què",
+      "en": "but; yet"
+     }
+    ],
+    [
+     "得",
+     106,
+     0.0030298699442618264,
+     {
+      "pinyin": "dé",
+      "en": "to get; (complement particle)"
+     }
+    ],
+    [
+     "都",
+     106,
+     0.0030298699442618264,
+     {
+      "pinyin": "dōu",
+      "en": "all; both"
+     }
+    ],
+    [
+     "菩薩",
+     94,
+     0.002686865799628412,
+     {
+      "pinyin": "pú sà",
+      "en": "bodhisattva"
+     }
+    ],
+    [
+     "猴王",
+     94,
+     0.002686865799628412,
+     {
+      "pinyin": "hóu wáng",
+      "en": "Monkey King"
+     }
+    ],
+    [
+     "此",
+     91,
+     0.0026011147634700587,
+     {
+      "pinyin": "cǐ",
+      "en": "this"
+     }
+    ],
+    [
+     "到",
+     88,
+     0.002515363727311705,
+     {
+      "pinyin": "dào",
+      "en": "to arrive; to reach"
+     }
+    ],
+    [
+     "一個",
+     84,
+     0.0024010290124339,
+     {
+      "pinyin": "yí gè",
+      "en": "one; a"
+     }
+    ],
+    [
+     "之",
+     83,
+     0.0023724453337144492,
+     {
+      "pinyin": "zhī",
+      "en": "(literary possessive particle); it"
+     }
+    ],
+    [
+     "人",
+     80,
+     0.0022866942975560954,
+     {
+      "pinyin": "rén",
+      "en": "person; people"
+     }
+    ],
+    [
+     "把",
+     78,
+     0.002229526940117193,
+     {
+      "pinyin": "bǎ",
+      "en": "to take hold of; (object-marker)"
+     }
+    ],
+    [
+     "說",
+     78,
+     0.002229526940117193,
+     {
+      "pinyin": "shuō",
+      "en": "to say"
+     }
+    ],
+    [
+     "個",
+     76,
+     0.0021723595826782906,
+     {
+      "pinyin": "gè",
+      "en": "(measure word)"
+     }
+    ],
+    [
+     "好",
+     75,
+     0.0021437759039588393,
+     {
+      "pinyin": "hǎo",
+      "en": "good; well"
+     }
+    ],
+    [
+     "一",
+     72,
+     0.002058024867800486,
+     {
+      "pinyin": "yī",
+      "en": "one"
+     }
+    ],
+    [
+     "曰",
+     71,
+     0.0020294411890810346,
+     {
+      "pinyin": "yuē",
+      "en": "said (literary)"
+     }
+    ],
+    [
+     "做",
+     71,
+     0.0020294411890810346,
+     {
+      "pinyin": "zuò",
+      "en": "to do; to make"
+     }
+    ],
+    [
+     "即",
+     70,
+     0.0020008575103615837,
+     {
+      "pinyin": "jí",
+      "en": "then; namely"
+     }
+    ],
+    [
+     "龍王",
+     68,
+     0.0019436901529226811,
+     {
+      "pinyin": "lóng wáng",
+      "en": "Dragon King"
+     }
+    ],
+    [
+     "玉帝",
+     66,
+     0.0018865227954837787,
+     {
+      "pinyin": "yù dì",
+      "en": "Jade Emperor"
+     }
+    ],
+    [
+     "祖師",
+     65,
+     0.0018579391167643277,
+     {
+      "pinyin": "zǔ shī",
+      "en": "patriarch; master"
+     }
+    ],
+    [
+     "而",
+     64,
+     0.0018293554380448764,
+     {
+      "pinyin": "ér",
+      "en": "and; but (literary)"
+     }
+    ],
+    [
+     "無",
+     64,
+     0.0018293554380448764,
+     {
+      "pinyin": "wú",
+      "en": "without; there is not"
+     }
+    ],
+    [
+     "只",
+     62,
+     0.001772188080605974,
+     {
+      "pinyin": "zhǐ",
+      "en": "only"
+     }
+    ],
+    [
+     "眾",
+     60,
+     0.0017150207231670716,
+     {
+      "pinyin": "zhòng",
+      "en": "the many; all (of a group)"
+     }
+    ],
+    [
+     "中",
+     59,
+     0.0016864370444476203,
+     {
+      "pinyin": "zhōng",
+      "en": "middle; in"
+     }
+    ]
+   ],
+   "uncovered_share": 0.7739031013291411,
+   "uncovered_tokens": 27075,
+   "unlisted_types": 11599,
+   "hapax": 7699
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "n_types": 479,
+ "n_pair_rows": 1735,
+ "excess_N": 0.0541,
+ "ci_N": [
+  0.0428,
+  0.0656
+ ],
+ "excess_P": 0.0998,
+ "ci_P": [
+  0.0902,
+  0.1101
+ ],
+ "by_op": [
+  {
+   "op": "indel d mid",
+   "n": 79,
+   "eN": 0.106,
+   "ciN": [
+    0.0711,
+    0.1381
+   ],
+   "eP": 0.124,
+   "ex": [
+    "oteey/oteedy",
+    "oteedy/oteey",
+    "qoteey/qoteedy"
+   ]
+  },
+  {
+   "op": "sub o<->y init",
+   "n": 41,
+   "eN": 0.095,
+   "ciN": [
+    0.0628,
+    0.1271
+   ],
+   "eP": 0.117,
+   "ex": [
+    "oteey/yteey",
+    "yteey/oteey",
+    "otal/ytal"
+   ]
+  },
+  {
+   "op": "indel ch mid",
+   "n": 46,
+   "eN": 0.081,
+   "ciN": [
+    0.0434,
+    0.1162
+   ],
+   "eP": 0.051,
+   "ex": [
+    "dy/dchy",
+    "okchor/okor",
+    "ykchy/yky"
+   ]
+  },
+  {
+   "op": "sub d<->k mid",
+   "n": 22,
+   "eN": 0.081,
+   "ciN": [
+    0.0215,
+    0.1579
+   ],
+   "eP": 0.066,
+   "ex": [
+    "okar/odar",
+    "chodaiin/chokaiin",
+    "qoky/qody"
+   ]
+  },
+  {
+   "op": "sub l<->o init",
+   "n": 15,
+   "eN": 0.08,
+   "ciN": [
+    0.033,
+    0.135
+   ],
+   "eP": 0.14,
+   "ex": [
+    "okar/lkar",
+    "okeey/lkeey",
+    "lkeey/okeey"
+   ]
+  },
+  {
+   "op": "sub d<->e mid",
+   "n": 34,
+   "eN": 0.074,
+   "ciN": [
+    0.0117,
+    0.152
+   ],
+   "eP": 0.048,
+   "ex": [
+    "otedy/oteey",
+    "qoteey/qotedy",
+    "chckhey/chckhdy"
+   ]
+  },
+  {
+   "op": "sub k<->t mid",
+   "n": 56,
+   "eN": 0.071,
+   "ciN": [
+    0.0496,
+    0.0914
+   ],
+   "eP": 0.233,
+   "ex": [
+    "qokeey/qoteey",
+    "okeey/oteey",
+    "qokeody/qoteody"
+   ]
+  },
+  {
+   "op": "indel o init",
+   "n": 100,
+   "eN": 0.066,
+   "ciN": [
+    0.0355,
+    0.0948
+   ],
+   "eP": 0.136,
+   "ex": [
+    "oteey/teey",
+    "teey/oteey",
+    "raiin/oraiin"
+   ]
+  },
+  {
+   "op": "sub p<->t mid",
+   "n": 16,
+   "eN": 0.066,
+   "ciN": [
+    0.0256,
+    0.1057
+   ],
+   "eP": 0.057,
+   "ex": [
+    "qotchy/qopchy",
+    "qopchy/qotchy",
+    "opchedy/otchedy"
+   ]
+  },
+  {
+   "op": "indel d init",
+   "n": 18,
+   "eN": 0.065,
+   "ciN": [
+    -0.0674,
+    0.2042
+   ],
+   "eP": 0.132,
+   "ex": [
+    "shor/dshor",
+    "shey/dshey",
+    "cheey/dcheey"
+   ]
+  },
+  {
+   "op": "indel q init",
+   "n": 81,
+   "eN": 0.064,
+   "ciN": [
+    0.0417,
+    0.0839
+   ],
+   "eP": 0.179,
+   "ex": [
+    "qokeey/okeey",
+    "oteey/qoteey",
+    "qoteey/oteey"
+   ]
+  },
+  {
+   "op": "indel e mid",
+   "n": 127,
+   "eN": 0.064,
+   "ciN": [
+    0.0449,
+    0.0839
+   ],
+   "eP": 0.133,
+   "ex": [
+    "qokeey/qokeeey",
+    "qokeey/qokey",
+    "oteey/otey"
+   ]
+  },
+  {
+   "op": "sub l<->y init",
+   "n": 15,
+   "eN": 0.061,
+   "ciN": [
+    -0.0165,
+    0.1338
+   ],
+   "eP": 0.062,
+   "ex": [
+    "ykeey/lkeey",
+    "lchey/ychey",
+    "ychey/lchey"
+   ]
+  },
+  {
+   "op": "sub l<->r final",
+   "n": 42,
+   "eN": 0.055,
+   "ciN": [
+    0.0084,
+    0.1133
+   ],
+   "eP": 0.159,
+   "ex": [
+    "qokeol/qokeor",
+    "qokeor/qokeol",
+    "cheol/cheor"
+   ]
+  },
+  {
+   "op": "sub ch<->q init",
+   "n": 20,
+   "eN": 0.051,
+   "ciN": [
+    -0.0058,
+    0.1068
+   ],
+   "eP": -0.009,
+   "ex": [
+    "qokeey/chokeey",
+    "chor/qor",
+    "chol/qol"
+   ]
+  },
+  {
+   "op": "sub k<->t init",
+   "n": 20,
+   "eN": 0.047,
+   "ciN": [
+    -0.0055,
+    0.1099
+   ],
+   "eP": 0.201,
+   "ex": [
+    "keey/teey",
+    "teey/keey",
+    "teol/keol"
+   ]
+  },
+  {
+   "op": "sub e<->o mid",
+   "n": 22,
+   "eN": 0.04,
+   "ciN": [
+    0.0089,
+    0.0773
+   ],
+   "eP": -0.003,
+   "ex": [
+    "qokeedy/qokeody",
+    "choky/cheky",
+    "qoteody/qoteedy"
+   ]
+  },
+  {
+   "op": "sub ch<->e mid",
+   "n": 46,
+   "eN": 0.038,
+   "ciN": [
+    0.0128,
+    0.0647
+   ],
+   "eP": 0.071,
+   "ex": [
+    "qokeey/qokchey",
+    "qokeey/qokechy",
+    "oteey/otchey"
+   ]
+  },
+  {
+   "op": "indel i mid",
+   "n": 18,
+   "eN": 0.029,
+   "ciN": [
+    -0.0227,
+    0.0901
+   ],
+   "eP": 0.087,
+   "ex": [
+    "okar/okair",
+    "oiiin/oiin",
+    "oiin/oiiin"
+   ]
+  },
+  {
+   "op": "sub ch<->sh init",
+   "n": 43,
+   "eN": 0.027,
+   "ciN": [
+    0.0089,
+    0.0486
+   ],
+   "eP": 0.222,
+   "ex": [
+    "sheey/cheey",
+    "sheor/cheor",
+    "cheky/sheky"
+   ]
+  },
+  {
+   "op": "indel y init",
+   "n": 42,
+   "eN": 0.022,
+   "ciN": [
+    -0.0388,
+    0.0776
+   ],
+   "eP": 0.133,
+   "ex": [
+    "daiin/ydaiin",
+    "chol/ychol",
+    "cheol/ycheol"
+   ]
+  },
+  {
+   "op": "indel l mid",
+   "n": 22,
+   "eN": 0.021,
+   "ciN": [
+    -0.0161,
+    0.0628
+   ],
+   "eP": 0.033,
+   "ex": [
+    "okar/olkar",
+    "okey/olkey",
+    "olkey/okey"
+   ]
+  },
+  {
+   "op": "indel ch init",
+   "n": 48,
+   "eN": 0.017,
+   "ciN": [
+    -0.0219,
+    0.0505
+   ],
+   "eP": 0.063,
+   "ex": [
+    "daiin/chdaiin",
+    "chkeey/keey",
+    "keey/chkeey"
+   ]
+  },
+  {
+   "op": "indel o mid",
+   "n": 33,
+   "eN": 0.011,
+   "ciN": [
+    -0.0378,
+    0.0581
+   ],
+   "eP": -0.005,
+   "ex": [
+    "chkeey/chokeey",
+    "chokeey/chkeey",
+    "chol/chl"
+   ]
+  },
+  {
+   "op": "indel l init",
+   "n": 19,
+   "eN": 0.009,
+   "ciN": [
+    -0.039,
+    0.0619
+   ],
+   "eP": 0.178,
+   "ex": [
+    "shey/lshey",
+    "keey/lkeey",
+    "lkeey/keey"
+   ]
+  },
+  {
+   "op": "indel k mid",
+   "n": 22,
+   "eN": -0.001,
+   "ciN": [
+    -0.068,
+    0.049
+   ],
+   "eP": 0.109,
+   "ex": [
+    "qokeey/qoeey",
+    "chkeey/cheey",
+    "cheey/chkeey"
+   ]
+  },
+  {
+   "op": "sub ch<->k init",
+   "n": 16,
+   "eN": -0.002,
+   "ciN": [
+    -0.0398,
+    0.0398
+   ],
+   "eP": 0.125,
+   "ex": [
+    "keey/cheey",
+    "cheey/keey",
+    "cheol/keol"
+   ]
+  },
+  {
+   "op": "indel y final",
+   "n": 16,
+   "eN": -0.016,
+   "ciN": [
+    -0.0983,
+    0.0894
+   ],
+   "eP": 0.083,
+   "ex": [
+    "sheod/sheody",
+    "chor/chory",
+    "chol/choly"
+   ]
+  },
+  {
+   "op": "sub ch<->o init",
+   "n": 24,
+   "eN": -0.028,
+   "ciN": [
+    -0.085,
+    0.019
+   ],
+   "eP": 0.076,
+   "ex": [
+    "chkeey/okeey",
+    "okeey/chkeey",
+    "ol/chl"
+   ]
+  }
+ ]
+}

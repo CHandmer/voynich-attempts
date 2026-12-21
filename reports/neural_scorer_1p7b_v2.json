@@ -1,0 +1,824 @@
+{
+ "dev:Italian": {
+  "lm": "Italian",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -6.3303,
+    "channel_nats": 0.0,
+    "neural_ch": -6.3303,
+    "bigram": -7.8279,
+    "bigram_ch": -7.8279
+   },
+   "chain: truth (cold)": {
+    "acc": 0.6031,
+    "neural": -6.3305,
+    "channel_nats": -0.0658,
+    "neural_ch": -6.3963,
+    "bigram": -6.8926,
+    "bigram_ch": -6.9875
+   },
+   "chain: half-truth A (cold) [bigram-best]": {
+    "acc": 0.4496,
+    "neural": -6.4079,
+    "channel_nats": -0.0299,
+    "neural_ch": -6.4379,
+    "bigram": -6.8881,
+    "bigram_ch": -6.9313
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.4908,
+    "neural": -6.2727,
+    "channel_nats": -0.1811,
+    "neural_ch": -6.4538,
+    "bigram": -6.9585,
+    "bigram_ch": -7.2197
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.2489,
+    "neural": -6.3623,
+    "channel_nats": -0.1214,
+    "neural_ch": -6.4837,
+    "bigram": -7.1441,
+    "bigram_ch": -7.3193
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.9099,
+    "neural": -6.4458,
+    "channel_nats": 0.0,
+    "neural_ch": -6.4458,
+    "bigram": -8.5586,
+    "bigram_ch": -8.5586
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.9015,
+    "neural": -6.4782,
+    "channel_nats": 0.0,
+    "neural_ch": -6.4782,
+    "bigram": -8.5968,
+    "bigram_ch": -8.5968
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.9313,
+    "neural": -6.5401,
+    "channel_nats": 0.0,
+    "neural_ch": -6.5401,
+    "bigram": -8.0289,
+    "bigram_ch": -8.0289
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.7939,
+    "neural": -6.5292,
+    "channel_nats": 0.0,
+    "neural_ch": -6.5292,
+    "bigram": -8.8861,
+    "bigram_ch": -8.8861
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7328,
+    "neural": -6.7841,
+    "channel_nats": 0.0,
+    "neural_ch": -6.7841,
+    "bigram": -9.0216,
+    "bigram_ch": -9.0216
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.6069,
+    "neural": -6.7603,
+    "channel_nats": 0.0,
+    "neural_ch": -6.7603,
+    "bigram": -9.6042,
+    "bigram_ch": -9.6042
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.6023,
+    "neural": -6.8363,
+    "channel_nats": 0.0,
+    "neural_ch": -6.8363,
+    "bigram": -9.1647,
+    "bigram_ch": -9.1647
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.5008,
+    "neural": -7.0736,
+    "channel_nats": 0.0,
+    "neural_ch": -7.0736,
+    "bigram": -10.7024,
+    "bigram_ch": -10.7024
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.5908,
+    "neural": -6.9911,
+    "channel_nats": 0.0,
+    "neural_ch": -6.9911,
+    "bigram": -8.9752,
+    "bigram_ch": -8.9752
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.216,
+    "neural": -7.5369,
+    "channel_nats": 0.0,
+    "neural_ch": -7.5369,
+    "bigram": -11.5997,
+    "bigram_ch": -11.5997
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.2695,
+    "neural": -7.1218,
+    "channel_nats": 0.0,
+    "neural_ch": -7.1218,
+    "bigram": -10.0453,
+    "bigram_ch": -10.0453
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.3672,
+    "neural": -7.1378,
+    "channel_nats": 0.0,
+    "neural_ch": -7.1378,
+    "bigram": -10.1999,
+    "bigram_ch": -10.1999
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.0641,
+    "neural": -7.3936,
+    "channel_nats": 0.0,
+    "neural_ch": -7.3936,
+    "bigram": -11.3958,
+    "bigram_ch": -11.3958
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.1924,
+    "neural": -7.2287,
+    "channel_nats": 0.0,
+    "neural_ch": -7.2287,
+    "bigram": -10.4634,
+    "bigram_ch": -10.4634
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.0664,
+    "neural": -7.4251,
+    "channel_nats": 0.0,
+    "neural_ch": -7.4251,
+    "bigram": -11.7258,
+    "bigram_ch": -11.7258
+   }
+  },
+  "sanity_truth": {
+   "blanked": -6.3303,
+   "unblanked_context": -5.2838,
+   "blanked_shuffled_within_line": -6.7143,
+   "unigram_baseline_nats": -5.0621
+  },
+  "truth_minus_chain_neural_ch": {
+   "chain: truth (cold)": {
+    "diff": 0.066,
+    "ci95": [
+     -0.021,
+     0.1334
+    ]
+   },
+   "chain: half-truth A (cold) [bigram-best]": {
+    "diff": 0.1076,
+    "ci95": [
+     0.0026,
+     0.1985
+    ]
+   },
+   "chain: half-truth B (cold)": {
+    "diff": 0.1235,
+    "ci95": [
+     0.002,
+     0.2378
+    ]
+   },
+   "chain: rank-match (cold)": {
+    "diff": 0.1534,
+    "ci95": [
+     0.0149,
+     0.2795
+    ]
+   }
+  },
+  "neural_ch_truth_beats_all_chains": true,
+  "bigram_ch_truth_beats_all_chains": false,
+  "spearman_neural": 0.956,
+  "spearman_bigram": 0.941
+ },
+ "dev:Latin": {
+  "lm": "Latin",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -7.8128,
+    "channel_nats": 0.0,
+    "neural_ch": -7.8128,
+    "bigram": -7.9837,
+    "bigram_ch": -7.9837
+   },
+   "chain: truth (cold) [bigram-best]": {
+    "acc": 0.3565,
+    "neural": -7.6095,
+    "channel_nats": -0.0844,
+    "neural_ch": -7.6939,
+    "bigram": -6.3373,
+    "bigram_ch": -6.4591
+   },
+   "chain: half-truth A (cold)": {
+    "acc": 0.3164,
+    "neural": -7.6229,
+    "channel_nats": -0.1132,
+    "neural_ch": -7.7361,
+    "bigram": -6.4691,
+    "bigram_ch": -6.6325
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.2323,
+    "neural": -7.6416,
+    "channel_nats": -0.1324,
+    "neural_ch": -7.774,
+    "bigram": -6.7561,
+    "bigram_ch": -6.9471
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.2537,
+    "neural": -7.8482,
+    "channel_nats": -0.0351,
+    "neural_ch": -7.8833,
+    "bigram": -6.9783,
+    "bigram_ch": -7.0289
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8638,
+    "neural": -8.0118,
+    "channel_nats": 0.0,
+    "neural_ch": -8.0118,
+    "bigram": -8.3529,
+    "bigram_ch": -8.3529
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.8411,
+    "neural": -8.0285,
+    "channel_nats": 0.0,
+    "neural_ch": -8.0285,
+    "bigram": -7.5965,
+    "bigram_ch": -7.5965
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.8785,
+    "neural": -7.8316,
+    "channel_nats": 0.0,
+    "neural_ch": -7.8316,
+    "bigram": -8.1262,
+    "bigram_ch": -8.1262
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.7356,
+    "neural": -8.1082,
+    "channel_nats": 0.0,
+    "neural_ch": -8.1082,
+    "bigram": -8.4741,
+    "bigram_ch": -8.4741
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7717,
+    "neural": -8.1823,
+    "channel_nats": 0.0,
+    "neural_ch": -8.1823,
+    "bigram": -8.3555,
+    "bigram_ch": -8.3555
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.7049,
+    "neural": -8.0087,
+    "channel_nats": 0.0,
+    "neural_ch": -8.0087,
+    "bigram": -8.0676,
+    "bigram_ch": -8.0676
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.4553,
+    "neural": -8.1463,
+    "channel_nats": 0.0,
+    "neural_ch": -8.1463,
+    "bigram": -9.3831,
+    "bigram_ch": -9.3831
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.5701,
+    "neural": -8.0385,
+    "channel_nats": 0.0,
+    "neural_ch": -8.0385,
+    "bigram": -8.5952,
+    "bigram_ch": -8.5952
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.4887,
+    "neural": -8.5362,
+    "channel_nats": 0.0,
+    "neural_ch": -8.5362,
+    "bigram": -9.3797,
+    "bigram_ch": -9.3797
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.3485,
+    "neural": -8.6006,
+    "channel_nats": 0.0,
+    "neural_ch": -8.6006,
+    "bigram": -9.7154,
+    "bigram_ch": -9.7154
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.3565,
+    "neural": -8.3299,
+    "channel_nats": 0.0,
+    "neural_ch": -8.3299,
+    "bigram": -9.9574,
+    "bigram_ch": -9.9574
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.3057,
+    "neural": -8.4736,
+    "channel_nats": 0.0,
+    "neural_ch": -8.4736,
+    "bigram": -9.1363,
+    "bigram_ch": -9.1363
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.0841,
+    "neural": -8.6482,
+    "channel_nats": 0.0,
+    "neural_ch": -8.6482,
+    "bigram": -9.5459,
+    "bigram_ch": -9.5459
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.0628,
+    "neural": -9.0524,
+    "channel_nats": 0.0,
+    "neural_ch": -9.0524,
+    "bigram": -9.9488,
+    "bigram_ch": -9.9488
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.1228,
+    "neural": -8.8457,
+    "channel_nats": 0.0,
+    "neural_ch": -8.8457,
+    "bigram": -9.867,
+    "bigram_ch": -9.867
+   }
+  },
+  "sanity_truth": {
+   "blanked": -7.8128,
+   "unblanked_context": -6.3067,
+   "blanked_shuffled_within_line": -7.9888,
+   "unigram_baseline_nats": -5.119
+  },
+  "truth_minus_chain_neural_ch": {
+   "chain: truth (cold) [bigram-best]": {
+    "diff": -0.1189,
+    "ci95": [
+     -0.2715,
+     0.017
+    ]
+   },
+   "chain: half-truth A (cold)": {
+    "diff": -0.0767,
+    "ci95": [
+     -0.2486,
+     0.1238
+    ]
+   },
+   "chain: half-truth B (cold)": {
+    "diff": -0.0388,
+    "ci95": [
+     -0.1957,
+     0.1005
+    ]
+   },
+   "chain: rank-match (cold)": {
+    "diff": 0.0705,
+    "ci95": [
+     -0.1112,
+     0.2512
+    ]
+   }
+  },
+  "neural_ch_truth_beats_all_chains": false,
+  "bigram_ch_truth_beats_all_chains": false,
+  "spearman_neural": 0.912,
+  "spearman_bigram": 0.868
+ },
+ "gate:Latin": {
+  "lm": "Latin",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -7.031,
+    "channel_nats": 0.0,
+    "neural_ch": -7.031,
+    "bigram": -7.2922,
+    "bigram_ch": -7.2922
+   },
+   "chain: truth (cold)": {
+    "acc": 0.4444,
+    "neural": -6.9526,
+    "channel_nats": -0.3033,
+    "neural_ch": -7.2559,
+    "bigram": -6.8988,
+    "bigram_ch": -7.3363
+   },
+   "chain: half-truth A (cold) [bigram-best]": {
+    "acc": 0.3883,
+    "neural": -7.2041,
+    "channel_nats": -0.2185,
+    "neural_ch": -7.4226,
+    "bigram": -6.978,
+    "bigram_ch": -7.2933
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.211,
+    "neural": -7.234,
+    "channel_nats": -0.3121,
+    "neural_ch": -7.5462,
+    "bigram": -6.9866,
+    "bigram_ch": -7.4369
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.0281,
+    "neural": -7.4462,
+    "channel_nats": -0.2021,
+    "neural_ch": -7.6483,
+    "bigram": -7.0222,
+    "bigram_ch": -7.3138
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8732,
+    "neural": -7.1212,
+    "channel_nats": 0.0,
+    "neural_ch": -7.1212,
+    "bigram": -7.9673,
+    "bigram_ch": -7.9673
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.8945,
+    "neural": -7.1318,
+    "channel_nats": 0.0,
+    "neural_ch": -7.1318,
+    "bigram": -7.4208,
+    "bigram_ch": -7.4208
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.9226,
+    "neural": -7.0797,
+    "channel_nats": 0.0,
+    "neural_ch": -7.0797,
+    "bigram": -7.8295,
+    "bigram_ch": -7.8295
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.6498,
+    "neural": -7.6047,
+    "channel_nats": 0.0,
+    "neural_ch": -7.6047,
+    "bigram": -8.4683,
+    "bigram_ch": -8.4683
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7542,
+    "neural": -7.228,
+    "channel_nats": 0.0,
+    "neural_ch": -7.228,
+    "bigram": -7.6748,
+    "bigram_ch": -7.6748
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.7576,
+    "neural": -7.2738,
+    "channel_nats": 0.0,
+    "neural_ch": -7.2738,
+    "bigram": -8.5887,
+    "bigram_ch": -8.5887
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.5859,
+    "neural": -7.4203,
+    "channel_nats": 0.0,
+    "neural_ch": -7.4203,
+    "bigram": -8.4853,
+    "bigram_ch": -8.4853
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.4893,
+    "neural": -7.569,
+    "channel_nats": 0.0,
+    "neural_ch": -7.569,
+    "bigram": -9.2013,
+    "bigram_ch": -9.2013
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.6105,
+    "neural": -7.3245,
+    "channel_nats": 0.0,
+    "neural_ch": -7.3245,
+    "bigram": -8.3029,
+    "bigram_ch": -8.3029
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.3827,
+    "neural": -7.5917,
+    "channel_nats": 0.0,
+    "neural_ch": -7.5917,
+    "bigram": -9.4923,
+    "bigram_ch": -9.4923
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.3165,
+    "neural": -7.5159,
+    "channel_nats": 0.0,
+    "neural_ch": -7.5159,
+    "bigram": -9.1423,
+    "bigram_ch": -9.1423
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.2851,
+    "neural": -7.4475,
+    "channel_nats": 0.0,
+    "neural_ch": -7.4475,
+    "bigram": -9.0042,
+    "bigram_ch": -9.0042
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.0685,
+    "neural": -7.9097,
+    "channel_nats": 0.0,
+    "neural_ch": -7.9097,
+    "bigram": -9.6922,
+    "bigram_ch": -9.6922
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.0965,
+    "neural": -7.9038,
+    "channel_nats": 0.0,
+    "neural_ch": -7.9038,
+    "bigram": -9.7739,
+    "bigram_ch": -9.7739
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.1403,
+    "neural": -8.0096,
+    "channel_nats": 0.0,
+    "neural_ch": -8.0096,
+    "bigram": -10.0228,
+    "bigram_ch": -10.0228
+   }
+  },
+  "sanity_truth": {
+   "blanked": -7.031,
+   "unblanked_context": -5.5716,
+   "blanked_shuffled_within_line": -7.335,
+   "unigram_baseline_nats": -5.3039
+  },
+  "truth_minus_chain_neural_ch": {
+   "chain: truth (cold)": {
+    "diff": 0.2249,
+    "ci95": [
+     0.1171,
+     0.3521
+    ]
+   },
+   "chain: half-truth A (cold) [bigram-best]": {
+    "diff": 0.3916,
+    "ci95": [
+     0.2429,
+     0.5415
+    ]
+   },
+   "chain: half-truth B (cold)": {
+    "diff": 0.5152,
+    "ci95": [
+     0.3627,
+     0.6783
+    ]
+   },
+   "chain: rank-match (cold)": {
+    "diff": 0.6173,
+    "ci95": [
+     0.4688,
+     0.7931
+    ]
+   }
+  },
+  "neural_ch_truth_beats_all_chains": true,
+  "bigram_ch_truth_beats_all_chains": true,
+  "spearman_neural": 0.897,
+  "spearman_bigram": 0.909
+ },
+ "dev:German": {
+  "lm": "German",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -8.8199,
+    "channel_nats": 0.0,
+    "neural_ch": -8.8199,
+    "bigram": -6.2654,
+    "bigram_ch": -6.2654
+   },
+   "chain: truth (cold) [bigram-best]": {
+    "acc": 0.9607,
+    "neural": -8.7353,
+    "channel_nats": 0.0,
+    "neural_ch": -8.7353,
+    "bigram": -6.3243,
+    "bigram_ch": -6.3243
+   },
+   "chain: half-truth A (cold)": {
+    "acc": 0.864,
+    "neural": -8.7302,
+    "channel_nats": 0.0,
+    "neural_ch": -8.7302,
+    "bigram": -6.5372,
+    "bigram_ch": -6.5372
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.8671,
+    "neural": -8.4846,
+    "channel_nats": -0.0639,
+    "neural_ch": -8.5485,
+    "bigram": -6.363,
+    "bigram_ch": -6.4551
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.5174,
+    "neural": -8.894,
+    "channel_nats": -0.0137,
+    "neural_ch": -8.9077,
+    "bigram": -7.0118,
+    "bigram_ch": -7.0315
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8882,
+    "neural": -8.9595,
+    "channel_nats": 0.0,
+    "neural_ch": -8.9595,
+    "bigram": -6.6485,
+    "bigram_ch": -6.6485
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.9162,
+    "neural": -9.086,
+    "channel_nats": 0.0,
+    "neural_ch": -9.086,
+    "bigram": -6.4261,
+    "bigram_ch": -6.4261
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.9109,
+    "neural": -8.8537,
+    "channel_nats": 0.0,
+    "neural_ch": -8.8537,
+    "bigram": -6.866,
+    "bigram_ch": -6.866
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.7757,
+    "neural": -9.1295,
+    "channel_nats": 0.0,
+    "neural_ch": -9.1295,
+    "bigram": -7.0954,
+    "bigram_ch": -7.0954
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7387,
+    "neural": -9.0643,
+    "channel_nats": 0.0,
+    "neural_ch": -9.0643,
+    "bigram": -7.1141,
+    "bigram_ch": -7.1141
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.5952,
+    "neural": -9.1917,
+    "channel_nats": 0.0,
+    "neural_ch": -9.1917,
+    "bigram": -7.889,
+    "bigram_ch": -7.889
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.5393,
+    "neural": -9.3907,
+    "channel_nats": 0.0,
+    "neural_ch": -9.3907,
+    "bigram": -8.1414,
+    "bigram_ch": -8.1414
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.5302,
+    "neural": -9.3452,
+    "channel_nats": 0.0,
+    "neural_ch": -9.3452,
+    "bigram": -8.1506,
+    "bigram_ch": -8.1506
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.5408,
+    "neural": -9.1962,
+    "channel_nats": 0.0,
+    "neural_ch": -9.1962,
+    "bigram": -7.747,
+    "bigram_ch": -7.747
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.2931,
+    "neural": -9.2305,
+    "channel_nats": 0.0,
+    "neural_ch": -9.2305,
+    "bigram": -8.6281,
+    "bigram_ch": -8.6281
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.3225,
+    "neural": -9.3029,
+    "channel_nats": 0.0,
+    "neural_ch": -9.3029,
+    "bigram": -8.588,
+    "bigram_ch": -8.588
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.3505,
+    "neural": -9.483,
+    "channel_nats": 0.0,
+    "neural_ch": -9.483,
+    "bigram": -8.6591,
+    "bigram_ch": -8.6591
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.1246,
+    "neural": -9.7452,
+    "channel_nats": 0.0,
+    "neural_ch": -9.7452,
+    "bigram": -8.8116,
+    "bigram_ch": -8.8116
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.0944,
+    "neural": -9.9613,
+    "channel_nats": 0.0,
+    "neural_ch": -9.9613,
+    "bigram": -8.8215,
+    "bigram_ch": -8.8215
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.1367,
+    "neural": -9.292,
+    "channel_nats": 0.0,
+    "neural_ch": -9.292,
+    "bigram": -8.6583,
+    "bigram_ch": -8.6583
+   }
+  },
+  "sanity_truth": {
+   "blanked": -8.8199,
+   "unblanked_context": -8.1128,
+   "blanked_shuffled_within_line": -8.9453,
+   "unigram_baseline_nats": -4.9355
+  },
+  "truth_minus_chain_neural_ch": {
+   "chain: truth (cold) [bigram-best]": {
+    "diff": -0.0846,
+    "ci95": [
+     -0.1536,
+     -0.025
+    ]
+   },
+   "chain: half-truth A (cold)": {
+    "diff": -0.0897,
+    "ci95": [
+     -0.1942,
+     0.0411
+    ]
+   },
+   "chain: half-truth B (cold)": {
+    "diff": -0.2714,
+    "ci95": [
+     -0.3762,
+     -0.1721
+    ]
+   },
+   "chain: rank-match (cold)": {
+    "diff": 0.0878,
+    "ci95": [
+     -0.0698,
+     0.2768
+    ]
+   }
+  },
+  "neural_ch_truth_beats_all_chains": false,
+  "bigram_ch_truth_beats_all_chains": true,
+  "spearman_neural": 0.885,
+  "spearman_bigram": 0.976
+ },
+ "accepted": false,
+ "model": "data/models/qwen3-1.7b-base"
+}

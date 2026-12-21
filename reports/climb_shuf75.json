@@ -1,0 +1,307 @@
+{
+ "fresh:ita": {
+  "shuf": 0.75,
+  "truth_minus_bigram": [
+   0.1569,
+   0.0441
+  ],
+  "truth_minus_climb": [
+   0.1271,
+   0.0517
+  ],
+  "oracle": false,
+  "n_blocks": 40,
+  "lm": "Italian",
+  "types_mapped": 97,
+  "fit_tokens": 5384,
+  "held_tokens": 6006,
+  "held_coverage": 0.6102,
+  "rank_start_held_acc": 0.2218,
+  "bigram_only_held_acc": 0.2218,
+  "climb_held_acc": 0.1686,
+  "history": [
+   {
+    "step": 0,
+    "value": -0.0262,
+    "held_acc": 0.2218,
+    "held_gain": -0.0058
+   },
+   {
+    "step": 50,
+    "value": 0.112,
+    "held_acc": 0.1686,
+    "held_gain": 0.0143,
+    "accepted": 26,
+    "minutes": 8.3
+   },
+   {
+    "step": 100,
+    "value": 0.1899,
+    "held_acc": 0.1686,
+    "held_gain": -0.002,
+    "accepted": 46,
+    "minutes": 15.4
+   },
+   {
+    "step": 150,
+    "value": 0.2187,
+    "held_acc": 0.1686,
+    "held_gain": 0.0275,
+    "accepted": 56,
+    "minutes": 24.0
+   },
+   {
+    "step": 200,
+    "value": 0.2292,
+    "held_acc": 0.1686,
+    "held_gain": 0.0313,
+    "accepted": 63,
+    "minutes": 33.3
+   },
+   {
+    "step": 250,
+    "value": 0.2507,
+    "held_acc": 0.1686,
+    "held_gain": 0.0432,
+    "accepted": 72,
+    "minutes": 42.6
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.1704,
+   "rank_start": -0.0058,
+   "bigram_only": 0.0135,
+   "climb": 0.0432
+  }
+ },
+ "fresh:frm": {
+  "shuf": 0.75,
+  "truth_minus_bigram": [
+   0.3206,
+   0.0416
+  ],
+  "truth_minus_climb": [
+   0.1859,
+   0.0448
+  ],
+  "oracle": false,
+  "n_blocks": 40,
+  "lm": "French",
+  "types_mapped": 200,
+  "fit_tokens": 12911,
+  "held_tokens": 14884,
+  "held_coverage": 0.7329,
+  "rank_start_held_acc": 0.003,
+  "bigram_only_held_acc": 0.211,
+  "climb_held_acc": 0.0512,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0462,
+    "held_acc": 0.003,
+    "held_gain": 0.0161
+   },
+   {
+    "step": 50,
+    "value": 0.1142,
+    "held_acc": 0.0512,
+    "held_gain": 0.0317,
+    "accepted": 18,
+    "minutes": 7.6
+   },
+   {
+    "step": 100,
+    "value": 0.1234,
+    "held_acc": 0.0512,
+    "held_gain": 0.039,
+    "accepted": 25,
+    "minutes": 14.0
+   },
+   {
+    "step": 150,
+    "value": 0.1235,
+    "held_acc": 0.0512,
+    "held_gain": 0.0385,
+    "accepted": 26,
+    "minutes": 21.8
+   },
+   {
+    "step": 200,
+    "value": 0.13,
+    "held_acc": 0.0512,
+    "held_gain": 0.0517,
+    "accepted": 31,
+    "minutes": 29.7
+   },
+   {
+    "step": 250,
+    "value": 0.1365,
+    "held_acc": 0.0512,
+    "held_gain": 0.0497,
+    "accepted": 34,
+    "minutes": 38.2
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.2356,
+   "rank_start": 0.0161,
+   "bigram_only": -0.0851,
+   "climb": 0.0497
+  }
+ },
+ "fresh:enm": {
+  "shuf": 0.75,
+  "truth_minus_bigram": [
+   0.1043,
+   0.0348
+  ],
+  "truth_minus_climb": [
+   0.1236,
+   0.0347
+  ],
+  "oracle": false,
+  "n_blocks": 40,
+  "lm": "English",
+  "types_mapped": 164,
+  "fit_tokens": 12259,
+  "held_tokens": 13638,
+  "held_coverage": 0.6609,
+  "rank_start_held_acc": 0.0317,
+  "bigram_only_held_acc": 0.1491,
+  "climb_held_acc": 0.0769,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0245,
+    "held_acc": 0.0317,
+    "held_gain": 0.0465
+   },
+   {
+    "step": 50,
+    "value": 0.0594,
+    "held_acc": 0.0317,
+    "held_gain": 0.0457,
+    "accepted": 14,
+    "minutes": 7.9
+   },
+   {
+    "step": 100,
+    "value": 0.0778,
+    "held_acc": 0.0317,
+    "held_gain": 0.0445,
+    "accepted": 22,
+    "minutes": 14.6
+   },
+   {
+    "step": 150,
+    "value": 0.0998,
+    "held_acc": 0.0317,
+    "held_gain": 0.0412,
+    "accepted": 34,
+    "minutes": 22.4
+   },
+   {
+    "step": 200,
+    "value": 0.1179,
+    "held_acc": 0.0769,
+    "held_gain": 0.0321,
+    "accepted": 41,
+    "minutes": 30.5
+   },
+   {
+    "step": 250,
+    "value": 0.1331,
+    "held_acc": 0.0769,
+    "held_gain": 0.0317,
+    "accepted": 48,
+    "minutes": 39.3
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.1552,
+   "rank_start": 0.0465,
+   "bigram_only": 0.0509,
+   "climb": 0.0317
+  }
+ },
+ "fresh:lat": {
+  "shuf": 0.75,
+  "truth_minus_bigram": [
+   0.1513,
+   0.0471
+  ],
+  "truth_minus_climb": [
+   0.1154,
+   0.0412
+  ],
+  "oracle": false,
+  "n_blocks": 40,
+  "lm": "Latin",
+  "types_mapped": 99,
+  "fit_tokens": 5662,
+  "held_tokens": 6413,
+  "held_coverage": 0.5214,
+  "rank_start_held_acc": 0.2016,
+  "bigram_only_held_acc": 0.2147,
+  "climb_held_acc": 0.2016,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0377,
+    "held_acc": 0.2016,
+    "held_gain": 0.0844
+   },
+   {
+    "step": 50,
+    "value": 0.1421,
+    "held_acc": 0.2016,
+    "held_gain": 0.0831,
+    "accepted": 19,
+    "minutes": 7.5
+   },
+   {
+    "step": 100,
+    "value": 0.23,
+    "held_acc": 0.2016,
+    "held_gain": 0.1174,
+    "accepted": 34,
+    "minutes": 14.2
+   },
+   {
+    "step": 150,
+    "value": 0.2607,
+    "held_acc": 0.2016,
+    "held_gain": 0.1245,
+    "accepted": 47,
+    "minutes": 21.7
+   },
+   {
+    "step": 200,
+    "value": 0.2842,
+    "held_acc": 0.2016,
+    "held_gain": 0.1316,
+    "accepted": 55,
+    "minutes": 29.7
+   },
+   {
+    "step": 250,
+    "value": 0.2916,
+    "held_acc": 0.2016,
+    "held_gain": 0.1384,
+    "accepted": 61,
+    "minutes": 38.3
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.2538,
+   "rank_start": 0.0844,
+   "bigram_only": 0.1026,
+   "climb": 0.1384
+  }
+ },
+ "accuracy_bar_from_original_climb_test_NOT_the_registered_bar_for_this_arm": {
+  "gain_ge_015": 0,
+  "beats_bigram": 0,
+  "success": false
+ }
+}

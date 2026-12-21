@@ -1,0 +1,402 @@
+{
+ "mode": "gap",
+ "pool": 1361,
+ "k1": 14,
+ "p95_real_nn": 2.2744110871719143,
+ "texts": {
+  "dlm": {
+   "tokens": 38302,
+   "nn_real": [
+    [
+     "ebible:tvk",
+     0.92
+    ],
+    [
+     "ebible:pma",
+     1.17
+    ],
+    [
+     "ebible:hns",
+     1.17
+    ],
+    [
+     "ebible:kto",
+     1.26
+    ],
+    [
+     "ebible:mbu",
+     1.27
+    ],
+    [
+     "ebible:yap",
+     1.27
+    ],
+    [
+     "ebible:sch",
+     1.28
+    ],
+    [
+     "ebible:hla",
+     1.33
+    ]
+   ],
+   "nn_dist": 0.9178691994258653,
+   "rank_same_language": null,
+   "p1": false,
+   "p2": true,
+   "z_minus_real_same": null,
+   "W": {
+    "R2": 0.272,
+    "types": 2345,
+    "hapax": 0.3783,
+    "zipf": -1.1698,
+    "top1": 0.0674,
+    "top10": 0.2917,
+    "redup": 0.0011
+   },
+   "C": {
+    "h1": 3.8164,
+    "h2": 2.9316,
+    "h3": 2.3807,
+    "h2_over_h1": 0.7682,
+    "wlen": 3.8487,
+    "wlen_sd": 2.0326,
+    "density": 0.6358
+   },
+   "p3_nn_is_synthetic": false,
+   "nearest_synthetic_d": 1.8
+  },
+  "gml": {
+   "tokens": 38305,
+   "nn_real": [
+    [
+     "ebible:upv",
+     1.27
+    ],
+    [
+     "ebible:tvt",
+     1.36
+    ],
+    [
+     "medieval:spa_old",
+     1.37
+    ],
+    [
+     "ebible:zpq",
+     1.38
+    ],
+    [
+     "ebible:ztq",
+     1.4
+    ],
+    [
+     "ebible:zpu",
+     1.44
+    ],
+    [
+     "bible100:German",
+     1.51
+    ],
+    [
+     "ebible:tod",
+     1.54
+    ]
+   ],
+   "nn_dist": 1.2680882831724387,
+   "rank_same_language": null,
+   "p1": false,
+   "p2": true,
+   "z_minus_real_same": null,
+   "W": {
+    "R2": 0.3714,
+    "types": 3416,
+    "hapax": 0.4681,
+    "zipf": -1.0546,
+    "top1": 0.0806,
+    "top10": 0.2909,
+    "redup": 0.0014
+   },
+   "C": {
+    "h1": 3.9325,
+    "h2": 2.8913,
+    "h3": 2.2587,
+    "h2_over_h1": 0.7352,
+    "wlen": 4.3392,
+    "wlen_sd": 2.0262,
+    "density": 0.6673
+   },
+   "p3_nn_is_synthetic": false,
+   "nearest_synthetic_d": 1.8
+  },
+  "itk": {
+   "tokens": 38925,
+   "nn_real": [
+    [
+     "medieval:cat_med",
+     1.1
+    ],
+    [
+     "ebible:upv",
+     1.45
+    ],
+    [
+     "medieval:por_old",
+     1.49
+    ],
+    [
+     "ud:UD_Ancient_Greek-PTNK",
+     1.64
+    ],
+    [
+     "ebible:kne",
+     1.67
+    ],
+    [
+     "ebible:ubr",
+     1.7
+    ],
+    [
+     "medieval:spa_old",
+     1.74
+    ],
+    [
+     "ebible:ceb",
+     1.77
+    ]
+   ],
+   "nn_dist": 1.0965179708594877,
+   "rank_same_language": null,
+   "p1": false,
+   "p2": true,
+   "z_minus_real_same": null,
+   "W": {
+    "R2": 0.3665,
+    "types": 4021,
+    "hapax": 0.5091,
+    "zipf": -1.0686,
+    "top1": 0.101,
+    "top10": 0.3095,
+    "redup": 0.0006
+   },
+   "C": {
+    "h1": 3.8764,
+    "h2": 3.045,
+    "h3": 2.4213,
+    "h2_over_h1": 0.7855,
+    "wlen": 4.1773,
+    "wlen_sd": 2.1865,
+    "density": 0.5773
+   },
+   "p3_nn_is_synthetic": false,
+   "nearest_synthetic_d": 1.83
+  },
+  "kdr": {
+   "tokens": 38559,
+   "nn_real": [
+    [
+     "bible100:Icelandic",
+     1.64
+    ],
+    [
+     "wikipedia:lnwiki",
+     1.73
+    ],
+    [
+     "ebible:isl",
+     1.96
+    ],
+    [
+     "ud:UD_Icelandic-IcePaHC",
+     2.09
+    ],
+    [
+     "bible100:German",
+     2.11
+    ],
+    [
+     "ebible:grc",
+     2.11
+    ],
+    [
+     "ebible:kca",
+     2.15
+    ],
+    [
+     "ebible:lat",
+     2.17
+    ]
+   ],
+   "nn_dist": 1.6354242860854482,
+   "rank_same_language": null,
+   "p1": false,
+   "p2": true,
+   "z_minus_real_same": null,
+   "W": {
+    "R2": 0.6116,
+    "types": 4266,
+    "hapax": 0.4831,
+    "zipf": -1.0267,
+    "top1": 0.0697,
+    "top10": 0.2341,
+    "redup": 0.0023
+   },
+   "C": {
+    "h1": 4.092,
+    "h2": 3.138,
+    "h3": 2.3513,
+    "h2_over_h1": 0.7669,
+    "wlen": 5.0393,
+    "wlen_sd": 2.3308,
+    "density": 0.554
+   },
+   "p3_nn_is_synthetic": false,
+   "nearest_synthetic_d": 2.94
+  },
+  "pml": {
+   "tokens": 38494,
+   "nn_real": [
+    [
+     "ebible:myw",
+     2.22
+    ],
+    [
+     "ebible:sav",
+     2.53
+    ],
+    [
+     "ebible:ons",
+     2.66
+    ],
+    [
+     "ebible:knf",
+     2.9
+    ],
+    [
+     "ebible:tim",
+     2.96
+    ],
+    [
+     "ebible:wja",
+     3.01
+    ],
+    [
+     "wikipedia:acewiki",
+     3.08
+    ],
+    [
+     "ebible:gdf",
+     3.09
+    ]
+   ],
+   "nn_dist": 2.2204381700766107,
+   "rank_same_language": null,
+   "p1": false,
+   "p2": true,
+   "z_minus_real_same": null,
+   "W": {
+    "R2": 0.5757,
+    "types": 2581,
+    "hapax": 0.3506,
+    "zipf": -1.032,
+    "top1": 0.0379,
+    "top10": 0.2369,
+    "redup": 0.0087
+   },
+   "C": {
+    "h1": 3.9577,
+    "h2": 3.0595,
+    "h3": 2.4692,
+    "h2_over_h1": 0.773,
+    "wlen": 4.7176,
+    "wlen_sd": 2.0775,
+    "density": 0.5613
+   },
+   "p3_nn_is_synthetic": false,
+   "nearest_synthetic_d": 4.14
+  },
+  "prg": {
+   "tokens": 38382,
+   "nn_real": [
+    [
+     "ebible:zpl",
+     1.35
+    ],
+    [
+     "ebible:nlg",
+     1.45
+    ],
+    [
+     "ebible:upv",
+     1.64
+    ],
+    [
+     "ebible:hot",
+     1.78
+    ],
+    [
+     "ebible:bcf",
+     1.91
+    ],
+    [
+     "ebible:nvm",
+     1.94
+    ],
+    [
+     "ebible:abt",
+     1.94
+    ],
+    [
+     "ebible:yal",
+     1.94
+    ]
+   ],
+   "nn_dist": 1.3510839524618998,
+   "rank_same_language": null,
+   "p1": false,
+   "p2": true,
+   "z_minus_real_same": null,
+   "W": {
+    "R2": 0.3632,
+    "types": 1941,
+    "hapax": 0.3797,
+    "zipf": -1.2836,
+    "top1": 0.0949,
+    "top10": 0.3007,
+    "redup": 0.0005
+   },
+   "C": {
+    "h1": 3.83,
+    "h2": 2.8613,
+    "h3": 2.0957,
+    "h2_over_h1": 0.7471,
+    "wlen": 4.9499,
+    "wlen_sd": 1.9981,
+    "density": 0.6512
+   },
+   "p3_nn_is_synthetic": false,
+   "nearest_synthetic_d": 1.94
+  }
+ },
+ "vms_zl": {
+  "nn_real": 6.66278760527615,
+  "to_synthetic": {
+   "dlm": 10.01,
+   "gml": 8.91,
+   "itk": 10.27,
+   "kdr": 8.6,
+   "pml": 8.08,
+   "prg": 9.65
+  }
+ },
+ "vms_ocr": {
+  "nn_real": 6.491109998961983,
+  "to_synthetic": {
+   "dlm": 9.9,
+   "gml": 8.79,
+   "itk": 10.14,
+   "kdr": 8.48,
+   "pml": 8.02,
+   "prg": 9.55
+  }
+ }
+}

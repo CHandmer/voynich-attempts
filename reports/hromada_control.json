@@ -1,0 +1,47 @@
+{
+ "n_labels": 477,
+ "run5 (fitness 240)": {
+  "labels": 0.07127882599580712,
+  "VMS paragraph words": {
+   "mean": 0.03412578616352201,
+   "p975": 0.050314465408805034,
+   "pool": 6719,
+   "p": 0.0
+  },
+  "Timm port words": {
+   "mean": 0.04017610062893081,
+   "p975": 0.05660377358490566,
+   "pool": 22554,
+   "p": 0.0
+  },
+  "Gemini generator words": {
+   "mean": 0.05044654088050314,
+   "p975": 0.06918238993710692,
+   "pool": 4465,
+   "p": 0.023
+  },
+  "names_reading_survives": true
+ },
+ "run10 (fitness 240)": {
+  "labels": 0.07547169811320754,
+  "VMS paragraph words": {
+   "mean": 0.03545073375262055,
+   "p975": 0.05241090146750524,
+   "pool": 6719,
+   "p": 0.0
+  },
+  "Timm port words": {
+   "mean": 0.03958490566037736,
+   "p975": 0.05660377358490566,
+   "pool": 22554,
+   "p": 0.0
+  },
+  "Gemini generator words": {
+   "mean": 0.046624737945492656,
+   "p975": 0.0649895178197065,
+   "pool": 4465,
+   "p": 0.003
+  },
+  "names_reading_survives": true
+ }
+}

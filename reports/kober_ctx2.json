@@ -1,0 +1,618 @@
+{
+ "n_pages": 202,
+ "ending_1": {
+  "Q1": {
+   "n_held": 12007,
+   "endings": 9,
+   "stems_classified": 55,
+   "share_tokens_classified": 0.377,
+   "bits_lastglyph": 0.9156,
+   "bits_class": 0.9237,
+   "bits_stem": 0.9307,
+   "class_gain": -0.0081,
+   "class_gain_ci": [
+    -0.013,
+    -0.003
+   ],
+   "stem_gain": -0.0151,
+   "stem_gain_ci": [
+    -0.0222,
+    -0.0078
+   ],
+   "classes": {
+    "0": {
+     "n_stems": 2,
+     "top_endings": [
+      "n",
+      "r",
+      "l",
+      "s"
+     ],
+     "example_stems": [
+      "otai",
+      "okai"
+     ]
+    },
+    "1": {
+     "n_stems": 3,
+     "top_endings": [
+      "l",
+      "r",
+      "d",
+      "s"
+     ],
+     "example_stems": [
+      "sheo",
+      "qokeo",
+      "oto"
+     ]
+    },
+    "2": {
+     "n_stems": 3,
+     "top_endings": [
+      "y",
+      "l",
+      "o",
+      "_"
+     ],
+     "example_stems": [
+      "qok",
+      "cheod",
+      "ched"
+     ]
+    },
+    "3": {
+     "n_stems": 6,
+     "top_endings": [
+      "l",
+      "r",
+      "m",
+      "s"
+     ],
+     "example_stems": [
+      "ota",
+      "chea",
+      "qoka",
+      "qota",
+      "oka",
+      "cheda"
+     ]
+    },
+    "4": {
+     "n_stems": 4,
+     "top_endings": [
+      "l",
+      "r",
+      "m",
+      "y"
+     ],
+     "example_stems": [
+      "okeo",
+      "oko",
+      "qoko",
+      "qoto"
+     ]
+    },
+    "5": {
+     "n_stems": 1,
+     "top_endings": [
+      "l",
+      "r",
+      "s",
+      "m"
+     ],
+     "example_stems": [
+      "cheo"
+     ]
+    },
+    "6": {
+     "n_stems": 10,
+     "top_endings": [
+      "n",
+      "r",
+      "m",
+      "s"
+     ],
+     "example_stems": [
+      "daii",
+      "raii",
+      "aii",
+      "otaii",
+      "saii",
+      "okaii"
+     ]
+    },
+    "7": {
+     "n_stems": 10,
+     "top_endings": [
+      "y",
+      "o",
+      "d",
+      "s"
+     ],
+     "example_stems": [
+      "shee",
+      "qokee",
+      "kee",
+      "chee",
+      "oke",
+      "okee"
+     ]
+    },
+    "8": {
+     "n_stems": 10,
+     "top_endings": [
+      "y",
+      "n",
+      "r",
+      "l"
+     ],
+     "example_stems": [
+      "shed",
+      "qoked",
+      "oked",
+      "okeed",
+      "qoted",
+      "oteed"
+     ]
+    },
+    "9": {
+     "n_stems": 3,
+     "top_endings": [
+      "y",
+      "o",
+      "r",
+      "n"
+     ],
+     "example_stems": [
+      "lched",
+      "sheed",
+      "chod"
+     ]
+    },
+    "10": {
+     "n_stems": 2,
+     "top_endings": [
+      "n",
+      "r",
+      "m",
+      "l"
+     ],
+     "example_stems": [
+      "dai",
+      "sai"
+     ]
+    },
+    "11": {
+     "n_stems": 1,
+     "top_endings": [
+      "y",
+      "d",
+      "s",
+      "o"
+     ],
+     "example_stems": [
+      "otee"
+     ]
+    }
+   }
+  },
+  "Q2": {
+   "n_pairs": 7844,
+   "ending_mi": 0.0238,
+   "ending_mi_null": [
+    0.0162,
+    0.0018
+   ],
+   "ending_excess": 0.0076,
+   "boundary_glyph_excess": 0.1439,
+   "ending_cmi_given_boundary": 0.0,
+   "cmi_null": [
+    0.0,
+    0.0
+   ],
+   "ending_excess_given_boundary": 0.0,
+   "z_given_boundary": 0.0
+  }
+ },
+ "ending_2": {
+  "Q1": {
+   "n_held": 8324,
+   "endings": 25,
+   "stems_classified": 41,
+   "share_tokens_classified": 0.433,
+   "bits_lastglyph": 2.1139,
+   "bits_class": 2.1139,
+   "bits_stem": 2.1491,
+   "class_gain": -0.0,
+   "class_gain_ci": [
+    -0.0086,
+    0.0092
+   ],
+   "stem_gain": -0.0352,
+   "stem_gain_ci": [
+    -0.0496,
+    -0.0215
+   ],
+   "classes": {
+    "0": {
+     "n_stems": 4,
+     "top_endings": [
+      "in",
+      "ir",
+      "ly",
+      "_"
+     ],
+     "example_stems": [
+      "ota",
+      "oka",
+      "qoka",
+      "qota"
+     ]
+    },
+    "1": {
+     "n_stems": 4,
+     "top_endings": [
+      "ey",
+      "dy",
+      "ol",
+      "eo"
+     ],
+     "example_stems": [
+      "qoke",
+      "oke",
+      "lke",
+      "olke"
+     ]
+    },
+    "2": {
+     "n_stems": 3,
+     "top_endings": [
+      "dy",
+      "ey",
+      "ol",
+      "or"
+     ],
+     "example_stems": [
+      "olche",
+      "qokch",
+      "yke"
+     ]
+    },
+    "3": {
+     "n_stems": 1,
+     "top_endings": [
+      "dy",
+      "ey",
+      "ol",
+      "or"
+     ],
+     "example_stems": [
+      "kee"
+     ]
+    },
+    "4": {
+     "n_stems": 5,
+     "top_endings": [
+      "dy",
+      "ey",
+      "ol",
+      "or"
+     ],
+     "example_stems": [
+      "okee",
+      "otee",
+      "lche",
+      "lkee",
+      "qotee"
+     ]
+    },
+    "5": {
+     "n_stems": 1,
+     "top_endings": [
+      "ol",
+      "dy",
+      "ey",
+      "eo"
+     ],
+     "example_stems": [
+      "yche"
+     ]
+    },
+    "6": {
+     "n_stems": 3,
+     "top_endings": [
+      "dy",
+      "_",
+      "ky",
+      "ckhy"
+     ],
+     "example_stems": [
+      "cheo",
+      "sheo",
+      "shee"
+     ]
+    },
+    "7": {
+     "n_stems": 3,
+     "top_endings": [
+      "dy",
+      "ey",
+      "ol",
+      "or"
+     ],
+     "example_stems": [
+      "ote",
+      "qote",
+      "chee"
+     ]
+    },
+    "8": {
+     "n_stems": 4,
+     "top_endings": [
+      "dy",
+      "ey",
+      "ol",
+      "ar"
+     ],
+     "example_stems": [
+      "qokee",
+      "opche",
+      "lshe",
+      "olkee"
+     ]
+    },
+    "9": {
+     "n_stems": 3,
+     "top_endings": [
+      "al",
+      "ar",
+      "ol",
+      "ey"
+     ],
+     "example_stems": [
+      "qok",
+      "qot",
+      "ched"
+     ]
+    },
+    "10": {
+     "n_stems": 2,
+     "top_endings": [
+      "ey",
+      "dy",
+      "ol",
+      "or"
+     ],
+     "example_stems": [
+      "okch",
+      "otch"
+     ]
+    },
+    "11": {
+     "n_stems": 8,
+     "top_endings": [
+      "in",
+      "_",
+      "ir",
+      "ry"
+     ],
+     "example_stems": [
+      "dai",
+      "rai",
+      "otai",
+      "sai",
+      "okai",
+      "qokai"
+     ]
+    }
+   }
+  },
+  "Q2": {
+   "n_pairs": 3927,
+   "ending_mi": 0.1535,
+   "ending_mi_null": [
+    0.1326,
+    0.0067
+   ],
+   "ending_excess": 0.0209,
+   "boundary_glyph_excess": 0.124,
+   "ending_cmi_given_boundary": 0.1999,
+   "cmi_null": [
+    0.2074,
+    0.0101
+   ],
+   "ending_excess_given_boundary": -0.0075,
+   "z_given_boundary": -0.7
+  }
+ },
+ "ending_3": {
+  "Q1": {
+   "n_held": 4632,
+   "endings": 24,
+   "stems_classified": 17,
+   "share_tokens_classified": 0.387,
+   "bits_lastglyph": 2.3504,
+   "bits_class": 2.3591,
+   "bits_stem": 2.36,
+   "class_gain": -0.0087,
+   "class_gain_ci": [
+    -0.0171,
+    -0.0003
+   ],
+   "stem_gain": -0.0096,
+   "stem_gain_ci": [
+    -0.0249,
+    0.0068
+   ],
+   "classes": {
+    "0": {
+     "n_stems": 1,
+     "top_endings": [
+      "edy",
+      "eey",
+      "eol",
+      "eor"
+     ],
+     "example_stems": [
+      "olch"
+     ]
+    },
+    "1": {
+     "n_stems": 1,
+     "top_endings": [
+      "iin",
+      "_",
+      "iir",
+      "ldy"
+     ],
+     "example_stems": [
+      "qoka"
+     ]
+    },
+    "2": {
+     "n_stems": 2,
+     "top_endings": [
+      "edy",
+      "_",
+      "eey",
+      "ody"
+     ],
+     "example_stems": [
+      "ote",
+      "okch"
+     ]
+    },
+    "3": {
+     "n_stems": 1,
+     "top_endings": [
+      "edy",
+      "ody",
+      "eol",
+      "eor"
+     ],
+     "example_stems": [
+      "yke"
+     ]
+    },
+    "4": {
+     "n_stems": 1,
+     "top_endings": [
+      "edy",
+      "ody",
+      "_",
+      "eol"
+     ],
+     "example_stems": [
+      "qote"
+     ]
+    },
+    "5": {
+     "n_stems": 1,
+     "top_endings": [
+      "edy",
+      "eey",
+      "ody",
+      "_"
+     ],
+     "example_stems": [
+      "lke"
+     ]
+    },
+    "6": {
+     "n_stems": 2,
+     "top_endings": [
+      "edy",
+      "ody",
+      "_",
+      "eey"
+     ],
+     "example_stems": [
+      "qoke",
+      "oke"
+     ]
+    },
+    "7": {
+     "n_stems": 2,
+     "top_endings": [
+      "edy",
+      "ain",
+      "eey",
+      "_"
+     ],
+     "example_stems": [
+      "qok",
+      "qot"
+     ]
+    },
+    "8": {
+     "n_stems": 2,
+     "top_endings": [
+      "edy",
+      "eey",
+      "_",
+      "eol"
+     ],
+     "example_stems": [
+      "opch",
+      "olke"
+     ]
+    },
+    "9": {
+     "n_stems": 1,
+     "top_endings": [
+      "ain",
+      "eey",
+      "edy",
+      "eol"
+     ],
+     "example_stems": [
+      "olk"
+     ]
+    },
+    "10": {
+     "n_stems": 1,
+     "top_endings": [
+      "iin",
+      "_",
+      "eey",
+      "edy"
+     ],
+     "example_stems": [
+      "oda"
+     ]
+    },
+    "11": {
+     "n_stems": 2,
+     "top_endings": [
+      "iin",
+      "_",
+      "ldy",
+      "iir"
+     ],
+     "example_stems": [
+      "ota",
+      "oka"
+     ]
+    }
+   }
+  },
+  "Q2": {
+   "n_pairs": 1377,
+   "ending_mi": 0.291,
+   "ending_mi_null": [
+    0.303,
+    0.0181
+   ],
+   "ending_excess": -0.0121,
+   "boundary_glyph_excess": 0.0966,
+   "ending_cmi_given_boundary": 0.2442,
+   "cmi_null": [
+    0.2326,
+    0.0187
+   ],
+   "ending_excess_given_boundary": 0.0117,
+   "z_given_boundary": 0.6
+  }
+ }
+}

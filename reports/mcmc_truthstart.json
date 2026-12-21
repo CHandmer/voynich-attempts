@@ -1,0 +1,385 @@
+{
+ "settings": {
+  "min_type_count": 25,
+  "swaps_per_type_per_sweep": 20,
+  "sweeps": 300,
+  "vocab": 2000,
+  "shuffles": 20,
+  "success": "held acc >= 0.30 and chain agreement >= 0.5",
+  "vms_rule": "agreement > every null's and >= 0.5 in both transcriptions (G reported only)"
+ },
+ "runs": [
+  {
+   "types_mapped": 94,
+   "fit_tokens": 16691,
+   "held_tokens": 16199,
+   "held_coverage": 0.4978,
+   "held_pairs_scored": 2938,
+   "bits_in_order": 6.8142,
+   "bits_shuffled": 9.1958,
+   "G": 2.3816,
+   "chain_agreement": 0.1882,
+   "chains": [
+    [
+     "truth (cold)",
+     -56405.6
+    ],
+    [
+     "half-truth A (cold)",
+     -56360.0
+    ],
+    [
+     "half-truth B (cold)",
+     -56995.9
+    ],
+    [
+     "rank-match (cold)",
+     -56992.8
+    ]
+   ],
+   "best_chain": "half-truth A (cold)",
+   "distinct_words_used": 93,
+   "objective_truth_key": -63817.6,
+   "held_invocab_pairs": {
+    "n": 2521,
+    "bits_truth_key": 7.907,
+    "bits_found_key": 6.796
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     8386,
+     0.426
+    ]
+   },
+   "held_accuracy_rank_start": 0.1488,
+   "held_accuracy": 0.4406,
+   "fit_accuracy": 0.4263,
+   "held_truth_in_vocab": 0.9382,
+   "start_vs_end": {
+    "truth (cold)": {
+     "start_acc": 0.9382,
+     "start_obj": -65011.1,
+     "end_acc": 0.5858,
+     "end_obj": -56405.6
+    },
+    "half-truth A (cold)": {
+     "start_acc": 0.4705,
+     "start_obj": -79425.2,
+     "end_acc": 0.4406,
+     "end_obj": -56360.0
+    },
+    "half-truth B (cold)": {
+     "start_acc": 0.7287,
+     "start_obj": -68624.5,
+     "end_acc": 0.4747,
+     "end_obj": -56995.9
+    },
+    "rank-match (cold)": {
+     "start_acc": 0.1488,
+     "start_obj": -64915.4,
+     "end_acc": 0.2493,
+     "end_obj": -56992.8
+    }
+   },
+   "kind": "plant",
+   "lm": "Italian",
+   "text": [
+    "dev:Italian",
+    "one-to-one"
+   ],
+   "seed": 0,
+   "minutes": 1.1
+  },
+  {
+   "types_mapped": 66,
+   "fit_tokens": 16691,
+   "held_tokens": 15945,
+   "held_coverage": 0.2788,
+   "held_pairs_scored": 997,
+   "bits_in_order": 6.4657,
+   "bits_shuffled": 8.2107,
+   "G": 1.745,
+   "chain_agreement": 0.2652,
+   "chains": [
+    [
+     "truth (cold)",
+     -30854.4
+    ],
+    [
+     "half-truth A (cold)",
+     -30861.0
+    ],
+    [
+     "half-truth B (cold)",
+     -31200.7
+    ],
+    [
+     "rank-match (cold)",
+     -31093.4
+    ]
+   ],
+   "best_chain": "truth (cold)",
+   "distinct_words_used": 62,
+   "objective_truth_key": -35053.7,
+   "held_invocab_pairs": {
+    "n": 769,
+    "bits_truth_key": 7.533,
+    "bits_found_key": 6.2
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     4774,
+     0.398
+    ]
+   },
+   "held_accuracy_rank_start": 0.2454,
+   "held_accuracy": 0.3853,
+   "fit_accuracy": 0.3982,
+   "held_truth_in_vocab": 0.8882,
+   "start_vs_end": {
+    "truth (cold)": {
+     "start_acc": 0.8882,
+     "start_obj": -36093.1,
+     "end_acc": 0.3853,
+     "end_obj": -30854.4
+    },
+    "half-truth A (cold)": {
+     "start_acc": 0.5711,
+     "start_obj": -39923.9,
+     "end_acc": 0.3448,
+     "end_obj": -30861.0
+    },
+    "half-truth B (cold)": {
+     "start_acc": 0.6116,
+     "start_obj": -38720.6,
+     "end_acc": 0.2607,
+     "end_obj": -31200.7
+    },
+    "rank-match (cold)": {
+     "start_acc": 0.2454,
+     "start_obj": -32661.5,
+     "end_acc": 0.2809,
+     "end_obj": -31093.4
+    }
+   },
+   "kind": "plant",
+   "lm": "Latin",
+   "text": [
+    "dev:Latin",
+    "one-to-one"
+   ],
+   "seed": 0,
+   "minutes": 0.7
+  },
+  {
+   "types_mapped": 56,
+   "fit_tokens": 10764,
+   "held_tokens": 10070,
+   "held_coverage": 0.3423,
+   "held_pairs_scored": 974,
+   "bits_in_order": 6.8284,
+   "bits_shuffled": 8.1026,
+   "G": 1.2742,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "truth (cold)",
+     -24921.2
+    ],
+    [
+     "half-truth A (cold)",
+     -24826.1
+    ],
+    [
+     "half-truth B (cold)",
+     -24924.3
+    ],
+    [
+     "rank-match (cold)",
+     -25196.7
+    ]
+   ],
+   "best_chain": "half-truth A (cold)",
+   "distinct_words_used": 52,
+   "objective_truth_key": -27969.9,
+   "held_invocab_pairs": {
+    "n": 837,
+    "bits_truth_key": 7.237,
+    "bits_found_key": 6.746
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     3764,
+     0.426
+    ]
+   },
+   "held_accuracy_rank_start": 0.0,
+   "held_accuracy": 0.4056,
+   "fit_accuracy": 0.4256,
+   "held_truth_in_vocab": 0.9428,
+   "start_vs_end": {
+    "truth (cold)": {
+     "start_acc": 0.9428,
+     "start_obj": -28580.2,
+     "end_acc": 0.4555,
+     "end_obj": -24921.2
+    },
+    "half-truth A (cold)": {
+     "start_acc": 0.4726,
+     "start_obj": -34578.6,
+     "end_acc": 0.4056,
+     "end_obj": -24826.1
+    },
+    "half-truth B (cold)": {
+     "start_acc": 0.4384,
+     "start_obj": -34046.5,
+     "end_acc": 0.2129,
+     "end_obj": -24924.3
+    },
+    "rank-match (cold)": {
+     "start_acc": 0.0,
+     "start_obj": -27222.8,
+     "end_acc": 0.0279,
+     "end_obj": -25196.7
+    }
+   },
+   "kind": "plant",
+   "lm": "Latin",
+   "text": [
+    "gate:Latin",
+    "one-to-one"
+   ],
+   "seed": 3,
+   "minutes": 0.6
+  },
+  {
+   "types_mapped": 97,
+   "fit_tokens": 16691,
+   "held_tokens": 16199,
+   "held_coverage": 0.4863,
+   "held_pairs_scored": 3059,
+   "bits_in_order": 6.3278,
+   "bits_shuffled": 7.7904,
+   "G": 1.4627,
+   "chain_agreement": 0.4658,
+   "chains": [
+    [
+     "truth (cold)",
+     -55733.7
+    ],
+    [
+     "half-truth A (cold)",
+     -55904.4
+    ],
+    [
+     "half-truth B (cold)",
+     -56004.1
+    ],
+    [
+     "rank-match (cold)",
+     -57157.4
+    ]
+   ],
+   "best_chain": "truth (cold)",
+   "distinct_words_used": 97,
+   "objective_truth_key": -55895.3,
+   "held_invocab_pairs": {
+    "n": 3059,
+    "bits_truth_key": 6.311,
+    "bits_found_key": 6.328
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     8218,
+     0.958
+    ]
+   },
+   "held_accuracy_rank_start": 0.1155,
+   "held_accuracy": 0.957,
+   "fit_accuracy": 0.9581,
+   "held_truth_in_vocab": 1.0,
+   "start_vs_end": {
+    "truth (cold)": {
+     "start_acc": 1.0,
+     "start_obj": -55895.3,
+     "end_acc": 0.957,
+     "end_obj": -55733.7
+    },
+    "half-truth A (cold)": {
+     "start_acc": 0.5474,
+     "start_obj": -70573.5,
+     "end_acc": 0.8578,
+     "end_obj": -55904.4
+    },
+    "half-truth B (cold)": {
+     "start_acc": 0.5117,
+     "start_obj": -73332.5,
+     "end_acc": 0.8529,
+     "end_obj": -56004.1
+    },
+    "rank-match (cold)": {
+     "start_acc": 0.1155,
+     "start_obj": -60497.4,
+     "end_acc": 0.5098,
+     "end_obj": -57157.4
+    }
+   },
+   "kind": "plant",
+   "lm": "German",
+   "text": [
+    "dev:German",
+    "one-to-one"
+   ],
+   "seed": 0,
+   "minutes": 1.3
+  }
+ ]
+}

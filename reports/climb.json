@@ -1,0 +1,239 @@
+{
+ "fresh:ita": {
+  "lm": "Italian",
+  "types_mapped": 97,
+  "fit_tokens": 5384,
+  "held_tokens": 6006,
+  "held_coverage": 0.6102,
+  "rank_start_held_acc": 0.2218,
+  "bigram_only_held_acc": 0.1686,
+  "climb_held_acc": 0.0532,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0628,
+    "held_acc": 0.2218
+   },
+   {
+    "step": 50,
+    "value": 0.2241,
+    "held_acc": 0.0532,
+    "accepted": 24,
+    "minutes": 4.0
+   },
+   {
+    "step": 100,
+    "value": 0.3041,
+    "held_acc": 0.0532,
+    "accepted": 36,
+    "minutes": 7.5
+   },
+   {
+    "step": 150,
+    "value": 0.3487,
+    "held_acc": 0.0532,
+    "accepted": 49,
+    "minutes": 11.8
+   },
+   {
+    "step": 200,
+    "value": 0.3741,
+    "held_acc": 0.0532,
+    "accepted": 55,
+    "minutes": 16.3
+   },
+   {
+    "step": 250,
+    "value": 0.4235,
+    "held_acc": 0.0532,
+    "accepted": 65,
+    "minutes": 20.7
+   }
+  ],
+  "held_order_gain": {
+   "truth": 1.0877,
+   "rank_start": 0.0781,
+   "bigram_only": 0.3156,
+   "climb": 0.1226
+  }
+ },
+ "fresh:frm": {
+  "lm": "French",
+  "types_mapped": 200,
+  "fit_tokens": 12911,
+  "held_tokens": 14884,
+  "held_coverage": 0.7329,
+  "rank_start_held_acc": 0.003,
+  "bigram_only_held_acc": 0.1781,
+  "climb_held_acc": 0.1183,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0493,
+    "held_acc": 0.003
+   },
+   {
+    "step": 50,
+    "value": 0.1693,
+    "held_acc": 0.003,
+    "accepted": 20,
+    "minutes": 3.6
+   },
+   {
+    "step": 100,
+    "value": 0.2906,
+    "held_acc": 0.003,
+    "accepted": 40,
+    "minutes": 6.8
+   },
+   {
+    "step": 150,
+    "value": 0.3563,
+    "held_acc": 0.003,
+    "accepted": 54,
+    "minutes": 10.3
+   },
+   {
+    "step": 200,
+    "value": 0.419,
+    "held_acc": 0.1213,
+    "accepted": 66,
+    "minutes": 14.2
+   },
+   {
+    "step": 250,
+    "value": 0.4455,
+    "held_acc": 0.1183,
+    "accepted": 75,
+    "minutes": 18.4
+   }
+  ],
+  "held_order_gain": {
+   "truth": 1.2016,
+   "rank_start": 0.0187,
+   "bigram_only": 0.2051,
+   "climb": 0.1601
+  }
+ },
+ "fresh:enm": {
+  "lm": "English",
+  "types_mapped": 164,
+  "fit_tokens": 12259,
+  "held_tokens": 13638,
+  "held_coverage": 0.6609,
+  "rank_start_held_acc": 0.0317,
+  "bigram_only_held_acc": 0.2016,
+  "climb_held_acc": 0.0,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0764,
+    "held_acc": 0.0317
+   },
+   {
+    "step": 50,
+    "value": 0.1439,
+    "held_acc": 0.0317,
+    "accepted": 16,
+    "minutes": 4.1
+   },
+   {
+    "step": 100,
+    "value": 0.2182,
+    "held_acc": 0.0317,
+    "accepted": 32,
+    "minutes": 7.5
+   },
+   {
+    "step": 150,
+    "value": 0.2536,
+    "held_acc": 0.0,
+    "accepted": 43,
+    "minutes": 11.5
+   },
+   {
+    "step": 200,
+    "value": 0.2942,
+    "held_acc": 0.0,
+    "accepted": 51,
+    "minutes": 15.9
+   },
+   {
+    "step": 250,
+    "value": 0.314,
+    "held_acc": 0.0,
+    "accepted": 61,
+    "minutes": 20.5
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.8531,
+   "rank_start": 0.0687,
+   "bigram_only": 0.2743,
+   "climb": 0.0811
+  }
+ },
+ "fresh:lat": {
+  "lm": "Latin",
+  "types_mapped": 99,
+  "fit_tokens": 5662,
+  "held_tokens": 6413,
+  "held_coverage": 0.5214,
+  "rank_start_held_acc": 0.2016,
+  "bigram_only_held_acc": 0.2016,
+  "climb_held_acc": 0.1274,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.2757,
+    "held_acc": 0.2016
+   },
+   {
+    "step": 50,
+    "value": 0.5085,
+    "held_acc": 0.1274,
+    "accepted": 17,
+    "minutes": 3.7
+   },
+   {
+    "step": 100,
+    "value": 0.608,
+    "held_acc": 0.1274,
+    "accepted": 32,
+    "minutes": 6.8
+   },
+   {
+    "step": 150,
+    "value": 0.7055,
+    "held_acc": 0.1274,
+    "accepted": 46,
+    "minutes": 10.5
+   },
+   {
+    "step": 200,
+    "value": 0.7764,
+    "held_acc": 0.1274,
+    "accepted": 54,
+    "minutes": 14.4
+   },
+   {
+    "step": 250,
+    "value": 0.8597,
+    "held_acc": 0.1274,
+    "accepted": 64,
+    "minutes": 18.6
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.5954,
+   "rank_start": 0.1449,
+   "bigram_only": 0.3104,
+   "climb": 0.3446
+  }
+ },
+ "verdict": {
+  "gain_ge_015": 0,
+  "beats_bigram": 0,
+  "success": false
+ }
+}

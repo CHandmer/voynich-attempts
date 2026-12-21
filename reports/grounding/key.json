@@ -1,0 +1,4386 @@
+[
+{
+"id": "p000",
+"a": 164,
+"b": 42,
+"kind": "decoy",
+"label_a": "90r",
+"label_b": "22r"
+},
+{
+"id": "p001",
+"a": 171,
+"b": 30,
+"kind": "decoy",
+"label_a": "95v",
+"label_b": "16r"
+},
+{
+"id": "p002",
+"a": 110,
+"b": 95,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "48v"
+},
+{
+"id": "p003",
+"a": 45,
+"b": 69,
+"kind": "cand",
+"label_a": "23v",
+"label_b": "35v"
+},
+{
+"id": "p004",
+"a": 37,
+"b": 4,
+"kind": "decoy",
+"label_a": "19v",
+"label_b": "2r"
+},
+{
+"id": "p005",
+"a": 35,
+"b": 62,
+"kind": "decoy",
+"label_a": "18v",
+"label_b": "32r"
+},
+{
+"id": "p006",
+"a": 28,
+"b": 41,
+"kind": "cand",
+"label_a": "15r",
+"label_b": "21v"
+},
+{
+"id": "p007",
+"a": 65,
+"b": 91,
+"kind": "cand",
+"label_a": "33v",
+"label_b": "46v"
+},
+{
+"id": "p008",
+"a": 69,
+"b": 43,
+"kind": "cand",
+"label_a": "35v",
+"label_b": "22v"
+},
+{
+"id": "p009",
+"a": 31,
+"b": 16,
+"kind": "decoy",
+"label_a": "16v",
+"label_b": "8r"
+},
+{
+"id": "p010",
+"a": 90,
+"b": 171,
+"kind": "decoy",
+"label_a": "46r",
+"label_b": "95v"
+},
+{
+"id": "p011",
+"a": 91,
+"b": 66,
+"kind": "cand",
+"label_a": "46v",
+"label_b": "34r"
+},
+{
+"id": "p012",
+"a": 25,
+"b": 6,
+"kind": "cand",
+"label_a": "13v",
+"label_b": "3r"
+},
+{
+"id": "p013",
+"a": 10,
+"b": 29,
+"kind": "cand",
+"label_a": "5r",
+"label_b": "15v"
+},
+{
+"id": "p014",
+"a": 6,
+"b": 158,
+"kind": "decoy",
+"label_a": "3r",
+"label_b": "87r"
+},
+{
+"id": "p015",
+"a": 90,
+"b": 79,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "40v"
+},
+{
+"id": "p016",
+"a": 40,
+"b": 72,
+"kind": "decoy",
+"label_a": "21r",
+"label_b": "37r"
+},
+{
+"id": "p017",
+"a": 169,
+"b": 42,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "22r"
+},
+{
+"id": "p018",
+"a": 14,
+"b": 61,
+"kind": "decoy",
+"label_a": "7r",
+"label_b": "31v"
+},
+{
+"id": "p019",
+"a": 170,
+"b": 45,
+"kind": "decoy",
+"label_a": "95v (part)",
+"label_b": "23v"
+},
+{
+"id": "p020",
+"a": 107,
+"b": 33,
+"kind": "cand",
+"label_a": "54v",
+"label_b": "17v"
+},
+{
+"id": "p021",
+"a": 102,
+"b": 10,
+"kind": "decoy",
+"label_a": "52r",
+"label_b": "5r"
+},
+{
+"id": "p022",
+"a": 96,
+"b": 22,
+"kind": "cand",
+"label_a": "49r",
+"label_b": "11r"
+},
+{
+"id": "p023",
+"a": 72,
+"b": 13,
+"kind": "decoy",
+"label_a": "37r",
+"label_b": "6v"
+},
+{
+"id": "p024",
+"a": 169,
+"b": 36,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "19r"
+},
+{
+"id": "p025",
+"a": 169,
+"b": 76,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "39r"
+},
+{
+"id": "p026",
+"a": 33,
+"b": 7,
+"kind": "decoy",
+"label_a": "17v",
+"label_b": "3v"
+},
+{
+"id": "p027",
+"a": 99,
+"b": 166,
+"kind": "cand",
+"label_a": "50v",
+"label_b": "93r"
+},
+{
+"id": "p028",
+"a": 25,
+"b": 93,
+"kind": "decoy",
+"label_a": "13v",
+"label_b": "47v"
+},
+{
+"id": "p029",
+"a": 47,
+"b": 107,
+"kind": "cand",
+"label_a": "24v",
+"label_b": "54v"
+},
+{
+"id": "p030",
+"a": 91,
+"b": 30,
+"kind": "decoy",
+"label_a": "46v",
+"label_b": "16r"
+},
+{
+"id": "p031",
+"a": 90,
+"b": 107,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "54v"
+},
+{
+"id": "p032",
+"a": 55,
+"b": 167,
+"kind": "cand",
+"label_a": "28v",
+"label_b": "93v"
+},
+{
+"id": "p033",
+"a": 92,
+"b": 35,
+"kind": "cand",
+"label_a": "47r",
+"label_b": "18v"
+},
+{
+"id": "p034",
+"a": 41,
+"b": 106,
+"kind": "cand",
+"label_a": "21v",
+"label_b": "54r"
+},
+{
+"id": "p035",
+"a": 80,
+"b": 60,
+"kind": "cand",
+"label_a": "41r",
+"label_b": "31r"
+},
+{
+"id": "p036",
+"a": 62,
+"b": 105,
+"kind": "cand",
+"label_a": "32r",
+"label_b": "53v"
+},
+{
+"id": "p037",
+"a": 10,
+"b": 159,
+"kind": "decoy",
+"label_a": "5r",
+"label_b": "87v"
+},
+{
+"id": "p038",
+"a": 78,
+"b": 166,
+"kind": "decoy",
+"label_a": "40r",
+"label_b": "93r"
+},
+{
+"id": "p039",
+"a": 50,
+"b": 69,
+"kind": "cand",
+"label_a": "26r",
+"label_b": "35v"
+},
+{
+"id": "p040",
+"a": 30,
+"b": 172,
+"kind": "decoy",
+"label_a": "16r",
+"label_b": "96r"
+},
+{
+"id": "p041",
+"a": 169,
+"b": 87,
+"kind": "decoy",
+"label_a": "94v and 95r",
+"label_b": "44v"
+},
+{
+"id": "p042",
+"a": 86,
+"b": 119,
+"kind": "decoy",
+"label_a": "44r",
+"label_b": "66v"
+},
+{
+"id": "p043",
+"a": 106,
+"b": 164,
+"kind": "cand",
+"label_a": "54r",
+"label_b": "90r"
+},
+{
+"id": "p044",
+"a": 55,
+"b": 65,
+"kind": "cand",
+"label_a": "28v",
+"label_b": "33v"
+},
+{
+"id": "p045",
+"a": 47,
+"b": 100,
+"kind": "cand",
+"label_a": "24v",
+"label_b": "51r"
+},
+{
+"id": "p046",
+"a": 90,
+"b": 165,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "90v (part)"
+},
+{
+"id": "p047",
+"a": 91,
+"b": 27,
+"kind": "decoy",
+"label_a": "46v",
+"label_b": "14v"
+},
+{
+"id": "p048",
+"a": 63,
+"b": 47,
+"kind": "cand",
+"label_a": "32v",
+"label_b": "24v"
+},
+{
+"id": "p049",
+"a": 80,
+"b": 18,
+"kind": "decoy",
+"label_a": "41r",
+"label_b": "9r"
+},
+{
+"id": "p050",
+"a": 29,
+"b": 54,
+"kind": "cand",
+"label_a": "15v",
+"label_b": "28r"
+},
+{
+"id": "p051",
+"a": 17,
+"b": 53,
+"kind": "cand",
+"label_a": "8v",
+"label_b": "27v"
+},
+{
+"id": "p052",
+"a": 27,
+"b": 171,
+"kind": "decoy",
+"label_a": "14v",
+"label_b": "95v"
+},
+{
+"id": "p053",
+"a": 71,
+"b": 61,
+"kind": "decoy",
+"label_a": "36v",
+"label_b": "31v"
+},
+{
+"id": "p054",
+"a": 78,
+"b": 66,
+"kind": "cand",
+"label_a": "40r",
+"label_b": "34r"
+},
+{
+"id": "p055",
+"a": 102,
+"b": 28,
+"kind": "cand",
+"label_a": "52r",
+"label_b": "15r"
+},
+{
+"id": "p056",
+"a": 46,
+"b": 101,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "51v"
+},
+{
+"id": "p057",
+"a": 172,
+"b": 108,
+"kind": "decoy",
+"label_a": "96r",
+"label_b": "55r"
+},
+{
+"id": "p058",
+"a": 49,
+"b": 22,
+"kind": "decoy",
+"label_a": "25v",
+"label_b": "11r"
+},
+{
+"id": "p059",
+"a": 109,
+"b": 85,
+"kind": "decoy",
+"label_a": "55v",
+"label_b": "43v"
+},
+{
+"id": "p060",
+"a": 19,
+"b": 110,
+"kind": "decoy",
+"label_a": "9v",
+"label_b": "56r"
+},
+{
+"id": "p061",
+"a": 172,
+"b": 3,
+"kind": "decoy",
+"label_a": "96r",
+"label_b": "1v"
+},
+{
+"id": "p062",
+"a": 12,
+"b": 62,
+"kind": "decoy",
+"label_a": "6r",
+"label_b": "32r"
+},
+{
+"id": "p063",
+"a": 159,
+"b": 28,
+"kind": "cand",
+"label_a": "87v",
+"label_b": "15r"
+},
+{
+"id": "p064",
+"a": 26,
+"b": 84,
+"kind": "decoy",
+"label_a": "14r",
+"label_b": "43r"
+},
+{
+"id": "p065",
+"a": 66,
+"b": 94,
+"kind": "cand",
+"label_a": "34r",
+"label_b": "48r"
+},
+{
+"id": "p066",
+"a": 108,
+"b": 35,
+"kind": "cand",
+"label_a": "55r",
+"label_b": "18v"
+},
+{
+"id": "p067",
+"a": 57,
+"b": 70,
+"kind": "decoy",
+"label_a": "29v",
+"label_b": "36r"
+},
+{
+"id": "p068",
+"a": 112,
+"b": 95,
+"kind": "cand",
+"label_a": "57r",
+"label_b": "48v"
+},
+{
+"id": "p069",
+"a": 119,
+"b": 25,
+"kind": "cand",
+"label_a": "66v",
+"label_b": "13v"
+},
+{
+"id": "p070",
+"a": 167,
+"b": 87,
+"kind": "decoy",
+"label_a": "93v",
+"label_b": "44v"
+},
+{
+"id": "p071",
+"a": 68,
+"b": 18,
+"kind": "decoy",
+"label_a": "35r",
+"label_b": "9r"
+},
+{
+"id": "p072",
+"a": 79,
+"b": 107,
+"kind": "decoy",
+"label_a": "40v",
+"label_b": "54v"
+},
+{
+"id": "p073",
+"a": 21,
+"b": 173,
+"kind": "cand",
+"label_a": "10v",
+"label_b": "96v"
+},
+{
+"id": "p074",
+"a": 73,
+"b": 88,
+"kind": "decoy",
+"label_a": "37v",
+"label_b": "45r"
+},
+{
+"id": "p075",
+"a": 35,
+"b": 171,
+"kind": "cand",
+"label_a": "18v",
+"label_b": "95v"
+},
+{
+"id": "p076",
+"a": 7,
+"b": 173,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "96v"
+},
+{
+"id": "p077",
+"a": 50,
+"b": 73,
+"kind": "cand",
+"label_a": "26r",
+"label_b": "37v"
+},
+{
+"id": "p078",
+"a": 29,
+"b": 39,
+"kind": "decoy",
+"label_a": "15v",
+"label_b": "20v"
+},
+{
+"id": "p079",
+"a": 18,
+"b": 105,
+"kind": "decoy",
+"label_a": "9r",
+"label_b": "53v"
+},
+{
+"id": "p080",
+"a": 34,
+"b": 103,
+"kind": "decoy",
+"label_a": "18r",
+"label_b": "52v"
+},
+{
+"id": "p081",
+"a": 62,
+"b": 45,
+"kind": "cand",
+"label_a": "32r",
+"label_b": "23v"
+},
+{
+"id": "p082",
+"a": 40,
+"b": 89,
+"kind": "cand",
+"label_a": "21r",
+"label_b": "45v"
+},
+{
+"id": "p083",
+"a": 73,
+"b": 168,
+"kind": "cand",
+"label_a": "37v",
+"label_b": "94r"
+},
+{
+"id": "p084",
+"a": 73,
+"b": 173,
+"kind": "decoy",
+"label_a": "37v",
+"label_b": "96v"
+},
+{
+"id": "p085",
+"a": 89,
+"b": 169,
+"kind": "cand",
+"label_a": "45v",
+"label_b": "94v and 95r"
+},
+{
+"id": "p086",
+"a": 64,
+"b": 88,
+"kind": "decoy",
+"label_a": "33r",
+"label_b": "45r"
+},
+{
+"id": "p087",
+"a": 17,
+"b": 34,
+"kind": "cand",
+"label_a": "8v",
+"label_b": "18r"
+},
+{
+"id": "p088",
+"a": 158,
+"b": 85,
+"kind": "cand",
+"label_a": "87r",
+"label_b": "43v"
+},
+{
+"id": "p089",
+"a": 6,
+"b": 64,
+"kind": "decoy",
+"label_a": "3r",
+"label_b": "33r"
+},
+{
+"id": "p090",
+"a": 92,
+"b": 16,
+"kind": "cand",
+"label_a": "47r",
+"label_b": "8r"
+},
+{
+"id": "p091",
+"a": 7,
+"b": 102,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "52r"
+},
+{
+"id": "p092",
+"a": 85,
+"b": 68,
+"kind": "cand",
+"label_a": "43v",
+"label_b": "35r"
+},
+{
+"id": "p093",
+"a": 85,
+"b": 49,
+"kind": "decoy",
+"label_a": "43v",
+"label_b": "25v"
+},
+{
+"id": "p094",
+"a": 57,
+"b": 103,
+"kind": "decoy",
+"label_a": "29v",
+"label_b": "52v"
+},
+{
+"id": "p095",
+"a": 16,
+"b": 88,
+"kind": "cand",
+"label_a": "8r",
+"label_b": "45r"
+},
+{
+"id": "p096",
+"a": 97,
+"b": 14,
+"kind": "decoy",
+"label_a": "49v",
+"label_b": "7r"
+},
+{
+"id": "p097",
+"a": 64,
+"b": 8,
+"kind": "decoy",
+"label_a": "33r",
+"label_b": "4r"
+},
+{
+"id": "p098",
+"a": 50,
+"b": 170,
+"kind": "cand",
+"label_a": "26r",
+"label_b": "95v (part)"
+},
+{
+"id": "p099",
+"a": 19,
+"b": 158,
+"kind": "decoy",
+"label_a": "9v",
+"label_b": "87r"
+},
+{
+"id": "p100",
+"a": 103,
+"b": 8,
+"kind": "decoy",
+"label_a": "52v",
+"label_b": "4r"
+},
+{
+"id": "p101",
+"a": 7,
+"b": 45,
+"kind": "decoy",
+"label_a": "3v",
+"label_b": "23v"
+},
+{
+"id": "p102",
+"a": 81,
+"b": 109,
+"kind": "decoy",
+"label_a": "41v",
+"label_b": "55v"
+},
+{
+"id": "p103",
+"a": 81,
+"b": 159,
+"kind": "cand",
+"label_a": "41v",
+"label_b": "87v"
+},
+{
+"id": "p104",
+"a": 73,
+"b": 36,
+"kind": "decoy",
+"label_a": "37v",
+"label_b": "19r"
+},
+{
+"id": "p105",
+"a": 63,
+"b": 25,
+"kind": "decoy",
+"label_a": "32v",
+"label_b": "13v"
+},
+{
+"id": "p106",
+"a": 46,
+"b": 24,
+"kind": "decoy",
+"label_a": "24r",
+"label_b": "13r"
+},
+{
+"id": "p107",
+"a": 66,
+"b": 40,
+"kind": "decoy",
+"label_a": "34r",
+"label_b": "21r"
+},
+{
+"id": "p108",
+"a": 71,
+"b": 105,
+"kind": "decoy",
+"label_a": "36v",
+"label_b": "53v"
+},
+{
+"id": "p109",
+"a": 5,
+"b": 16,
+"kind": "cand",
+"label_a": "2v",
+"label_b": "8r"
+},
+{
+"id": "p110",
+"a": 69,
+"b": 29,
+"kind": "decoy",
+"label_a": "35v",
+"label_b": "15v"
+},
+{
+"id": "p111",
+"a": 60,
+"b": 173,
+"kind": "decoy",
+"label_a": "31r",
+"label_b": "96v"
+},
+{
+"id": "p112",
+"a": 53,
+"b": 41,
+"kind": "cand",
+"label_a": "27v",
+"label_b": "21v"
+},
+{
+"id": "p113",
+"a": 66,
+"b": 90,
+"kind": "cand",
+"label_a": "34r",
+"label_b": "46r"
+},
+{
+"id": "p114",
+"a": 84,
+"b": 22,
+"kind": "cand",
+"label_a": "43r",
+"label_b": "11r"
+},
+{
+"id": "p115",
+"a": 77,
+"b": 42,
+"kind": "cand",
+"label_a": "39v",
+"label_b": "22r"
+},
+{
+"id": "p116",
+"a": 44,
+"b": 30,
+"kind": "cand",
+"label_a": "23r",
+"label_b": "16r"
+},
+{
+"id": "p117",
+"a": 51,
+"b": 73,
+"kind": "cand",
+"label_a": "26v",
+"label_b": "37v"
+},
+{
+"id": "p118",
+"a": 98,
+"b": 33,
+"kind": "decoy",
+"label_a": "50r",
+"label_b": "17v"
+},
+{
+"id": "p119",
+"a": 46,
+"b": 7,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "3v"
+},
+{
+"id": "p120",
+"a": 36,
+"b": 3,
+"kind": "cand",
+"label_a": "19r",
+"label_b": "1v"
+},
+{
+"id": "p121",
+"a": 94,
+"b": 24,
+"kind": "decoy",
+"label_a": "48r",
+"label_b": "13r"
+},
+{
+"id": "p122",
+"a": 10,
+"b": 33,
+"kind": "decoy",
+"label_a": "5r",
+"label_b": "17v"
+},
+{
+"id": "p123",
+"a": 27,
+"b": 107,
+"kind": "decoy",
+"label_a": "14v",
+"label_b": "54v"
+},
+{
+"id": "p124",
+"a": 37,
+"b": 68,
+"kind": "cand",
+"label_a": "19v",
+"label_b": "35r"
+},
+{
+"id": "p125",
+"a": 60,
+"b": 91,
+"kind": "cand",
+"label_a": "31r",
+"label_b": "46v"
+},
+{
+"id": "p126",
+"a": 45,
+"b": 3,
+"kind": "cand",
+"label_a": "23v",
+"label_b": "1v"
+},
+{
+"id": "p127",
+"a": 86,
+"b": 158,
+"kind": "cand",
+"label_a": "44r",
+"label_b": "87r"
+},
+{
+"id": "p128",
+"a": 69,
+"b": 13,
+"kind": "decoy",
+"label_a": "35v",
+"label_b": "6v"
+},
+{
+"id": "p129",
+"a": 71,
+"b": 12,
+"kind": "decoy",
+"label_a": "36v",
+"label_b": "6r"
+},
+{
+"id": "p130",
+"a": 110,
+"b": 27,
+"kind": "cand",
+"label_a": "56r",
+"label_b": "14v"
+},
+{
+"id": "p131",
+"a": 3,
+"b": 53,
+"kind": "cand",
+"label_a": "1v",
+"label_b": "27v"
+},
+{
+"id": "p132",
+"a": 79,
+"b": 26,
+"kind": "decoy",
+"label_a": "40v",
+"label_b": "14r"
+},
+{
+"id": "p133",
+"a": 3,
+"b": 93,
+"kind": "cand",
+"label_a": "1v",
+"label_b": "47v"
+},
+{
+"id": "p134",
+"a": 15,
+"b": 61,
+"kind": "decoy",
+"label_a": "7v",
+"label_b": "31v"
+},
+{
+"id": "p135",
+"a": 73,
+"b": 42,
+"kind": "decoy",
+"label_a": "37v",
+"label_b": "22r"
+},
+{
+"id": "p136",
+"a": 164,
+"b": 51,
+"kind": "cand",
+"label_a": "90r",
+"label_b": "26v"
+},
+{
+"id": "p137",
+"a": 98,
+"b": 24,
+"kind": "decoy",
+"label_a": "50r",
+"label_b": "13r"
+},
+{
+"id": "p138",
+"a": 108,
+"b": 62,
+"kind": "decoy",
+"label_a": "55r",
+"label_b": "32r"
+},
+{
+"id": "p139",
+"a": 91,
+"b": 32,
+"kind": "decoy",
+"label_a": "46v",
+"label_b": "17r"
+},
+{
+"id": "p140",
+"a": 110,
+"b": 8,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "4r"
+},
+{
+"id": "p141",
+"a": 34,
+"b": 98,
+"kind": "decoy",
+"label_a": "18r",
+"label_b": "50r"
+},
+{
+"id": "p142",
+"a": 14,
+"b": 31,
+"kind": "cand",
+"label_a": "7r",
+"label_b": "16v"
+},
+{
+"id": "p143",
+"a": 46,
+"b": 76,
+"kind": "decoy",
+"label_a": "24r",
+"label_b": "39r"
+},
+{
+"id": "p144",
+"a": 38,
+"b": 106,
+"kind": "cand",
+"label_a": "20r",
+"label_b": "54r"
+},
+{
+"id": "p145",
+"a": 91,
+"b": 167,
+"kind": "decoy",
+"label_a": "46v",
+"label_b": "93v"
+},
+{
+"id": "p146",
+"a": 61,
+"b": 119,
+"kind": "cand",
+"label_a": "31v",
+"label_b": "66v"
+},
+{
+"id": "p147",
+"a": 13,
+"b": 110,
+"kind": "cand",
+"label_a": "6v",
+"label_b": "56r"
+},
+{
+"id": "p148",
+"a": 86,
+"b": 10,
+"kind": "cand",
+"label_a": "44r",
+"label_b": "5r"
+},
+{
+"id": "p149",
+"a": 66,
+"b": 102,
+"kind": "cand",
+"label_a": "34r",
+"label_b": "52r"
+},
+{
+"id": "p150",
+"a": 26,
+"b": 96,
+"kind": "decoy",
+"label_a": "14r",
+"label_b": "49r"
+},
+{
+"id": "p151",
+"a": 82,
+"b": 16,
+"kind": "cand",
+"label_a": "42r",
+"label_b": "8r"
+},
+{
+"id": "p152",
+"a": 158,
+"b": 32,
+"kind": "decoy",
+"label_a": "87r",
+"label_b": "17r"
+},
+{
+"id": "p153",
+"a": 43,
+"b": 3,
+"kind": "cand",
+"label_a": "22v",
+"label_b": "1v"
+},
+{
+"id": "p154",
+"a": 46,
+"b": 21,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "10v"
+},
+{
+"id": "p155",
+"a": 69,
+"b": 92,
+"kind": "decoy",
+"label_a": "35v",
+"label_b": "47r"
+},
+{
+"id": "p156",
+"a": 3,
+"b": 106,
+"kind": "cand",
+"label_a": "1v",
+"label_b": "54r"
+},
+{
+"id": "p157",
+"a": 38,
+"b": 168,
+"kind": "cand",
+"label_a": "20r",
+"label_b": "94r"
+},
+{
+"id": "p158",
+"a": 80,
+"b": 44,
+"kind": "decoy",
+"label_a": "41r",
+"label_b": "23r"
+},
+{
+"id": "p159",
+"a": 60,
+"b": 72,
+"kind": "cand",
+"label_a": "31r",
+"label_b": "37r"
+},
+{
+"id": "p160",
+"a": 101,
+"b": 21,
+"kind": "cand",
+"label_a": "51v",
+"label_b": "10v"
+},
+{
+"id": "p161",
+"a": 7,
+"b": 47,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "24v"
+},
+{
+"id": "p162",
+"a": 109,
+"b": 52,
+"kind": "cand",
+"label_a": "55v",
+"label_b": "27r"
+},
+{
+"id": "p163",
+"a": 83,
+"b": 49,
+"kind": "cand",
+"label_a": "42v",
+"label_b": "25v"
+},
+{
+"id": "p164",
+"a": 173,
+"b": 101,
+"kind": "cand",
+"label_a": "96v",
+"label_b": "51v"
+},
+{
+"id": "p165",
+"a": 46,
+"b": 90,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "46r"
+},
+{
+"id": "p166",
+"a": 26,
+"b": 44,
+"kind": "decoy",
+"label_a": "14r",
+"label_b": "23r"
+},
+{
+"id": "p167",
+"a": 107,
+"b": 58,
+"kind": "decoy",
+"label_a": "54v",
+"label_b": "30r"
+},
+{
+"id": "p168",
+"a": 42,
+"b": 81,
+"kind": "decoy",
+"label_a": "22r",
+"label_b": "41v"
+},
+{
+"id": "p169",
+"a": 21,
+"b": 103,
+"kind": "cand",
+"label_a": "10v",
+"label_b": "52v"
+},
+{
+"id": "p170",
+"a": 168,
+"b": 51,
+"kind": "cand",
+"label_a": "94r",
+"label_b": "26v"
+},
+{
+"id": "p171",
+"a": 22,
+"b": 45,
+"kind": "cand",
+"label_a": "11r",
+"label_b": "23v"
+},
+{
+"id": "p172",
+"a": 68,
+"b": 108,
+"kind": "decoy",
+"label_a": "35r",
+"label_b": "55r"
+},
+{
+"id": "p173",
+"a": 9,
+"b": 46,
+"kind": "decoy",
+"label_a": "4v",
+"label_b": "24r"
+},
+{
+"id": "p174",
+"a": 24,
+"b": 108,
+"kind": "cand",
+"label_a": "13r",
+"label_b": "55r"
+},
+{
+"id": "p175",
+"a": 111,
+"b": 94,
+"kind": "decoy",
+"label_a": "56v",
+"label_b": "48r"
+},
+{
+"id": "p176",
+"a": 19,
+"b": 102,
+"kind": "cand",
+"label_a": "9v",
+"label_b": "52r"
+},
+{
+"id": "p177",
+"a": 53,
+"b": 64,
+"kind": "cand",
+"label_a": "27v",
+"label_b": "33r"
+},
+{
+"id": "p178",
+"a": 17,
+"b": 93,
+"kind": "cand",
+"label_a": "8v",
+"label_b": "47v"
+},
+{
+"id": "p179",
+"a": 69,
+"b": 24,
+"kind": "cand",
+"label_a": "35v",
+"label_b": "13r"
+},
+{
+"id": "p180",
+"a": 84,
+"b": 99,
+"kind": "decoy",
+"label_a": "43r",
+"label_b": "50v"
+},
+{
+"id": "p181",
+"a": 20,
+"b": 87,
+"kind": "decoy",
+"label_a": "10r",
+"label_b": "44v"
+},
+{
+"id": "p182",
+"a": 112,
+"b": 81,
+"kind": "cand",
+"label_a": "57r",
+"label_b": "41v"
+},
+{
+"id": "p183",
+"a": 68,
+"b": 43,
+"kind": "cand",
+"label_a": "35r",
+"label_b": "22v"
+},
+{
+"id": "p184",
+"a": 79,
+"b": 66,
+"kind": "cand",
+"label_a": "40v",
+"label_b": "34r"
+},
+{
+"id": "p185",
+"a": 169,
+"b": 20,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "10r"
+},
+{
+"id": "p186",
+"a": 96,
+"b": 45,
+"kind": "cand",
+"label_a": "49r",
+"label_b": "23v"
+},
+{
+"id": "p187",
+"a": 46,
+"b": 83,
+"kind": "decoy",
+"label_a": "24r",
+"label_b": "42v"
+},
+{
+"id": "p188",
+"a": 172,
+"b": 78,
+"kind": "cand",
+"label_a": "96r",
+"label_b": "40r"
+},
+{
+"id": "p189",
+"a": 81,
+"b": 171,
+"kind": "decoy",
+"label_a": "41v",
+"label_b": "95v"
+},
+{
+"id": "p190",
+"a": 7,
+"b": 103,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "52v"
+},
+{
+"id": "p191",
+"a": 90,
+"b": 64,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "33r"
+},
+{
+"id": "p192",
+"a": 4,
+"b": 86,
+"kind": "decoy",
+"label_a": "2r",
+"label_b": "44r"
+},
+{
+"id": "p193",
+"a": 44,
+"b": 164,
+"kind": "decoy",
+"label_a": "23r",
+"label_b": "90r"
+},
+{
+"id": "p194",
+"a": 80,
+"b": 66,
+"kind": "cand",
+"label_a": "41r",
+"label_b": "34r"
+},
+{
+"id": "p195",
+"a": 46,
+"b": 173,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "96v"
+},
+{
+"id": "p196",
+"a": 93,
+"b": 64,
+"kind": "cand",
+"label_a": "47v",
+"label_b": "33r"
+},
+{
+"id": "p197",
+"a": 87,
+"b": 69,
+"kind": "cand",
+"label_a": "44v",
+"label_b": "35v"
+},
+{
+"id": "p198",
+"a": 36,
+"b": 77,
+"kind": "cand",
+"label_a": "19r",
+"label_b": "39v"
+},
+{
+"id": "p199",
+"a": 55,
+"b": 31,
+"kind": "cand",
+"label_a": "28v",
+"label_b": "16v"
+},
+{
+"id": "p200",
+"a": 90,
+"b": 47,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "24v"
+},
+{
+"id": "p201",
+"a": 26,
+"b": 52,
+"kind": "decoy",
+"label_a": "14r",
+"label_b": "27r"
+},
+{
+"id": "p202",
+"a": 69,
+"b": 18,
+"kind": "cand",
+"label_a": "35v",
+"label_b": "9r"
+},
+{
+"id": "p203",
+"a": 39,
+"b": 91,
+"kind": "cand",
+"label_a": "20v",
+"label_b": "46v"
+},
+{
+"id": "p204",
+"a": 103,
+"b": 46,
+"kind": "cand",
+"label_a": "52v",
+"label_b": "24r"
+},
+{
+"id": "p205",
+"a": 54,
+"b": 100,
+"kind": "cand",
+"label_a": "28r",
+"label_b": "51r"
+},
+{
+"id": "p206",
+"a": 22,
+"b": 97,
+"kind": "cand",
+"label_a": "11r",
+"label_b": "49v"
+},
+{
+"id": "p207",
+"a": 54,
+"b": 31,
+"kind": "decoy",
+"label_a": "28r",
+"label_b": "16v"
+},
+{
+"id": "p208",
+"a": 46,
+"b": 105,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "53v"
+},
+{
+"id": "p209",
+"a": 88,
+"b": 46,
+"kind": "cand",
+"label_a": "45r",
+"label_b": "24r"
+},
+{
+"id": "p210",
+"a": 49,
+"b": 15,
+"kind": "cand",
+"label_a": "25v",
+"label_b": "7v"
+},
+{
+"id": "p211",
+"a": 103,
+"b": 61,
+"kind": "decoy",
+"label_a": "52v",
+"label_b": "31v"
+},
+{
+"id": "p212",
+"a": 32,
+"b": 66,
+"kind": "cand",
+"label_a": "17r",
+"label_b": "34r"
+},
+{
+"id": "p213",
+"a": 69,
+"b": 51,
+"kind": "cand",
+"label_a": "35v",
+"label_b": "26v"
+},
+{
+"id": "p214",
+"a": 56,
+"b": 166,
+"kind": "cand",
+"label_a": "29r",
+"label_b": "93r"
+},
+{
+"id": "p215",
+"a": 104,
+"b": 25,
+"kind": "decoy",
+"label_a": "53r",
+"label_b": "13v"
+},
+{
+"id": "p216",
+"a": 81,
+"b": 13,
+"kind": "decoy",
+"label_a": "41v",
+"label_b": "6v"
+},
+{
+"id": "p217",
+"a": 170,
+"b": 68,
+"kind": "decoy",
+"label_a": "95v (part)",
+"label_b": "35r"
+},
+{
+"id": "p218",
+"a": 77,
+"b": 172,
+"kind": "decoy",
+"label_a": "39v",
+"label_b": "96r"
+},
+{
+"id": "p219",
+"a": 60,
+"b": 169,
+"kind": "decoy",
+"label_a": "31r",
+"label_b": "94v and 95r"
+},
+{
+"id": "p220",
+"a": 58,
+"b": 30,
+"kind": "cand",
+"label_a": "30r",
+"label_b": "16r"
+},
+{
+"id": "p221",
+"a": 169,
+"b": 43,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "22v"
+},
+{
+"id": "p222",
+"a": 56,
+"b": 171,
+"kind": "decoy",
+"label_a": "29r",
+"label_b": "95v"
+},
+{
+"id": "p223",
+"a": 104,
+"b": 170,
+"kind": "cand",
+"label_a": "53r",
+"label_b": "95v (part)"
+},
+{
+"id": "p224",
+"a": 10,
+"b": 20,
+"kind": "cand",
+"label_a": "5r",
+"label_b": "10r"
+},
+{
+"id": "p225",
+"a": 65,
+"b": 88,
+"kind": "decoy",
+"label_a": "33v",
+"label_b": "45r"
+},
+{
+"id": "p226",
+"a": 119,
+"b": 50,
+"kind": "decoy",
+"label_a": "66v",
+"label_b": "26r"
+},
+{
+"id": "p227",
+"a": 51,
+"b": 8,
+"kind": "decoy",
+"label_a": "26v",
+"label_b": "4r"
+},
+{
+"id": "p228",
+"a": 168,
+"b": 53,
+"kind": "decoy",
+"label_a": "94r",
+"label_b": "27v"
+},
+{
+"id": "p229",
+"a": 17,
+"b": 41,
+"kind": "cand",
+"label_a": "8v",
+"label_b": "21v"
+},
+{
+"id": "p230",
+"a": 14,
+"b": 49,
+"kind": "cand",
+"label_a": "7r",
+"label_b": "25v"
+},
+{
+"id": "p231",
+"a": 45,
+"b": 86,
+"kind": "cand",
+"label_a": "23v",
+"label_b": "44r"
+},
+{
+"id": "p232",
+"a": 34,
+"b": 99,
+"kind": "cand",
+"label_a": "18r",
+"label_b": "50v"
+},
+{
+"id": "p233",
+"a": 70,
+"b": 95,
+"kind": "cand",
+"label_a": "36r",
+"label_b": "48v"
+},
+{
+"id": "p234",
+"a": 98,
+"b": 26,
+"kind": "decoy",
+"label_a": "50r",
+"label_b": "14r"
+},
+{
+"id": "p235",
+"a": 13,
+"b": 30,
+"kind": "cand",
+"label_a": "6v",
+"label_b": "16r"
+},
+{
+"id": "p236",
+"a": 85,
+"b": 37,
+"kind": "decoy",
+"label_a": "43v",
+"label_b": "19v"
+},
+{
+"id": "p237",
+"a": 173,
+"b": 50,
+"kind": "decoy",
+"label_a": "96v",
+"label_b": "26r"
+},
+{
+"id": "p238",
+"a": 18,
+"b": 56,
+"kind": "decoy",
+"label_a": "9r",
+"label_b": "29r"
+},
+{
+"id": "p239",
+"a": 15,
+"b": 164,
+"kind": "decoy",
+"label_a": "7v",
+"label_b": "90r"
+},
+{
+"id": "p240",
+"a": 55,
+"b": 93,
+"kind": "decoy",
+"label_a": "28v",
+"label_b": "47v"
+},
+{
+"id": "p241",
+"a": 110,
+"b": 55,
+"kind": "cand",
+"label_a": "56r",
+"label_b": "28v"
+},
+{
+"id": "p242",
+"a": 20,
+"b": 59,
+"kind": "cand",
+"label_a": "10r",
+"label_b": "30v"
+},
+{
+"id": "p243",
+"a": 51,
+"b": 28,
+"kind": "decoy",
+"label_a": "26v",
+"label_b": "15r"
+},
+{
+"id": "p244",
+"a": 93,
+"b": 83,
+"kind": "cand",
+"label_a": "47v",
+"label_b": "42v"
+},
+{
+"id": "p245",
+"a": 108,
+"b": 66,
+"kind": "decoy",
+"label_a": "55r",
+"label_b": "34r"
+},
+{
+"id": "p246",
+"a": 43,
+"b": 20,
+"kind": "cand",
+"label_a": "22v",
+"label_b": "10r"
+},
+{
+"id": "p247",
+"a": 3,
+"b": 15,
+"kind": "cand",
+"label_a": "1v",
+"label_b": "7v"
+},
+{
+"id": "p248",
+"a": 90,
+"b": 60,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "31r"
+},
+{
+"id": "p249",
+"a": 54,
+"b": 37,
+"kind": "decoy",
+"label_a": "28r",
+"label_b": "19v"
+},
+{
+"id": "p250",
+"a": 72,
+"b": 62,
+"kind": "cand",
+"label_a": "37r",
+"label_b": "32r"
+},
+{
+"id": "p251",
+"a": 32,
+"b": 55,
+"kind": "decoy",
+"label_a": "17r",
+"label_b": "28v"
+},
+{
+"id": "p252",
+"a": 29,
+"b": 8,
+"kind": "decoy",
+"label_a": "15v",
+"label_b": "4r"
+},
+{
+"id": "p253",
+"a": 77,
+"b": 18,
+"kind": "decoy",
+"label_a": "39v",
+"label_b": "9r"
+},
+{
+"id": "p254",
+"a": 61,
+"b": 43,
+"kind": "cand",
+"label_a": "31v",
+"label_b": "22v"
+},
+{
+"id": "p255",
+"a": 22,
+"b": 61,
+"kind": "cand",
+"label_a": "11r",
+"label_b": "31v"
+},
+{
+"id": "p256",
+"a": 92,
+"b": 52,
+"kind": "cand",
+"label_a": "47r",
+"label_b": "27r"
+},
+{
+"id": "p257",
+"a": 5,
+"b": 38,
+"kind": "decoy",
+"label_a": "2v",
+"label_b": "20r"
+},
+{
+"id": "p258",
+"a": 90,
+"b": 21,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "10v"
+},
+{
+"id": "p259",
+"a": 66,
+"b": 97,
+"kind": "decoy",
+"label_a": "34r",
+"label_b": "49v"
+},
+{
+"id": "p260",
+"a": 65,
+"b": 31,
+"kind": "cand",
+"label_a": "33v",
+"label_b": "16v"
+},
+{
+"id": "p261",
+"a": 60,
+"b": 170,
+"kind": "cand",
+"label_a": "31r",
+"label_b": "95v (part)"
+},
+{
+"id": "p262",
+"a": 96,
+"b": 79,
+"kind": "decoy",
+"label_a": "49r",
+"label_b": "40v"
+},
+{
+"id": "p263",
+"a": 158,
+"b": 15,
+"kind": "decoy",
+"label_a": "87r",
+"label_b": "7v"
+},
+{
+"id": "p264",
+"a": 168,
+"b": 98,
+"kind": "decoy",
+"label_a": "94r",
+"label_b": "50r"
+},
+{
+"id": "p265",
+"a": 33,
+"b": 104,
+"kind": "cand",
+"label_a": "17v",
+"label_b": "53r"
+},
+{
+"id": "p266",
+"a": 33,
+"b": 168,
+"kind": "decoy",
+"label_a": "17v",
+"label_b": "94r"
+},
+{
+"id": "p267",
+"a": 51,
+"b": 39,
+"kind": "cand",
+"label_a": "26v",
+"label_b": "20v"
+},
+{
+"id": "p268",
+"a": 107,
+"b": 85,
+"kind": "decoy",
+"label_a": "54v",
+"label_b": "43v"
+},
+{
+"id": "p269",
+"a": 28,
+"b": 106,
+"kind": "decoy",
+"label_a": "15r",
+"label_b": "54r"
+},
+{
+"id": "p270",
+"a": 67,
+"b": 51,
+"kind": "cand",
+"label_a": "34v",
+"label_b": "26v"
+},
+{
+"id": "p271",
+"a": 87,
+"b": 24,
+"kind": "cand",
+"label_a": "44v",
+"label_b": "13r"
+},
+{
+"id": "p272",
+"a": 110,
+"b": 31,
+"kind": "cand",
+"label_a": "56r",
+"label_b": "16v"
+},
+{
+"id": "p273",
+"a": 85,
+"b": 18,
+"kind": "cand",
+"label_a": "43v",
+"label_b": "9r"
+},
+{
+"id": "p274",
+"a": 99,
+"b": 109,
+"kind": "decoy",
+"label_a": "50v",
+"label_b": "55v"
+},
+{
+"id": "p275",
+"a": 170,
+"b": 51,
+"kind": "cand",
+"label_a": "95v (part)",
+"label_b": "26v"
+},
+{
+"id": "p276",
+"a": 106,
+"b": 84,
+"kind": "decoy",
+"label_a": "54r",
+"label_b": "43r"
+},
+{
+"id": "p277",
+"a": 51,
+"b": 37,
+"kind": "cand",
+"label_a": "26v",
+"label_b": "19v"
+},
+{
+"id": "p278",
+"a": 31,
+"b": 62,
+"kind": "decoy",
+"label_a": "16v",
+"label_b": "32r"
+},
+{
+"id": "p279",
+"a": 97,
+"b": 119,
+"kind": "cand",
+"label_a": "49v",
+"label_b": "66v"
+},
+{
+"id": "p280",
+"a": 3,
+"b": 90,
+"kind": "decoy",
+"label_a": "1v",
+"label_b": "46r"
+},
+{
+"id": "p281",
+"a": 6,
+"b": 166,
+"kind": "cand",
+"label_a": "3r",
+"label_b": "93r"
+},
+{
+"id": "p282",
+"a": 165,
+"b": 106,
+"kind": "cand",
+"label_a": "90v (part)",
+"label_b": "54r"
+},
+{
+"id": "p283",
+"a": 111,
+"b": 27,
+"kind": "cand",
+"label_a": "56v",
+"label_b": "14v"
+},
+{
+"id": "p284",
+"a": 42,
+"b": 52,
+"kind": "decoy",
+"label_a": "22r",
+"label_b": "27r"
+},
+{
+"id": "p285",
+"a": 110,
+"b": 87,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "44v"
+},
+{
+"id": "p286",
+"a": 20,
+"b": 111,
+"kind": "cand",
+"label_a": "10r",
+"label_b": "56v"
+},
+{
+"id": "p287",
+"a": 67,
+"b": 42,
+"kind": "cand",
+"label_a": "34v",
+"label_b": "22r"
+},
+{
+"id": "p288",
+"a": 62,
+"b": 170,
+"kind": "decoy",
+"label_a": "32r",
+"label_b": "95v (part)"
+},
+{
+"id": "p289",
+"a": 44,
+"b": 71,
+"kind": "cand",
+"label_a": "23r",
+"label_b": "36v"
+},
+{
+"id": "p290",
+"a": 29,
+"b": 58,
+"kind": "decoy",
+"label_a": "15v",
+"label_b": "30r"
+},
+{
+"id": "p291",
+"a": 42,
+"b": 13,
+"kind": "decoy",
+"label_a": "22r",
+"label_b": "6v"
+},
+{
+"id": "p292",
+"a": 32,
+"b": 90,
+"kind": "cand",
+"label_a": "17r",
+"label_b": "46r"
+},
+{
+"id": "p293",
+"a": 103,
+"b": 169,
+"kind": "decoy",
+"label_a": "52v",
+"label_b": "94v and 95r"
+},
+{
+"id": "p294",
+"a": 94,
+"b": 3,
+"kind": "decoy",
+"label_a": "48r",
+"label_b": "1v"
+},
+{
+"id": "p295",
+"a": 81,
+"b": 95,
+"kind": "cand",
+"label_a": "41v",
+"label_b": "48v"
+},
+{
+"id": "p296",
+"a": 87,
+"b": 33,
+"kind": "decoy",
+"label_a": "44v",
+"label_b": "17v"
+},
+{
+"id": "p297",
+"a": 37,
+"b": 168,
+"kind": "decoy",
+"label_a": "19v",
+"label_b": "94r"
+},
+{
+"id": "p298",
+"a": 46,
+"b": 69,
+"kind": "decoy",
+"label_a": "24r",
+"label_b": "35v"
+},
+{
+"id": "p299",
+"a": 62,
+"b": 41,
+"kind": "decoy",
+"label_a": "32r",
+"label_b": "21v"
+},
+{
+"id": "p300",
+"a": 78,
+"b": 9,
+"kind": "decoy",
+"label_a": "40r",
+"label_b": "4v"
+},
+{
+"id": "p301",
+"a": 57,
+"b": 19,
+"kind": "cand",
+"label_a": "29v",
+"label_b": "9v"
+},
+{
+"id": "p302",
+"a": 9,
+"b": 69,
+"kind": "cand",
+"label_a": "4v",
+"label_b": "35v"
+},
+{
+"id": "p303",
+"a": 19,
+"b": 112,
+"kind": "cand",
+"label_a": "9v",
+"label_b": "57r"
+},
+{
+"id": "p304",
+"a": 66,
+"b": 4,
+"kind": "cand",
+"label_a": "34r",
+"label_b": "2r"
+},
+{
+"id": "p305",
+"a": 119,
+"b": 17,
+"kind": "decoy",
+"label_a": "66v",
+"label_b": "8v"
+},
+{
+"id": "p306",
+"a": 169,
+"b": 88,
+"kind": "decoy",
+"label_a": "94v and 95r",
+"label_b": "45r"
+},
+{
+"id": "p307",
+"a": 41,
+"b": 86,
+"kind": "decoy",
+"label_a": "21v",
+"label_b": "44r"
+},
+{
+"id": "p308",
+"a": 50,
+"b": 87,
+"kind": "cand",
+"label_a": "26r",
+"label_b": "44v"
+},
+{
+"id": "p309",
+"a": 110,
+"b": 172,
+"kind": "cand",
+"label_a": "56r",
+"label_b": "96r"
+},
+{
+"id": "p310",
+"a": 59,
+"b": 106,
+"kind": "cand",
+"label_a": "30v",
+"label_b": "54r"
+},
+{
+"id": "p311",
+"a": 82,
+"b": 95,
+"kind": "decoy",
+"label_a": "42r",
+"label_b": "48v"
+},
+{
+"id": "p312",
+"a": 60,
+"b": 84,
+"kind": "decoy",
+"label_a": "31r",
+"label_b": "43r"
+},
+{
+"id": "p313",
+"a": 76,
+"b": 99,
+"kind": "decoy",
+"label_a": "39r",
+"label_b": "50v"
+},
+{
+"id": "p314",
+"a": 58,
+"b": 3,
+"kind": "cand",
+"label_a": "30r",
+"label_b": "1v"
+},
+{
+"id": "p315",
+"a": 86,
+"b": 99,
+"kind": "cand",
+"label_a": "44r",
+"label_b": "50v"
+},
+{
+"id": "p316",
+"a": 40,
+"b": 169,
+"kind": "cand",
+"label_a": "21r",
+"label_b": "94v and 95r"
+},
+{
+"id": "p317",
+"a": 43,
+"b": 73,
+"kind": "cand",
+"label_a": "22v",
+"label_b": "37v"
+},
+{
+"id": "p318",
+"a": 53,
+"b": 39,
+"kind": "cand",
+"label_a": "27v",
+"label_b": "20v"
+},
+{
+"id": "p319",
+"a": 65,
+"b": 54,
+"kind": "cand",
+"label_a": "33v",
+"label_b": "28r"
+},
+{
+"id": "p320",
+"a": 170,
+"b": 41,
+"kind": "decoy",
+"label_a": "95v (part)",
+"label_b": "21v"
+},
+{
+"id": "p321",
+"a": 167,
+"b": 59,
+"kind": "decoy",
+"label_a": "93v",
+"label_b": "30v"
+},
+{
+"id": "p322",
+"a": 158,
+"b": 99,
+"kind": "cand",
+"label_a": "87r",
+"label_b": "50v"
+},
+{
+"id": "p323",
+"a": 73,
+"b": 31,
+"kind": "decoy",
+"label_a": "37v",
+"label_b": "16v"
+},
+{
+"id": "p324",
+"a": 6,
+"b": 62,
+"kind": "decoy",
+"label_a": "3r",
+"label_b": "32r"
+},
+{
+"id": "p325",
+"a": 170,
+"b": 69,
+"kind": "cand",
+"label_a": "95v (part)",
+"label_b": "35v"
+},
+{
+"id": "p326",
+"a": 46,
+"b": 16,
+"kind": "decoy",
+"label_a": "24r",
+"label_b": "8r"
+},
+{
+"id": "p327",
+"a": 111,
+"b": 59,
+"kind": "cand",
+"label_a": "56v",
+"label_b": "30v"
+},
+{
+"id": "p328",
+"a": 101,
+"b": 167,
+"kind": "decoy",
+"label_a": "51v",
+"label_b": "93v"
+},
+{
+"id": "p329",
+"a": 83,
+"b": 58,
+"kind": "cand",
+"label_a": "42v",
+"label_b": "30r"
+},
+{
+"id": "p330",
+"a": 44,
+"b": 108,
+"kind": "cand",
+"label_a": "23r",
+"label_b": "55r"
+},
+{
+"id": "p331",
+"a": 43,
+"b": 27,
+"kind": "decoy",
+"label_a": "22v",
+"label_b": "14v"
+},
+{
+"id": "p332",
+"a": 8,
+"b": 85,
+"kind": "cand",
+"label_a": "4r",
+"label_b": "43v"
+},
+{
+"id": "p333",
+"a": 170,
+"b": 28,
+"kind": "decoy",
+"label_a": "95v (part)",
+"label_b": "15r"
+},
+{
+"id": "p334",
+"a": 51,
+"b": 34,
+"kind": "decoy",
+"label_a": "26v",
+"label_b": "18r"
+},
+{
+"id": "p335",
+"a": 25,
+"b": 84,
+"kind": "decoy",
+"label_a": "13v",
+"label_b": "43r"
+},
+{
+"id": "p336",
+"a": 8,
+"b": 169,
+"kind": "cand",
+"label_a": "4r",
+"label_b": "94v and 95r"
+},
+{
+"id": "p337",
+"a": 165,
+"b": 40,
+"kind": "decoy",
+"label_a": "90v (part)",
+"label_b": "21r"
+},
+{
+"id": "p338",
+"a": 22,
+"b": 38,
+"kind": "decoy",
+"label_a": "11r",
+"label_b": "20r"
+},
+{
+"id": "p339",
+"a": 82,
+"b": 5,
+"kind": "cand",
+"label_a": "42r",
+"label_b": "2v"
+},
+{
+"id": "p340",
+"a": 79,
+"b": 98,
+"kind": "cand",
+"label_a": "40v",
+"label_b": "50r"
+},
+{
+"id": "p341",
+"a": 18,
+"b": 173,
+"kind": "decoy",
+"label_a": "9r",
+"label_b": "96v"
+},
+{
+"id": "p342",
+"a": 89,
+"b": 42,
+"kind": "cand",
+"label_a": "45v",
+"label_b": "22r"
+},
+{
+"id": "p343",
+"a": 167,
+"b": 70,
+"kind": "decoy",
+"label_a": "93v",
+"label_b": "36r"
+},
+{
+"id": "p344",
+"a": 119,
+"b": 43,
+"kind": "cand",
+"label_a": "66v",
+"label_b": "22v"
+},
+{
+"id": "p345",
+"a": 17,
+"b": 100,
+"kind": "decoy",
+"label_a": "8v",
+"label_b": "51r"
+},
+{
+"id": "p346",
+"a": 166,
+"b": 79,
+"kind": "decoy",
+"label_a": "93r",
+"label_b": "40v"
+},
+{
+"id": "p347",
+"a": 14,
+"b": 106,
+"kind": "decoy",
+"label_a": "7r",
+"label_b": "54r"
+},
+{
+"id": "p348",
+"a": 60,
+"b": 78,
+"kind": "cand",
+"label_a": "31r",
+"label_b": "40r"
+},
+{
+"id": "p349",
+"a": 4,
+"b": 171,
+"kind": "decoy",
+"label_a": "2r",
+"label_b": "95v"
+},
+{
+"id": "p350",
+"a": 28,
+"b": 82,
+"kind": "decoy",
+"label_a": "15r",
+"label_b": "42r"
+},
+{
+"id": "p351",
+"a": 40,
+"b": 8,
+"kind": "cand",
+"label_a": "21r",
+"label_b": "4r"
+},
+{
+"id": "p352",
+"a": 18,
+"b": 31,
+"kind": "decoy",
+"label_a": "9r",
+"label_b": "16v"
+},
+{
+"id": "p353",
+"a": 38,
+"b": 164,
+"kind": "cand",
+"label_a": "20r",
+"label_b": "90r"
+},
+{
+"id": "p354",
+"a": 31,
+"b": 167,
+"kind": "decoy",
+"label_a": "16v",
+"label_b": "93v"
+},
+{
+"id": "p355",
+"a": 169,
+"b": 53,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "27v"
+},
+{
+"id": "p356",
+"a": 100,
+"b": 167,
+"kind": "cand",
+"label_a": "51r",
+"label_b": "93v"
+},
+{
+"id": "p357",
+"a": 12,
+"b": 35,
+"kind": "decoy",
+"label_a": "6r",
+"label_b": "18v"
+},
+{
+"id": "p358",
+"a": 89,
+"b": 41,
+"kind": "cand",
+"label_a": "45v",
+"label_b": "21v"
+},
+{
+"id": "p359",
+"a": 34,
+"b": 15,
+"kind": "cand",
+"label_a": "18r",
+"label_b": "7v"
+},
+{
+"id": "p360",
+"a": 57,
+"b": 102,
+"kind": "cand",
+"label_a": "29v",
+"label_b": "52r"
+},
+{
+"id": "p361",
+"a": 87,
+"b": 29,
+"kind": "decoy",
+"label_a": "44v",
+"label_b": "15v"
+},
+{
+"id": "p362",
+"a": 45,
+"b": 172,
+"kind": "decoy",
+"label_a": "23v",
+"label_b": "96r"
+},
+{
+"id": "p363",
+"a": 58,
+"b": 26,
+"kind": "cand",
+"label_a": "30r",
+"label_b": "14r"
+},
+{
+"id": "p364",
+"a": 112,
+"b": 38,
+"kind": "decoy",
+"label_a": "57r",
+"label_b": "20r"
+},
+{
+"id": "p365",
+"a": 7,
+"b": 100,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "51r"
+},
+{
+"id": "p366",
+"a": 91,
+"b": 159,
+"kind": "cand",
+"label_a": "46v",
+"label_b": "87v"
+},
+{
+"id": "p367",
+"a": 69,
+"b": 96,
+"kind": "cand",
+"label_a": "35v",
+"label_b": "49r"
+},
+{
+"id": "p368",
+"a": 30,
+"b": 94,
+"kind": "decoy",
+"label_a": "16r",
+"label_b": "48r"
+},
+{
+"id": "p369",
+"a": 98,
+"b": 84,
+"kind": "cand",
+"label_a": "50r",
+"label_b": "43r"
+},
+{
+"id": "p370",
+"a": 166,
+"b": 49,
+"kind": "decoy",
+"label_a": "93r",
+"label_b": "25v"
+},
+{
+"id": "p371",
+"a": 5,
+"b": 169,
+"kind": "decoy",
+"label_a": "2v",
+"label_b": "94v and 95r"
+},
+{
+"id": "p372",
+"a": 52,
+"b": 76,
+"kind": "cand",
+"label_a": "27r",
+"label_b": "39r"
+},
+{
+"id": "p373",
+"a": 119,
+"b": 166,
+"kind": "cand",
+"label_a": "66v",
+"label_b": "93r"
+},
+{
+"id": "p374",
+"a": 98,
+"b": 65,
+"kind": "cand",
+"label_a": "50r",
+"label_b": "33v"
+},
+{
+"id": "p375",
+"a": 76,
+"b": 90,
+"kind": "decoy",
+"label_a": "39r",
+"label_b": "46r"
+},
+{
+"id": "p376",
+"a": 91,
+"b": 171,
+"kind": "decoy",
+"label_a": "46v",
+"label_b": "95v"
+},
+{
+"id": "p377",
+"a": 90,
+"b": 105,
+"kind": "cand",
+"label_a": "46r",
+"label_b": "53v"
+},
+{
+"id": "p378",
+"a": 12,
+"b": 172,
+"kind": "cand",
+"label_a": "6r",
+"label_b": "96r"
+},
+{
+"id": "p379",
+"a": 34,
+"b": 55,
+"kind": "decoy",
+"label_a": "18r",
+"label_b": "28v"
+},
+{
+"id": "p380",
+"a": 171,
+"b": 63,
+"kind": "decoy",
+"label_a": "95v",
+"label_b": "32v"
+},
+{
+"id": "p381",
+"a": 72,
+"b": 168,
+"kind": "decoy",
+"label_a": "37r",
+"label_b": "94r"
+},
+{
+"id": "p382",
+"a": 169,
+"b": 52,
+"kind": "decoy",
+"label_a": "94v and 95r",
+"label_b": "27r"
+},
+{
+"id": "p383",
+"a": 94,
+"b": 64,
+"kind": "cand",
+"label_a": "48r",
+"label_b": "33r"
+},
+{
+"id": "p384",
+"a": 109,
+"b": 76,
+"kind": "cand",
+"label_a": "55v",
+"label_b": "39r"
+},
+{
+"id": "p385",
+"a": 40,
+"b": 9,
+"kind": "cand",
+"label_a": "21r",
+"label_b": "4v"
+},
+{
+"id": "p386",
+"a": 89,
+"b": 65,
+"kind": "decoy",
+"label_a": "45v",
+"label_b": "33v"
+},
+{
+"id": "p387",
+"a": 41,
+"b": 171,
+"kind": "decoy",
+"label_a": "21v",
+"label_b": "95v"
+},
+{
+"id": "p388",
+"a": 170,
+"b": 112,
+"kind": "decoy",
+"label_a": "95v (part)",
+"label_b": "57r"
+},
+{
+"id": "p389",
+"a": 170,
+"b": 38,
+"kind": "cand",
+"label_a": "95v (part)",
+"label_b": "20r"
+},
+{
+"id": "p390",
+"a": 92,
+"b": 42,
+"kind": "decoy",
+"label_a": "47r",
+"label_b": "22r"
+},
+{
+"id": "p391",
+"a": 27,
+"b": 87,
+"kind": "decoy",
+"label_a": "14v",
+"label_b": "44v"
+},
+{
+"id": "p392",
+"a": 98,
+"b": 35,
+"kind": "cand",
+"label_a": "50r",
+"label_b": "18v"
+},
+{
+"id": "p393",
+"a": 58,
+"b": 166,
+"kind": "decoy",
+"label_a": "30r",
+"label_b": "93r"
+},
+{
+"id": "p394",
+"a": 92,
+"b": 43,
+"kind": "decoy",
+"label_a": "47r",
+"label_b": "22v"
+},
+{
+"id": "p395",
+"a": 168,
+"b": 57,
+"kind": "decoy",
+"label_a": "94r",
+"label_b": "29v"
+},
+{
+"id": "p396",
+"a": 47,
+"b": 19,
+"kind": "decoy",
+"label_a": "24v",
+"label_b": "9v"
+},
+{
+"id": "p397",
+"a": 165,
+"b": 57,
+"kind": "decoy",
+"label_a": "90v (part)",
+"label_b": "29v"
+},
+{
+"id": "p398",
+"a": 107,
+"b": 7,
+"kind": "cand",
+"label_a": "54v",
+"label_b": "3v"
+},
+{
+"id": "p399",
+"a": 26,
+"b": 105,
+"kind": "cand",
+"label_a": "14r",
+"label_b": "53v"
+},
+{
+"id": "p400",
+"a": 4,
+"b": 52,
+"kind": "cand",
+"label_a": "2r",
+"label_b": "27r"
+},
+{
+"id": "p401",
+"a": 109,
+"b": 56,
+"kind": "decoy",
+"label_a": "55v",
+"label_b": "29r"
+},
+{
+"id": "p402",
+"a": 104,
+"b": 15,
+"kind": "decoy",
+"label_a": "53r",
+"label_b": "7v"
+},
+{
+"id": "p403",
+"a": 7,
+"b": 90,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "46r"
+},
+{
+"id": "p404",
+"a": 56,
+"b": 20,
+"kind": "cand",
+"label_a": "29r",
+"label_b": "10r"
+},
+{
+"id": "p405",
+"a": 112,
+"b": 45,
+"kind": "decoy",
+"label_a": "57r",
+"label_b": "23v"
+},
+{
+"id": "p406",
+"a": 18,
+"b": 108,
+"kind": "cand",
+"label_a": "9r",
+"label_b": "55r"
+},
+{
+"id": "p407",
+"a": 110,
+"b": 66,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "34r"
+},
+{
+"id": "p408",
+"a": 106,
+"b": 170,
+"kind": "cand",
+"label_a": "54r",
+"label_b": "95v (part)"
+},
+{
+"id": "p409",
+"a": 85,
+"b": 22,
+"kind": "decoy",
+"label_a": "43v",
+"label_b": "11r"
+},
+{
+"id": "p410",
+"a": 80,
+"b": 94,
+"kind": "cand",
+"label_a": "41r",
+"label_b": "48r"
+},
+{
+"id": "p411",
+"a": 62,
+"b": 40,
+"kind": "decoy",
+"label_a": "32r",
+"label_b": "21r"
+},
+{
+"id": "p412",
+"a": 36,
+"b": 53,
+"kind": "cand",
+"label_a": "19r",
+"label_b": "27v"
+},
+{
+"id": "p413",
+"a": 26,
+"b": 165,
+"kind": "cand",
+"label_a": "14r",
+"label_b": "90v (part)"
+},
+{
+"id": "p414",
+"a": 7,
+"b": 88,
+"kind": "cand",
+"label_a": "3v",
+"label_b": "45r"
+},
+{
+"id": "p415",
+"a": 30,
+"b": 105,
+"kind": "cand",
+"label_a": "16r",
+"label_b": "53v"
+},
+{
+"id": "p416",
+"a": 26,
+"b": 49,
+"kind": "decoy",
+"label_a": "14r",
+"label_b": "25v"
+},
+{
+"id": "p417",
+"a": 107,
+"b": 91,
+"kind": "decoy",
+"label_a": "54v",
+"label_b": "46v"
+},
+{
+"id": "p418",
+"a": 52,
+"b": 83,
+"kind": "cand",
+"label_a": "27r",
+"label_b": "42v"
+},
+{
+"id": "p419",
+"a": 110,
+"b": 38,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "20r"
+},
+{
+"id": "p420",
+"a": 9,
+"b": 86,
+"kind": "decoy",
+"label_a": "4v",
+"label_b": "44r"
+},
+{
+"id": "p421",
+"a": 87,
+"b": 55,
+"kind": "decoy",
+"label_a": "44v",
+"label_b": "28v"
+},
+{
+"id": "p422",
+"a": 172,
+"b": 90,
+"kind": "cand",
+"label_a": "96r",
+"label_b": "46r"
+},
+{
+"id": "p423",
+"a": 112,
+"b": 15,
+"kind": "decoy",
+"label_a": "57r",
+"label_b": "7v"
+},
+{
+"id": "p424",
+"a": 56,
+"b": 119,
+"kind": "cand",
+"label_a": "29r",
+"label_b": "66v"
+},
+{
+"id": "p425",
+"a": 89,
+"b": 33,
+"kind": "decoy",
+"label_a": "45v",
+"label_b": "17v"
+},
+{
+"id": "p426",
+"a": 22,
+"b": 119,
+"kind": "cand",
+"label_a": "11r",
+"label_b": "66v"
+},
+{
+"id": "p427",
+"a": 70,
+"b": 36,
+"kind": "decoy",
+"label_a": "36r",
+"label_b": "19r"
+},
+{
+"id": "p428",
+"a": 36,
+"b": 82,
+"kind": "decoy",
+"label_a": "19r",
+"label_b": "42r"
+},
+{
+"id": "p429",
+"a": 38,
+"b": 77,
+"kind": "decoy",
+"label_a": "20r",
+"label_b": "39v"
+},
+{
+"id": "p430",
+"a": 59,
+"b": 73,
+"kind": "decoy",
+"label_a": "30v",
+"label_b": "37v"
+},
+{
+"id": "p431",
+"a": 37,
+"b": 86,
+"kind": "cand",
+"label_a": "19v",
+"label_b": "44r"
+},
+{
+"id": "p432",
+"a": 85,
+"b": 169,
+"kind": "cand",
+"label_a": "43v",
+"label_b": "94v and 95r"
+},
+{
+"id": "p433",
+"a": 70,
+"b": 112,
+"kind": "cand",
+"label_a": "36r",
+"label_b": "57r"
+},
+{
+"id": "p434",
+"a": 172,
+"b": 44,
+"kind": "decoy",
+"label_a": "96r",
+"label_b": "23r"
+},
+{
+"id": "p435",
+"a": 6,
+"b": 54,
+"kind": "cand",
+"label_a": "3r",
+"label_b": "28r"
+},
+{
+"id": "p436",
+"a": 65,
+"b": 13,
+"kind": "cand",
+"label_a": "33v",
+"label_b": "6v"
+},
+{
+"id": "p437",
+"a": 82,
+"b": 69,
+"kind": "cand",
+"label_a": "42r",
+"label_b": "35v"
+},
+{
+"id": "p438",
+"a": 55,
+"b": 69,
+"kind": "decoy",
+"label_a": "28v",
+"label_b": "35v"
+},
+{
+"id": "p439",
+"a": 8,
+"b": 89,
+"kind": "cand",
+"label_a": "4r",
+"label_b": "45v"
+},
+{
+"id": "p440",
+"a": 91,
+"b": 28,
+"kind": "cand",
+"label_a": "46v",
+"label_b": "15r"
+},
+{
+"id": "p441",
+"a": 37,
+"b": 22,
+"kind": "decoy",
+"label_a": "19v",
+"label_b": "11r"
+},
+{
+"id": "p442",
+"a": 159,
+"b": 43,
+"kind": "decoy",
+"label_a": "87v",
+"label_b": "22v"
+},
+{
+"id": "p443",
+"a": 30,
+"b": 67,
+"kind": "decoy",
+"label_a": "16r",
+"label_b": "34v"
+},
+{
+"id": "p444",
+"a": 8,
+"b": 52,
+"kind": "decoy",
+"label_a": "4r",
+"label_b": "27r"
+},
+{
+"id": "p445",
+"a": 57,
+"b": 36,
+"kind": "cand",
+"label_a": "29v",
+"label_b": "19r"
+},
+{
+"id": "p446",
+"a": 93,
+"b": 53,
+"kind": "cand",
+"label_a": "47v",
+"label_b": "27v"
+},
+{
+"id": "p447",
+"a": 102,
+"b": 4,
+"kind": "cand",
+"label_a": "52r",
+"label_b": "2r"
+},
+{
+"id": "p448",
+"a": 95,
+"b": 171,
+"kind": "cand",
+"label_a": "48v",
+"label_b": "95v"
+},
+{
+"id": "p449",
+"a": 167,
+"b": 10,
+"kind": "decoy",
+"label_a": "93v",
+"label_b": "5r"
+},
+{
+"id": "p450",
+"a": 50,
+"b": 94,
+"kind": "decoy",
+"label_a": "26r",
+"label_b": "48r"
+},
+{
+"id": "p451",
+"a": 9,
+"b": 169,
+"kind": "cand",
+"label_a": "4v",
+"label_b": "94v and 95r"
+},
+{
+"id": "p452",
+"a": 61,
+"b": 41,
+"kind": "decoy",
+"label_a": "31v",
+"label_b": "21v"
+},
+{
+"id": "p453",
+"a": 39,
+"b": 110,
+"kind": "decoy",
+"label_a": "20v",
+"label_b": "56r"
+},
+{
+"id": "p454",
+"a": 84,
+"b": 35,
+"kind": "decoy",
+"label_a": "43r",
+"label_b": "18v"
+},
+{
+"id": "p455",
+"a": 6,
+"b": 24,
+"kind": "decoy",
+"label_a": "3r",
+"label_b": "13r"
+},
+{
+"id": "p456",
+"a": 167,
+"b": 53,
+"kind": "decoy",
+"label_a": "93v",
+"label_b": "27v"
+},
+{
+"id": "p457",
+"a": 37,
+"b": 7,
+"kind": "decoy",
+"label_a": "19v",
+"label_b": "3v"
+},
+{
+"id": "p458",
+"a": 42,
+"b": 173,
+"kind": "decoy",
+"label_a": "22r",
+"label_b": "96v"
+},
+{
+"id": "p459",
+"a": 57,
+"b": 80,
+"kind": "decoy",
+"label_a": "29v",
+"label_b": "41r"
+},
+{
+"id": "p460",
+"a": 9,
+"b": 25,
+"kind": "decoy",
+"label_a": "4v",
+"label_b": "13v"
+},
+{
+"id": "p461",
+"a": 56,
+"b": 67,
+"kind": "decoy",
+"label_a": "29r",
+"label_b": "34v"
+},
+{
+"id": "p462",
+"a": 32,
+"b": 105,
+"kind": "cand",
+"label_a": "17r",
+"label_b": "53v"
+},
+{
+"id": "p463",
+"a": 57,
+"b": 111,
+"kind": "cand",
+"label_a": "29v",
+"label_b": "56v"
+},
+{
+"id": "p464",
+"a": 108,
+"b": 54,
+"kind": "decoy",
+"label_a": "55r",
+"label_b": "28r"
+},
+{
+"id": "p465",
+"a": 165,
+"b": 93,
+"kind": "decoy",
+"label_a": "90v (part)",
+"label_b": "47v"
+},
+{
+"id": "p466",
+"a": 73,
+"b": 104,
+"kind": "decoy",
+"label_a": "37v",
+"label_b": "53r"
+},
+{
+"id": "p467",
+"a": 79,
+"b": 89,
+"kind": "decoy",
+"label_a": "40v",
+"label_b": "45v"
+},
+{
+"id": "p468",
+"a": 47,
+"b": 91,
+"kind": "decoy",
+"label_a": "24v",
+"label_b": "46v"
+},
+{
+"id": "p469",
+"a": 71,
+"b": 112,
+"kind": "cand",
+"label_a": "36v",
+"label_b": "57r"
+},
+{
+"id": "p470",
+"a": 81,
+"b": 47,
+"kind": "decoy",
+"label_a": "41v",
+"label_b": "24v"
+},
+{
+"id": "p471",
+"a": 57,
+"b": 90,
+"kind": "decoy",
+"label_a": "29v",
+"label_b": "46r"
+},
+{
+"id": "p472",
+"a": 16,
+"b": 81,
+"kind": "decoy",
+"label_a": "8r",
+"label_b": "41v"
+},
+{
+"id": "p473",
+"a": 89,
+"b": 30,
+"kind": "decoy",
+"label_a": "45v",
+"label_b": "16r"
+},
+{
+"id": "p474",
+"a": 70,
+"b": 81,
+"kind": "cand",
+"label_a": "36r",
+"label_b": "41v"
+},
+{
+"id": "p475",
+"a": 3,
+"b": 171,
+"kind": "decoy",
+"label_a": "1v",
+"label_b": "95v"
+},
+{
+"id": "p476",
+"a": 36,
+"b": 90,
+"kind": "decoy",
+"label_a": "19r",
+"label_b": "46r"
+},
+{
+"id": "p477",
+"a": 88,
+"b": 168,
+"kind": "decoy",
+"label_a": "45r",
+"label_b": "94r"
+},
+{
+"id": "p478",
+"a": 169,
+"b": 68,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "35r"
+},
+{
+"id": "p479",
+"a": 109,
+"b": 93,
+"kind": "cand",
+"label_a": "55v",
+"label_b": "47v"
+},
+{
+"id": "p480",
+"a": 33,
+"b": 90,
+"kind": "cand",
+"label_a": "17v",
+"label_b": "46r"
+},
+{
+"id": "p481",
+"a": 88,
+"b": 166,
+"kind": "decoy",
+"label_a": "45r",
+"label_b": "93r"
+},
+{
+"id": "p482",
+"a": 46,
+"b": 73,
+"kind": "cand",
+"label_a": "24r",
+"label_b": "37v"
+},
+{
+"id": "p483",
+"a": 39,
+"b": 10,
+"kind": "decoy",
+"label_a": "20v",
+"label_b": "5r"
+},
+{
+"id": "p484",
+"a": 51,
+"b": 77,
+"kind": "cand",
+"label_a": "26v",
+"label_b": "39v"
+},
+{
+"id": "p485",
+"a": 90,
+"b": 168,
+"kind": "decoy",
+"label_a": "46r",
+"label_b": "94r"
+},
+{
+"id": "p486",
+"a": 30,
+"b": 53,
+"kind": "decoy",
+"label_a": "16r",
+"label_b": "27v"
+},
+{
+"id": "p487",
+"a": 21,
+"b": 72,
+"kind": "cand",
+"label_a": "10v",
+"label_b": "37r"
+},
+{
+"id": "p488",
+"a": 46,
+"b": 5,
+"kind": "decoy",
+"label_a": "24r",
+"label_b": "2v"
+},
+{
+"id": "p489",
+"a": 68,
+"b": 58,
+"kind": "decoy",
+"label_a": "35r",
+"label_b": "30r"
+},
+{
+"id": "p490",
+"a": 21,
+"b": 107,
+"kind": "decoy",
+"label_a": "10v",
+"label_b": "54v"
+},
+{
+"id": "p491",
+"a": 158,
+"b": 108,
+"kind": "decoy",
+"label_a": "87r",
+"label_b": "55r"
+},
+{
+"id": "p492",
+"a": 19,
+"b": 44,
+"kind": "decoy",
+"label_a": "9v",
+"label_b": "23r"
+},
+{
+"id": "p493",
+"a": 77,
+"b": 64,
+"kind": "decoy",
+"label_a": "39v",
+"label_b": "33r"
+},
+{
+"id": "p494",
+"a": 27,
+"b": 42,
+"kind": "decoy",
+"label_a": "14v",
+"label_b": "22r"
+},
+{
+"id": "p495",
+"a": 169,
+"b": 84,
+"kind": "cand",
+"label_a": "94v and 95r",
+"label_b": "43r"
+},
+{
+"id": "p496",
+"a": 58,
+"b": 12,
+"kind": "decoy",
+"label_a": "30r",
+"label_b": "6r"
+},
+{
+"id": "p497",
+"a": 110,
+"b": 57,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "29v"
+},
+{
+"id": "p498",
+"a": 67,
+"b": 104,
+"kind": "cand",
+"label_a": "34v",
+"label_b": "53r"
+},
+{
+"id": "p499",
+"a": 6,
+"b": 119,
+"kind": "cand",
+"label_a": "3r",
+"label_b": "66v"
+},
+{
+"id": "p500",
+"a": 24,
+"b": 12,
+"kind": "decoy",
+"label_a": "13r",
+"label_b": "6r"
+},
+{
+"id": "p501",
+"a": 165,
+"b": 59,
+"kind": "decoy",
+"label_a": "90v (part)",
+"label_b": "30v"
+},
+{
+"id": "p502",
+"a": 41,
+"b": 63,
+"kind": "cand",
+"label_a": "21v",
+"label_b": "32v"
+},
+{
+"id": "p503",
+"a": 59,
+"b": 27,
+"kind": "cand",
+"label_a": "30v",
+"label_b": "14v"
+},
+{
+"id": "p504",
+"a": 106,
+"b": 39,
+"kind": "decoy",
+"label_a": "54r",
+"label_b": "20v"
+},
+{
+"id": "p505",
+"a": 110,
+"b": 51,
+"kind": "decoy",
+"label_a": "56r",
+"label_b": "26v"
+},
+{
+"id": "p506",
+"a": 35,
+"b": 166,
+"kind": "decoy",
+"label_a": "18v",
+"label_b": "93r"
+},
+{
+"id": "p507",
+"a": 88,
+"b": 173,
+"kind": "cand",
+"label_a": "45r",
+"label_b": "96v"
+},
+{
+"id": "p508",
+"a": 34,
+"b": 44,
+"kind": "decoy",
+"label_a": "18r",
+"label_b": "23r"
+},
+{
+"id": "p509",
+"a": 85,
+"b": 47,
+"kind": "decoy",
+"label_a": "43v",
+"label_b": "24v"
+},
+{
+"id": "p510",
+"a": 94,
+"b": 67,
+"kind": "decoy",
+"label_a": "48r",
+"label_b": "34v"
+},
+{
+"id": "p511",
+"a": 71,
+"b": 35,
+"kind": "cand",
+"label_a": "36v",
+"label_b": "18v"
+},
+{
+"id": "p512",
+"a": 3,
+"b": 89,
+"kind": "cand",
+"label_a": "1v",
+"label_b": "45v"
+},
+{
+"id": "p513",
+"a": 95,
+"b": 12,
+"kind": "cand",
+"label_a": "48v",
+"label_b": "6r"
+},
+{
+"id": "p514",
+"a": 28,
+"b": 12,
+"kind": "cand",
+"label_a": "15r",
+"label_b": "6r"
+},
+{
+"id": "p515",
+"a": 40,
+"b": 52,
+"kind": "decoy",
+"label_a": "21r",
+"label_b": "27r"
+},
+{
+"id": "p516",
+"a": 104,
+"b": 3,
+"kind": "cand",
+"label_a": "53r",
+"label_b": "1v"
+},
+{
+"id": "p517",
+"a": 40,
+"b": 105,
+"kind": "decoy",
+"label_a": "21r",
+"label_b": "53v"
+},
+{
+"id": "p518",
+"a": 43,
+"b": 25,
+"kind": "cand",
+"label_a": "22v",
+"label_b": "13v"
+},
+{
+"id": "p519",
+"a": 42,
+"b": 21,
+"kind": "decoy",
+"label_a": "22r",
+"label_b": "10v"
+},
+{
+"id": "p520",
+"a": 108,
+"b": 171,
+"kind": "cand",
+"label_a": "55r",
+"label_b": "95v"
+},
+{
+"id": "p521",
+"a": 88,
+"b": 42,
+"kind": "decoy",
+"label_a": "45r",
+"label_b": "22r"
+},
+{
+"id": "p522",
+"a": 83,
+"b": 29,
+"kind": "cand",
+"label_a": "42v",
+"label_b": "15v"
+},
+{
+"id": "p523",
+"a": 96,
+"b": 165,
+"kind": "decoy",
+"label_a": "49r",
+"label_b": "90v (part)"
+},
+{
+"id": "p524",
+"a": 21,
+"b": 49,
+"kind": "decoy",
+"label_a": "10v",
+"label_b": "25v"
+},
+{
+"id": "p525",
+"a": 5,
+"b": 85,
+"kind": "decoy",
+"label_a": "2v",
+"label_b": "43v"
+},
+{
+"id": "p526",
+"a": 30,
+"b": 168,
+"kind": "decoy",
+"label_a": "16r",
+"label_b": "94r"
+},
+{
+"id": "p527",
+"a": 38,
+"b": 67,
+"kind": "decoy",
+"label_a": "20r",
+"label_b": "34v"
+},
+{
+"id": "p528",
+"a": 96,
+"b": 63,
+"kind": "cand",
+"label_a": "49r",
+"label_b": "32v"
+},
+{
+"id": "p529",
+"a": 72,
+"b": 46,
+"kind": "cand",
+"label_a": "37r",
+"label_b": "24r"
+},
+{
+"id": "p530",
+"a": 109,
+"b": 83,
+"kind": "cand",
+"label_a": "55v",
+"label_b": "42v"
+},
+{
+"id": "p531",
+"a": 97,
+"b": 84,
+"kind": "decoy",
+"label_a": "49v",
+"label_b": "43r"
+},
+{
+"id": "p532",
+"a": 5,
+"b": 96,
+"kind": "cand",
+"label_a": "2v",
+"label_b": "49r"
+},
+{
+"id": "p533",
+"a": 106,
+"b": 34,
+"kind": "decoy",
+"label_a": "54r",
+"label_b": "18r"
+},
+{
+"id": "p534",
+"a": 57,
+"b": 78,
+"kind": "decoy",
+"label_a": "29v",
+"label_b": "40r"
+},
+{
+"id": "p535",
+"a": 105,
+"b": 68,
+"kind": "decoy",
+"label_a": "53v",
+"label_b": "35r"
+},
+{
+"id": "p536",
+"a": 108,
+"b": 47,
+"kind": "cand",
+"label_a": "55r",
+"label_b": "24v"
+},
+{
+"id": "p537",
+"a": 15,
+"b": 45,
+"kind": "cand",
+"label_a": "7v",
+"label_b": "23v"
+},
+{
+"id": "p538",
+"a": 3,
+"b": 110,
+"kind": "decoy",
+"label_a": "1v",
+"label_b": "56r"
+},
+{
+"id": "p539",
+"a": 111,
+"b": 90,
+"kind": "decoy",
+"label_a": "56v",
+"label_b": "46r"
+},
+{
+"id": "p540",
+"a": 44,
+"b": 60,
+"kind": "cand",
+"label_a": "23r",
+"label_b": "31r"
+},
+{
+"id": "p541",
+"a": 165,
+"b": 32,
+"kind": "cand",
+"label_a": "90v (part)",
+"label_b": "17r"
+},
+{
+"id": "p542",
+"a": 170,
+"b": 67,
+"kind": "decoy",
+"label_a": "95v (part)",
+"label_b": "34v"
+},
+{
+"id": "p543",
+"a": 83,
+"b": 14,
+"kind": "cand",
+"label_a": "42v",
+"label_b": "7r"
+},
+{
+"id": "p544",
+"a": 172,
+"b": 65,
+"kind": "cand",
+"label_a": "96r",
+"label_b": "33v"
+},
+{
+"id": "p545",
+"a": 58,
+"b": 36,
+"kind": "decoy",
+"label_a": "30r",
+"label_b": "19r"
+},
+{
+"id": "p546",
+"a": 68,
+"b": 97,
+"kind": "cand",
+"label_a": "35r",
+"label_b": "49v"
+},
+{
+"id": "p547",
+"a": 167,
+"b": 65,
+"kind": "cand",
+"label_a": "93v",
+"label_b": "33v"
+}
+]

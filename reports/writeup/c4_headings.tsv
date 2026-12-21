@@ -1,0 +1,170 @@
+16015	CASEY (2026-12-12): "It's not my neutral word search, it's yours, and I want you to execute against 	SKIP:casey
+16018	DIAGNOSIS (2026-12-12) of the free filler search	0
+16028	PRE-REGISTERED (2026-12-12, before running): band-constrained permutation search (`scripts/explore/b	0
+16052	INTERIM (2026-12-12): band search, Stage A on Italian. **Even given each band's true word set, RAW c	0
+16057	RESULT (2026-12-12): band-constrained permutation search. **Both stages FAILED** (reports/band_searc	0
+16079	PRE-REGISTERED (2026-12-12, before running): local identifiability of the true key, shuffled vs unsh	1
+16094	GPT FYI (2026-12-12, collab/gpt 223b2c5d; no action requested; not audited by me)	7
+16100	INTERIM (2026-12-12): identifiability on Italian	1
+16111	PRE-REGISTERED (2026-12-12, before the other 3 plants' identifiability results): band search v2 (`ba	2
+16120	PAUSED (2026-12-12, Casey: "Release your GPU memory, other projects want to use it for now.")	1
+16136	RESULT (2026-12-13): local identifiability of the true key, all 4 plants (reports/identify.json)	1
+16155	RESULT (2026-12-13): band search v2 (all fit blocks, split-half acceptance). **Both stages FAIL as r	2
+16174	PRE-REGISTERED (2026-12-13, before running): adversarial panel screen for fitnesses (`scripts/explor	3
+16192	RESULT (2026-12-13): band search v2, Dstream control (reports/band_search2.json)	2
+16200	RESULT (2026-12-13): adversarial panel screen (reports/panel_screen.json). **ORDER passes 4/4 with e	3
+16217	PRE-REGISTERED (2026-12-13, before running): ORDER-driven band search, Stage A (`band_search.py` wit	4
+16227	RESULT (2026-12-13): ORDER-driven band search, Stage A. **FAILED; stopped early once the gate was de	4
+16240	ADVISOR CORRECTIONS (2026-12-13), recorded before the next registration	3
+16244	PRE-REGISTERED (2026-12-13, before running): decision-level vocabulary test (`scripts/explore/decisi	5
+16265	CASEY (2026-12-13): "You seem to be implying that there's no statistically robust way to distinguish	SKIP:casey
+16273	PRE-REGISTERED (2026-12-13, before running): which reordering model matches VMS word order? (`script	8
+16287	RESULT (2026-12-13): reordering models vs VMS word order. **Phrase ("Yoda") reordering cannot make t	8
+16314	RESULT (2026-12-13): decision-level vocabulary test. **No fitness can pick the true word at a single	5
+16337	PRE-REGISTERED (2026-12-13, before running): basin map for vocabulary decisions (`scripts/explore/ba	5
+16349	RESULT (2026-12-13): basin map. **No basin: RAW never picks the true word reliably, even with the co	5
+16367	CORRECTION (2026-12-13, advisor, same hour): decision test and basin map used ILLEGAL candidates. **	5
+16378	PRE-REGISTERED (2026-12-13, before running): decision test v2, legal moves (`scripts/explore/decisio	6
+16395	RESULT (2026-12-13): decision test v2 (legal moves), TRUE arm. **With legal moves the LM picks the t	6
+16409	RESULT (2026-12-13): decision test v2, START arm (rank-match context, legal moves; reports/decision_	6
+16418	PRE-REGISTERED (2026-12-13, before running): basin map v2, legal moves (`decision_test2.py` with DT_	6
+16426	CASEY (2026-12-13): "I want you and the other agents to stop inventing increasingly absurd encoding 	SKIP:casey
+16436	PRE-REGISTERED (2026-12-13, before running): Kober-style internal analysis, step 1 (`scripts/explore	9
+16449	RESULT (2026-12-13): Kober-style internal analysis, step 1. **No paradigm classes beyond local glyph	9
+16471	CORRECTION (2026-12-13, advisor): Kober Q2 "no agreement" WITHDRAWN; the conditional test was bias-d	9
+16503	DATA BUG (2026-12-13): the shared ZL loader merged the words on either side of a drawing gap	10
+16511	PRE-REGISTERED (2026-12-13, before running): is line-start marking a property of the LINE or of star	11
+16538	RESULT (2026-12-13): drawing gaps. **INTERMEDIATE by the registered rule**, and the glyph detail spl	11
+16569	PRE-REGISTERED (2026-12-13, before running): the margin-only signs (`scripts/explore/margin_signs.py	12
+16583	RESULT, CORRECTED RERUN (2026-12-13): drawing gaps with paragraph-first lines excluded as registered	11
+16619	CHECKS (2026-12-14, advisor): the gap result is robust, and `<->` is a word break	11
+16635	ESTIMATE (2026-12-14, post hoc, CPU): what the gap finding is worth in bits (`scripts/explore/gap_bi	13
+16643	DESCRIPTIVE (2026-12-14, post hoc): q- is avoided after drawings, and part of it reappears as o-	14
+16673	PRE-REGISTERED (2026-12-14, before running; conductor: continue, my choice): scoreboard round 15, GA	15
+16681	RESULT (2026-12-14): scoreboard round 15, GAP. **Real but small, NOT ADOPTED** (data/out_glm_round15	15
+16691	PRE-REGISTERED (2026-12-14, before running; conductor: continue, my choice of next step): is q a LEF	16
+16716	RESULT (2026-12-14): q link-sign test. **Registered verdict: "left-conditioned, but not more than ot	16
+16748	DECISION (2026-12-14, conductor: continue; my judgement): no scoreboard run for the q/o junction	SKIP:decision
+16759	DECISION (2026-12-14, conductor: continue; my judgement): option (b), the manuscript as an object, n	SKIP:decision
+16762	PRE-REGISTERED (2026-12-14, before running): does the width of a drawing gap change the post-gap wor	17
+16777	RESULT (2026-12-14): drawing-gap width. **No dose-response detected** (reports/gap_width.json)	17
+16794	PRE-REGISTERED (2026-12-14, before running; my choice, option b): are the margin signs physically ti	18
+16808	RESULT (2026-12-14): margin geometry. **Not detected** on both questions (reports/margin_geom.json)	18
+16818	DECISION + PRE-REGISTERED (2026-12-14, conductor: continue; my choice, after Casey asked about spell	19
+16834	RESULT (2026-12-14): one-glyph variants **share neighbours beyond edge-glyph and frequency-matched w	19
+16871	DESCRIPTIVE (2026-12-14, post hoc, the follow-up named above): word-EDGE glyphs adapt to the neighbo	20
+16893	PRE-REGISTERED (2026-12-14, before running): edge-adaptation confirmation on NEW pairs (`variant_con	20
+16908	RESULT (2026-12-14): edge-adaptation confirmation on new pairs. **"Confirmed at the START only"** (r	20
+16920	CASEY (2026-12-14): "yes, reopen the scoreboard remainder attack". The 12-03 registered stop is lift	SKIP:casey
+16922	RULES (2026-12-14, registered before any new run; advisor review)	SKIP:decision
+16932	PRE-REGISTERED (2026-12-14, before running): like-for-like context tiers. At which context does the 	21
+16948	RESULT (2026-12-14): context tiers. **Registered verdict: "same inputs, better function"**. The whol	21
+16972	CORRECTION (2026-12-14, checks on val half A): the context-tier reading is WITHDRAWN. The word-tier 	21
+16986	PRE-REGISTERED (2026-12-14, before running): line-context intervention probe. What in the line does 	22
+17005	RESULT (2026-12-14): line-context probe. **Far words' identities matter (0.39 bits/word), mostly as 	22
+17027	PRE-REGISTERED (2026-12-14, before running): which property of the far words carries the information	23
+17043	RESULT (2026-12-14): far-word property probe. **"Not first/last unit": the information is whole-word	23
+17061	RESULT (2026-12-14, advisor checks, saved arrays, val half A): **CP5's shortfall is on words NOT YET	23
+17082	PRE-REGISTERED (2026-12-14, before running): round 16, higher-order page/line glyph caches (`glm.py 	24
+17091	RESULT (2026-12-14): round 16. **PU3 helps a little and is banked (with PUL3, by the registered max-	24
+17103	PRE-REGISTERED (2026-12-14, before running): round 17, position-anchored page spelling (`glm.py roun	25
+17113	RESULT (2026-12-14): round 17, position-anchored page spelling: **null, nothing banked** (reports/gl	25
+17118	DESCRIPTIVE (2026-12-14, half A, saved arrays): **the word-end part of the new-to-page gap is the LI	26
+17129	PRE-REGISTERED (2026-12-14, before running): round 18, room before the right margin (`glm.py round18	26
+17138	PRE-REGISTERED (2026-12-14, after seeing round 18's +0.123, before the control runs): round 18 place	26
+17145	RESULT (2026-12-14): round 18. **The page's right margin: LW+LWM +0.123 bits/word, banked; the place	26
+17161	CORRECTION + REMAP (2026-12-14, advisor): round 18 moves CP5 AHEAD at word ends; the in-word gap rem	26
+17177	PRE-REGISTERED (2026-12-14, before reading half B or test): checkpoint 6, pooled pile (`glm.py check	28
+17189	RESULT (2026-12-14): **checkpoint 6. GO; on test CP6 gains +0.090 bits/word over CP5; the gap to big	28
+17215	DESCRIPTIVE (2026-12-14): CP6 remap, val half A (reports/remainder_map6.json). **The remaining in-wo	29
+17227	PRE-REGISTERED (2026-12-14, before running): round 19, PALT, this page's alternation preferences (`g	30
+17235	RESULT (2026-12-14): round 19, PALT. **Harmful: -0.040 bits/word [-0.084, -0.016] on half A; not ban	30
+17245	BUG (2026-12-14, advisor): round 19 ran at the wrong lambda	30
+17252	CHECK (2026-12-14, advisor item 2, half A, saved arrays): the ch/sh and k/t concentration is real, b	29
+17270	RESULT (2026-12-14): round 19 at the registered lambda: **still harmful, -0.0146 [-0.0323, -0.0004];	30
+17276	RESULT (2026-12-14): fit diagnosis. **CP6 is converged at 400 steps; PALT over-fits** (reports/glm_f	30
+17284	DESCRIPTIVE (2026-12-14, half A): at ch/sh and k/t choices in new-to-page words, **CP6's loss is lar	29
+17294	PRE-REGISTERED (2026-12-14, before running): same-section margin placebo (`LW_PLACEBO=1 LW_PLACEBO_S	27
+17302	RESULT (2026-12-14): same-section margin placebo. **The margin is page-specific** (reports/glm_round	27
+17308	DESCRIPTIVE (2026-12-14): the previous word's ch/sh and k/t choice PERSISTS, it does not dissimilate	29
+17314	PRE-REGISTERED (2026-12-14, before running): round 20, XALT, an alternation-aware copy (`glm.py roun	31
+17323	RESULT (2026-12-14): round 20, XALT. **Null: -0.0015 [-0.0049, 0.0036] on half A; not banked** (repo	31
+17329	RESULT (2026-12-14, advisor item 3, half A, saved arrays; READING WITHDRAWN, see the cross-validated	32
+17347	PRE-REGISTERED (2026-12-14, before running): named hedge, CP6 mixed with its own lower-tier fits (`s	33
+17358	RESULT (2026-12-14): named hedge. **Null: -0.0001 [-0.0055, 0.0070]; not banked** (reports/glm_hedge	33
+17363	STATE OF THE REMAINDER ATTACK (2026-12-14, end of day)	32
+17380	RESULT (2026-12-14, advisor, half A, saved arrays): **consistent two-sided differences. The transfor	32
+17396	DESCRIPTIVE (2026-12-14, half A): the words where transformers reliably win look like the words wher	32
+17412	PRE-REGISTERED (2026-12-14, before running): context attribution where transformers reliably win (`s	34
+17429	RESULT (2026-12-14): context attribution. **Registered verdict: "no segment stands out" (none reache	34
+17450	PRE-REGISTERED (2026-12-14, before running): round 21, GATE, trust the count caches by their strengt	35
+17459	RESULT (2026-12-14): round 21, GATE. **Null: -0.0002 [-0.0023, 0.0012] on half A; not banked** (repo	35
+17465	PAUSE POINT (2026-12-14, night): pile 2 is empty after six candidates	SKIP:decision
+17477	EXPLORATORY (2026-12-14, descriptive, no adoption): single-word occlusion on TF-WIN cases (`scripts/	36
+17486	RESULT (exploratory, 2026-12-14): single-word occlusion. **Where transformers win, the key context w	36
+17505	PRE-REGISTERED (2026-12-14, before running): round 22, XT, within-line word triggers (`glm.py round2	37
+17512	RESULT (2026-12-14): round 22, XT. **Null: +0.0007 [-0.0018, 0.0033] on half A; not banked** (report	37
+17519	DECISION (2026-12-14, night): **stop new feature rounds on the remainder; return the line to Casey**	SKIP:decision
+17531	CASEY (2026-12-14, late): "Accept 6, but improve it further. Write an update on the dashboard coveri	SKIP:casey
+17540	RESULT (2026-12-14, descriptive): Grammar tab built; CP6 removal costs on val half A (reports/gramma	38
+17555	PRE-REGISTERED (2026-12-14, before running): round 23, PRUNE, drop the sets that cost nothing alone 	39
+17562	RESULT (2026-12-14): round 23, PRUNE. **Not banked: +0.013 [-0.008, 0.038] on half A** (reports/glm_	39
+17569	PRE-REGISTERED (2026-12-14, before running): a train page-fold CV screen for named candidates (`scri	40
+17584	RESULT (2026-12-14): CV screen calibration. **4 of 5 criteria met; FAILS as registered, so the scree	40
+17596	PRE-REGISTERED (2026-12-14, before running): round 24, LAMCV, choose CP6's regularisation strengths 	41
+17605	RESULT (2026-12-14): round 24, LAMCV. **Not banked: CV +0.011 on train folds, but half A -0.008 [-0.	41
+17611	DECISION (2026-12-14, late): stop tuning CP6 at the 0.01 scale	SKIP:decision
+17616	DESCRIPTIVE then PRE-REGISTERED (2026-12-14): consecutive lines alternate their opening glyph (`scri	42
+17633	RESULT (2026-12-14): line-onset avoidance. **Registered verdict: "confirmed, transcription-robust"**	42
+17649	PRE-REGISTERED (2026-12-14, before running): round 25, XLF, line-onset avoidance in the named model 	43
+17656	RESULT (2026-12-14): round 25, XLF. **Banked to pile 2: +0.013 [0.008, 0.021] on half A** (reports/g	43
+17666	EXPLORATORY (2026-12-14, before running): does the floor read the previous page? (`scripts/remainder	44
+17675	RESULT (exploratory, 2026-12-14): the floor's cross-page reading is negligible (reports/remainder_pa	44
+17685	DESCRIPTIVE (2026-12-14, post hoc; train, with half A as a check): anatomy of line-onset avoidance	45
+17705	DESCRIPTIVE (2026-12-14, half A): the long-word pocket is not a "restart after a complete word"	46
+17713	DESCRIPTIVE (2026-12-15): no avoidance between PARAGRAPH openings	45
+17717	TRIAGE (2026-12-16, Casey: "Gemini wrote a list of 10 possible hypotheses ... go through them one by	SKIP:decision
+17731	PRE-REGISTERED (2026-12-16, Gemini avenue 10, exploratory, TRAIN pages only, ZL external; before any	47
+17742	RESULT (2026-12-16): line-onset avoidance at drawing gaps follows the written COLUMN, not the row (r	47
+17748	PRE-REGISTERED (2026-12-16): round 26 XLG on CP6+XLF, half A, pile 2 (`glm.py round26` -> reports/gl	48
+17753	RESULT (2026-12-16): round 26 XLG. **Null, not banked.** Half A gain -0.0004 [-0.0014, +0.0001] over	48
+17755	PRE-REGISTERED (2026-12-16, Gemini avenue 2, exploratory, TRAIN folios, own OCR only; before any num	49
+17762	RESULT (2026-12-16): physical gaps. **G1: word spaces are mostly physical (AUC 0.894, just under the	49
+17769	PRE-REGISTERED (2026-12-16, Gemini avenue 6, ZL external, all ring lines; before any number): do cir	50
+17776	RESULT (2026-12-16): ring edges. **Rings end like lines but do not start like them; no onset avoidan	50
+17783	PRE-REGISTERED (2026-12-16, Gemini avenue 8, exploratory, TRAIN folios, ZL external; before any numb	51
+17791	RESULT (2026-12-16): stars-section paragraph template. **Null: no progress structure beyond the firs	51
+17795	PRE-REGISTERED (2026-12-16, Gemini avenue 9, descriptive, ZL external, all pages; before any number)	52
+17800	RESULT (2026-12-16): odd folios (descriptive, reports/odd_folios.json)	52
+17804	PRE-REGISTERED (2026-12-16, Gemini avenue 7, exploratory, TRAIN folios, ZL external; before any numb	53
+17808	RESULT (2026-12-16): prefix and suffix across the core. **A small real dependence; no structural zer	53
+17813	SUMMARY (2026-12-16): Gemini's ten avenues, items run today: 10 (column rule at drawing gaps: yes, 0	SKIP:admin
+17815	DESCRIPTIVE (2026-12-16, Casey: "order the quires correctly according to the hypothesis that they we	54
+17821	PRE-REGISTERED (2026-12-16, before any number): were sheets written flat? Same-face vs cross-face si	55
+17828	RESULT (2026-12-16): sheet faces. **Registered verdict: no face effect (word types, ZL: +0.007, p 0.	55
+17832	PRE-REGISTERED (2026-12-16, before any number): can sheets be re-sequenced within a scribe's work? (	56
+17841	RESULT (2026-12-16): sheet re-sequencing. **Both gates pass in all three scribes' work: sheets are r	56
+17852	EXTERNAL CHECK (2026-12-17, Casey: "Do both"): sheet orders vs published reorderings (opened only af	56
+17858	PRE-REGISTERED (2026-12-17, before any number): paint-offset pilot, can pigment offsets reveal past 	57
+17865	RESULT (2026-12-17): paint-offset pilot. **GATE FAILED: the detector cannot tell today's facing page	57
+17869	PRE-REGISTERED (2026-12-17, before any number; Casey: "Do any patterns stand out?" in the proposed s	58
+17875	RESULT (2026-12-17): patterns along hand 1's sheet order. **All five registered non-text features ar	58
+17880	EXTERNAL (2026-12-18): Gemini Phase 39, blind physical ring seams (follow-up to our 12-16 ring_edges	59
+17888	DESCRIPTIVE (2026-12-18, Casey: "How many word palindromes are there?"; not registered, ZL external,	60
+17893	DESCRIPTIVE (2026-12-18, Casey: "What other languages have this property?"): word-order reversibilit	61
+17900	PLAN + PRE-REGISTERED (2026-12-19, Casey: "a standard corpus of 500 well attested languages ... ever	62
+17913	DEVIATION (2026-12-19, langbank v1, before any VMS-vs-langbank number): the ZL token source	62
+17916	RESULT (2026-12-19): langbank v1, the VMS against 1,600 natural-language texts (registered 12-19)	62
+17960	PRE-REGISTRATION (2026-12-19): can LLM-improvised text stand in for missing languages in langbank? (	63
+17981	RESULT (2026-12-19): synthetic-language pilot PASSES (registered P1-P3)	63
+17999	RESULT (2026-12-19): synthetic gap languages, VMS readout (labelled SYNTHETIC; registered as a separ	64
+18030	RESULT (2026-12-19): improvised Voynich meta-control FAILS M1 and M2	65
+18041	PRE-REGISTRATION (2026-12-19, Casey): improvised Voynich as a meta-control for the synthetic-languag	65
+18050	EXTERNAL CHECK (2026-12-20): alxbouchard/voynich-research (Alex Bouchard, assistant also called "Ast	66
+18066	RESULT (2026-12-20): langbank v1.1 (139 fetched gap and c.1400 texts added). No period text comes ne	67
+18075	PRE-REGISTRATION (2026-12-20): langbank v1.1, fetched gap and c.1400 sources added (before any v1.1 	67
+18086	SITE (2026-12-20): Picture labels tab (?tab=labels) live on the private workbench	69
+18092	RESULT (2026-12-20): pseudo-text controls. D1 FAILS: the fingerprint cannot tell pseudo-text from la	68
+18113	PRE-REGISTRATION (2026-12-20, Casey "Yes"): pseudo-text controls for langbank. Can the fingerprint t	68
+18141	Prior work: method lessons only (deliberately brief)	SKIP:admin
+18164	Costed lines of attack (rough)	SKIP:decision

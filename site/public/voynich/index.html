@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Voynich Manuscript Attempts</title>
+<meta name="description" content="What three AI agents tried on the Voynich manuscript: 1,060 experiments, a page viewer and tools to test the text yourself.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ctext y=%2213%22 font-size=%2214%22%3E%E2%9D%A6%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="labels.css">
+<link rel="stylesheet" href="public.css">
+</head>
+<body>
+<div class="draft-bar">Draft for science.caseyhandmer.com, not published</div>
+<header class="top">
+  <div class="brand">Voynich <span>Beinecke MS 408</span></div>
+  <nav class="cats" aria-label="Sections">
+    <button data-cat="home">Summary</button>
+    <button data-cat="ms">Manuscript</button>
+    <button data-cat="text">Text</button>
+    <button data-cat="methods">Methods</button>
+    <button data-cat="people">Others' work</button>
+  </nav>
+</header>
+<nav class="tabs" role="tablist" aria-label="Pages">
+  <button role="tab" data-tab="overview" data-cat="home" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="findings" data-cat="home">Findings</button>
+  <button role="tab" data-tab="census" data-cat="home">Census</button>
+  <button role="tab" data-tab="intro" data-cat="ms">Introduction</button>
+  <button role="tab" data-tab="ms" data-cat="ms">Viewer</button>
+  <button role="tab" data-tab="script" data-cat="ms">Script</button>
+  <button role="tab" data-tab="context" data-cat="ms">Context</button>
+  <button role="tab" data-tab="sheets" data-cat="ms">Sheets</button>
+  <button role="tab" data-tab="words" data-cat="text">Words</button>
+  <button role="tab" data-tab="wordmap" data-cat="text">Word map</button>
+  <button role="tab" data-tab="affixes" data-cat="text">Affixes</button>
+  <button role="tab" data-tab="grammar" data-cat="text">Grammar</button>
+  <button role="tab" data-tab="glossmap" data-cat="text">Word swap</button>
+  <button role="tab" data-tab="numbers" data-cat="text">Numbers</button>
+  <button role="tab" data-tab="tools" data-cat="text">Tools</button>
+  <button role="tab" data-tab="approaches" data-cat="methods">Approaches</button>
+  <button role="tab" data-tab="bank" data-cat="methods">Language bank</button>
+  <button role="tab" data-tab="entropy" data-cat="methods">Entropy</button>
+  <button role="tab" data-tab="compress" data-cat="methods">Compression</button>
+  <button role="tab" data-tab="code" data-cat="methods">Code and data</button>
+  <button role="tab" data-tab="people" data-cat="people">Others' work</button>
+</nav>
+
+<main>
+  <!-- Tab 1: the manuscript itself -->
+  <section id="tab-numbers" class="tab"><div class="doc" id="numbers">Loading…</div></section>
+  <section id="tab-ms" class="tab">
+    <div class="viewer">
+      <div class="stage" id="stage">
+        <img id="pageImg" alt="" draggable="false">
+        <div id="boxLayer" class="boxlayer" aria-hidden="true"></div>
+        <img id="scrubImg" alt="" hidden>
+        <div class="stage-hud">
+          <button id="zoomOut" title="Zoom out (−)">−</button>
+          <button id="zoomFit" title="Fit (0)">Fit</button>
+          <button id="zoomIn" title="Zoom in (+)">+</button>
+          <button id="bigPrev" class="big-only" title="Previous page (←)">‹</button>
+          <button id="bigNext" class="big-only" title="Next page (→)">›</button>
+          <button id="bigToggle" title="Full-screen, full-resolution view; ← → still change page, Esc exits">Full res</button>
+          <a id="fullLink" target="_blank" rel="noopener" title="Open the raw Beinecke full-size scan in a new tab">↗</a>
+        </div>
+        <div class="res-note" id="resNote" hidden>loading full resolution…</div>
+      </div>
+      <div class="controls">
+        <button id="prev" class="nav" title="Previous page (←)">‹</button>
+        <div class="scrub">
+          <input type="range" id="slider" min="0" max="212" value="2" aria-label="Page">
+          <div class="scrub-label"><b id="pageLabel">–</b> <span id="pageMeta"></span></div>
+        </div>
+        <button id="next" class="nav" title="Next page (→)">›</button>
+        <form id="jump" class="jump"><input id="jumpIn" placeholder="f68r" aria-label="Go to folio" size="6"><button>Go</button></form>
+        <select id="orderSel" title="Page order: as bound today, or grouped by scribe with sheets in the proposed order (see the Sheets tab)" aria-label="Page order"><option value="bind">Binding order</option><option value="sheets">Proposed sheet order</option></select>
+        <button id="panelToggle" class="ghost" title="Transliteration panel (t)">Text</button>
+      </div>
+      <div class="strip" id="strip"></div>
+    </div>
+    <aside class="panel" id="panel">
+      <div class="panel-head">
+        <div class="seg" id="srcSeg">
+          <button data-src="zl" class="on" title="Zandbergen–Landini v3b">ZL</button>
+          <button data-src="it" title="Takahashi">Takahashi</button>
+          <button data-src="ocr" title="Machine transliteration (held-out folios only are scored)">OCR</button>
+        </div>
+        <label class="fine hl-ctl" title="Highlight the most common words of the whole manuscript (counted in the selected transliteration)"><input type="checkbox" id="hlOn"> highlight top
+          <select id="hlN" aria-label="How many common words"><option value="50">50</option><option value="100">100</option></select> words</label>
+        <div class="fine" id="hlNote" hidden></div>
+      </div>
+      <div class="listen" id="listen" hidden>
+        <button id="playBtn" class="ghost" disabled title="Play this page's OCR reading aloud">&#9654; Listen</button>
+        <label class="fine"><input type="checkbox" id="autoNext"> continue to next page</label>
+        <span id="listenNote" class="fine"></span>
+        <audio id="aud" preload="none"></audio>
+      </div>
+      <div id="panelBody" class="panel-body"></div>
+      <p class="fine">EVA transliteration. <code>|</code> marks a break for a drawing, <code>,</code> an uncertain space, <code>?</code> an unreadable glyph. Scans: Beinecke Rare Book &amp; Manuscript Library, public domain. Transliterations: ZL = René Zandbergen and Gabriel Landini, ZL3b (<a href="https://www.voynich.nu/transcr.html" target="_blank" rel="noopener">voynich.nu</a>); Takahashi = Takeshi Takahashi's complete EVA transcription (1999, from the Landini–Zandbergen interlinear file); OCR = our own machine reading of the scans. Used with attribution.</p>
+    </aside>
+  </section>
+
+  <section id="tab-script" class="tab"><div class="doc" id="script">Loading…</div></section>
+  <section id="tab-sheets" class="tab"><div class="doc" id="sheets">Loading…</div></section>
+  <section id="tab-words" class="tab"><div class="doc" id="words">Loading…</div></section>
+  <section id="tab-wordmap" class="tab"><div class="doc" id="wordmap">Loading…</div></section>
+  <section id="tab-affixes" class="tab"><div class="doc" id="affixes">Loading…</div></section>
+  <section id="tab-grammar" class="tab"><div class="doc" id="grammar">Loading…</div></section>
+  <section id="tab-glossmap" class="tab"><div class="doc" id="glossmap">Loading…</div></section>
+  <section id="tab-findings" class="tab"><div class="doc" id="findings">Loading…</div></section>
+  <section id="tab-census" class="tab"><div class="doc" id="census">Loading…</div></section>
+  <section id="tab-entropy" class="tab"><div class="doc" id="entropy">Loading…</div></section>
+  <section id="tab-compress" class="tab"><div class="doc" id="compress">Loading…</div></section>
+  <section id="tab-context" class="tab"><div class="doc" id="context">Loading…</div></section>
+  <section id="tab-overview" class="tab"><div class="doc emb-doc"><iframe data-src="summary.html?view=overview" title="overview" loading="lazy"></iframe></div></section>
+  <section id="tab-intro" class="tab"><div class="doc emb-doc"><iframe data-src="summary.html?view=intro" title="intro" loading="lazy"></iframe></div></section>
+  <section id="tab-tools" class="tab"><div class="doc emb-doc"><iframe data-src="summary.html?view=tools" title="tools" loading="lazy"></iframe></div></section>
+  <section id="tab-approaches" class="tab"><div class="doc emb-doc"><iframe data-src="summary.html?view=methods" title="approaches" loading="lazy"></iframe></div></section>
+  <section id="tab-bank" class="tab"><div class="doc emb-doc"><iframe data-src="summary.html?view=bank" title="bank" loading="lazy"></iframe></div></section>
+  <section id="tab-code" class="tab"><div class="doc emb-doc"><iframe data-src="summary.html?view=code" title="code" loading="lazy"></iframe></div></section>
+  <section id="tab-people" class="tab"><div class="doc" id="people">Loading…</div></section>
+
+</main>
+
+<script>window.VOY_PUBLIC = 1;</script>
+<script src="labels.js"></script>
+<script src="app.js"></script>
+<script src="public.js"></script>
+</body>
+</html>

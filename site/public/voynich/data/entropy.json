@@ -1,0 +1,188 @@
+{
+ "updated": "2026-11-24",
+ "total": 924096.2981909866,
+ "words": 33226,
+ "uniform": 908445.0,
+ "layout": 15651.29819098664,
+ "groups": [
+  {
+   "id": "glyph",
+   "label": "Glyph structure"
+  },
+  {
+   "id": "lex",
+   "label": "Lexicon (whole words)"
+  },
+  {
+   "id": "ctx",
+   "label": "Context (grammar-like)"
+  },
+  {
+   "id": "layout",
+   "label": "Layout rule"
+  },
+  {
+   "id": "unnamed",
+   "label": "Not accounted for"
+  }
+ ],
+ "leaves": [
+  {
+   "id": "glyph frequencies",
+   "group": "glyph",
+   "bits": 207103.56836847623
+  },
+  {
+   "id": "glyph grammar (order-3)",
+   "group": "glyph",
+   "bits": 321761.1431013864
+  },
+  {
+   "id": "long glyph context (order-5)",
+   "group": "glyph",
+   "bits": 98.08640030811455
+  },
+  {
+   "id": "word reuse (lexicon)",
+   "group": "lex",
+   "bits": 855.6059495541849
+  },
+  {
+   "id": "look-alike variants",
+   "group": "lex",
+   "bits": 67.52369279836962
+  },
+  {
+   "id": "line position",
+   "group": "ctx",
+   "bits": 4558.959927677317
+  },
+  {
+   "id": "page locality",
+   "group": "ctx",
+   "bits": 3348.48324031178
+  },
+  {
+   "id": "dialect & hand",
+   "group": "ctx",
+   "bits": 1341.92226584622
+  },
+  {
+   "id": "previous word",
+   "group": "ctx",
+   "bits": 3018.9362589387692
+  },
+  {
+   "id": "line-end budget (ENDC, failed held out)",
+   "group": "layout",
+   "bits": 2145.888552513445
+  },
+  {
+   "id": "learnable, unnamed (transformer)",
+   "group": "unnamed",
+   "bits": 34163.43011640058
+  },
+  {
+   "id": "transcriber disagreement",
+   "group": "unnamed",
+   "bits": 9223.362915963584
+  },
+  {
+   "id": "not predicted by any model we have",
+   "group": "unnamed",
+   "bits": 336409.38740081165
+  }
+ ],
+ "compare": [
+  {
+   "key": "VMS",
+   "label": "Voynich (ZL paragraph text)",
+   "words": 33226,
+   "inventory": 31,
+   "uniform": 27.341389273460543,
+   "v3run": true,
+   "per_word": {
+    "glyph": 15.920146808829552,
+    "lex": 0.027783351662931277,
+    "ctx": 0.3692379971339941,
+    "layout": 0.4710557452292373,
+    "rest": 11.024221115834065
+   }
+  },
+  {
+   "key": "wrap:bible:Latin",
+   "label": "Latin Bible (wrapped to VMS lines)",
+   "words": 35000,
+   "inventory": 24,
+   "uniform": 29.31639876283699,
+   "v3run": true,
+   "per_word": {
+    "glyph": 12.659928386869687,
+    "lex": 3.4193822568319434,
+    "ctx": 0.5900903771890721,
+    "layout": 0.6731359399475934,
+    "rest": 12.646997741946286
+   }
+  },
+  {
+   "key": "wrap:med:lat_med_herbal",
+   "label": "Latin herbal (wrapped)",
+   "words": 32636,
+   "inventory": 27,
+   "uniform": 32.0575272411545,
+   "v3run": false,
+   "per_word": {
+    "glyph": 13.558220121605743,
+    "lex": 3.3665294748061108,
+    "ctx": 0.3803306150060753,
+    "layout": 0.6749642679022394,
+    "rest": 14.752447029736576
+   }
+  },
+  {
+   "key": "verse:Maerlant",
+   "label": "Middle Dutch verse (Maerlant)",
+   "words": 35005,
+   "inventory": 29,
+   "uniform": 26.592389296686463,
+   "v3run": true,
+   "per_word": {
+    "glyph": 12.864522093429771,
+    "lex": 1.8534981134589599,
+    "ctx": 0.356218876340237,
+    "layout": 0.39361023921137234,
+    "rest": 11.518150213457497
+   }
+  },
+  {
+   "key": "gen:Timm",
+   "label": "Timm & Schinner generator",
+   "words": 35005,
+   "inventory": 24,
+   "uniform": 22.962048063515155,
+   "v3run": true,
+   "per_word": {
+    "glyph": 12.60104854658332,
+    "lex": 0.15897766491470883,
+    "ctx": 0.6066711112320193,
+    "layout": 0.31760951520446173,
+    "rest": 9.595350740785106
+   }
+  },
+  {
+   "key": "gen:Gemini",
+   "label": "Gemini's generator",
+   "words": 17382,
+   "inventory": 24,
+   "uniform": 26.817454643723813,
+   "v3run": true,
+   "per_word": {
+    "glyph": 15.185300456686628,
+    "lex": 0.010727250833234728,
+    "ctx": 0.19854613093913598,
+    "layout": 0.4392453921622067,
+    "rest": 11.422880805264814
+   }
+  }
+ ]
+}

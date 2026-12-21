@@ -1,0 +1,37 @@
+{
+ "k": 3,
+ "eps": 0.95,
+ "tune_bits_inB": {
+  "0.01": 14.8651,
+  "0.02": 14.5758,
+  "0.05": 14.0875,
+  "0.1": 13.6314,
+  "0.2": 13.1026,
+  "0.3": 12.7647,
+  "0.5": 12.3212,
+  "0.7": 12.0341,
+  "0.9": 11.8525,
+  "0.95": 11.8298,
+  "0.99": 11.8339,
+  "1.0": 11.8618
+ },
+ "held_bits_per_word": {
+  "eps=0.5": 11.615088647151167,
+  "eps=0.9": 11.134898692793081,
+  "eps=0.95": 11.104611316262835,
+  "eps=0.99": 11.097319889202781,
+  "eps=1.0": 11.1167310872595
+ },
+ "held_words": 17981,
+ "covered_tokens_only": {
+  "tokens": 16924,
+  "dmark_bits_per_word": 13.025,
+  "chain_bits_per_word": 10.287
+ },
+ "dmark_path_coverage": 0.9412,
+ "dstream_reference": {
+  "lam=0": 11.1167310872595,
+  "lam=0.02": 11.109951010460433
+ },
+ "note": "eps=1.0 is the Dstream chain alone (lam=0); DMark probability is a lower bound (single decomposition path)."
+}

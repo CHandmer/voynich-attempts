@@ -1,0 +1,38 @@
+{
+ "fresh:ita": {
+  "n_types": 97,
+  "climb_tw_share": 0.17,
+  "truth100": 0.2719,
+  "truth_on_climb_types": 0.2899,
+  "climb": 0.1547,
+  "truth_minus_climb": 0.1352,
+  "ci": [
+   0.0649,
+   0.2081
+  ]
+ },
+ "fresh:frm": {
+  "n_types": 100,
+  "climb_tw_share": 0.004,
+  "truth100": 0.2148,
+  "truth_on_climb_types": 0.2148,
+  "climb": 0.0242,
+  "truth_minus_climb": 0.1906,
+  "ci": [
+   0.1539,
+   0.2258
+  ]
+ },
+ "fresh:lat": {
+  "n_types": 99,
+  "climb_tw_share": 0.0,
+  "truth100": 0.1897,
+  "truth_on_climb_types": 0.1875,
+  "climb": 0.2105,
+  "truth_minus_climb": -0.0229,
+  "ci": [
+   -0.1024,
+   0.0626
+  ]
+ }
+}

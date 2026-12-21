@@ -1,0 +1,83 @@
+{
+ "words": 9743,
+ "in_strata": 5752,
+ "cores": 77,
+ "cmi": 0.17873110997638644,
+ "null_mean": 0.16000541129196216,
+ "excess": 0.01872569868442428,
+ "p": 0.0004997501249375312,
+ "constrains": true,
+ "top_cells": [
+  {
+   "prefix": "y",
+   "suffix": "or",
+   "obs": 28,
+   "exp": 19.8,
+   "z": 1.8
+  },
+  {
+   "prefix": "o",
+   "suffix": "ey",
+   "obs": 174,
+   "exp": 155.9,
+   "z": 1.5
+  },
+  {
+   "prefix": "y",
+   "suffix": "ar",
+   "obs": 13,
+   "exp": 8.9,
+   "z": 1.4
+  },
+  {
+   "prefix": "l",
+   "suffix": "dy",
+   "obs": 181,
+   "exp": 163.4,
+   "z": 1.4
+  },
+  {
+   "prefix": "d",
+   "suffix": "ol",
+   "obs": 12,
+   "exp": 8.5,
+   "z": 1.2
+  },
+  {
+   "prefix": "o",
+   "suffix": "am",
+   "obs": 15,
+   "exp": 11.1,
+   "z": 1.2
+  },
+  {
+   "prefix": "qo",
+   "suffix": "dy",
+   "obs": 792,
+   "exp": 759.5,
+   "z": 1.2
+  },
+  {
+   "prefix": "sh",
+   "suffix": "ol",
+   "obs": 17,
+   "exp": 13.4,
+   "z": 1.0
+  },
+  {
+   "prefix": "ch",
+   "suffix": "ly",
+   "obs": 9,
+   "exp": 6.6,
+   "z": 0.9
+  },
+  {
+   "prefix": "sh",
+   "suffix": "ty",
+   "obs": 9,
+   "exp": 6.7,
+   "z": 0.9
+  }
+ ],
+ "structural_zeros": []
+}

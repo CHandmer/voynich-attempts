@@ -1,0 +1,296 @@
+{
+ "updated": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-11-24",
+   "commit": "(gap_attrib2)",
+   "groups": "old mixture T3 (KN-4+class-6, whole-word experts)",
+   "named_bpw": 11.612171554487247,
+   "tf_bpw": 10.536761562320505,
+   "gap_bpw": 1.075409992166742,
+   "gap_ci95": null,
+   "words": 3775,
+   "note": "anchor: out_gap_attrib2.json totals / 3775 words",
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 1.259380657083744
+  },
+  {
+   "date": "2026-12-02",
+   "commit": "a0a7403d",
+   "groups": "NG+IDX+XW+LP+LEN+DIA",
+   "named_bpw": 10.928034782409668,
+   "tf_bpw": 10.530650927346956,
+   "gap_bpw": 0.3973838550627118,
+   "gap_ci95": [
+    0.30400264813063244,
+    0.5106526155257096
+   ],
+   "words": 3775,
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 0.5752438850061647
+  },
+  {
+   "date": "2026-12-02",
+   "commit": "983f1137",
+   "groups": "NG+IDX+XW+LP+LEN+DIA+XP+PC+RC",
+   "named_bpw": 10.774767875671387,
+   "tf_bpw": 10.530650927346956,
+   "gap_bpw": 0.24411694832443054,
+   "gap_ci95": [
+    0.1719532572304458,
+    0.3349997866150547
+   ],
+   "words": 3775,
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 0.4219769782678835,
+   "gap_strong_ci95": [
+    0.3655322782944807,
+    0.4978465990225184
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "commit": "3cc0fa16",
+   "groups": "NG+IDX+XW+LP+LEN+DIA+XP+PC+RC+DIA2+XS+XB",
+   "named_bpw": 10.73052978515625,
+   "tf_bpw": 10.530650927346956,
+   "gap_bpw": 0.19987885780929382,
+   "gap_ci95": [
+    0.12911053196376018,
+    0.28744531939831075
+   ],
+   "words": 3775,
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 0.3777388877527468,
+   "gap_strong_ci95": [
+    0.3220317211021606,
+    0.4535240042145276
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "commit": "cccff8ee",
+   "groups": "NG+IDX+XW+LP+LEN+DIA+XP+PC+RC+DIA2+XS+XB+XWD+XW3+LEN2+LENP+LC+PU1+PU2",
+   "named_bpw": 10.57182502746582,
+   "tf_bpw": 10.530650927346956,
+   "gap_bpw": 0.04117410011886413,
+   "gap_ci95": [
+    -0.021883578057977554,
+    0.11494459675695438
+   ],
+   "words": 3775,
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 0.2190341300623171,
+   "gap_strong_ci95": [
+    0.17336973695562155,
+    0.28146870345173275
+   ],
+   "floor_mix_bpw": 10.258365307203613,
+   "gap_mix_bpw": 0.31345972026220714,
+   "gap_mix_ci95": [
+    0.2815402152852968,
+    0.3586765302868108
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "commit": "a737c7f9",
+   "groups": "NG+IDX+XW+LP+LEN+DIA+XP+PC+RC+DIA2+XS+XB+XWD+XW3+LEN2+LENP+LC+PU1+PU2+PUL1+PUL2+XG+XWA",
+   "named_bpw": 10.55046558380127,
+   "tf_bpw": 10.530650927346956,
+   "gap_bpw": 0.01981465645431335,
+   "gap_ci95": [
+    -0.04287944206023205,
+    0.09344628833026788
+   ],
+   "words": 3775,
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 0.1976746863977663,
+   "gap_strong_ci95": [
+    0.15428132519011153,
+    0.25660130935693537
+   ],
+   "floor_mix_bpw": 10.253262270895952,
+   "gap_mix_bpw": 0.2972033129053173,
+   "gap_mix_ci95": [
+    0.26693273483863034,
+    0.34084217216822416
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "commit": "5fb5db7f",
+   "groups": "NG+IDX+XW+LP+LEN+DIA+XP+PC+RC+DIA2+XS+XB+XWD+XW3+LEN2+LENP+LC+PU1+PU2+PUL1+PUL2+XG+XWA+PU3+PUL3+LW+LWM",
+   "named_bpw": 10.460622787475586,
+   "tf_bpw": 10.530650927346956,
+   "gap_bpw": -0.07002813987137024,
+   "gap_ci95": [
+    -0.12755511902186234,
+    -0.014326960277341868
+   ],
+   "words": 3775,
+   "floor_strong_bpw": 10.352790897403503,
+   "gap_strong_bpw": 0.10783189007208271,
+   "gap_strong_ci95": [
+    0.06518608404307934,
+    0.15663431202104114
+   ],
+   "floor_mix_bpw": 10.218054022843162,
+   "gap_mix_bpw": 0.2425687646324235,
+   "gap_mix_ci95": [
+    0.22309881409848553,
+    0.2728713324270802
+   ],
+   "checkpoint": 6
+  }
+ ],
+ "groups": [
+  {
+   "id": "XW",
+   "label": "Previous word's ending -> next word's start",
+   "first": 0.3403759002685547,
+   "last": 0.2095632553100586
+  },
+  {
+   "id": "DIA",
+   "label": "Currier A/B changes the spelling",
+   "first": 0.24402141571044922,
+   "last": 0.2231006622314453
+  },
+  {
+   "id": "LP",
+   "label": "Position in the line (esp. paragraph starts)",
+   "first": 0.25689029693603516,
+   "last": 0.09155845642089844
+  },
+  {
+   "id": "LEN",
+   "label": "Distance along the line -> where it ends",
+   "first": 0.21344566345214844,
+   "last": 0.05425548553466797
+  },
+  {
+   "id": "XP",
+   "label": "Previous word's first letter",
+   "first": null,
+   "last": 0.022329330444335938
+  },
+  {
+   "id": "PC",
+   "label": "Words and spellings already used on this page recur",
+   "first": null,
+   "last": 0.1418132781982422
+  },
+  {
+   "id": "RC",
+   "label": "...or in the previous 3 lines",
+   "first": null,
+   "last": 0.08388328552246094
+  },
+  {
+   "id": "PU",
+   "label": "This page's recent glyph and glyph-pair mix (local glyph climate)",
+   "first": null,
+   "last": 0.13737869262695312
+  },
+  {
+   "id": "XS",
+   "label": "A word copies the previous word letter by letter",
+   "first": null,
+   "last": 0.012242317199707031
+  },
+  {
+   "id": "XB",
+   "label": "Which words follow which",
+   "first": null,
+   "last": 0.009937286376953125
+  },
+  {
+   "id": "DIA2",
+   "label": "Currier A/B spell word endings differently",
+   "first": null,
+   "last": 0.0076770782470703125
+  },
+  {
+   "id": "XWD",
+   "label": "Previous word's ending, by dialect",
+   "first": null,
+   "last": 0.012501716613769531
+  },
+  {
+   "id": "LENP",
+   "label": "Neighbouring words' lengths go together",
+   "first": null,
+   "last": 0.013164520263671875
+  },
+  {
+   "id": "XW3",
+   "label": "Previous word's last three glyphs",
+   "first": null,
+   "last": 0.0102386474609375
+  },
+  {
+   "id": "LEN2",
+   "label": "Line length x the last glyph",
+   "first": null,
+   "last": 0.00988006591796875
+  },
+  {
+   "id": "LC",
+   "label": "Words already on this line recur",
+   "first": null,
+   "last": 0.0058441162109375
+  },
+  {
+   "id": "PUL",
+   "label": "This line's own glyph mix so far",
+   "first": null,
+   "last": 0.013948440551757812
+  },
+  {
+   "id": "XG",
+   "label": "Which glyphs the previous word contains",
+   "first": null,
+   "last": 0.009812355041503906
+  },
+  {
+   "id": "XWA",
+   "label": "Previous word's ending, later in this word",
+   "first": null,
+   "last": 0.006400108337402344
+  },
+  {
+   "id": "LW",
+   "label": "Where earlier lines on the page ended -> when this line ends",
+   "first": null,
+   "last": 0.07190132141113281
+  },
+  {
+   "id": "PU3",
+   "label": "This page's glyph-triple mix so far",
+   "first": null,
+   "last": 0.010976791381835938
+  }
+ ],
+ "val_base": 11.385239601135254,
+ "val_full": 10.613853454589844,
+ "by_class": {
+  "L": {
+   "n": 3294,
+   "glm": 10.694247245788574,
+   "tf": 10.431121521475077
+  },
+  "C": {
+   "n": 403,
+   "glm": 10.810807228088379,
+   "tf": 10.502277432194347
+  },
+  "P": {
+   "n": 78,
+   "glm": 13.988984107971191,
+   "tf": 14.880450690019643
+  }
+ },
+ "scale_words": 33226,
+ "test_words": 3775
+}

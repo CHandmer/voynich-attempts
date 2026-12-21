@@ -1,0 +1,733 @@
+{
+ "ZL (seen)": {
+  "test1": {
+   "observed": {
+    "1": 54,
+    "2": 39,
+    "3": 14,
+    "4": 69,
+    "5": 0,
+    "6": 0,
+    "7": 2,
+    "8": 3,
+    "9": 0,
+    "10": 0
+   },
+   "latin": {
+    "1": 41,
+    "2": 37,
+    "3": 30,
+    "4": 14,
+    "5": 5,
+    "6": 5,
+    "7": 9,
+    "8": 4,
+    "9": 2,
+    "10": 2
+   },
+   "share_5_10_latin": 0.0543,
+   "n_1to4": 176,
+   "n_5and10": 0,
+   "expected_5and10": 9.6,
+   "p_at_most_observed": 5.4392771237195144e-05
+  },
+  "test2": [
+   {
+    "g": "s",
+    "key": "",
+    "alone": 158,
+    "expected": 168.8,
+    "ratio": 0.94
+   },
+   {
+    "g": "y",
+    "key": 15,
+    "alone": 73,
+    "expected": 1045.5,
+    "ratio": 0.07
+   },
+   {
+    "g": "r",
+    "key": 4,
+    "alone": 69,
+    "expected": 76.9,
+    "ratio": 0.9
+   },
+   {
+    "g": "o",
+    "key": 1,
+    "alone": 54,
+    "expected": 296.8,
+    "ratio": 0.18
+   },
+   {
+    "g": "l",
+    "key": 2,
+    "alone": 39,
+    "expected": 261.8,
+    "ratio": 0.15
+   },
+   {
+    "g": "d",
+    "key": 3,
+    "alone": 14,
+    "expected": 69.1,
+    "ratio": 0.2
+   },
+   {
+    "g": "g",
+    "key": "",
+    "alone": 9,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "n",
+    "key": "",
+    "alone": 3,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "a",
+    "key": "",
+    "alone": 3,
+    "expected": 4.8,
+    "ratio": 0.62
+   },
+   {
+    "g": "m",
+    "key": 8,
+    "alone": 3,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "k",
+    "key": 7,
+    "alone": 2,
+    "expected": 2.2,
+    "ratio": 0.9
+   },
+   {
+    "g": "e",
+    "key": "",
+    "alone": 1,
+    "expected": 0.4,
+    "ratio": 2.44
+   },
+   {
+    "g": "c",
+    "key": 16,
+    "alone": 1,
+    "expected": 0.9,
+    "ratio": 1.15
+   },
+   {
+    "g": "h",
+    "key": "",
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "q",
+    "key": "",
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "p",
+    "key": 9,
+    "alone": 0,
+    "expected": 0.5,
+    "ratio": 0.0
+   },
+   {
+    "g": "x",
+    "key": 6,
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "v",
+    "key": 5,
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "f",
+    "key": 9,
+    "alone": 0,
+    "expected": 0.1,
+    "ratio": 0.0
+   },
+   {
+    "g": "t",
+    "key": 11,
+    "alone": 0,
+    "expected": 1.7,
+    "ratio": 0.0
+   },
+   {
+    "g": "i",
+    "key": "",
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   }
+  ],
+  "words": 33860
+ },
+ "Takahashi IT2a (replication)": {
+  "test1": {
+   "observed": {
+    "1": 53,
+    "2": 40,
+    "3": 26,
+    "4": 73,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 9,
+    "9": 0,
+    "10": 0
+   },
+   "latin": {
+    "1": 41,
+    "2": 37,
+    "3": 30,
+    "4": 14,
+    "5": 5,
+    "6": 5,
+    "7": 9,
+    "8": 4,
+    "9": 2,
+    "10": 2
+   },
+   "share_5_10_latin": 0.0543,
+   "n_1to4": 192,
+   "n_5and10": 0,
+   "expected_5and10": 10.4,
+   "p_at_most_observed": 2.2277328660034497e-05
+  },
+  "test2": [
+   {
+    "g": "s",
+    "key": "",
+    "alone": 184,
+    "expected": 192.5,
+    "ratio": 0.96
+   },
+   {
+    "g": "y",
+    "key": 15,
+    "alone": 122,
+    "expected": 1055.6,
+    "ratio": 0.12
+   },
+   {
+    "g": "r",
+    "key": 4,
+    "alone": 73,
+    "expected": 95.3,
+    "ratio": 0.77
+   },
+   {
+    "g": "o",
+    "key": 1,
+    "alone": 53,
+    "expected": 379.8,
+    "ratio": 0.14
+   },
+   {
+    "g": "l",
+    "key": 2,
+    "alone": 40,
+    "expected": 315.5,
+    "ratio": 0.13
+   },
+   {
+    "g": "d",
+    "key": 3,
+    "alone": 26,
+    "expected": 79.8,
+    "ratio": 0.33
+   },
+   {
+    "g": "g",
+    "key": "",
+    "alone": 11,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "m",
+    "key": 8,
+    "alone": 9,
+    "expected": 0.1,
+    "ratio": 95.88
+   },
+   {
+    "g": "n",
+    "key": "",
+    "alone": 3,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "a",
+    "key": "",
+    "alone": 2,
+    "expected": 6.9,
+    "ratio": 0.29
+   },
+   {
+    "g": "t",
+    "key": 11,
+    "alone": 1,
+    "expected": 2.0,
+    "ratio": 0.5
+   },
+   {
+    "g": "c",
+    "key": 16,
+    "alone": 1,
+    "expected": 0.3,
+    "ratio": 3.31
+   },
+   {
+    "g": "h",
+    "key": "",
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "e",
+    "key": "",
+    "alone": 0,
+    "expected": 0.6,
+    "ratio": 0.0
+   },
+   {
+    "g": "q",
+    "key": "",
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "p",
+    "key": 9,
+    "alone": 0,
+    "expected": 0.5,
+    "ratio": 0.0
+   },
+   {
+    "g": "k",
+    "key": 7,
+    "alone": 0,
+    "expected": 3.3,
+    "ratio": 0.0
+   },
+   {
+    "g": "x",
+    "key": 6,
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "v",
+    "key": 5,
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   },
+   {
+    "g": "f",
+    "key": 9,
+    "alone": 0,
+    "expected": 0.1,
+    "ratio": 0.0
+   },
+   {
+    "g": "i",
+    "key": "",
+    "alone": 0,
+    "expected": 0.0,
+    "ratio": null
+   }
+  ],
+  "words": 35339
+ },
+ "test3": [
+  {
+   "lang": "Latin",
+   "initials": "u d t k k s s ɔ n d",
+   "distinct_1to9": false,
+   "shared_initials": "k s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Tuscan Italian",
+   "initials": "u d t k tʃ s s ɔ n d",
+   "distinct_1to9": false,
+   "shared_initials": "s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Venetian",
+   "initials": "u d t k s s s ɔ n d",
+   "distinct_1to9": false,
+   "shared_initials": "s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Middle French",
+   "initials": "y d t k s s s ɥ n d",
+   "distinct_1to9": false,
+   "shared_initials": "s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 7
+  },
+  {
+   "lang": "Occitan",
+   "initials": "y d t k s s s w n d",
+   "distinct_1to9": false,
+   "shared_initials": "s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 7
+  },
+  {
+   "lang": "Catalan",
+   "initials": "u d t k s s s u n d",
+   "distinct_1to9": false,
+   "shared_initials": "s u",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Castilian",
+   "initials": "u d t k ts s s o n d",
+   "distinct_1to9": false,
+   "shared_initials": "s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Portuguese",
+   "initials": "u d t k ts s s o n d",
+   "distinct_1to9": false,
+   "shared_initials": "s",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Romanian",
+   "initials": "u d t p tʃ ʃ ʃ o n z",
+   "distinct_1to9": false,
+   "shared_initials": "ʃ",
+   "initial_4": "p",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Middle High German",
+   "initials": "ɛ ts d f f s s a n ts",
+   "distinct_1to9": false,
+   "shared_initials": "f s",
+   "initial_4": "f",
+   "initial_12": "ts",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Middle Low German",
+   "initials": "e t d f f s s a n t",
+   "distinct_1to9": false,
+   "shared_initials": "f s",
+   "initial_4": "f",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Middle Dutch",
+   "initials": "e t d v v s s ɑ n t",
+   "distinct_1to9": false,
+   "shared_initials": "s v",
+   "initial_4": "v",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Middle English",
+   "initials": "ɔ t θ f f s s ɛ n t",
+   "distinct_1to9": false,
+   "shared_initials": "f s",
+   "initial_4": "f",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Old Norse",
+   "initials": "ɛ t θ f f s s a n t",
+   "distinct_1to9": false,
+   "shared_initials": "f s",
+   "initial_4": "f",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Old Czech",
+   "initials": "j d t tʃ p ʃ s o d d",
+   "distinct_1to9": false,
+   "shared_initials": "d",
+   "initial_4": "tʃ",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  },
+  {
+   "lang": "Polish",
+   "initials": "j d t t p ʂ ɕ ɔ dʑ dʑ",
+   "distinct_1to9": false,
+   "shared_initials": "t",
+   "initial_4": "t",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  },
+  {
+   "lang": "Croatian",
+   "initials": "j d t tʃ p ʃ s ɔ d d",
+   "distinct_1to9": false,
+   "shared_initials": "d",
+   "initial_4": "tʃ",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  },
+  {
+   "lang": "Church Slavonic",
+   "initials": "j d t tʃ p ʃ s o d d",
+   "distinct_1to9": false,
+   "shared_initials": "d",
+   "initial_4": "tʃ",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  },
+  {
+   "lang": "Hungarian",
+   "initials": "ɛ k h n ø h h ɲ k t",
+   "distinct_1to9": false,
+   "shared_initials": "h k",
+   "initial_4": "n",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 7
+  },
+  {
+   "lang": "Lithuanian",
+   "initials": "v d t k p ʃ s a d d",
+   "distinct_1to9": false,
+   "shared_initials": "d",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  },
+  {
+   "lang": "Albanian",
+   "initials": "ɲ d t k p ɟ ʃ t n ð",
+   "distinct_1to9": false,
+   "shared_initials": "t",
+   "initial_4": "k",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Basque",
+   "initials": "b b h l b s s s b h",
+   "distinct_1to9": false,
+   "shared_initials": "b s",
+   "initial_4": "l",
+   "initial_12": "h",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Byzantine Greek",
+   "initials": "i ð t t p e e o e ð",
+   "distinct_1to9": false,
+   "shared_initials": "e t",
+   "initial_4": "t",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 4
+  },
+  {
+   "lang": "Hebrew",
+   "initials": "ɛ ʃ ʃ a x ʃ ʃ ʃ t a",
+   "distinct_1to9": false,
+   "shared_initials": "ʃ",
+   "initial_4": "a",
+   "initial_12": "ʃ",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Arabic",
+   "initials": "w i θ a x s s θ t ʕ",
+   "distinct_1to9": false,
+   "shared_initials": "s θ",
+   "initial_4": "a",
+   "initial_12": "i",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 4
+  },
+  {
+   "lang": "Syriac",
+   "initials": "ħ t t a ħ e ʃ t t ʕ",
+   "distinct_1to9": false,
+   "shared_initials": "t ħ",
+   "initial_4": "a",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  },
+  {
+   "lang": "Ottoman Turkish",
+   "initials": "b i y d b a j s d o",
+   "distinct_1to9": false,
+   "shared_initials": "b d",
+   "initial_4": "d",
+   "initial_12": "o",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 4
+  },
+  {
+   "lang": "Cuman (Kipchak)",
+   "initials": "b e y t b a j s t o",
+   "distinct_1to9": false,
+   "shared_initials": "b t",
+   "initial_4": "t",
+   "initial_12": "o",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 4
+  },
+  {
+   "lang": "Middle Mongol",
+   "initials": "n q q d t dʒ d n j h",
+   "distinct_1to9": false,
+   "shared_initials": "d n q",
+   "initial_4": "d",
+   "initial_12": "h",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Persian",
+   "initials": "j d s tʃ p ʃ h h n d",
+   "distinct_1to9": false,
+   "shared_initials": "h",
+   "initial_4": "tʃ",
+   "initial_12": "d",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 6
+  },
+  {
+   "lang": "Armenian",
+   "initials": "m j j tʃ h v j u i t",
+   "distinct_1to9": false,
+   "shared_initials": "j",
+   "initial_4": "tʃ",
+   "initial_12": "e",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 4
+  },
+  {
+   "lang": "Georgian",
+   "initials": "ɛ ɔ s ɔ x ɛ ʃ r ts a",
+   "distinct_1to9": false,
+   "shared_initials": "ɔ ɛ",
+   "initial_4": "ɔ",
+   "initial_12": "t",
+   "four_twelve_match": false,
+   "survives": false,
+   "vowel_mask_of_7": 5
+  }
+ ],
+ "summary": {
+  "languages": 32,
+  "distinct_1to9": 0,
+  "four_twelve": 0,
+  "survive": [],
+  "vowel_mask_7of7": [
+   "Middle French",
+   "Occitan",
+   "Hungarian"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+# Languages spoken/written in Europe (incl. Caucasus, Urals) in the last ~1000 years, by ISO 639-3. '#' comments. Historical stages included.
+# Romance
+lat ita scn nap vec lij lmo pms egl rgn fur lld roh srd sro src sdc sdn cos fra frp oci pro cat spa ast ext glg por mwl arg lad ron rup ruq ruo dlm mxi wln pcd nrf fro frm osp itk zrp
+# Germanic
+eng ang enm sco deu gmh goh gml nds gsw bar ltz lim ksh pfl nld dum vls zea fry frr stq yid dan swe nob nno isl fao non got osx
+# Celtic
+gle sga mga gla glv cym wlm bre xbm cor
+# Slavic
+rus orv ukr bel rue pol csb szl pox ces slk hsb dsb slv hrv srp bos cnr mkd bul chu
+# Baltic
+lit lav lvs ltg sgs prg
+# Uralic
+fin krl olo vep vot liv izh ekk vro sme smj sma smn sms sju sjd sje fkv hun kpv koi udm mhr mrj myv mdf
+# Turkic and Mongolic
+tur ota aze azj gag crh kdr tat bak chv krc kum nog kaz xal
+# Greek, Albanian, Armenian
+ell grc pnt tsd sqi als aln hye xcl axm
+# Caucasian
+kat oge xmf lzz sva abk abq ady kbd che inh ava lez dar lbe tab agx rut oss
+# Semitic and other
+mlt heb hbo ydd arb xaa
+# Romani
+rom rmy rmc rmn rmf rmo rml
+# Basque
+eus
+# Contact/trade languages
+pml gml

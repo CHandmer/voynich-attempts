@@ -1,0 +1,324 @@
+{
+ "stage4": {
+  "wo_gain": 0.08028891908827346,
+  "perm_sd": 0.007467219692886835,
+  "word_acc": 0.8925,
+  "obj_heldout": 3.363182419526553,
+  "null": null
+ },
+ "stage4_null-gib": {
+  "wo_gain": 0.0040950553498855236,
+  "perm_sd": 0.0024298616937888672,
+  "word_acc": null,
+  "obj_heldout": -9.894903273809524,
+  "null": "gib"
+ },
+ "stage4_null-shuf": {
+  "wo_gain": -0.0061212335744558755,
+  "perm_sd": 0.0035568456295379776,
+  "word_acc": null,
+  "obj_heldout": -7.786151070616473,
+  "null": "shuf"
+ },
+ "stage4_frm-on-lat": {
+  "wo_gain": -0.011042969994300711,
+  "perm_sd": 0.00751452363465893,
+  "word_acc": 0.0005,
+  "obj_heldout": -4.374953125,
+  "null": null
+ },
+ "stage4_ita": {
+  "wo_gain": 0.34568559128333265,
+  "perm_sd": 0.011877458314940588,
+  "word_acc": 0.9845,
+  "obj_heldout": 3.2840168455808714,
+  "null": null
+ },
+ "stage4_k3": {
+  "wo_gain": 0.07192977943252227,
+  "perm_sd": 0.007117245160253533,
+  "word_acc": 0.754,
+  "obj_heldout": 2.017930392034068,
+  "null": null
+ },
+ "stage4_s7": {
+  "wo_gain": 0.09436962816756383,
+  "perm_sd": 0.007543412333668343,
+  "word_acc": 0.955,
+  "obj_heldout": 3.697321372684026,
+  "null": null
+ },
+ "stage4_s8": {
+  "wo_gain": 0.09478477373365729,
+  "perm_sd": 0.007624438580890624,
+  "word_acc": 0.977,
+  "obj_heldout": 4.417865234375,
+  "null": null
+ },
+ "stage4_s9": {
+  "wo_gain": 0.09547337677759304,
+  "perm_sd": 0.007571395961962011,
+  "word_acc": 0.9495,
+  "obj_heldout": 3.657466796875,
+  "null": null
+ },
+ "stage4_s10": {
+  "wo_gain": 0.09612595834441218,
+  "perm_sd": 0.007778486935511202,
+  "word_acc": 0.9945,
+  "obj_heldout": 4.458150390625,
+  "null": null
+ },
+ "stage4_bi": {
+  "wo_gain": 0.09093362797384175,
+  "perm_sd": 0.007855083266515303,
+  "word_acc": 0.9345,
+  "obj_heldout": 3.5941531500501003,
+  "null": null
+ },
+ "stage4_k3_bi": {
+  "wo_gain": 0.07515068789067281,
+  "perm_sd": 0.00768884727049445,
+  "word_acc": 0.831,
+  "obj_heldout": 2.668583260270541,
+  "null": null
+ },
+ "stage4_ita-on-cat": {
+  "wo_gain": -0.04881615345768203,
+  "perm_sd": 0.008923443853823387,
+  "word_acc": 0.0,
+  "obj_heldout": -4.74550693227341,
+  "null": null
+ },
+ "stage4_ita-on-oci": {
+  "wo_gain": -0.034060631672020725,
+  "perm_sd": 0.007208247314859179,
+  "word_acc": 0.0135,
+  "obj_heldout": -2.8204544564536342,
+  "null": null
+ },
+ "stage4_ita-on-lat": {
+  "wo_gain": -0.00927920311278907,
+  "perm_sd": 0.004871640868460292,
+  "word_acc": 0.0085,
+  "obj_heldout": -5.7242670646594895,
+  "null": null
+ },
+ "slot": {
+  "wo_gain": 0.06077429990164551,
+  "perm_sd": 0.007314653224163856,
+  "word_acc": 0.6965,
+  "obj_heldout": 3.65660546875,
+  "null": null
+ },
+ "slot_m1": {
+  "wo_gain": 0.05287066776555721,
+  "perm_sd": 0.007307456554376198,
+  "word_acc": 0.7465,
+  "obj_heldout": 3.00536328125,
+  "null": null
+ },
+ "transpo": {
+  "wo_gain": 1.2191010407877623e-05,
+  "perm_sd": 0.0009948891344474674,
+  "word_acc": null,
+  "obj_heldout": -10.720500774211711,
+  "null": "decoy-transpo"
+ },
+ "poly": {
+  "wo_gain": -0.0004974135865757207,
+  "perm_sd": 0.0016663237228674297,
+  "word_acc": null,
+  "obj_heldout": -9.124291551853707,
+  "null": "decoy-poly"
+ },
+ "stage4_k3_bi_cf1": {
+  "wo_gain": 0.07515068789067281,
+  "perm_sd": 0.00768884727049445,
+  "word_acc": 0.831,
+  "obj_heldout": 2.668583260270541,
+  "null": null
+ },
+ "codeword_bi_cf1": {
+  "wo_gain": 0.011165762769944354,
+  "perm_sd": 0.00642390692335044,
+  "word_acc": 0.602,
+  "obj_heldout": -0.169455078125,
+  "null": null
+ },
+ "stage4_k3_bi_cf": {
+  "wo_gain": 0.08645319487333375,
+  "perm_sd": 0.008117156595009565,
+  "word_acc": 0.946,
+  "obj_heldout": 3.422974855961924,
+  "null": null
+ },
+ "verbose3_k3_bi": {
+  "wo_gain": 0.0811767090815857,
+  "perm_sd": 0.007380170559033462,
+  "word_acc": 0.892,
+  "obj_heldout": 3.2396367989484225,
+  "null": null
+ },
+ "verbose3_k3_bi_cf": {
+  "wo_gain": 0.0787627124688498,
+  "perm_sd": 0.007442226210315018,
+  "word_acc": 0.9085,
+  "obj_heldout": 3.342124514897346,
+  "null": null
+ },
+ "codeword_bi_cf": {
+  "wo_gain": 0.02567268433467823,
+  "perm_sd": 0.006888164794324672,
+  "word_acc": 0.678,
+  "obj_heldout": 0.16264453125,
+  "null": null
+ },
+ "verbose3_k3_bi_cf_uf": {
+  "wo_gain": 0.09467445584285367,
+  "perm_sd": 0.007731535968989013,
+  "word_acc": 0.9675,
+  "obj_heldout": 4.6636875,
+  "null": null
+ },
+ "stage4_k3_bi_cf_ita_uf": {
+  "wo_gain": 0.3249536101524927,
+  "perm_sd": 0.012037374408022522,
+  "word_acc": 0.9185,
+  "obj_heldout": 2.5654800560215323,
+  "null": null
+ },
+ "verbose3_k3_bi_cf_uf_null-wshuf": {
+  "wo_gain": 0.017311648605210783,
+  "perm_sd": 0.010501206825590133,
+  "word_acc": null,
+  "obj_heldout": 5.1990927734375,
+  "null": "wshuf"
+ },
+ "verbose3_k3_bi_cf_uf_null-gshuf": {
+  "wo_gain": -6.621883865932932e-05,
+  "perm_sd": 0.0004522736006141513,
+  "word_acc": null,
+  "obj_heldout": -13.030736091672498,
+  "null": "gshuf"
+ },
+ "gen2_k3_bi_cf_uf": {
+  "wo_gain": 0.0008041238150526819,
+  "perm_sd": 0.002725436421112627,
+  "word_acc": null,
+  "obj_heldout": -3.5636051733850778,
+  "null": "generator-2"
+ },
+ "gen3_k3_bi_cf_uf": {
+  "wo_gain": 0.0011391476460500538,
+  "perm_sd": 0.0030112633428575277,
+  "word_acc": null,
+  "obj_heldout": -2.0717994268216082,
+  "null": "generator-3"
+ },
+ "gen1_k3_bi_cf_uf": {
+  "wo_gain": 0.011472613029804457,
+  "perm_sd": 0.006581130041331709,
+  "word_acc": null,
+  "obj_heldout": -0.5119747849698644,
+  "null": "generator-1"
+ },
+ "verbose3_k3_bi_cf_uf_null-gib": {
+  "wo_gain": -0.0007567043494645098,
+  "perm_sd": 0.00232884154809972,
+  "word_acc": null,
+  "obj_heldout": -9.380380455348133,
+  "null": "gib"
+ },
+ "verbose3_k3_bi_cf_uf_null-shuf": {
+  "wo_gain": 0.0008410346670796182,
+  "perm_sd": 0.0017736397788582067,
+  "word_acc": null,
+  "obj_heldout": -7.44637403612013,
+  "null": "shuf"
+ },
+ "transpo_k3_bi_cf_uf": {
+  "wo_gain": -0.00027054955118993584,
+  "perm_sd": 0.0024441940980454665,
+  "word_acc": null,
+  "obj_heldout": -11.636593624874875,
+  "null": "decoy-transpo"
+ },
+ "poly_k3_bi_cf_uf": {
+  "wo_gain": -0.0036999645579448015,
+  "perm_sd": 0.00356325782088597,
+  "word_acc": null,
+  "obj_heldout": -9.3878759765625,
+  "null": "decoy-poly"
+ },
+ "stage4_k3_bi_cf_uf_frm-on-lat": {
+  "wo_gain": -0.0075978581797450095,
+  "perm_sd": 0.004077586691214387,
+  "word_acc": 0.0,
+  "obj_heldout": -4.834783203125,
+  "null": null
+ },
+ "stage4_k3_bi_cf_uf_ita-on-oci": {
+  "wo_gain": -0.036763310120762616,
+  "perm_sd": 0.006446399481750772,
+  "word_acc": 0.0135,
+  "obj_heldout": -3.3394435355085172,
+  "null": null
+ },
+ "verbose3_s14_k3_bi_cf_uf": {
+  "wo_gain": 0.09469979870761386,
+  "perm_sd": 0.007721323727572757,
+  "word_acc": 0.9675,
+  "obj_heldout": 4.6843232421875,
+  "null": null
+ },
+ "verbose3_s15_k3_bi_cf_uf": {
+  "wo_gain": 0.09385789811029532,
+  "perm_sd": 0.007749306989231517,
+  "word_acc": 0.8675,
+  "obj_heldout": 3.777738676176176,
+  "null": null
+ },
+ "verbose3_s16_k3_bi_cf_uf": {
+  "wo_gain": 0.0945419805878786,
+  "perm_sd": 0.007792620945187808,
+  "word_acc": 0.9675,
+  "obj_heldout": 4.664903740932966,
+  "null": null
+ },
+ "verbose3_s17_k3_bi_cf_uf": {
+  "wo_gain": 0.09370005223172917,
+  "perm_sd": 0.008038283290457183,
+  "word_acc": 0.953,
+  "obj_heldout": 4.478128131262525,
+  "null": null
+ },
+ "slot_k3_bi_cf_uf": {
+  "wo_gain": -0.0130527794924864,
+  "perm_sd": 0.008858224864365473,
+  "word_acc": 0.0035,
+  "obj_heldout": 2.5256748046875,
+  "null": null
+ },
+ "slot_m1_k3_bi_cf_uf": {
+  "wo_gain": 0.029273564954077236,
+  "perm_sd": 0.006640237684151144,
+  "word_acc": 0.588,
+  "obj_heldout": 1.03813671875,
+  "null": null
+ },
+ "mix_k3_bi_cf_uf": {
+  "wo_gain": 0.04244522869695683,
+  "perm_sd": 0.006184540610746923,
+  "word_acc": 0.4884937238493724,
+  "obj_heldout": -2.1438782532532534,
+  "null": null
+ },
+ "mixab_k3_bi_cf_uf": {
+  "wo_gain": 0.01242393635192035,
+  "perm_sd": 0.004465983320990747,
+  "word_acc": 0.2727272727272727,
+  "obj_heldout": -4.843927912287287,
+  "null": null
+ }
+}

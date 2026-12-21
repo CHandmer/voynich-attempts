@@ -1,0 +1,6376 @@
+{
+ "ref": {
+  "S2_zipf": -1.0761560554609633,
+  "S3_hapax": 0.6904729638162352,
+  "S9_top50_mi": 0.08357494139156996,
+  "S10_redup": 0.009062185340786778,
+  "S11u": 2.8806734992679357,
+  "S12u": 1.1195153874653108
+ },
+ "tol": {
+  "S2_zipf": 0.025933406591544667,
+  "S3_hapax": 0.07597024047335342,
+  "S9_top50_mi": 0.02227241765838617,
+  "S10_redup": 0.0012340423897490831,
+  "S11u": 0.4554653484400184,
+  "S12u": 0.211122654077474
+ },
+ "summary": {
+  "n_files": 348,
+  "n_scored": 324,
+  "excluded": {
+   "blkwiki": "unsegmented script",
+   "bowiki": "unsegmented script",
+   "chrwiki": "too short (24245)",
+   "chwiki": "too short (20335)",
+   "chywiki": "too short (4740)",
+   "dzwiki": "unsegmented script",
+   "ganwiki": "unsegmented script",
+   "ikwiki": "too short (12549)",
+   "iuwiki": "too short (19982)",
+   "jawiki": "unsegmented script",
+   "kmwiki": "unsegmented script",
+   "lbewiki": "too short (21473)",
+   "lowiki": "unsegmented script",
+   "mnwwiki": "unsegmented script",
+   "mywiki": "unsegmented script",
+   "piwiki": "too short (11177)",
+   "rkiwiki": "unsegmented script",
+   "sgwiki": "too short (14482)",
+   "shnwiki": "unsegmented script",
+   "thwiki": "unsegmented script",
+   "wuuwiki": "unsegmented script",
+   "zh_classicalwiki": "unsegmented script",
+   "zh_yuewiki": "unsegmented script",
+   "zhwiki": "unsegmented script"
+  },
+  "dist": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    156
+   ],
+   [
+    2,
+    65
+   ],
+   [
+    3,
+    13
+   ]
+  ],
+  "per_stat": {
+   "S2_zipf": 14,
+   "S3_hapax": 201,
+   "S9_top50_mi": 35,
+   "S10_redup": 10,
+   "S11u": 57,
+   "S12u": 8
+  },
+  "fits": [],
+  "closest": [
+   [
+    "wowiki",
+    "Wolof",
+    2,
+    7.19,
+    true
+   ],
+   [
+    "zh_min_nanwiki",
+    "Minnan",
+    0,
+    7.54,
+    false
+   ],
+   [
+    "kshwiki",
+    "Colognian",
+    1,
+    8.05,
+    false
+   ],
+   [
+    "tddwiki",
+    "Tai Nuea",
+    1,
+    8.31,
+    true
+   ],
+   [
+    "bmwiki",
+    "Bambara",
+    1,
+    8.38,
+    false
+   ],
+   [
+    "minwiki",
+    "Minangkabau",
+    2,
+    8.6,
+    true
+   ],
+   [
+    "idwiki",
+    "Indonesian",
+    1,
+    8.61,
+    false
+   ],
+   [
+    "lldwiki",
+    "Ladin",
+    2,
+    8.68,
+    false
+   ],
+   [
+    "bolwiki",
+    "Bole",
+    0,
+    8.98,
+    false
+   ],
+   [
+    "dinwiki",
+    "Dinka",
+    1,
+    9.1,
+    false
+   ]
+  ],
+  "medians": {
+   "S2_zipf": -0.9155695343632648,
+   "S3_hapax": 0.635273280835923,
+   "S9_top50_mi": 0.27803490704870276,
+   "S10_redup": 0.001515520851030868,
+   "S11u": 1.9906953622061017,
+   "S12u": 0.7260020809332877
+  }
+ },
+ "langs": {
+  "abwiki": {
+   "name": "Abkhazian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 11.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8045220573526565,
+    "S3_hapax": 0.6957257072570725,
+    "S9_top50_mi": 0.15930605341566534,
+    "S10_redup": 0.0023433537839927625,
+    "S11u": 7.626613160866309,
+    "S12u": 0.7466480845633662
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 16.21
+  },
+  "acewiki": {
+   "name": "Acehnese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 25.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.989391273305155,
+    "S3_hapax": 0.5824372759856631,
+    "S9_top50_mi": 0.3332104099105377,
+    "S10_redup": 0.01466135904725835,
+    "S11u": 2.9493428057900126,
+    "S12u": 0.8062297061084299
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 12.71
+  },
+  "adywiki": {
+   "name": "Adyghe",
+   "unseg_share": 0.0,
+   "median_article_tokens": 31.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8356506188892223,
+    "S3_hapax": 0.6648412639680308,
+    "S9_top50_mi": 0.4354102720136162,
+    "S10_redup": 0.0010205080047939513,
+    "S11u": 4.428155161660986,
+    "S12u": 0.8297359203368907
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 19.79
+  },
+  "afwiki": {
+   "name": "Afrikaans",
+   "unseg_share": 0.0,
+   "median_article_tokens": 206.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9116002871466939,
+    "S3_hapax": 0.5915471698113207,
+    "S9_top50_mi": 0.3438364705031978,
+    "S10_redup": 0.001707223727347102,
+    "S11u": 1.3203489747176205,
+    "S12u": 0.686033760029293
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.17
+  },
+  "alswiki": {
+   "name": "Alemannic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 306.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.985355673484837,
+    "S3_hapax": 0.7082537256400459,
+    "S9_top50_mi": 0.20630917439571628,
+    "S10_redup": 0.0006814621848438847,
+    "S11u": 2.329421959645336,
+    "S12u": 0.7234926167926131
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 9.68
+  },
+  "altwiki": {
+   "name": "Southern Altai",
+   "unseg_share": 0.0,
+   "median_article_tokens": 391.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8354323057245451,
+    "S3_hapax": 0.6211195013784011,
+    "S9_top50_mi": 0.13905366950047007,
+    "S10_redup": 0.0017108108963246691,
+    "S11u": 4.8444324742396,
+    "S12u": 0.8290281676742547
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.21
+  },
+  "amiwiki": {
+   "name": "Amis",
+   "unseg_share": 0.019,
+   "median_article_tokens": 86.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0114256300045739,
+    "S3_hapax": 0.6567448680351906,
+    "S9_top50_mi": 0.47407835446121926,
+    "S10_redup": 0.0017979721756615965,
+    "S11u": 1.5804477165247481,
+    "S12u": 0.7083619167706411
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 18.98
+  },
+  "amwiki": {
+   "name": "Amharic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 200.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7579212216657861,
+    "S3_hapax": 0.6881696261332134,
+    "S9_top50_mi": 0.16788373978162477,
+    "S10_redup": 0.0012921393002165965,
+    "S11u": 4.481781045334285,
+    "S12u": 0.7588251362810151
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.83
+  },
+  "angwiki": {
+   "name": "Old English",
+   "unseg_share": 0.0,
+   "median_article_tokens": 38.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9301312616919231,
+    "S3_hapax": 0.6772323515661524,
+    "S9_top50_mi": 0.17919122384452593,
+    "S10_redup": 0.002349686662276054,
+    "S11u": 2.57663954732113,
+    "S12u": 0.7329445250623633
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 9.14
+  },
+  "annwiki": {
+   "name": "Obolo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 126.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1719715341394883,
+    "S3_hapax": 0.599956634865568,
+    "S9_top50_mi": 0.5136817752025061,
+    "S10_redup": 0.004667762575645917,
+    "S11u": 1.748667225250666,
+    "S12u": 0.7100002791402522
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 20.26
+  },
+  "anpwiki": {
+   "name": "Angika",
+   "unseg_share": 0.0,
+   "median_article_tokens": 62.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9254215591254712,
+    "S3_hapax": 0.5631654676258993,
+    "S9_top50_mi": 0.2089219781343364,
+    "S10_redup": 0.0019608823573771333,
+    "S11u": 2.423497735196806,
+    "S12u": 0.6667714655618764
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 10.34
+  },
+  "anwiki": {
+   "name": "Aragonese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 168.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9003390709890767,
+    "S3_hapax": 0.6293393057110862,
+    "S9_top50_mi": 0.31198411756404476,
+    "S10_redup": 0.0006458688659068076,
+    "S11u": 1.4394245378345012,
+    "S12u": 0.732561586561168
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.55
+  },
+  "arcwiki": {
+   "name": "Aramaic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 18.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8532382475163289,
+    "S3_hapax": 0.6699541060443316,
+    "S9_top50_mi": 0.2634148430244619,
+    "S10_redup": 0.0004929671993498993,
+    "S11u": 4.226261744777445,
+    "S12u": 0.8349369953837563
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 14.07
+  },
+  "arwiki": {
+   "name": "Arabic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 610.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7581001645623089,
+    "S3_hapax": 0.6475688237397211,
+    "S9_top50_mi": 0.09382817890578284,
+    "S10_redup": 0.0006903445404834906,
+    "S11u": 2.1086952456302637,
+    "S12u": 0.715570095239602
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 14.27
+  },
+  "arywiki": {
+   "name": "Moroccan Arabic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 20.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8913960367811455,
+    "S3_hapax": 0.6891525740446603,
+    "S9_top50_mi": 0.47615397847792273,
+    "S10_redup": 0.0007425582991125432,
+    "S11u": 2.6939636125314537,
+    "S12u": 0.7830590696590769
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 20.24
+  },
+  "arzwiki": {
+   "name": "Egyptian Arabic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 341.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8145041825355793,
+    "S3_hapax": 0.6513761467889908,
+    "S9_top50_mi": 0.16510115003182635,
+    "S10_redup": 0.0011776801570506862,
+    "S11u": 1.9421548634751462,
+    "S12u": 0.7518114221731859
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.79
+  },
+  "astwiki": {
+   "name": "Asturian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 119.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8524903036664707,
+    "S3_hapax": 0.6351047461238016,
+    "S9_top50_mi": 0.2819349085098947,
+    "S10_redup": 0.0005636302668088384,
+    "S11u": 1.2903672183943373,
+    "S12u": 0.7245512622983726
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.74
+  },
+  "aswiki": {
+   "name": "Assamese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 460.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7701798517861053,
+    "S3_hapax": 0.627759646765214,
+    "S9_top50_mi": 0.07399753474927227,
+    "S10_redup": 0.003209108884332969,
+    "S11u": 4.217494559494612,
+    "S12u": 0.8133298732914215
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 13.16
+  },
+  "atjwiki": {
+   "name": "Atikamekw",
+   "unseg_share": 0.0,
+   "median_article_tokens": 47.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0415033372192635,
+    "S3_hapax": 0.6719319562575942,
+    "S9_top50_mi": 0.29527485308833096,
+    "S10_redup": 0.0002826591161236542,
+    "S11u": 1.6723938516271073,
+    "S12u": 0.7424011121453006
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.37
+  },
+  "avkwiki": {
+   "name": "Kotava",
+   "unseg_share": 0.0,
+   "median_article_tokens": 32.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9301062641587903,
+    "S3_hapax": 0.6516174902239602,
+    "S9_top50_mi": 0.5323316463155481,
+    "S10_redup": 0.000546957656863887,
+    "S11u": 1.7542269086052145,
+    "S12u": 0.7295326785571601
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 22.25
+  },
+  "avwiki": {
+   "name": "Avaric",
+   "unseg_share": 0.0,
+   "median_article_tokens": 12.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7573140871677708,
+    "S3_hapax": 0.6298460396957892,
+    "S9_top50_mi": 0.20987292336308916,
+    "S10_redup": 0.0020746032041400585,
+    "S11u": 5.489022634552707,
+    "S12u": 0.7340359443526703
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 15.88
+  },
+  "awawiki": {
+   "name": "Awadhi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 13.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8796462655143568,
+    "S3_hapax": 0.572136563876652,
+    "S9_top50_mi": 0.3730129910742175,
+    "S10_redup": 0.0024770180066734453,
+    "S11u": 3.0777769475379966,
+    "S12u": 0.7119103954667317
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 16.16
+  },
+  "aywiki": {
+   "name": "Aymara",
+   "unseg_share": 0.0,
+   "median_article_tokens": 17.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9835133941164322,
+    "S3_hapax": 0.7195241054781142,
+    "S9_top50_mi": 1.0798140038428066,
+    "S10_redup": 0.003841296690024731,
+    "S11u": 3.321062003821987,
+    "S12u": 0.8678804945856594
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 45.1
+  },
+  "azbwiki": {
+   "name": "South Azerbaijani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 31.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.961529597420585,
+    "S3_hapax": 0.6747693977211068,
+    "S9_top50_mi": 0.8036055559134092,
+    "S10_redup": 0.0010197303987633714,
+    "S11u": 2.1895507634289584,
+    "S12u": 0.7764734734349696
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 33.35
+  },
+  "azwiki": {
+   "name": "Azerbaijani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 412.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8028120363646543,
+    "S3_hapax": 0.632002997938917,
+    "S9_top50_mi": 0.10606978003951839,
+    "S10_redup": 0.00093655719093547,
+    "S11u": 2.848114880606834,
+    "S12u": 0.7232412425948617
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 12.63
+  },
+  "banwiki": {
+   "name": "Balinese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 71.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8963579492144058,
+    "S3_hapax": 0.5895074647690806,
+    "S9_top50_mi": 0.358562463941513,
+    "S10_redup": 0.006743131132379631,
+    "S11u": 2.9592154158922512,
+    "S12u": 0.7589853605635888
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 14.45
+  },
+  "barwiki": {
+   "name": "Bavarian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 252.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9372225335364609,
+    "S3_hapax": 0.7136727688787184,
+    "S9_top50_mi": 0.18063255565920186,
+    "S10_redup": 0.0010613907247226946,
+    "S11u": 1.82818647696055,
+    "S12u": 0.7205281900527365
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 9.94
+  },
+  "bat_smgwiki": {
+   "name": "Samogitian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 31.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.812309252015265,
+    "S3_hapax": 0.7061770923040789,
+    "S9_top50_mi": 0.1400679264480739,
+    "S10_redup": 0.0010892318167034078,
+    "S11u": 3.854709317277248,
+    "S12u": 0.7276974298368236
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.64
+  },
+  "bawiki": {
+   "name": "Bashkir",
+   "unseg_share": 0.0,
+   "median_article_tokens": 275.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7424829550065833,
+    "S3_hapax": 0.635953840605842,
+    "S9_top50_mi": 0.045763838787750595,
+    "S10_redup": 0.0015817011858776057,
+    "S11u": 4.1446283204916385,
+    "S12u": 0.8231202961496155
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.68
+  },
+  "bbcwiki": {
+   "name": "Batak Toba",
+   "unseg_share": 0.0,
+   "median_article_tokens": 32.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0271495185850401,
+    "S3_hapax": 0.5981113956466069,
+    "S9_top50_mi": 0.7555819086777672,
+    "S10_redup": 0.005277806416342176,
+    "S11u": 2.089932743656272,
+    "S12u": 0.7276057471650609
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 30.52
+  },
+  "bclwiki": {
+   "name": "Central Bikol",
+   "unseg_share": 0.0,
+   "median_article_tokens": 106.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9571541119012602,
+    "S3_hapax": 0.6116788321167883,
+    "S9_top50_mi": 0.4509751822834304,
+    "S10_redup": 0.002379652355620254,
+    "S11u": 1.2891284573490431,
+    "S12u": 0.7038695551551024
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 18.43
+  },
+  "bdrwiki": {
+   "name": "West Coast Bajau",
+   "unseg_share": 0.0,
+   "median_article_tokens": 29.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8951223686800104,
+    "S3_hapax": 0.5620622857994337,
+    "S9_top50_mi": 0.20363920342668843,
+    "S10_redup": 0.010699163032828871,
+    "S11u": 3.2282091755870823,
+    "S12u": 0.8282566430789808
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 9.21
+  },
+  "be_x_oldwiki": {
+   "name": "Belarusian (Taraškievica orthography)",
+   "unseg_share": 0.0,
+   "median_article_tokens": 2500.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7863388434273778,
+    "S3_hapax": 0.6437258414254737,
+    "S9_top50_mi": 0.15514833508196643,
+    "S10_redup": 0.0010334543074658204,
+    "S11u": 1.793439300500883,
+    "S12u": 0.731572451045492
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.67
+  },
+  "bewiki": {
+   "name": "Belarusian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 21.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0866490553247483,
+    "S3_hapax": 0.6371753246753247,
+    "S9_top50_mi": 1.7230589087310573,
+    "S10_redup": 0.0009711692671164153,
+    "S11u": 3.0205855268181487,
+    "S12u": 0.8287619737417344
+   },
+   "inside": [
+    "S2_zipf",
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 73.92
+  },
+  "bewwiki": {
+   "name": "Betawi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 67.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9434925879431665,
+    "S3_hapax": 0.6187418086500656,
+    "S9_top50_mi": 0.46853609213046427,
+    "S10_redup": 0.011100491459643811,
+    "S11u": 2.563003911153455,
+    "S12u": 0.8649407161332682
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 18.18
+  },
+  "bgwiki": {
+   "name": "Bulgarian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 19.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9853424001301511,
+    "S3_hapax": 0.6724721819061442,
+    "S9_top50_mi": 1.1829380204803803,
+    "S10_redup": 0.0003779645516896718,
+    "S11u": 1.5727841623347796,
+    "S12u": 0.5878476572526868
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 50.13
+  },
+  "bhwiki": {
+   "name": "Bhojpuri",
+   "unseg_share": 0.0,
+   "median_article_tokens": 7.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9413125711778784,
+    "S3_hapax": 0.5847728726807422,
+    "S9_top50_mi": 0.3828149017218115,
+    "S10_redup": 0.0019590749649754037,
+    "S11u": 1.7176247735536387,
+    "S12u": 0.6873465829174682
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 15.92
+  },
+  "biwiki": {
+   "name": "Bislama",
+   "unseg_share": 0.0,
+   "median_article_tokens": 14.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1103867309462707,
+    "S3_hapax": 0.641388840905165,
+    "S9_top50_mi": 0.9762352413889183,
+    "S10_redup": 0.0024703534915038023,
+    "S11u": 1.7991151742446512,
+    "S12u": 0.6482196765443136
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 40.59
+  },
+  "bjnwiki": {
+   "name": "Banjar",
+   "unseg_share": 0.001,
+   "median_article_tokens": 78.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8505902741542243,
+    "S3_hapax": 0.591974047819296,
+    "S9_top50_mi": 0.12970148852775354,
+    "S10_redup": 0.010105100543570342,
+    "S11u": 3.5386945184329615,
+    "S12u": 0.8365790482335758
+   },
+   "inside": [
+    "S10_redup"
+   ],
+   "stub_flag": false,
+   "dist": 9.29
+  },
+  "blkwiki": {
+   "name": "Pa'O",
+   "unseg_share": 0.989,
+   "median_article_tokens": 136.5,
+   "excluded": "unsegmented script"
+  },
+  "bmwiki": {
+   "name": "Bambara",
+   "unseg_share": 0.0,
+   "median_article_tokens": 72.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.971183207644741,
+    "S3_hapax": 0.6250901225666907,
+    "S9_top50_mi": 0.19394208036067687,
+    "S10_redup": 0.002904498565353776,
+    "S11u": 2.2574234095533456,
+    "S12u": 0.8408547615762813
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 8.38
+  },
+  "bnwiki": {
+   "name": "Bangla",
+   "unseg_share": 0.0,
+   "median_article_tokens": 5854.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7902450516638578,
+    "S3_hapax": 0.5789596182939603,
+    "S9_top50_mi": 0.08478846224209498,
+    "S10_redup": 0.0021747785918299323,
+    "S11u": 3.690327340982055,
+    "S12u": 0.7191463768173832
+   },
+   "inside": [
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 12.71
+  },
+  "bolwiki": {
+   "name": "Bole",
+   "unseg_share": 0.0,
+   "median_article_tokens": 72.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9566094382547882,
+    "S3_hapax": 0.6047039740470398,
+    "S9_top50_mi": 0.2187672754316564,
+    "S10_redup": 0.004738424546329148,
+    "S11u": 1.7483223595406046,
+    "S12u": 0.7629565558700092
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 8.98
+  },
+  "bowiki": {
+   "name": "Tibetan",
+   "unseg_share": 0.987,
+   "median_article_tokens": 4149.0,
+   "excluded": "unsegmented script"
+  },
+  "bpywiki": {
+   "name": "Bishnupriya",
+   "unseg_share": 0.0,
+   "median_article_tokens": 62.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.132132776888552,
+    "S3_hapax": 0.6150537634408603,
+    "S9_top50_mi": 3.84752331974745,
+    "S10_redup": 0.0005951092254974408,
+    "S11u": 0.7329666974976065,
+    "S12u": 0.7462739543367075
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 169.23
+  },
+  "brwiki": {
+   "name": "Breton",
+   "unseg_share": 0.0,
+   "median_article_tokens": 255.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.968833070984632,
+    "S3_hapax": 0.5975962269891982,
+    "S9_top50_mi": 0.37879626533841987,
+    "S10_redup": 0.0020271436788059896,
+    "S11u": 1.3794294289646316,
+    "S12u": 0.745984669247309
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.52
+  },
+  "bswiki": {
+   "name": "Bosnian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 279.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7823751747821445,
+    "S3_hapax": 0.6662535410764873,
+    "S9_top50_mi": 0.1502655017151728,
+    "S10_redup": 0.0005277421179474413,
+    "S11u": 1.7253385733597895,
+    "S12u": 0.6549121048145384
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.02
+  },
+  "btmwiki": {
+   "name": "Batak Mandailing",
+   "unseg_share": 0.0,
+   "median_article_tokens": 24.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9005475156297078,
+    "S3_hapax": 0.6107849829351536,
+    "S9_top50_mi": 0.4392072715330957,
+    "S10_redup": 0.008138199114034295,
+    "S11u": 2.5813956353928162,
+    "S12u": 0.8139191844472567
+   },
+   "inside": [
+    "S10_redup",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 17.46
+  },
+  "bugwiki": {
+   "name": "Buginese",
+   "unseg_share": 0.004,
+   "median_article_tokens": 11.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1107646993527225,
+    "S3_hapax": 0.7975016436554898,
+    "S9_top50_mi": 3.3870596270545126,
+    "S10_redup": 0.009959129670669377,
+    "S11u": 1.4054981529566868,
+    "S12u": 0.35184177954502927
+   },
+   "inside": [
+    "S10_redup"
+   ],
+   "stub_flag": true,
+   "dist": 148.42
+  },
+  "bxrwiki": {
+   "name": "Russia Buriat",
+   "unseg_share": 0.0,
+   "median_article_tokens": 28.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.772950821064691,
+    "S3_hapax": 0.6367408192090396,
+    "S9_top50_mi": 0.08276419351803228,
+    "S10_redup": 0.0008255634043177387,
+    "S11u": 7.74190390242405,
+    "S12u": 0.7379784353325162
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 17.29
+  },
+  "cawiki": {
+   "name": "Catalan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 2062.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8756785613570051,
+    "S3_hapax": 0.6024271204326606,
+    "S9_top50_mi": 0.32557770953343895,
+    "S10_redup": 0.0006677657825004545,
+    "S11u": 1.357672380551896,
+    "S12u": 0.7314546086532481
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.49
+  },
+  "cbk_zamwiki": {
+   "name": "Chavacano",
+   "unseg_share": 0.0,
+   "median_article_tokens": 72.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9622287265974064,
+    "S3_hapax": 0.602616147947677,
+    "S9_top50_mi": 0.4083603233056324,
+    "S10_redup": 0.0014670039550483092,
+    "S11u": 1.6003250136212255,
+    "S12u": 0.6943524447238566
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 16.83
+  },
+  "cdowiki": {
+   "name": "Mindong",
+   "unseg_share": 0.012,
+   "median_article_tokens": 274.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.2156935490664664,
+    "S3_hapax": 0.4452204277608031,
+    "S9_top50_mi": 0.28325293784061206,
+    "S10_redup": 0.004407846653447004,
+    "S11u": 2.572657532156741,
+    "S12u": 0.6998855249667275
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 11.76
+  },
+  "cebwiki": {
+   "name": "Cebuano",
+   "unseg_share": 0.0,
+   "median_article_tokens": 40.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.137079361684717,
+    "S3_hapax": 0.5890715237672146,
+    "S9_top50_mi": 0.9110321100965968,
+    "S10_redup": 0.0019452627303494497,
+    "S11u": 1.2804283103662017,
+    "S12u": 0.7482540174718393
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 37.9
+  },
+  "cewiki": {
+   "name": "Chechen",
+   "unseg_share": 0.0,
+   "median_article_tokens": 47.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7897307167823272,
+    "S3_hapax": 0.6602409638554216,
+    "S9_top50_mi": 0.060691559455907595,
+    "S10_redup": 0.0011899416212564514,
+    "S11u": 2.93633712490427,
+    "S12u": 0.9453449015554173
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u",
+    "S12u"
+   ],
+   "stub_flag": true,
+   "dist": 12.83
+  },
+  "chrwiki": {
+   "name": "Cherokee",
+   "unseg_share": 0.0,
+   "median_article_tokens": 9.0,
+   "tokens": 24245,
+   "excluded": "too short (24245)"
+  },
+  "chwiki": {
+   "name": "Chamorro",
+   "unseg_share": 0.0,
+   "median_article_tokens": 16.0,
+   "tokens": 20335,
+   "excluded": "too short (20335)"
+  },
+  "chywiki": {
+   "name": "Cheyenne",
+   "unseg_share": 0.0,
+   "median_article_tokens": 8.0,
+   "tokens": 4740,
+   "excluded": "too short (4740)"
+  },
+  "ckbwiki": {
+   "name": "Central Kurdish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 682.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8096147610192533,
+    "S3_hapax": 0.6588733245994155,
+    "S9_top50_mi": 0.14097201428993922,
+    "S10_redup": 0.000631988874645732,
+    "S11u": 1.6031351694815434,
+    "S12u": 0.6963560194582445
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.08
+  },
+  "cowiki": {
+   "name": "Corsican",
+   "unseg_share": 0.0,
+   "median_article_tokens": 229.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8947383229064184,
+    "S3_hapax": 0.6613601779234461,
+    "S9_top50_mi": 0.42789090960846804,
+    "S10_redup": 0.0030265562134209165,
+    "S11u": 1.393286133872093,
+    "S12u": 0.8012170582676658
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 18.03
+  },
+  "crhwiki": {
+   "name": "Crimean Tatar",
+   "unseg_share": 0.0,
+   "median_article_tokens": 12.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7939852327019982,
+    "S3_hapax": 0.6407999234523012,
+    "S9_top50_mi": 0.140709420504577,
+    "S10_redup": 0.0010582920133083108,
+    "S11u": 3.5503230465224163,
+    "S12u": 0.7120548016541887
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 13.17
+  },
+  "csbwiki": {
+   "name": "Kashubian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 40.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.092405208984346,
+    "S3_hapax": 0.7240606319385141,
+    "S9_top50_mi": 1.3607476203165414,
+    "S10_redup": 0.0008776473378765422,
+    "S11u": 2.1191080992384754,
+    "S12u": 0.6444171366325153
+   },
+   "inside": [
+    "S2_zipf",
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 57.8
+  },
+  "cswiki": {
+   "name": "Czech",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1209.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7795017419071032,
+    "S3_hapax": 0.6429533818377796,
+    "S9_top50_mi": 0.07402818310346491,
+    "S10_redup": 0.000410698367653445,
+    "S11u": 2.0641246498260095,
+    "S12u": 0.6871880735851507
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 13.71
+  },
+  "cuwiki": {
+   "name": "Church Slavic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 28.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8883185394521661,
+    "S3_hapax": 0.6705740578439965,
+    "S9_top50_mi": 0.29930396694796424,
+    "S10_redup": 0.0007763678392987013,
+    "S11u": 1.8528962482779878,
+    "S12u": 0.6752969170670219
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 14.18
+  },
+  "cvwiki": {
+   "name": "Chuvash",
+   "unseg_share": 0.0,
+   "median_article_tokens": 68.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7841004629860411,
+    "S3_hapax": 0.6599981646324676,
+    "S9_top50_mi": 0.09434545557821052,
+    "S10_redup": 0.0011099837154998566,
+    "S11u": 6.409720868529348,
+    "S12u": 0.7845208880668949
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 15.21
+  },
+  "cywiki": {
+   "name": "Welsh",
+   "unseg_share": 0.0,
+   "median_article_tokens": 273.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.913439585323831,
+    "S3_hapax": 0.5622245859291901,
+    "S9_top50_mi": 0.2660276206669227,
+    "S10_redup": 0.0014277519652669695,
+    "S11u": 1.5081890780339695,
+    "S12u": 0.6987771160957964
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 12.67
+  },
+  "dagwiki": {
+   "name": "Dagbani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 171.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.103826347514528,
+    "S3_hapax": 0.5175829618623081,
+    "S9_top50_mi": 0.3516951673114983,
+    "S10_redup": 0.0026603005559625663,
+    "S11u": 1.8810770057869515,
+    "S12u": 0.7208894786656304
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.66
+  },
+  "dawiki": {
+   "name": "Danish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 129.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9258539397470619,
+    "S3_hapax": 0.6273183249737548,
+    "S9_top50_mi": 0.18935382890550176,
+    "S10_redup": 0.0013836591286429686,
+    "S11u": 1.6319973537717907,
+    "S12u": 0.6703626673211583
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.37
+  },
+  "dewiki": {
+   "name": "German",
+   "unseg_share": 0.0,
+   "median_article_tokens": 872.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9423459074164203,
+    "S3_hapax": 0.6236742655126173,
+    "S9_top50_mi": 0.17376533720381557,
+    "S10_redup": 0.0007844352792882184,
+    "S11u": 1.586021758193825,
+    "S12u": 0.7044348233906721
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.04
+  },
+  "dgawiki": {
+   "name": "Southern Dagaare",
+   "unseg_share": 0.0,
+   "median_article_tokens": 203.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1270691829330264,
+    "S3_hapax": 0.5634310427679,
+    "S9_top50_mi": 0.41830084373254656,
+    "S10_redup": 0.004235073361000698,
+    "S11u": 1.643715175575391,
+    "S12u": 0.7242743088517298
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 16.08
+  },
+  "dinwiki": {
+   "name": "Dinka",
+   "unseg_share": 0.0,
+   "median_article_tokens": 252.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9863788479108951,
+    "S3_hapax": 0.6528307022318999,
+    "S9_top50_mi": 0.19100919178303113,
+    "S10_redup": 0.0011254838938408683,
+    "S11u": 2.1341293071984784,
+    "S12u": 0.7385298635396474
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 9.1
+  },
+  "diqwiki": {
+   "name": "Dimli",
+   "unseg_share": 0.0,
+   "median_article_tokens": 118.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8854488101962058,
+    "S3_hapax": 0.6436193863939529,
+    "S9_top50_mi": 0.2203199439492192,
+    "S10_redup": 0.0024941532632818935,
+    "S11u": 3.2651194937406647,
+    "S12u": 0.7284505778795328
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 11.16
+  },
+  "dsbwiki": {
+   "name": "Lower Sorbian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 43.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8439063876858542,
+    "S3_hapax": 0.6889718297342929,
+    "S9_top50_mi": 0.2336379703611403,
+    "S10_redup": 0.0005107556841288269,
+    "S11u": 1.7205214935901905,
+    "S12u": 0.6547475817316124
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 13.6
+  },
+  "dtpwiki": {
+   "name": "Central Dusun",
+   "unseg_share": 0.0,
+   "median_article_tokens": 140.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9151075374260295,
+    "S3_hapax": 0.5958197994633526,
+    "S9_top50_mi": 0.41949330528339646,
+    "S10_redup": 0.005925676428814009,
+    "S11u": 1.7289213145890623,
+    "S12u": 0.6988451652625601
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 16.86
+  },
+  "dtywiki": {
+   "name": "Doteli",
+   "unseg_share": 0.0,
+   "median_article_tokens": 15.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8020349328486821,
+    "S3_hapax": 0.6647113831505568,
+    "S9_top50_mi": 0.17005122134652176,
+    "S10_redup": 0.00187906370119135,
+    "S11u": 5.903518956770068,
+    "S12u": 0.7245365656311819
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 14.43
+  },
+  "dvwiki": {
+   "name": "Divehi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 78.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7804882894118347,
+    "S3_hapax": 0.6788139804538678,
+    "S9_top50_mi": 0.06564421873389863,
+    "S10_redup": 0.0003529826211088243,
+    "S11u": 6.660920066739432,
+    "S12u": 0.7145731387826867
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 15.91
+  },
+  "dzwiki": {
+   "name": "Dzongkha",
+   "unseg_share": 0.978,
+   "median_article_tokens": 1404.0,
+   "excluded": "unsegmented script"
+  },
+  "eewiki": {
+   "name": "Ewe",
+   "unseg_share": 0.0,
+   "median_article_tokens": 17.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0059698948128015,
+    "S3_hapax": 0.5842733366029099,
+    "S9_top50_mi": 0.36637080406125283,
+    "S10_redup": 0.0024507038468341447,
+    "S11u": 1.8523990795722547,
+    "S12u": 0.6360652347503764
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 14.48
+  },
+  "elwiki": {
+   "name": "Greek",
+   "unseg_share": 0.0,
+   "median_article_tokens": 2566.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9321137268488471,
+    "S3_hapax": 0.6412773640261792,
+    "S9_top50_mi": 0.33452355171467846,
+    "S10_redup": 0.000549595700258434,
+    "S11u": 1.5629774203588245,
+    "S12u": 0.7627515693909609
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.73
+  },
+  "emlwiki": {
+   "name": "Emiliano-Romagnolo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 18.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9346103773689448,
+    "S3_hapax": 0.6650751969443781,
+    "S9_top50_mi": 0.38085054965695336,
+    "S10_redup": 0.0025493791315170026,
+    "S11u": 1.6852500813570053,
+    "S12u": 0.7795236656924777
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 15.66
+  },
+  "enwiki": {
+   "name": "English",
+   "unseg_share": 0.0,
+   "median_article_tokens": 7115.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8672002766037351,
+    "S3_hapax": 0.532453745829542,
+    "S9_top50_mi": 0.2523604434762168,
+    "S10_redup": 0.0009240871069608027,
+    "S11u": 1.479448893129779,
+    "S12u": 0.6609094903678154
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.58
+  },
+  "eowiki": {
+   "name": "Esperanto",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1214.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9155161699403371,
+    "S3_hapax": 0.6382488479262672,
+    "S9_top50_mi": 0.29462469508251193,
+    "S10_redup": 0.0006564577545125982,
+    "S11u": 1.3412530503642621,
+    "S12u": 0.6966415043015112
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.8
+  },
+  "eswiki": {
+   "name": "Spanish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 2373.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8703862405119244,
+    "S3_hapax": 0.5934624364785057,
+    "S9_top50_mi": 0.3606613601428174,
+    "S10_redup": 0.0008665524761562229,
+    "S11u": 1.2648510669735773,
+    "S12u": 0.7274528995682027
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 16.72
+  },
+  "etwiki": {
+   "name": "Estonian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1683.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7689506073075525,
+    "S3_hapax": 0.6866581141757537,
+    "S9_top50_mi": 0.055778816604388014,
+    "S10_redup": 0.000626860566576057,
+    "S11u": 2.625609899479477,
+    "S12u": 0.6861529456177302
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 13.9
+  },
+  "euwiki": {
+   "name": "Basque",
+   "unseg_share": 0.0,
+   "median_article_tokens": 2069.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.790113623836235,
+    "S3_hapax": 0.6444197256210604,
+    "S9_top50_mi": 0.10598812475135873,
+    "S10_redup": 0.0002580803170988891,
+    "S11u": 2.050068871303272,
+    "S12u": 0.6622303481184107
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.49
+  },
+  "extwiki": {
+   "name": "Extremaduran",
+   "unseg_share": 0.0,
+   "median_article_tokens": 156.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8885843391033849,
+    "S3_hapax": 0.6514622435617634,
+    "S9_top50_mi": 0.21818958718923356,
+    "S10_redup": 0.000717225745955717,
+    "S11u": 1.6112033766116518,
+    "S12u": 0.7563376632882721
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.06
+  },
+  "fatwiki": {
+   "name": "Fanti",
+   "unseg_share": 0.0,
+   "median_article_tokens": 193.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0136776232218296,
+    "S3_hapax": 0.5576386118867172,
+    "S9_top50_mi": 0.5438602743036333,
+    "S10_redup": 0.001515519988920721,
+    "S11u": 1.545842402677228,
+    "S12u": 0.6806206441198515
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 22.05
+  },
+  "fawiki": {
+   "name": "Persian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1064.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8958630590583696,
+    "S3_hapax": 0.5134991119005329,
+    "S9_top50_mi": 0.34257762940892084,
+    "S10_redup": 0.000560892468872541,
+    "S11u": 1.4893986058977247,
+    "S12u": 0.6435068583526758
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.84
+  },
+  "ffwiki": {
+   "name": "Fula",
+   "unseg_share": 0.001,
+   "median_article_tokens": 60.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9313268948473302,
+    "S3_hapax": 0.6327536984168181,
+    "S9_top50_mi": 0.24245582756422424,
+    "S10_redup": 0.0027556013956122178,
+    "S11u": 1.8169005903361626,
+    "S12u": 0.7585889095488433
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.82
+  },
+  "fiu_vrowiki": {
+   "name": "Võro",
+   "unseg_share": 0.0,
+   "median_article_tokens": 36.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8547643834822566,
+    "S3_hapax": 0.6782732279268076,
+    "S9_top50_mi": 0.07620429999524847,
+    "S10_redup": 0.000853134080145148,
+    "S11u": 3.343203222307295,
+    "S12u": 0.763909404324087
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 11.01
+  },
+  "fiwiki": {
+   "name": "Finnish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 646.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.754106370736339,
+    "S3_hapax": 0.7022895335608647,
+    "S9_top50_mi": 0.06590003503632562,
+    "S10_redup": 0.0003180714289981993,
+    "S11u": 2.4681348292089895,
+    "S12u": 0.6022980431461521
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 14.56
+  },
+  "fjwiki": {
+   "name": "Fijian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 10.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.08051968268567,
+    "S3_hapax": 0.5906318082788671,
+    "S9_top50_mi": 0.7274094690629104,
+    "S10_redup": 0.0016615754950610572,
+    "S11u": 1.402461606724291,
+    "S12u": 0.6366546911797898
+   },
+   "inside": [
+    "S2_zipf"
+   ],
+   "stub_flag": true,
+   "dist": 29.82
+  },
+  "fonwiki": {
+   "name": "Fon",
+   "unseg_share": 0.0,
+   "median_article_tokens": 71.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1305723383009547,
+    "S3_hapax": 0.6085350841198195,
+    "S9_top50_mi": 0.4276587496026643,
+    "S10_redup": 0.004958600278228596,
+    "S11u": 1.5511565321564176,
+    "S12u": 0.7458649991587164
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 16.34
+  },
+  "fowiki": {
+   "name": "Faroese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 115.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9454693982440979,
+    "S3_hapax": 0.6278103616813294,
+    "S9_top50_mi": 0.21732869543036196,
+    "S10_redup": 0.0005502416031970698,
+    "S11u": 1.7266537423987944,
+    "S12u": 0.678041841246242
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.98
+  },
+  "frpwiki": {
+   "name": "Arpitan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 14.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.098692350018432,
+    "S3_hapax": 0.6547175667287399,
+    "S9_top50_mi": 0.8991916901273352,
+    "S10_redup": 0.0009328111534897854,
+    "S11u": 1.8429249561780274,
+    "S12u": 0.6227330519979664
+   },
+   "inside": [
+    "S2_zipf",
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 37.36
+  },
+  "frrwiki": {
+   "name": "Northern Frisian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 36.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9776528286198899,
+    "S3_hapax": 0.6436867740726864,
+    "S9_top50_mi": 0.2933676790763098,
+    "S10_redup": 0.0018329116636282535,
+    "S11u": 2.458043938451894,
+    "S12u": 0.7009224206178623
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 11.94
+  },
+  "frwiki": {
+   "name": "French",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1803.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9051864122912391,
+    "S3_hapax": 0.5884420148379539,
+    "S9_top50_mi": 0.32075761769539685,
+    "S10_redup": 0.0008680663775025238,
+    "S11u": 1.307731857695283,
+    "S12u": 0.7089515948141972
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 14.78
+  },
+  "furwiki": {
+   "name": "Friulian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 127.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.961548830795021,
+    "S3_hapax": 0.6364510369454746,
+    "S9_top50_mi": 0.4437312853961304,
+    "S10_redup": 0.0010096679056613377,
+    "S11u": 1.3071374242775686,
+    "S12u": 0.6993970369255558
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 18.44
+  },
+  "fywiki": {
+   "name": "Western Frisian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 478.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9800831988916555,
+    "S3_hapax": 0.5465465465465466,
+    "S9_top50_mi": 0.36797463804747527,
+    "S10_redup": 0.0008765397733255945,
+    "S11u": 1.2999769415728262,
+    "S12u": 0.6804523565386331
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.52
+  },
+  "gagwiki": {
+   "name": "Gagauz",
+   "unseg_share": 0.0,
+   "median_article_tokens": 13.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8296646860992919,
+    "S3_hapax": 0.6535567102669773,
+    "S9_top50_mi": 0.22194334991034856,
+    "S10_redup": 0.004151296043137559,
+    "S11u": 5.521641584955286,
+    "S12u": 0.7005868794936707
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 13.51
+  },
+  "ganwiki": {
+   "name": "Gan",
+   "unseg_share": 0.79,
+   "median_article_tokens": 19.0,
+   "excluded": "unsegmented script"
+  },
+  "gawiki": {
+   "name": "Irish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 198.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9720905674643295,
+    "S3_hapax": 0.5780461703103501,
+    "S9_top50_mi": 0.3643144125363616,
+    "S10_redup": 0.0003756252347864784,
+    "S11u": 1.485533683072256,
+    "S12u": 0.6738565173673111
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.51
+  },
+  "gcrwiki": {
+   "name": "Guianan Creole",
+   "unseg_share": 0.0,
+   "median_article_tokens": 9.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0357020356747408,
+    "S3_hapax": 0.6103423160961399,
+    "S9_top50_mi": 1.288676912281228,
+    "S10_redup": 0.0008496486324365733,
+    "S11u": 1.9259412075678621,
+    "S12u": 0.4210245126077025
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 54.69
+  },
+  "gdwiki": {
+   "name": "Scottish Gaelic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 67.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9998758888246169,
+    "S3_hapax": 0.5839826055444827,
+    "S9_top50_mi": 0.46001070801999083,
+    "S10_redup": 0.0016724069333376964,
+    "S11u": 1.3771188833915413,
+    "S12u": 0.7337047686354182
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 18.61
+  },
+  "glkwiki": {
+   "name": "Gilaki",
+   "unseg_share": 0.0,
+   "median_article_tokens": 101.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8426060138236307,
+    "S3_hapax": 0.631355493424459,
+    "S9_top50_mi": 0.1748051308412866,
+    "S10_redup": 0.0013993970993956587,
+    "S11u": 4.226346461566698,
+    "S12u": 0.7227936343196433
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.22
+  },
+  "glwiki": {
+   "name": "Galician",
+   "unseg_share": 0.0,
+   "median_article_tokens": 389.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9045999229936291,
+    "S3_hapax": 0.5889621087314663,
+    "S9_top50_mi": 0.2997995289342077,
+    "S10_redup": 0.00038573124047031054,
+    "S11u": 1.4787138107907285,
+    "S12u": 0.7512375864489732
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 14.2
+  },
+  "gnwiki": {
+   "name": "Guarani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 135.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8535817684038074,
+    "S3_hapax": 0.6553139105457529,
+    "S9_top50_mi": 0.09451848691496967,
+    "S10_redup": 0.0021068134888450134,
+    "S11u": 3.0903641371914876,
+    "S12u": 0.6921975083332853
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 10.5
+  },
+  "gomwiki": {
+   "name": "Goan Konkani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 211.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7335897035041751,
+    "S3_hapax": 0.6972296953391988,
+    "S9_top50_mi": 0.06562069833102668,
+    "S10_redup": 0.00267738506366259,
+    "S11u": 4.881256916323484,
+    "S12u": 0.8554307774428641
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 14.93
+  },
+  "gorwiki": {
+   "name": "Gorontalo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 16.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0142120899154103,
+    "S3_hapax": 0.6291189111747851,
+    "S9_top50_mi": 1.4355157475943294,
+    "S10_redup": 0.005858278102554264,
+    "S11u": 1.6212285906764967,
+    "S12u": 0.7166696658406551
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 60.9
+  },
+  "gotwiki": {
+   "name": "Gothic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 20.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8610120292349216,
+    "S3_hapax": 0.69747150997151,
+    "S9_top50_mi": 0.13289547098621132,
+    "S10_redup": 0.0011052892142143311,
+    "S11u": 2.9601517427579727,
+    "S12u": 0.6999863550414048
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 10.92
+  },
+  "gpewiki": {
+   "name": "Ghanaian Pidgin",
+   "unseg_share": 0.0,
+   "median_article_tokens": 156.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9235510814828936,
+    "S3_hapax": 0.5438956197576887,
+    "S9_top50_mi": 0.43105954769476335,
+    "S10_redup": 0.000693566291053804,
+    "S11u": 1.517443304877035,
+    "S12u": 0.62948388608018
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 18.5
+  },
+  "gucwiki": {
+   "name": "Wayuu",
+   "unseg_share": 0.0,
+   "median_article_tokens": 126.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.963880429337658,
+    "S3_hapax": 0.7151821509499738,
+    "S9_top50_mi": 0.1799271674860163,
+    "S10_redup": 0.000424779594339173,
+    "S11u": 3.290079117215795,
+    "S12u": 0.7318887481936844
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 9.53
+  },
+  "gurwiki": {
+   "name": "Frafra",
+   "unseg_share": 0.0,
+   "median_article_tokens": 147.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0628723505608302,
+    "S3_hapax": 0.5709963695038321,
+    "S9_top50_mi": 0.41571726350915555,
+    "S10_redup": 0.00829004867964798,
+    "S11u": 1.6962560496234695,
+    "S12u": 0.7810000107002727
+   },
+   "inside": [
+    "S2_zipf",
+    "S10_redup"
+   ],
+   "stub_flag": false,
+   "dist": 15.32
+  },
+  "guwiki": {
+   "name": "Gujarati",
+   "unseg_share": 0.0,
+   "median_article_tokens": 191.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.845968129508794,
+    "S3_hapax": 0.6561169183120402,
+    "S9_top50_mi": 0.1315256672255663,
+    "S10_redup": 0.0019435770398999834,
+    "S11u": 2.602057836246605,
+    "S12u": 0.6210107430056294
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 11.08
+  },
+  "guwwiki": {
+   "name": "Gun",
+   "unseg_share": 0.0,
+   "median_article_tokens": 143.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0205582212356787,
+    "S3_hapax": 0.5797101449275363,
+    "S9_top50_mi": 0.433728116756787,
+    "S10_redup": 0.00197670402339326,
+    "S11u": 1.8149474631804017,
+    "S12u": 0.6738203609476047
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 17.23
+  },
+  "gvwiki": {
+   "name": "Manx",
+   "unseg_share": 0.0,
+   "median_article_tokens": 99.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0049756540478982,
+    "S3_hapax": 0.5604538690476191,
+    "S9_top50_mi": 0.30593103140932415,
+    "S10_redup": 0.0009480708258711,
+    "S11u": 1.6439123286979689,
+    "S12u": 0.6915124225991419
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 12.84
+  },
+  "hakwiki": {
+   "name": "Hakka Chinese",
+   "unseg_share": 0.002,
+   "median_article_tokens": 69.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.358912037080817,
+    "S3_hapax": 0.4149286498353458,
+    "S9_top50_mi": 0.24689504434304943,
+    "S10_redup": 0.004253037666435183,
+    "S11u": 2.0939640519526406,
+    "S12u": 0.7230728487488435
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 14.4
+  },
+  "hawiki": {
+   "name": "Hausa",
+   "unseg_share": 0.0,
+   "median_article_tokens": 287.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9457014165252037,
+    "S3_hapax": 0.5088995215311005,
+    "S9_top50_mi": 0.29584812776832237,
+    "S10_redup": 0.00481343766235929,
+    "S11u": 1.699582902712481,
+    "S12u": 0.8238403146003632
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 11.93
+  },
+  "hawwiki": {
+   "name": "Hawaiian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 16.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.4831215301840837,
+    "S3_hapax": 0.6179591836734694,
+    "S9_top50_mi": 1.6830340790560383,
+    "S10_redup": 0.0011821366454877174,
+    "S11u": 1.5350361845122291,
+    "S12u": 0.7356392653236544
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 73.87
+  },
+  "hewiki": {
+   "name": "Hebrew",
+   "unseg_share": 0.0,
+   "median_article_tokens": 828.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7281225501963599,
+    "S3_hapax": 0.6477686887503037,
+    "S9_top50_mi": 0.08671535220242658,
+    "S10_redup": 0.00035171483274218813,
+    "S11u": 2.7600504133099295,
+    "S12u": 0.6526810299786207
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 15.34
+  },
+  "hifwiki": {
+   "name": "Fiji Hindi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 33.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1126148979981896,
+    "S3_hapax": 0.5782095425479586,
+    "S9_top50_mi": 0.711960127216052,
+    "S10_redup": 0.0019378831344970026,
+    "S11u": 1.6679094740843203,
+    "S12u": 0.6637537560297488
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 29.07
+  },
+  "hiwiki": {
+   "name": "Hindi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 717.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9213368270752437,
+    "S3_hapax": 0.5531177829099307,
+    "S9_top50_mi": 0.3114224200008627,
+    "S10_redup": 0.0031121466320313275,
+    "S11u": 1.7655413918779097,
+    "S12u": 0.7031513667754431
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.29
+  },
+  "hrwiki": {
+   "name": "Croatian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 3060.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7843961440447806,
+    "S3_hapax": 0.6596536796536796,
+    "S9_top50_mi": 0.12196483799457791,
+    "S10_redup": 0.0006447410090444772,
+    "S11u": 1.744267532305596,
+    "S12u": 0.62427855076746
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.71
+  },
+  "hsbwiki": {
+   "name": "Upper Sorbian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 99.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8273621408379942,
+    "S3_hapax": 0.6606093979441997,
+    "S9_top50_mi": 0.15118598826925822,
+    "S10_redup": 0.0004848252434439596,
+    "S11u": 1.7027293513424944,
+    "S12u": 0.7209087139318254
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.65
+  },
+  "htwiki": {
+   "name": "Haitian Creole",
+   "unseg_share": 0.0,
+   "median_article_tokens": 36.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.966070030724156,
+    "S3_hapax": 0.5563540090771558,
+    "S9_top50_mi": 0.3379164431149704,
+    "S10_redup": 0.0018751781547939608,
+    "S11u": 1.6768225132791554,
+    "S12u": 0.7241510171775757
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 14.0
+  },
+  "huwiki": {
+   "name": "Hungarian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 684.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7521804944773024,
+    "S3_hapax": 0.6855297816297051,
+    "S9_top50_mi": 0.11098833407173442,
+    "S10_redup": 0.0005629365311056863,
+    "S11u": 1.3789377204496722,
+    "S12u": 0.6877448450263209
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.83
+  },
+  "hywiki": {
+   "name": "Armenian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1216.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.786500429043164,
+    "S3_hapax": 0.6488724453840733,
+    "S9_top50_mi": 0.10644556759568724,
+    "S10_redup": 0.000692026864090084,
+    "S11u": 1.9725620993717836,
+    "S12u": 0.6495254168815624
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.46
+  },
+  "hywwiki": {
+   "name": "Western Armenian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 11.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0056914919416322,
+    "S3_hapax": 0.6937714463970052,
+    "S9_top50_mi": 1.314261192572834,
+    "S10_redup": 0.008884413986626575,
+    "S11u": 3.5824360280606915,
+    "S12u": 0.6780729643198412
+   },
+   "inside": [
+    "S3_hapax",
+    "S10_redup"
+   ],
+   "stub_flag": true,
+   "dist": 55.38
+  },
+  "iawiki": {
+   "name": "Interlingua",
+   "unseg_share": 0.0,
+   "median_article_tokens": 69.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8595300713931371,
+    "S3_hapax": 0.6064733648010789,
+    "S9_top50_mi": 0.3449313088872287,
+    "S10_redup": 0.0006802004407932454,
+    "S11u": 1.3705515274888525,
+    "S12u": 0.7167996226091221
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 16.42
+  },
+  "ibawiki": {
+   "name": "Iban",
+   "unseg_share": 0.0,
+   "median_article_tokens": 88.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9868222470596723,
+    "S3_hapax": 0.539884177096955,
+    "S9_top50_mi": 0.2973558895952389,
+    "S10_redup": 0.0038855230220456722,
+    "S11u": 2.2696781410760587,
+    "S12u": 0.750613428497565
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 11.42
+  },
+  "idwiki": {
+   "name": "Indonesian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 2129.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9206095079490385,
+    "S3_hapax": 0.5236233854520734,
+    "S9_top50_mi": 0.20333455331153627,
+    "S10_redup": 0.011049156994044686,
+    "S11u": 2.90396577844918,
+    "S12u": 0.829021751756832
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 8.61
+  },
+  "iewiki": {
+   "name": "Interlingue",
+   "unseg_share": 0.0,
+   "median_article_tokens": 27.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0078099760879131,
+    "S3_hapax": 0.6487718782173849,
+    "S9_top50_mi": 0.8500164177432614,
+    "S10_redup": 0.0014854274015790498,
+    "S11u": 1.5405048894607039,
+    "S12u": 0.6102550707774724
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 35.26
+  },
+  "iglwiki": {
+   "name": "Igala",
+   "unseg_share": 0.0,
+   "median_article_tokens": 238.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9650385803752898,
+    "S3_hapax": 0.592902832774901,
+    "S9_top50_mi": 0.2935034379586924,
+    "S10_redup": 0.002444433228528875,
+    "S11u": 3.3648782672748987,
+    "S12u": 0.6955767671037588
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 11.95
+  },
+  "igwiki": {
+   "name": "Igbo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 36.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0254514481437493,
+    "S3_hapax": 0.5690826727066818,
+    "S9_top50_mi": 0.4515891558925133,
+    "S10_redup": 0.006111894191472102,
+    "S11u": 2.2355202300339925,
+    "S12u": 0.762145931344639
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 17.03
+  },
+  "ikwiki": {
+   "name": "Inupiaq",
+   "unseg_share": 0.0,
+   "median_article_tokens": 10.0,
+   "tokens": 12549,
+   "excluded": "too short (12549)"
+  },
+  "ilowiki": {
+   "name": "Iloko",
+   "unseg_share": 0.0,
+   "median_article_tokens": 126.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9625750811698602,
+    "S3_hapax": 0.6399804337192239,
+    "S9_top50_mi": 0.6349228863780524,
+    "S10_redup": 0.0017558084226298564,
+    "S11u": 1.2353256314112067,
+    "S12u": 0.7672304715132637
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 26.14
+  },
+  "inhwiki": {
+   "name": "Ingush",
+   "unseg_share": 0.0,
+   "median_article_tokens": 35.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8634096775501904,
+    "S3_hapax": 0.6658336665333866,
+    "S9_top50_mi": 0.10710254704104966,
+    "S10_redup": 0.0032935541801765588,
+    "S11u": 3.6376229007569503,
+    "S12u": 0.8502572014173108
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 9.73
+  },
+  "iowiki": {
+   "name": "Ido",
+   "unseg_share": 0.0,
+   "median_article_tokens": 153.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9349326115928097,
+    "S3_hapax": 0.6031874662344678,
+    "S9_top50_mi": 0.43299281471531836,
+    "S10_redup": 0.0008364015984358182,
+    "S11u": 2.1018826356902327,
+    "S12u": 0.6563138908716054
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 18.15
+  },
+  "isvwiki": {
+   "name": "Interslavic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 125.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.800306283480844,
+    "S3_hapax": 0.6983648557003995,
+    "S9_top50_mi": 0.1356789843912517,
+    "S10_redup": 0.0004953857816863892,
+    "S11u": 1.956025032142948,
+    "S12u": 0.6668166356720278
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.25
+  },
+  "iswiki": {
+   "name": "Icelandic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 769.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8669516284316189,
+    "S3_hapax": 0.6569886670264437,
+    "S9_top50_mi": 0.1854010371249336,
+    "S10_redup": 0.00046816569219579633,
+    "S11u": 1.4281735130330253,
+    "S12u": 0.6901975005476518
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.21
+  },
+  "itwiki": {
+   "name": "Italian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 35.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8746714556420283,
+    "S3_hapax": 0.6175779939617578,
+    "S9_top50_mi": 0.19675336725978368,
+    "S10_redup": 0.0002813290226477607,
+    "S11u": 1.5649786192554125,
+    "S12u": 0.7238742332532193
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.23
+  },
+  "iuwiki": {
+   "name": "Inuktitut",
+   "unseg_share": 0.0,
+   "median_article_tokens": 18.0,
+   "tokens": 19982,
+   "excluded": "too short (19982)"
+  },
+  "jamwiki": {
+   "name": "Jamaican Creole English",
+   "unseg_share": 0.0,
+   "median_article_tokens": 48.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8730449766318351,
+    "S3_hapax": 0.5887767220902613,
+    "S9_top50_mi": 0.5195380291054963,
+    "S10_redup": 0.002181783867848686,
+    "S11u": 1.5222687659989624,
+    "S12u": 0.7274801543269348
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 22.13
+  },
+  "jawiki": {
+   "name": "Japanese",
+   "unseg_share": 0.904,
+   "median_article_tokens": 96.5,
+   "excluded": "unsegmented script"
+  },
+  "jbowiki": {
+   "name": "Lojban",
+   "unseg_share": 0.0,
+   "median_article_tokens": 67.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.031118513735569,
+    "S3_hapax": 0.5549033993641477,
+    "S9_top50_mi": 0.5800860762015997,
+    "S10_redup": 0.0024951851121998527,
+    "S11u": 1.9865653251832989,
+    "S12u": 0.7365729717859401
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 23.21
+  },
+  "jvwiki": {
+   "name": "Javanese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 137.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.875603152644708,
+    "S3_hapax": 0.5955692307692307,
+    "S9_top50_mi": 0.1539725795947349,
+    "S10_redup": 0.01355645183869266,
+    "S11u": 3.5755667494655534,
+    "S12u": 0.829478851038964
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 9.43
+  },
+  "kaawiki": {
+   "name": "Kara-Kalpak",
+   "unseg_share": 0.0,
+   "median_article_tokens": 183.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7474743538340795,
+    "S3_hapax": 0.6381613183000867,
+    "S9_top50_mi": 0.04166268288753339,
+    "S10_redup": 0.0009397197273664998,
+    "S11u": 4.302160009904309,
+    "S12u": 0.7371527317071661
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.87
+  },
+  "kabwiki": {
+   "name": "Kabyle",
+   "unseg_share": 0.0,
+   "median_article_tokens": 186.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9220459033359297,
+    "S3_hapax": 0.6111709493768273,
+    "S9_top50_mi": 0.3212105392731505,
+    "S10_redup": 0.002319949720394911,
+    "S11u": 1.3458504833790073,
+    "S12u": 0.794660261544609
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.92
+  },
+  "kaiwiki": {
+   "name": "Karekare",
+   "unseg_share": 0.0,
+   "median_article_tokens": 14.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.165182734923913,
+    "S3_hapax": 0.6063224446786091,
+    "S9_top50_mi": 1.1429055351147974,
+    "S10_redup": 0.0029591627266107377,
+    "S11u": 1.9607602940725173,
+    "S12u": 0.752895765011548
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 48.03
+  },
+  "kajwiki": {
+   "name": "Jju",
+   "unseg_share": 0.0,
+   "median_article_tokens": 71.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.069019090957826,
+    "S3_hapax": 0.5987332339791356,
+    "S9_top50_mi": 0.37966122012214204,
+    "S10_redup": 0.0024805035493329934,
+    "S11u": 1.916049571618846,
+    "S12u": 0.7718184002348757
+   },
+   "inside": [
+    "S2_zipf"
+   ],
+   "stub_flag": false,
+   "dist": 14.63
+  },
+  "kawiki": {
+   "name": "Georgian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 101.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7444249836624203,
+    "S3_hapax": 0.6704459561602419,
+    "S9_top50_mi": 0.05057090507828944,
+    "S10_redup": 0.0006920889001743321,
+    "S11u": 2.5582738081588032,
+    "S12u": 0.684717667175743
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 14.72
+  },
+  "kbdwiki": {
+   "name": "Kabardian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 100.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7906347847454501,
+    "S3_hapax": 0.7252389065856729,
+    "S9_top50_mi": 0.0744319332136988,
+    "S10_redup": 0.001080455745756306,
+    "S11u": 3.2617608006765444,
+    "S12u": 0.8593295477789545
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 12.87
+  },
+  "kbpwiki": {
+   "name": "Kabiye",
+   "unseg_share": 0.0,
+   "median_article_tokens": 247.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9942291224933619,
+    "S3_hapax": 0.6080287206266318,
+    "S9_top50_mi": 0.27276811492774256,
+    "S10_redup": 0.006830094915844724,
+    "S11u": 1.9970342185354115,
+    "S12u": 0.7391202400000125
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 9.67
+  },
+  "kcgwiki": {
+   "name": "Tyap",
+   "unseg_share": 0.0,
+   "median_article_tokens": 53.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1354910757682957,
+    "S3_hapax": 0.5845765917209498,
+    "S9_top50_mi": 0.5193602505924207,
+    "S10_redup": 0.001515521713141015,
+    "S11u": 1.927062974681091,
+    "S12u": 0.7314333636360356
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 20.86
+  },
+  "kgewiki": {
+   "name": "Komering",
+   "unseg_share": 0.0,
+   "median_article_tokens": 18.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.03223902503612,
+    "S3_hapax": 0.5431918008784773,
+    "S9_top50_mi": 1.3721265144323624,
+    "S10_redup": 0.0055873730754295095,
+    "S11u": 1.5386371885166026,
+    "S12u": 0.7556813270592752
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 58.08
+  },
+  "kgwiki": {
+   "name": "Kongo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 12.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9683627076642928,
+    "S3_hapax": 0.5905273765535775,
+    "S9_top50_mi": 0.6901086479165444,
+    "S10_redup": 0.005542493223761058,
+    "S11u": 1.9284892237112112,
+    "S12u": 0.7057030300487193
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 27.87
+  },
+  "kiwiki": {
+   "name": "Kikuyu",
+   "unseg_share": 0.0,
+   "median_article_tokens": 14.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9440036544298319,
+    "S3_hapax": 0.6515580736543909,
+    "S9_top50_mi": 1.3001715189004317,
+    "S10_redup": 0.0019070852841041755,
+    "S11u": 2.6279512161466196,
+    "S12u": 0.6558824711666107
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 55.22
+  },
+  "kkwiki": {
+   "name": "Kazakh",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1832.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7540916954014328,
+    "S3_hapax": 0.6129063750854242,
+    "S9_top50_mi": 0.06272656617184819,
+    "S10_redup": 0.0013552473721408628,
+    "S11u": 5.78021166855187,
+    "S12u": 0.8348350580623419
+   },
+   "inside": [
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 15.41
+  },
+  "kmwiki": {
+   "name": "Khmer",
+   "unseg_share": 0.958,
+   "median_article_tokens": 185.0,
+   "excluded": "unsegmented script"
+  },
+  "kncwiki": {
+   "name": "Central Kanuri",
+   "unseg_share": 0.0,
+   "median_article_tokens": 162.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9025657844996453,
+    "S3_hapax": 0.6277681015177905,
+    "S9_top50_mi": 0.23640759960755786,
+    "S10_redup": 0.0034841470902812702,
+    "S11u": 2.499906907584281,
+    "S12u": 0.8602169121602388
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 10.73
+  },
+  "knwiki": {
+   "name": "Kannada",
+   "unseg_share": 0.0,
+   "median_article_tokens": 451.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7450098922924259,
+    "S3_hapax": 0.6977706775107109,
+    "S9_top50_mi": 0.060876822190829516,
+    "S10_redup": 0.0013047783441438572,
+    "S11u": 5.211553327009565,
+    "S12u": 0.8303237792301256
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.22
+  },
+  "koiwiki": {
+   "name": "Komi-Permyak",
+   "unseg_share": 0.007,
+   "median_article_tokens": 34.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8858013265361251,
+    "S3_hapax": 0.645357026763463,
+    "S9_top50_mi": 0.33938870399841276,
+    "S10_redup": 0.002512658222436535,
+    "S11u": 3.2199037455979194,
+    "S12u": 0.9246303740992023
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u",
+    "S12u"
+   ],
+   "stub_flag": true,
+   "dist": 14.69
+  },
+  "kowiki": {
+   "name": "Korean",
+   "unseg_share": 0.021,
+   "median_article_tokens": 782.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7454678492263551,
+    "S3_hapax": 0.7024923181973369,
+    "S9_top50_mi": 0.08974703914660347,
+    "S10_redup": 0.0010685280712655887,
+    "S11u": 7.122750660755041,
+    "S12u": 0.8069767698572122
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 17.13
+  },
+  "krcwiki": {
+   "name": "Karachay-Balkar",
+   "unseg_share": 0.0,
+   "median_article_tokens": 7.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8120125772972013,
+    "S3_hapax": 0.6709197235513025,
+    "S9_top50_mi": 0.2509268482216061,
+    "S10_redup": 0.0022043379548128145,
+    "S11u": 5.241843600853296,
+    "S12u": 0.6557218742117857
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 14.93
+  },
+  "kshwiki": {
+   "name": "Colognian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 94.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9694270779652955,
+    "S3_hapax": 0.7036169128884361,
+    "S9_top50_mi": 0.12593683088213145,
+    "S10_redup": 0.0013549198678122554,
+    "S11u": 2.2092734873111923,
+    "S12u": 0.7535404712620214
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 8.05
+  },
+  "kswiki": {
+   "name": "Kashmiri",
+   "unseg_share": 0.0,
+   "median_article_tokens": 16.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8061933602479913,
+    "S3_hapax": 0.6862761030307954,
+    "S9_top50_mi": 0.120376580499517,
+    "S10_redup": 0.0019226919363517054,
+    "S11u": 3.5261843766547827,
+    "S12u": 0.6673815002139954
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.29
+  },
+  "kuswiki": {
+   "name": "Kusaal",
+   "unseg_share": 0.0,
+   "median_article_tokens": 448.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0398209634801077,
+    "S3_hapax": 0.5142156862745098,
+    "S9_top50_mi": 0.3838005860109212,
+    "S10_redup": 0.0023439872977579854,
+    "S11u": 1.8089589516550701,
+    "S12u": 0.6907059369380625
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.11
+  },
+  "kuwiki": {
+   "name": "Kurdish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 537.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9769680711436908,
+    "S3_hapax": 0.610889963036679,
+    "S9_top50_mi": 0.3048875238329935,
+    "S10_redup": 0.0010185941734459183,
+    "S11u": 1.6490616765772625,
+    "S12u": 0.688449655451159
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 12.98
+  },
+  "kvwiki": {
+   "name": "Komi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 15.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8222523058169345,
+    "S3_hapax": 0.6453164795773983,
+    "S9_top50_mi": 0.397544745595513,
+    "S10_redup": 0.00244289800055001,
+    "S11u": 5.166275278604011,
+    "S12u": 0.7493651507905117
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 18.76
+  },
+  "kwwiki": {
+   "name": "Cornish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 85.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9163211960397902,
+    "S3_hapax": 0.589171974522293,
+    "S9_top50_mi": 0.29196181571185637,
+    "S10_redup": 0.0012988959792999328,
+    "S11u": 1.5283332467401973,
+    "S12u": 0.6715751195276756
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.42
+  },
+  "kywiki": {
+   "name": "Kyrgyz",
+   "unseg_share": 0.0,
+   "median_article_tokens": 316.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7503043919442584,
+    "S3_hapax": 0.6149436455499417,
+    "S9_top50_mi": 0.07637341157032308,
+    "S10_redup": 0.0013118030049353777,
+    "S11u": 4.784313612882623,
+    "S12u": 0.8734979443923455
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 14.74
+  },
+  "ladwiki": {
+   "name": "Ladino",
+   "unseg_share": 0.0,
+   "median_article_tokens": 139.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8548784277030976,
+    "S3_hapax": 0.6431148876731463,
+    "S9_top50_mi": 0.3146726435935035,
+    "S10_redup": 0.0005173602520466511,
+    "S11u": 1.3462316981782745,
+    "S12u": 0.7200739547925431
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.61
+  },
+  "lawiki": {
+   "name": "Latin",
+   "unseg_share": 0.0,
+   "median_article_tokens": 155.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7684374598687006,
+    "S3_hapax": 0.6771825076649992,
+    "S9_top50_mi": 0.12301401147234177,
+    "S10_redup": 0.0013224961515161105,
+    "S11u": 2.6784642697542296,
+    "S12u": 0.7735156018612828
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 13.64
+  },
+  "lbewiki": {
+   "name": "Lak",
+   "unseg_share": 0.0,
+   "median_article_tokens": 10.0,
+   "tokens": 21473,
+   "excluded": "too short (21473)"
+  },
+  "lbwiki": {
+   "name": "Luxembourgish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 39.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0206115210589448,
+    "S3_hapax": 0.6604559941162049,
+    "S9_top50_mi": 0.4938003206222173,
+    "S10_redup": 0.0006374112990581144,
+    "S11u": 2.306277762067085,
+    "S12u": 0.8640025463175777
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 19.84
+  },
+  "lezwiki": {
+   "name": "Lezghian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 15.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8213702946930753,
+    "S3_hapax": 0.6417834134369568,
+    "S9_top50_mi": 0.09327443442294314,
+    "S10_redup": 0.0037103631138839404,
+    "S11u": 3.8826751675148556,
+    "S12u": 0.8132483184977564
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 11.08
+  },
+  "lfnwiki": {
+   "name": "Lingua Franca Nova",
+   "unseg_share": 0.0,
+   "median_article_tokens": 298.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9552526108367306,
+    "S3_hapax": 0.5618242579123255,
+    "S9_top50_mi": 0.4625314067598428,
+    "S10_redup": 0.0011430494432726824,
+    "S11u": 1.372366030202546,
+    "S12u": 0.6818002023095883
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 19.25
+  },
+  "lgwiki": {
+   "name": "Ganda",
+   "unseg_share": 0.0,
+   "median_article_tokens": 11.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8050839591213123,
+    "S3_hapax": 0.683848498040923,
+    "S9_top50_mi": 0.11582171352677234,
+    "S10_redup": 0.0014841412419292488,
+    "S11u": 2.2898445006218116,
+    "S12u": 0.6991655202273139
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.44
+  },
+  "lijwiki": {
+   "name": "Ligurian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 163.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8964492983136769,
+    "S3_hapax": 0.6772234273318872,
+    "S9_top50_mi": 0.2441943737290925,
+    "S10_redup": 0.00667958667057366,
+    "S11u": 1.40504625046703,
+    "S12u": 0.8772626442119961
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.75
+  },
+  "liwiki": {
+   "name": "Limburgish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 258.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9930759528831561,
+    "S3_hapax": 0.6345425013535463,
+    "S9_top50_mi": 0.2435385179144408,
+    "S10_redup": 0.0006095417392075703,
+    "S11u": 1.3813863942672076,
+    "S12u": 0.7196453486973043
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.12
+  },
+  "lldwiki": {
+   "name": "Ladin",
+   "unseg_share": 0.0,
+   "median_article_tokens": 68.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9485469251188231,
+    "S3_hapax": 0.6469745398434916,
+    "S9_top50_mi": 0.19268847073459996,
+    "S10_redup": 0.002932330835544517,
+    "S11u": 2.7372647347552683,
+    "S12u": 0.82474589041485
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 8.68
+  },
+  "lmowiki": {
+   "name": "Lombard",
+   "unseg_share": 0.0,
+   "median_article_tokens": 132.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9275007027135297,
+    "S3_hapax": 0.653841364711742,
+    "S9_top50_mi": 0.3619139504861277,
+    "S10_redup": 0.0003754499043567626,
+    "S11u": 1.3953239109194102,
+    "S12u": 0.7620488686405696
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.88
+  },
+  "lnwiki": {
+   "name": "Lingala",
+   "unseg_share": 0.0,
+   "median_article_tokens": 24.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9222857869543817,
+    "S3_hapax": 0.5986862683766031,
+    "S9_top50_mi": 0.2784679641955014,
+    "S10_redup": 0.0027852922571119493,
+    "S11u": 1.8134419767736158,
+    "S12u": 0.7888093266886682
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 12.13
+  },
+  "lowiki": {
+   "name": "Lao",
+   "unseg_share": 0.969,
+   "median_article_tokens": 33.5,
+   "excluded": "unsegmented script"
+  },
+  "ltgwiki": {
+   "name": "Latgalian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 37.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7902382699319405,
+    "S3_hapax": 0.6742029928432011,
+    "S9_top50_mi": 0.06379707222753893,
+    "S10_redup": 0.001401673240780897,
+    "S11u": 3.2660404932978353,
+    "S12u": 0.7674709419391603
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 12.82
+  },
+  "ltwiki": {
+   "name": "Lithuanian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 456.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7870164256119873,
+    "S3_hapax": 0.6706910246227165,
+    "S9_top50_mi": 0.08906686933590675,
+    "S10_redup": 0.0007060853937138536,
+    "S11u": 3.005060582791675,
+    "S12u": 0.7211604420362531
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 13.19
+  },
+  "lvwiki": {
+   "name": "Latvian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 327.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7714198441436172,
+    "S3_hapax": 0.6452717158750535,
+    "S9_top50_mi": 0.08375777588381954,
+    "S10_redup": 0.0007745763943001844,
+    "S11u": 2.259936593311243,
+    "S12u": 0.697777014885331
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 13.76
+  },
+  "madwiki": {
+   "name": "Madurese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 30.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8822181808148821,
+    "S3_hapax": 0.630032021957914,
+    "S9_top50_mi": 0.34760505016901927,
+    "S10_redup": 0.005077121439419977,
+    "S11u": 2.57234545111525,
+    "S12u": 0.757695813359183
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 14.52
+  },
+  "magwiki": {
+   "name": "Magahi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 62.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8551834822476748,
+    "S3_hapax": 0.6235516934046346,
+    "S9_top50_mi": 0.24829599756702425,
+    "S10_redup": 0.0019651390595437994,
+    "S11u": 2.714949823780119,
+    "S12u": 0.6876475354025328
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 12.86
+  },
+  "maiwiki": {
+   "name": "Maithili",
+   "unseg_share": 0.0,
+   "median_article_tokens": 14.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8715009751515826,
+    "S3_hapax": 0.6632375776397516,
+    "S9_top50_mi": 0.16750854996175882,
+    "S10_redup": 0.002577883602456352,
+    "S11u": 3.817554546916114,
+    "S12u": 0.7550047959723879
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 10.56
+  },
+  "map_bmswiki": {
+   "name": "Banyumasan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 91.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8307346394903824,
+    "S3_hapax": 0.529028603794959,
+    "S9_top50_mi": 0.15686908083886433,
+    "S10_redup": 0.014781595246582298,
+    "S11u": 4.572019918689661,
+    "S12u": 0.9179380902621594
+   },
+   "inside": [
+    "S12u"
+   ],
+   "stub_flag": false,
+   "dist": 11.88
+  },
+  "mdfwiki": {
+   "name": "Moksha",
+   "unseg_share": 0.0,
+   "median_article_tokens": 38.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8172427340828854,
+    "S3_hapax": 0.6692378636706632,
+    "S9_top50_mi": 0.06405465148800217,
+    "S10_redup": 0.0011150687102225148,
+    "S11u": 5.0329518780938765,
+    "S12u": 0.8219899661432915
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 12.9
+  },
+  "mgwiki": {
+   "name": "Malagasy",
+   "unseg_share": 0.0,
+   "median_article_tokens": 236.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0062420739563256,
+    "S3_hapax": 0.5723502304147465,
+    "S9_top50_mi": 0.4919696031107293,
+    "S10_redup": 0.0007736709478190396,
+    "S11u": 1.415100717419999,
+    "S12u": 0.7561847070327455
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 20.11
+  },
+  "mhrwiki": {
+   "name": "Eastern Mari",
+   "unseg_share": 0.0,
+   "median_article_tokens": 40.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.053450113103757,
+    "S3_hapax": 0.6425082716243895,
+    "S9_top50_mi": 2.278373634144449,
+    "S10_redup": 0.0008757432418651252,
+    "S11u": 1.8089085510572949,
+    "S12u": 0.331032446759036
+   },
+   "inside": [
+    "S2_zipf",
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 98.87
+  },
+  "minwiki": {
+   "name": "Minangkabau",
+   "unseg_share": 0.0,
+   "median_article_tokens": 56.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8878031600118591,
+    "S3_hapax": 0.5568566591422122,
+    "S9_top50_mi": 0.17220689408610024,
+    "S10_redup": 0.010087023360922709,
+    "S11u": 2.9101086029617735,
+    "S12u": 0.8529871947503924
+   },
+   "inside": [
+    "S10_redup",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 8.6
+  },
+  "miwiki": {
+   "name": "Māori",
+   "unseg_share": 0.0,
+   "median_article_tokens": 26.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1416822766831538,
+    "S3_hapax": 0.540765391014975,
+    "S9_top50_mi": 0.6056082715846249,
+    "S10_redup": 0.0016810516298001712,
+    "S11u": 1.4290757561705387,
+    "S12u": 0.7865298592054967
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 24.66
+  },
+  "mkwiki": {
+   "name": "Macedonian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 994.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8467675245708458,
+    "S3_hapax": 0.6375039863931116,
+    "S9_top50_mi": 0.24966541397832331,
+    "S10_redup": 0.0008438953758553008,
+    "S11u": 1.578027931256906,
+    "S12u": 0.7103819016068121
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.81
+  },
+  "mlwiki": {
+   "name": "Malayalam",
+   "unseg_share": 0.0,
+   "median_article_tokens": 461.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7041905503859374,
+    "S3_hapax": 0.757453115202645,
+    "S9_top50_mi": 0.035889064956518335,
+    "S10_redup": 0.0009884861087312744,
+    "S11u": 7.527528481272028,
+    "S12u": 0.7869266049447822
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 18.99
+  },
+  "mniwiki": {
+   "name": "Manipuri",
+   "unseg_share": 0.0,
+   "median_article_tokens": 20.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7748625294665729,
+    "S3_hapax": 0.6466627634660421,
+    "S9_top50_mi": 0.08246090800573953,
+    "S10_redup": 0.001881186715382973,
+    "S11u": 3.919135204537321,
+    "S12u": 0.7770635936662905
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 13.3
+  },
+  "mnwiki": {
+   "name": "Mongolian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 293.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7825854496315209,
+    "S3_hapax": 0.5917115974204461,
+    "S9_top50_mi": 0.07477663996315093,
+    "S10_redup": 0.0011158215876671677,
+    "S11u": 5.02729219485989,
+    "S12u": 0.7956834946214616
+   },
+   "inside": [
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 14.0
+  },
+  "mnwwiki": {
+   "name": "Mon",
+   "unseg_share": 0.729,
+   "median_article_tokens": 392.0,
+   "excluded": "unsegmented script"
+  },
+  "moswiki": {
+   "name": "Mossi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 105.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0414637700921936,
+    "S3_hapax": 0.5613922699124493,
+    "S9_top50_mi": 0.6220741657020304,
+    "S10_redup": 0.0066341958825076415,
+    "S11u": 1.7719936453327403,
+    "S12u": 0.8263470664686041
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 24.51
+  },
+  "mrjwiki": {
+   "name": "Western Mari",
+   "unseg_share": 0.0,
+   "median_article_tokens": 53.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8283047884265757,
+    "S3_hapax": 0.6698205837722039,
+    "S9_top50_mi": 0.1176852832827076,
+    "S10_redup": 0.0006693629957514771,
+    "S11u": 2.408200539679401,
+    "S12u": 0.76506747762978
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.0
+  },
+  "mrwiki": {
+   "name": "Marathi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 406.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7971218366935119,
+    "S3_hapax": 0.6682583563709473,
+    "S9_top50_mi": 0.05814376408052436,
+    "S10_redup": 0.0014332959768413704,
+    "S11u": 4.520680280925227,
+    "S12u": 0.748538951830385
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.09
+  },
+  "mswiki": {
+   "name": "Malay",
+   "unseg_share": 0.0,
+   "median_article_tokens": 822.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8532873124959303,
+    "S3_hapax": 0.4908925318761385,
+    "S9_top50_mi": 0.16361143896733354,
+    "S10_redup": 0.010869446369697158,
+    "S11u": 2.784793016778417,
+    "S12u": 0.8477834890340404
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 9.87
+  },
+  "mtwiki": {
+   "name": "Maltese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 455.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9156228987861925,
+    "S3_hapax": 0.5732427643236858,
+    "S9_top50_mi": 0.23547971076874877,
+    "S10_redup": 0.0009024255122388197,
+    "S11u": 1.5255959680130295,
+    "S12u": 0.6584435223199213
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 12.02
+  },
+  "mwlwiki": {
+   "name": "Mirandese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 481.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.889592863720726,
+    "S3_hapax": 0.599805798307671,
+    "S9_top50_mi": 0.32193978592180456,
+    "S10_redup": 0.0013366747232919605,
+    "S11u": 1.3647159432411697,
+    "S12u": 0.7373339679214269
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 14.87
+  },
+  "myvwiki": {
+   "name": "Erzya",
+   "unseg_share": 0.0,
+   "median_article_tokens": 19.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7736399552112401,
+    "S3_hapax": 0.6590985536495123,
+    "S9_top50_mi": 0.06859834531666413,
+    "S10_redup": 0.003209415544881813,
+    "S11u": 4.902247331889778,
+    "S12u": 0.9559217392427666
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S12u"
+   ],
+   "stub_flag": true,
+   "dist": 13.4
+  },
+  "mywiki": {
+   "name": "Burmese",
+   "unseg_share": 0.991,
+   "median_article_tokens": 333.5,
+   "excluded": "unsegmented script"
+  },
+  "mznwiki": {
+   "name": "Mazanderani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 41.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9052093323173126,
+    "S3_hapax": 0.6025132275132276,
+    "S9_top50_mi": 0.2287833488474682,
+    "S10_redup": 0.001037041124593685,
+    "S11u": 2.6494520071475534,
+    "S12u": 0.7194559629562205
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 11.55
+  },
+  "nahwiki": {
+   "name": "Nahuatl",
+   "unseg_share": 0.0,
+   "median_article_tokens": 9.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8845341655056685,
+    "S3_hapax": 0.7136598189076039,
+    "S9_top50_mi": 0.28690078807184993,
+    "S10_redup": 0.0022630428284633624,
+    "S11u": 2.2074107940819565,
+    "S12u": 0.7579154188905707
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 13.17
+  },
+  "napwiki": {
+   "name": "Neapolitan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 24.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0013157306161227,
+    "S3_hapax": 0.6633405639913232,
+    "S9_top50_mi": 1.2215173994634083,
+    "S10_redup": 0.002921144553079215,
+    "S11u": 1.462069845850788,
+    "S12u": 0.7216168956597372
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 51.54
+  },
+  "nds_nlwiki": {
+   "name": "Low Saxon",
+   "unseg_share": 0.0,
+   "median_article_tokens": 320.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9256765608562344,
+    "S3_hapax": 0.6466238331919021,
+    "S9_top50_mi": 0.23679012289371934,
+    "S10_redup": 0.0006803462415347071,
+    "S11u": 1.6650142241996295,
+    "S12u": 0.689364156829375
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.78
+  },
+  "ndswiki": {
+   "name": "Low German",
+   "unseg_share": 0.0,
+   "median_article_tokens": 156.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9598710317786333,
+    "S3_hapax": 0.6541984732824427,
+    "S9_top50_mi": 0.23095965555803266,
+    "S10_redup": 0.0018212054792462126,
+    "S11u": 1.488807648687353,
+    "S12u": 0.7386309819460974
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.54
+  },
+  "newiki": {
+   "name": "Nepali",
+   "unseg_share": 0.0,
+   "median_article_tokens": 255.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7984525367916767,
+    "S3_hapax": 0.6365456105233057,
+    "S9_top50_mi": 0.08739388713309264,
+    "S10_redup": 0.0013477051697302993,
+    "S11u": 3.7472781891209013,
+    "S12u": 0.6633001960459506
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 12.75
+  },
+  "newwiki": {
+   "name": "Newari",
+   "unseg_share": 0.0,
+   "median_article_tokens": 118.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8428139269303272,
+    "S3_hapax": 0.6499500317979467,
+    "S9_top50_mi": 0.18247126124411753,
+    "S10_redup": 0.0017447917356170168,
+    "S11u": 4.225276925236533,
+    "S12u": 0.6709644909932425
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.22
+  },
+  "niawiki": {
+   "name": "Nias",
+   "unseg_share": 0.0,
+   "median_article_tokens": 145.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9465290013491227,
+    "S3_hapax": 0.5503659811781109,
+    "S9_top50_mi": 0.3067890878017142,
+    "S10_redup": 0.008718124388387595,
+    "S11u": 1.6246263409714627,
+    "S12u": 0.7987955475544418
+   },
+   "inside": [
+    "S10_redup"
+   ],
+   "stub_flag": false,
+   "dist": 11.78
+  },
+  "nlwiki": {
+   "name": "Dutch",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1333.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9092232360321247,
+    "S3_hapax": 0.6321683485109525,
+    "S9_top50_mi": 0.27375233100384677,
+    "S10_redup": 0.0006565403879515086,
+    "S11u": 1.3809773163276249,
+    "S12u": 0.6948887180886588
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.27
+  },
+  "nnwiki": {
+   "name": "Norwegian Nynorsk",
+   "unseg_share": 0.0,
+   "median_article_tokens": 64.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9942059504660322,
+    "S3_hapax": 0.6188490408673895,
+    "S9_top50_mi": 0.24074966016975888,
+    "S10_redup": 0.0005295898769149083,
+    "S11u": 1.6728346397100167,
+    "S12u": 0.6370917909191807
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.99
+  },
+  "novwiki": {
+   "name": "Novial",
+   "unseg_share": 0.0,
+   "median_article_tokens": 41.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.97437711469269,
+    "S3_hapax": 0.5962625628140703,
+    "S9_top50_mi": 0.7103702567074143,
+    "S10_redup": 0.0017382275257186292,
+    "S11u": 1.6255667389115764,
+    "S12u": 0.5818513539865338
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 29.3
+  },
+  "nowiki": {
+   "name": "Norwegian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 933.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9258658675502683,
+    "S3_hapax": 0.6307158247546085,
+    "S9_top50_mi": 0.19730380476421416,
+    "S10_redup": 0.0008795476689253323,
+    "S11u": 1.542152331724293,
+    "S12u": 0.6464515285437747
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.86
+  },
+  "nqowiki": {
+   "name": "N’Ko",
+   "unseg_share": 0.0,
+   "median_article_tokens": 667.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.030951664494975,
+    "S3_hapax": 0.5992372477355792,
+    "S9_top50_mi": 0.3511065419259318,
+    "S10_redup": 0.0012266297698389163,
+    "S11u": 1.6175256618141345,
+    "S12u": 0.7040223134564089
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 14.16
+  },
+  "nrmwiki": {
+   "name": "Norman",
+   "unseg_share": 0.0,
+   "median_article_tokens": 129.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9647869859583539,
+    "S3_hapax": 0.6301200346491771,
+    "S9_top50_mi": 0.25559171300865496,
+    "S10_redup": 0.0011870243302636845,
+    "S11u": 1.9558892923184414,
+    "S12u": 0.7651381147362281
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.24
+  },
+  "nrwiki": {
+   "name": "South Ndebele",
+   "unseg_share": 0.0,
+   "median_article_tokens": 97.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.772592244391649,
+    "S3_hapax": 0.6931826629990335,
+    "S9_top50_mi": 0.048328830454911154,
+    "S10_redup": 0.001798539435023951,
+    "S11u": 6.574848236345381,
+    "S12u": 0.7629383743572129
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.58
+  },
+  "nsowiki": {
+   "name": "Northern Sotho",
+   "unseg_share": 0.0,
+   "median_article_tokens": 17.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0904719436060721,
+    "S3_hapax": 0.5305785123966942,
+    "S9_top50_mi": 0.7925106373772434,
+    "S10_redup": 0.0030195618237633813,
+    "S11u": 1.9767729721981209,
+    "S12u": 0.8274755365442222
+   },
+   "inside": [
+    "S2_zipf"
+   ],
+   "stub_flag": true,
+   "dist": 32.37
+  },
+  "nupwiki": {
+   "name": "Nupe",
+   "unseg_share": 0.0,
+   "median_article_tokens": 71.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0434617748700183,
+    "S3_hapax": 0.6403559964983951,
+    "S9_top50_mi": 0.3561471422540743,
+    "S10_redup": 0.002771568339123709,
+    "S11u": 1.9948253992289047,
+    "S12u": 0.7025726966917061
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.62
+  },
+  "nvwiki": {
+   "name": "Navajo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 59.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0363865012018312,
+    "S3_hapax": 0.6893669330055316,
+    "S9_top50_mi": 0.4014332708067713,
+    "S10_redup": 0.0006874878862157784,
+    "S11u": 1.9842572467437227,
+    "S12u": 0.6127867928878389
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 16.18
+  },
+  "nywiki": {
+   "name": "Nyanja",
+   "unseg_share": 0.0,
+   "median_article_tokens": 11.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9288191582243689,
+    "S3_hapax": 0.6479521971866052,
+    "S9_top50_mi": 0.3648925664849864,
+    "S10_redup": 0.002206951309667812,
+    "S11u": 2.2993315229825675,
+    "S12u": 0.6959052412012071
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 15.12
+  },
+  "ocwiki": {
+   "name": "Occitan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 32.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.880116593266924,
+    "S3_hapax": 0.6070084360804673,
+    "S9_top50_mi": 0.29242341113420156,
+    "S10_redup": 0.0008115155905134654,
+    "S11u": 1.5048325941107439,
+    "S12u": 0.7872404680086875
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 14.23
+  },
+  "olowiki": {
+   "name": "Livvi-Karelian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 21.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8181276847956318,
+    "S3_hapax": 0.707468540611211,
+    "S9_top50_mi": 0.5469246032646153,
+    "S10_redup": 0.008081546227725446,
+    "S11u": 3.4685848285377134,
+    "S12u": 0.7476918151858775
+   },
+   "inside": [
+    "S3_hapax",
+    "S10_redup"
+   ],
+   "stub_flag": true,
+   "dist": 23.18
+  },
+  "omwiki": {
+   "name": "Oromo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 122.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8461990183152355,
+    "S3_hapax": 0.6391295975351434,
+    "S9_top50_mi": 0.1400826055381529,
+    "S10_redup": 0.002585059521403798,
+    "S11u": 3.290241789461166,
+    "S12u": 0.7083325686744045
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 10.85
+  },
+  "orwiki": {
+   "name": "Odia",
+   "unseg_share": 0.001,
+   "median_article_tokens": 7.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8264666470198335,
+    "S3_hapax": 0.6313645621181263,
+    "S9_top50_mi": 0.4645178244894416,
+    "S10_redup": 0.0026518050566427046,
+    "S11u": 6.679530190199756,
+    "S12u": 0.4980198476333082
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 22.16
+  },
+  "oswiki": {
+   "name": "Ossetic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 27.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8848953995684479,
+    "S3_hapax": 0.6467549241201163,
+    "S9_top50_mi": 0.23918943421980124,
+    "S10_redup": 0.0005613029699294663,
+    "S11u": 2.703211684247993,
+    "S12u": 0.7116591966533118
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 12.44
+  },
+  "pagwiki": {
+   "name": "Pangasinan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 29.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0229993703020412,
+    "S3_hapax": 0.6398725212464589,
+    "S9_top50_mi": 1.9382372136642037,
+    "S10_redup": 0.0008578883943331961,
+    "S11u": 1.2471174770926163,
+    "S12u": 0.6518938844718883
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 83.67
+  },
+  "pamwiki": {
+   "name": "Pampanga",
+   "unseg_share": 0.0,
+   "median_article_tokens": 94.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9174516608280944,
+    "S3_hapax": 0.6121482683982684,
+    "S9_top50_mi": 0.30614819517003683,
+    "S10_redup": 0.0025432353465400363,
+    "S11u": 1.6952005605628566,
+    "S12u": 0.7386893386205768
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.28
+  },
+  "papwiki": {
+   "name": "Papiamento",
+   "unseg_share": 0.0,
+   "median_article_tokens": 284.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9136575231010532,
+    "S3_hapax": 0.5631578947368421,
+    "S9_top50_mi": 0.39302145762404234,
+    "S10_redup": 0.0011376008415168051,
+    "S11u": 1.4119943809554065,
+    "S12u": 0.6840660649130825
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 17.06
+  },
+  "pawiki": {
+   "name": "Punjabi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 644.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9523128687705474,
+    "S3_hapax": 0.5564568462037638,
+    "S9_top50_mi": 0.3244592984024221,
+    "S10_redup": 0.002839475060256632,
+    "S11u": 1.932039220523511,
+    "S12u": 0.6877812945810846
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.3
+  },
+  "pcdwiki": {
+   "name": "Picard",
+   "unseg_share": 0.0,
+   "median_article_tokens": 69.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9613248597985371,
+    "S3_hapax": 0.6874055891238671,
+    "S9_top50_mi": 0.24693333741270088,
+    "S10_redup": 0.000832692330845169,
+    "S11u": 2.819291719403376,
+    "S12u": 0.7499422512018139
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 11.0
+  },
+  "pcmwiki": {
+   "name": "Nigerian Pidgin",
+   "unseg_share": 0.0,
+   "median_article_tokens": 152.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9808737086893197,
+    "S3_hapax": 0.5574153367068898,
+    "S9_top50_mi": 0.3975107037690678,
+    "S10_redup": 0.0058378014135878785,
+    "S11u": 1.947487854466459,
+    "S12u": 0.6715790853269348
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.19
+  },
+  "pdcwiki": {
+   "name": "Pennsylvania German",
+   "unseg_share": 0.0,
+   "median_article_tokens": 40.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0138147528032493,
+    "S3_hapax": 0.5937454756044592,
+    "S9_top50_mi": 0.3252788494427603,
+    "S10_redup": 0.0015121240307459278,
+    "S11u": 2.8791917753207223,
+    "S12u": 0.7192522166318883
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 12.89
+  },
+  "pflwiki": {
+   "name": "Palatine German",
+   "unseg_share": 0.0,
+   "median_article_tokens": 211.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9523191276445854,
+    "S3_hapax": 0.7258483301996598,
+    "S9_top50_mi": 0.16164733703561368,
+    "S10_redup": 0.0008099141033176114,
+    "S11u": 2.0492969526018565,
+    "S12u": 0.7025650441832578
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 9.34
+  },
+  "piwiki": {
+   "name": "Pali",
+   "unseg_share": 0.001,
+   "median_article_tokens": 20.0,
+   "tokens": 11177,
+   "excluded": "too short (11177)"
+  },
+  "plwiki": {
+   "name": "Polish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 463.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.781028095826784,
+    "S3_hapax": 0.659238387978142,
+    "S9_top50_mi": 0.0858380097744077,
+    "S10_redup": 0.00138630918301476,
+    "S11u": 1.9352984665833397,
+    "S12u": 0.7164839699091788
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 13.28
+  },
+  "pmswiki": {
+   "name": "Piedmontese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 232.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0227035075505342,
+    "S3_hapax": 0.5784894483524621,
+    "S9_top50_mi": 0.5414053740437627,
+    "S10_redup": 0.0040090936887471765,
+    "S11u": 1.225596878771215,
+    "S12u": 0.7002725503861639
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 21.51
+  },
+  "pnbwiki": {
+   "name": "Western Punjabi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 81.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9469279485479053,
+    "S3_hapax": 0.5536261491317671,
+    "S9_top50_mi": 0.6135138948230798,
+    "S10_redup": 0.0019870502042405916,
+    "S11u": 1.937830318177676,
+    "S12u": 0.6345876999275256
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 25.23
+  },
+  "pntwiki": {
+   "name": "Pontic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 36.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0490054400004476,
+    "S3_hapax": 0.6890558947862845,
+    "S9_top50_mi": 0.769319450559081,
+    "S10_redup": 0.008058079493076737,
+    "S11u": 2.017353952494954,
+    "S12u": 0.8803100990469895
+   },
+   "inside": [
+    "S3_hapax",
+    "S10_redup"
+   ],
+   "stub_flag": true,
+   "dist": 30.9
+  },
+  "pplwiki": {
+   "name": "Nawat",
+   "unseg_share": 0.0,
+   "median_article_tokens": 137.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0293805672092995,
+    "S3_hapax": 0.6106241234221599,
+    "S9_top50_mi": 0.9736761432024376,
+    "S10_redup": 0.0007249931972460147,
+    "S11u": 1.5118414221413243,
+    "S12u": 0.6520284447199066
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 40.76
+  },
+  "pswiki": {
+   "name": "Pashto",
+   "unseg_share": 0.0,
+   "median_article_tokens": 458.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9020414663580043,
+    "S3_hapax": 0.5596511436564094,
+    "S9_top50_mi": 0.2851317537973706,
+    "S10_redup": 0.000875689105450647,
+    "S11u": 1.2021334652582658,
+    "S12u": 0.6576950063378922
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.87
+  },
+  "ptwiki": {
+   "name": "Portuguese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 4838.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8921201988289155,
+    "S3_hapax": 0.5856260527793374,
+    "S9_top50_mi": 0.28383074689834603,
+    "S10_redup": 0.000292542631035494,
+    "S11u": 1.3676608604428526,
+    "S12u": 0.7425114726441344
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 14.07
+  },
+  "pwnwiki": {
+   "name": "Paiwan",
+   "unseg_share": 0.031,
+   "median_article_tokens": 361.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0857437289589105,
+    "S3_hapax": 0.6823293791403482,
+    "S9_top50_mi": 0.3871262643697147,
+    "S10_redup": 0.002592839841041482,
+    "S11u": 1.488301381322339,
+    "S12u": 0.7789518900866511
+   },
+   "inside": [
+    "S2_zipf",
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.01
+  },
+  "quwiki": {
+   "name": "Quechua",
+   "unseg_share": 0.003,
+   "median_article_tokens": 25.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.880355527382052,
+    "S3_hapax": 0.7181839753223128,
+    "S9_top50_mi": 0.3645401509121693,
+    "S10_redup": 0.002529442815931209,
+    "S11u": 5.086516789020109,
+    "S12u": 0.9156430855062957
+   },
+   "inside": [
+    "S3_hapax",
+    "S12u"
+   ],
+   "stub_flag": true,
+   "dist": 16.39
+  },
+  "rkiwiki": {
+   "name": "Arakanese",
+   "unseg_share": 0.936,
+   "median_article_tokens": 129.0,
+   "excluded": "unsegmented script"
+  },
+  "rmwiki": {
+   "name": "Romansh",
+   "unseg_share": 0.0,
+   "median_article_tokens": 39.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9489894883475433,
+    "S3_hapax": 0.573690223600457,
+    "S9_top50_mi": 0.43833042313007436,
+    "S10_redup": 0.0003169243753883408,
+    "S11u": 1.3417635326264754,
+    "S12u": 0.7232257558781057
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 18.58
+  },
+  "rmywiki": {
+   "name": "Vlax Romani",
+   "unseg_share": 0.0,
+   "median_article_tokens": 16.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.026521987967587,
+    "S3_hapax": 0.6737355271176112,
+    "S9_top50_mi": 0.6092244931578806,
+    "S10_redup": 0.002960375239104583,
+    "S11u": 2.9854178340112205,
+    "S12u": 0.7050644543239564
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 24.27
+  },
+  "rnwiki": {
+   "name": "Rundi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 7.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8964209664380439,
+    "S3_hapax": 0.6744022503516175,
+    "S9_top50_mi": 0.27725125064340334,
+    "S10_redup": 0.0023560453676876574,
+    "S11u": 4.736980888603095,
+    "S12u": 0.5883101497543661
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 13.27
+  },
+  "roa_rupwiki": {
+   "name": "Aromanian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 22.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9562823581107572,
+    "S3_hapax": 0.7038263070781813,
+    "S9_top50_mi": 0.3452351769683317,
+    "S10_redup": 0.0014015537618775453,
+    "S11u": 2.3862686814372593,
+    "S12u": 0.676516248163861
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 14.27
+  },
+  "roa_tarawiki": {
+   "name": "Tarantino",
+   "unseg_share": 0.0,
+   "median_article_tokens": 8.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9211355656721246,
+    "S3_hapax": 0.6434399689159436,
+    "S9_top50_mi": 0.44263695587562485,
+    "S10_redup": 0.004056921038026541,
+    "S11u": 1.3973544595136105,
+    "S12u": 0.7346087847812667
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 18.07
+  },
+  "rowiki": {
+   "name": "Romanian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1154.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8523925588496996,
+    "S3_hapax": 0.6077170418006431,
+    "S9_top50_mi": 0.234266732151187,
+    "S10_redup": 0.0010867405146258561,
+    "S11u": 1.5906560540752575,
+    "S12u": 0.7328126142954847
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.21
+  },
+  "rskwiki": {
+   "name": "Pannonian Rusyn",
+   "unseg_share": 0.0,
+   "median_article_tokens": 459.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8248677692404232,
+    "S3_hapax": 0.6557679874388104,
+    "S9_top50_mi": 0.1360063956063007,
+    "S10_redup": 0.00046953425924691996,
+    "S11u": 1.7147494037264455,
+    "S12u": 0.6714248505135018
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.62
+  },
+  "ruewiki": {
+   "name": "Rusyn",
+   "unseg_share": 0.0,
+   "median_article_tokens": 28.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8640407862222421,
+    "S3_hapax": 0.7467407565719171,
+    "S9_top50_mi": 0.4087101474667722,
+    "S10_redup": 0.00057872453337644,
+    "S11u": 2.8603065596464945,
+    "S12u": 0.6732546503281093
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 18.23
+  },
+  "ruwiki": {
+   "name": "Russian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 4005.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8005090805437561,
+    "S3_hapax": 0.6713333895589103,
+    "S9_top50_mi": 0.14823847523932443,
+    "S10_redup": 0.0015380586683216315,
+    "S11u": 1.9036055045275944,
+    "S12u": 0.7161763716264952
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.92
+  },
+  "rwwiki": {
+   "name": "Kinyarwanda",
+   "unseg_share": 0.0,
+   "median_article_tokens": 54.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8121628868063079,
+    "S3_hapax": 0.6629727997069329,
+    "S9_top50_mi": 0.14107216249810073,
+    "S10_redup": 0.002120524090420573,
+    "S11u": 2.820582927177435,
+    "S12u": 0.7716494446339287
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 12.03
+  },
+  "sahwiki": {
+   "name": "Yakut",
+   "unseg_share": 0.0,
+   "median_article_tokens": 183.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7497925938959501,
+    "S3_hapax": 0.6632965940167399,
+    "S9_top50_mi": 0.0609516017289049,
+    "S10_redup": 0.002163515108437479,
+    "S11u": 5.810309396491782,
+    "S12u": 0.8114256700854282
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.31
+  },
+  "satwiki": {
+   "name": "Santali",
+   "unseg_share": 0.0,
+   "median_article_tokens": 258.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9634273470650335,
+    "S3_hapax": 0.5867272727272728,
+    "S9_top50_mi": 0.26021517748955225,
+    "S10_redup": 0.002583506620861985,
+    "S11u": 2.008156776254443,
+    "S12u": 0.6135753896465904
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 10.98
+  },
+  "sawiki": {
+   "name": "Sanskrit",
+   "unseg_share": 0.0,
+   "median_article_tokens": 530.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8167186736372747,
+    "S3_hapax": 0.8146626297577854,
+    "S9_top50_mi": 0.06851682909215767,
+    "S10_redup": 0.0014166457372044253,
+    "S11u": 4.085334209506478,
+    "S12u": 0.7924230560565858
+   },
+   "inside": [
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 12.29
+  },
+  "scnwiki": {
+   "name": "Sicilian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 189.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9487685309114743,
+    "S3_hapax": 0.6475892298058861,
+    "S9_top50_mi": 0.26010357453504745,
+    "S10_redup": 0.0013889460694634247,
+    "S11u": 1.4570317197040836,
+    "S12u": 0.7645139787899757
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.77
+  },
+  "scowiki": {
+   "name": "Scots",
+   "unseg_share": 0.0,
+   "median_article_tokens": 109.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9126961626777567,
+    "S3_hapax": 0.5756948551153164,
+    "S9_top50_mi": 0.3604607586067113,
+    "S10_redup": 0.0008907502357367427,
+    "S11u": 1.526697347014118,
+    "S12u": 0.6717570838004795
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.93
+  },
+  "scwiki": {
+   "name": "Sardinian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 191.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.954264947304209,
+    "S3_hapax": 0.6458389442499327,
+    "S9_top50_mi": 0.3827699393469756,
+    "S10_redup": 0.0017060810064003801,
+    "S11u": 1.223466698374419,
+    "S12u": 0.7932890241766423
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.94
+  },
+  "sdwiki": {
+   "name": "Sindhi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 408.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8759633366666991,
+    "S3_hapax": 0.4966128191766545,
+    "S9_top50_mi": 0.2773551965320259,
+    "S10_redup": 0.0022771187299379073,
+    "S11u": 2.5166249507939975,
+    "S12u": 0.7107170727619323
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 13.28
+  },
+  "sewiki": {
+   "name": "Northern Sami",
+   "unseg_share": 0.0,
+   "median_article_tokens": 18.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9709598111048007,
+    "S3_hapax": 0.7055503292568203,
+    "S9_top50_mi": 1.1854143306763616,
+    "S10_redup": 0.011535233123789687,
+    "S11u": 2.51849198114374,
+    "S12u": 0.7795799966048399
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 49.71
+  },
+  "sgwiki": {
+   "name": "Sango",
+   "unseg_share": 0.001,
+   "median_article_tokens": 16.0,
+   "tokens": 14482,
+   "excluded": "too short (14482)"
+  },
+  "shiwiki": {
+   "name": "Tachelhit",
+   "unseg_share": 0.0,
+   "median_article_tokens": 57.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8924212511586461,
+    "S3_hapax": 0.6613623354321694,
+    "S9_top50_mi": 0.2557043016734908,
+    "S10_redup": 0.0022288690475613837,
+    "S11u": 1.5852985928072574,
+    "S12u": 0.7883937558981234
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 12.3
+  },
+  "shnwiki": {
+   "name": "Shan",
+   "unseg_share": 0.972,
+   "median_article_tokens": 124.5,
+   "excluded": "unsegmented script"
+  },
+  "shwiki": {
+   "name": "Serbo-Croatian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 290.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7644042391088096,
+    "S3_hapax": 0.658669478864575,
+    "S9_top50_mi": 0.1499802807736608,
+    "S10_redup": 0.0012204254788383156,
+    "S11u": 1.7953700124673329,
+    "S12u": 0.6965594759847503
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.27
+  },
+  "simplewiki": {
+   "name": "Simple English",
+   "unseg_share": 0.0,
+   "median_article_tokens": 383.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9216742544323749,
+    "S3_hapax": 0.5210023436091581,
+    "S9_top50_mi": 0.2945634553739956,
+    "S10_redup": 0.0008698267957115095,
+    "S11u": 1.74257827308599,
+    "S12u": 0.6916402973751662
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 13.59
+  },
+  "siwiki": {
+   "name": "Sinhala",
+   "unseg_share": 0.0,
+   "median_article_tokens": 756.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8255059473385798,
+    "S3_hapax": 0.6206111833550065,
+    "S9_top50_mi": 0.13322859493274103,
+    "S10_redup": 0.0008092908451164718,
+    "S11u": 3.743408180128741,
+    "S12u": 0.7390874088482488
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 12.28
+  },
+  "skrwiki": {
+   "name": "Saraiki",
+   "unseg_share": 0.0,
+   "median_article_tokens": 176.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8652350806139396,
+    "S3_hapax": 0.5657655315830518,
+    "S9_top50_mi": 0.25285629012698,
+    "S10_redup": 0.001741174280759349,
+    "S11u": 2.58894238147999,
+    "S12u": 0.6668060113254967
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 12.92
+  },
+  "skwiki": {
+   "name": "Slovak",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1397.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7946967854661423,
+    "S3_hapax": 0.6862913287585778,
+    "S9_top50_mi": 0.12276891552967666,
+    "S10_redup": 0.0005734026351877324,
+    "S11u": 1.8907334090430814,
+    "S12u": 0.7649121706125902
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.26
+  },
+  "slwiki": {
+   "name": "Slovenian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 205.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8307409157778617,
+    "S3_hapax": 0.6542802091935039,
+    "S9_top50_mi": 0.18125777859997272,
+    "S10_redup": 0.002302686233514925,
+    "S11u": 2.237157293384735,
+    "S12u": 0.8779307472433103
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.93
+  },
+  "smnwiki": {
+   "name": "Inari Sami",
+   "unseg_share": 0.0,
+   "median_article_tokens": 41.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8780917975368078,
+    "S3_hapax": 0.6684567838686797,
+    "S9_top50_mi": 0.43833109606441517,
+    "S10_redup": 0.0010511833767527724,
+    "S11u": 2.1892843379342435,
+    "S12u": 0.7017641928296685
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 18.99
+  },
+  "smwiki": {
+   "name": "Samoan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 82.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0380160077209017,
+    "S3_hapax": 0.5411705092475297,
+    "S9_top50_mi": 0.5314233034176417,
+    "S10_redup": 0.0018687443728399328,
+    "S11u": 1.3525919316853303,
+    "S12u": 0.7212147368566235
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 21.43
+  },
+  "snwiki": {
+   "name": "Shona",
+   "unseg_share": 0.0,
+   "median_article_tokens": 55.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.730657548985956,
+    "S3_hapax": 0.6525093322272916,
+    "S9_top50_mi": 0.10575984077270162,
+    "S10_redup": 0.0015697665275719505,
+    "S11u": 5.660218955459712,
+    "S12u": 0.6753655844956731
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 16.04
+  },
+  "sowiki": {
+   "name": "Somali",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1532.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.94638180129803,
+    "S3_hapax": 0.594948937344742,
+    "S9_top50_mi": 0.3706347622077318,
+    "S10_redup": 0.0014556936252145029,
+    "S11u": 1.50061520721098,
+    "S12u": 0.776556965500158
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.57
+  },
+  "sqwiki": {
+   "name": "Albanian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 151.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8495603522989524,
+    "S3_hapax": 0.5779095244232504,
+    "S9_top50_mi": 0.29928075632834217,
+    "S10_redup": 0.0005965883995719417,
+    "S11u": 1.3121073117590563,
+    "S12u": 0.7699817805243168
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.3
+  },
+  "srnwiki": {
+   "name": "Sranan Tongo",
+   "unseg_share": 0.0,
+   "median_article_tokens": 157.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -2.8932914482750487,
+    "S3_hapax": 0.2916666666666667,
+    "S9_top50_mi": 3.235794217129469,
+    "S10_redup": 0.0,
+    "S11u": 0.9210928969442024,
+    "S12u": 0.7411890700514302
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 158.25
+  },
+  "srwiki": {
+   "name": "Serbian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1071.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7796671776051879,
+    "S3_hapax": 0.6340533672172808,
+    "S9_top50_mi": 0.15140615819463585,
+    "S10_redup": 0.0006456190822370986,
+    "S11u": 1.6680883167331382,
+    "S12u": 0.6606655744591621
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 14.1
+  },
+  "sswiki": {
+   "name": "Swati",
+   "unseg_share": 0.0,
+   "median_article_tokens": 16.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7738060302636209,
+    "S3_hapax": 0.7133903133903133,
+    "S9_top50_mi": 0.10044980744563799,
+    "S10_redup": 0.0011025530338058269,
+    "S11u": 6.9446375296035425,
+    "S12u": 0.6675924721886677
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 16.2
+  },
+  "stqwiki": {
+   "name": "Saterland Frisian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 77.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9924650534459455,
+    "S3_hapax": 0.6434489901605386,
+    "S9_top50_mi": 0.24457856710120093,
+    "S10_redup": 0.0016263042243886685,
+    "S11u": 1.7374177864857432,
+    "S12u": 0.692896753252958
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.48
+  },
+  "stwiki": {
+   "name": "Southern Sotho",
+   "unseg_share": 0.0,
+   "median_article_tokens": 18.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0155427798996173,
+    "S3_hapax": 0.5936680076963442,
+    "S9_top50_mi": 0.6215456527931904,
+    "S10_redup": 0.002404207175801021,
+    "S11u": 1.8676129413686084,
+    "S12u": 0.878066623462238
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 25.02
+  },
+  "suwiki": {
+   "name": "Sundanese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 428.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8506808566548544,
+    "S3_hapax": 0.5883590462833099,
+    "S9_top50_mi": 0.13028812791341346,
+    "S10_redup": 0.008171811899392076,
+    "S11u": 4.458466194465136,
+    "S12u": 0.8115461062085312
+   },
+   "inside": [
+    "S10_redup"
+   ],
+   "stub_flag": false,
+   "dist": 9.82
+  },
+  "svwiki": {
+   "name": "Swedish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 719.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8996065427423902,
+    "S3_hapax": 0.6371502416001797,
+    "S9_top50_mi": 0.17240067270910023,
+    "S10_redup": 0.00037579099963137635,
+    "S11u": 1.6661428026989977,
+    "S12u": 0.5819892216774996
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.22
+  },
+  "swwiki": {
+   "name": "Swahili",
+   "unseg_share": 0.0,
+   "median_article_tokens": 374.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9233807565851212,
+    "S3_hapax": 0.6194362017804155,
+    "S9_top50_mi": 0.23232457335648968,
+    "S10_redup": 0.001788514055217438,
+    "S11u": 1.6027265844505105,
+    "S12u": 0.8122723138879305
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.18
+  },
+  "sylwiki": {
+   "name": "Sylheti",
+   "unseg_share": 0.0,
+   "median_article_tokens": 30.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7753599073572316,
+    "S3_hapax": 0.6504896817068905,
+    "S9_top50_mi": 0.09978531315289689,
+    "S10_redup": 0.003485316586238303,
+    "S11u": 5.578003412816824,
+    "S12u": 0.7445948648499927
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": true,
+   "dist": 13.93
+  },
+  "szlwiki": {
+   "name": "Silesian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 72.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8311835808760174,
+    "S3_hapax": 0.7494652590905955,
+    "S9_top50_mi": 0.08958952246015146,
+    "S10_redup": 0.000765670922507797,
+    "S11u": 2.235851760830502,
+    "S12u": 0.757140169745393
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 11.83
+  },
+  "szywiki": {
+   "name": "Sakizaya",
+   "unseg_share": 0.152,
+   "median_article_tokens": 77.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0445464029600502,
+    "S3_hapax": 0.682549504950495,
+    "S9_top50_mi": 0.6759190216445675,
+    "S10_redup": 0.0006435692784383563,
+    "S11u": 1.6533058025010694,
+    "S12u": 0.6675127901807271
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 27.7
+  },
+  "tawiki": {
+   "name": "Tamil",
+   "unseg_share": 0.0,
+   "median_article_tokens": 224.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7165742858630791,
+    "S3_hapax": 0.7111037234042553,
+    "S9_top50_mi": 0.028166221464496637,
+    "S10_redup": 0.0007048419329036853,
+    "S11u": 6.139342434137958,
+    "S12u": 0.7596054020849334
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 17.28
+  },
+  "taywiki": {
+   "name": "Atayal",
+   "unseg_share": 0.003,
+   "median_article_tokens": 85.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1203445776709797,
+    "S3_hapax": 0.631598652190191,
+    "S9_top50_mi": 0.5861748976702558,
+    "S10_redup": 0.0010043636612832047,
+    "S11u": 2.354004748028854,
+    "S12u": 0.6290012391197545
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 23.71
+  },
+  "tcywiki": {
+   "name": "Tulu",
+   "unseg_share": 0.0,
+   "median_article_tokens": 106.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7410501924161418,
+    "S3_hapax": 0.7014841387071815,
+    "S9_top50_mi": 0.047132699262444545,
+    "S10_redup": 0.002478316370118979,
+    "S11u": 6.922717319579437,
+    "S12u": 0.8326913586540555
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 16.7
+  },
+  "tddwiki": {
+   "name": "Tai Nuea",
+   "unseg_share": 0.009,
+   "median_article_tokens": 43.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1190811512221313,
+    "S3_hapax": 0.4011379800853485,
+    "S9_top50_mi": 0.2295284678176006,
+    "S10_redup": 0.006055395804972621,
+    "S11u": 3.1596890268575613,
+    "S12u": 0.7773139319312924
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 8.31
+  },
+  "tetwiki": {
+   "name": "Tetum",
+   "unseg_share": 0.0,
+   "median_article_tokens": 22.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9800538945438199,
+    "S3_hapax": 0.5673954208986056,
+    "S9_top50_mi": 0.28930712909664624,
+    "S10_redup": 0.0038781278611902665,
+    "S11u": 2.102714194839302,
+    "S12u": 0.7384399164789636
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 11.2
+  },
+  "tewiki": {
+   "name": "Telugu",
+   "unseg_share": 0.0,
+   "median_article_tokens": 594.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.6925192317709095,
+    "S3_hapax": 0.7236015182627092,
+    "S9_top50_mi": 0.03317464379839347,
+    "S10_redup": 0.0012156238867842232,
+    "S11u": 10.009930196858226,
+    "S12u": 0.820743518298657
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 22.62
+  },
+  "tgwiki": {
+   "name": "Tajik",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1622.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7493245298871959,
+    "S3_hapax": 0.5986217803886127,
+    "S9_top50_mi": 0.10553272385754027,
+    "S10_redup": 0.0009220540319882118,
+    "S11u": 1.9825046177069536,
+    "S12u": 0.6735131728639367
+   },
+   "inside": [
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 14.6
+  },
+  "thwiki": {
+   "name": "Thai",
+   "unseg_share": 0.952,
+   "median_article_tokens": 134.0,
+   "excluded": "unsegmented script"
+  },
+  "tigwiki": {
+   "name": "Tigre",
+   "unseg_share": 0.0,
+   "median_article_tokens": 1176.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.915685286470631,
+    "S3_hapax": 0.6324022346368715,
+    "S9_top50_mi": 0.11953656269600553,
+    "S10_redup": 0.0013939801737160977,
+    "S11u": 1.6663452699941492,
+    "S12u": 0.7755688395730221
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 9.48
+  },
+  "tiwiki": {
+   "name": "Tigrinya",
+   "unseg_share": 0.0,
+   "median_article_tokens": 31.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8134695418444253,
+    "S3_hapax": 0.6638838819846314,
+    "S9_top50_mi": 0.08899394844457274,
+    "S10_redup": 0.002080368949241576,
+    "S11u": 3.2835797496188786,
+    "S12u": 0.759452026409047
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 11.77
+  },
+  "tkwiki": {
+   "name": "Turkmen",
+   "unseg_share": 0.0,
+   "median_article_tokens": 214.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7391322027863527,
+    "S3_hapax": 0.6484416270470154,
+    "S9_top50_mi": 0.07267343425341216,
+    "S10_redup": 0.0011500735860368336,
+    "S11u": 4.52408433048433,
+    "S12u": 0.7803812377769791
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi"
+   ],
+   "stub_flag": false,
+   "dist": 15.04
+  },
+  "tlwiki": {
+   "name": "Tagalog",
+   "unseg_share": 0.001,
+   "median_article_tokens": 436.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9196847220055018,
+    "S3_hapax": 0.6165553657400218,
+    "S9_top50_mi": 0.45170038978185834,
+    "S10_redup": 0.0012397084357873972,
+    "S11u": 1.2195578739264195,
+    "S12u": 0.6826913512785149
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 19.19
+  },
+  "tlywiki": {
+   "name": "Talysh",
+   "unseg_share": 0.0,
+   "median_article_tokens": 20.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0082506999380472,
+    "S3_hapax": 0.6423264155777607,
+    "S9_top50_mi": 1.3007093835419523,
+    "S10_redup": 0.001771004744988388,
+    "S11u": 3.784457172766802,
+    "S12u": 0.8271735598637612
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 55.09
+  },
+  "tnwiki": {
+   "name": "Tswana",
+   "unseg_share": 0.0,
+   "median_article_tokens": 559.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0621695708423375,
+    "S3_hapax": 0.5802230802230802,
+    "S9_top50_mi": 0.6527963664237478,
+    "S10_redup": 0.02329111286394985,
+    "S11u": 1.5500629674610285,
+    "S12u": 1.0721320811234245
+   },
+   "inside": [
+    "S2_zipf",
+    "S12u"
+   ],
+   "stub_flag": false,
+   "dist": 28.23
+  },
+  "tokwiki": {
+   "name": "Toki Pona",
+   "unseg_share": 0.0,
+   "median_article_tokens": 210.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.650162996355747,
+    "S3_hapax": 0.6245059288537549,
+    "S9_top50_mi": 0.8954331223829896,
+    "S10_redup": 0.007450909111373448,
+    "S11u": 1.5962170780096088,
+    "S12u": 0.6931567935467156
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 42.81
+  },
+  "towiki": {
+   "name": "Tongan",
+   "unseg_share": 0.0,
+   "median_article_tokens": 40.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.043128082820511,
+    "S3_hapax": 0.5311605373265801,
+    "S9_top50_mi": 0.8369054923381928,
+    "S10_redup": 0.0011741352601741294,
+    "S11u": 1.856299917251346,
+    "S12u": 0.7398406408778465
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 34.63
+  },
+  "tpiwiki": {
+   "name": "Tok Pisin",
+   "unseg_share": 0.002,
+   "median_article_tokens": 16.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1633407495871708,
+    "S3_hapax": 0.5862479181536997,
+    "S9_top50_mi": 0.6183484377955638,
+    "S10_redup": 0.003090762600648845,
+    "S11u": 1.713834646747243,
+    "S12u": 0.5976513606355609
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 25.02
+  },
+  "trvwiki": {
+   "name": "Taroko",
+   "unseg_share": 0.002,
+   "median_article_tokens": 153.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0459266571861512,
+    "S3_hapax": 0.6268824094841396,
+    "S9_top50_mi": 0.3187005379524804,
+    "S10_redup": 0.001631148767999268,
+    "S11u": 2.967837513764188,
+    "S12u": 0.701208938226419
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 12.4
+  },
+  "trwiki": {
+   "name": "Turkish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 768.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7520676001128046,
+    "S3_hapax": 0.6604108546791783,
+    "S9_top50_mi": 0.11013353490814681,
+    "S10_redup": 0.0002690154935377765,
+    "S11u": 2.62936607501493,
+    "S12u": 0.6277807416437252
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 14.64
+  },
+  "tswiki": {
+   "name": "Tsonga",
+   "unseg_share": 0.0,
+   "median_article_tokens": 17.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.024974515522088,
+    "S3_hapax": 0.6059659534593159,
+    "S9_top50_mi": 0.36238664264488046,
+    "S10_redup": 0.0035588104682723817,
+    "S11u": 2.2362963748836324,
+    "S12u": 0.7961185775134779
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 13.64
+  },
+  "ttwiki": {
+   "name": "Tatar",
+   "unseg_share": 0.0,
+   "median_article_tokens": 100.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7278799394688975,
+    "S3_hapax": 0.6615654027714329,
+    "S9_top50_mi": 0.045702225848136206,
+    "S10_redup": 0.0018789472726238523,
+    "S11u": 7.033440383821916,
+    "S12u": 0.8601570862159861
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 17.38
+  },
+  "tumwiki": {
+   "name": "Tumbuka",
+   "unseg_share": 0.0,
+   "median_article_tokens": 15.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0218754286105736,
+    "S3_hapax": 0.6034188034188034,
+    "S9_top50_mi": 0.34665332281937467,
+    "S10_redup": 0.001842440160795488,
+    "S11u": 2.1877640803067133,
+    "S12u": 0.7810556063292529
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 13.58
+  },
+  "twwiki": {
+   "name": "Twi",
+   "unseg_share": 0.0,
+   "median_article_tokens": 11.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9766055852579006,
+    "S3_hapax": 0.5874565613106073,
+    "S9_top50_mi": 0.5382764749140941,
+    "S10_redup": 0.002380985474336119,
+    "S11u": 1.7855898562350656,
+    "S12u": 0.643961239949662
+   },
+   "inside": [],
+   "stub_flag": true,
+   "dist": 21.76
+  },
+  "tyvwiki": {
+   "name": "Tuvinian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 96.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7823856746925196,
+    "S3_hapax": 0.6325668700140779,
+    "S9_top50_mi": 0.04445042843522908,
+    "S10_redup": 0.002756629914773694,
+    "S11u": 4.49374470965853,
+    "S12u": 0.8175003152509528
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 13.14
+  },
+  "tywiki": {
+   "name": "Tahitian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 9.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.2418353480424413,
+    "S3_hapax": 0.6382252559726962,
+    "S9_top50_mi": 1.1593183834376328,
+    "S10_redup": 0.002854361600662419,
+    "S11u": 1.8311341185995993,
+    "S12u": 0.5716057204550854
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 49.11
+  },
+  "udmwiki": {
+   "name": "Udmurt",
+   "unseg_share": 0.0,
+   "median_article_tokens": 23.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7697526956055918,
+    "S3_hapax": 0.6440062782028644,
+    "S9_top50_mi": 0.17122953860303025,
+    "S10_redup": 0.002084997018694089,
+    "S11u": 2.9572439301238216,
+    "S12u": 0.8304128826492049
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 13.76
+  },
+  "ugwiki": {
+   "name": "Uyghur",
+   "unseg_share": 0.0,
+   "median_article_tokens": 328.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8794601471414897,
+    "S3_hapax": 0.6354418155480445,
+    "S9_top50_mi": 0.35577186626722984,
+    "S10_redup": 0.0021478730374065243,
+    "S11u": 5.792706732761787,
+    "S12u": 0.7988620456090646
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 16.79
+  },
+  "ukwiki": {
+   "name": "Ukrainian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 561.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7523458225711898,
+    "S3_hapax": 0.6389694891409479,
+    "S9_top50_mi": 0.05919110275052498,
+    "S10_redup": 0.0014871836425283775,
+    "S11u": 2.9663612453583084,
+    "S12u": 0.6736715818347289
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 14.13
+  },
+  "urwiki": {
+   "name": "Urdu",
+   "unseg_share": 0.0,
+   "median_article_tokens": 3070.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9364395727499276,
+    "S3_hapax": 0.5088825214899714,
+    "S9_top50_mi": 0.3739321710900159,
+    "S10_redup": 0.0024404297723532235,
+    "S11u": 1.547767562123567,
+    "S12u": 0.6946403751897954
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 15.69
+  },
+  "uzwiki": {
+   "name": "Uzbek",
+   "unseg_share": 0.0,
+   "median_article_tokens": 4157.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7226149311409112,
+    "S3_hapax": 0.6250351353883632,
+    "S9_top50_mi": 0.05050439565682765,
+    "S10_redup": 0.0007256396036661603,
+    "S11u": 3.5422576929195926,
+    "S12u": 0.7889402868431664
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.46
+  },
+  "vecwiki": {
+   "name": "Venetian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 376.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9408428784808236,
+    "S3_hapax": 0.6765084944346808,
+    "S9_top50_mi": 0.37123808286583615,
+    "S10_redup": 0.0008673577025996833,
+    "S11u": 1.4325775684283222,
+    "S12u": 0.8184885535833729
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 15.82
+  },
+  "vepwiki": {
+   "name": "Veps",
+   "unseg_share": 0.0,
+   "median_article_tokens": 251.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7583896349840198,
+    "S3_hapax": 0.6530719780798819,
+    "S9_top50_mi": 0.2275663461378213,
+    "S10_redup": 0.0017735859487600914,
+    "S11u": 2.8739919106199356,
+    "S12u": 0.757798828766727
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 15.17
+  },
+  "vewiki": {
+   "name": "Venda",
+   "unseg_share": 0.0,
+   "median_article_tokens": 17.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0814243606732494,
+    "S3_hapax": 0.5915439066386072,
+    "S9_top50_mi": 1.1587299821917838,
+    "S10_redup": 0.004938073590587595,
+    "S11u": 2.2252683400840465,
+    "S12u": 0.7817582178639647
+   },
+   "inside": [
+    "S2_zipf"
+   ],
+   "stub_flag": true,
+   "dist": 48.45
+  },
+  "viwiki": {
+   "name": "Vietnamese",
+   "unseg_share": 0.0,
+   "median_article_tokens": 4249.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1077558063560642,
+    "S3_hapax": 0.40760660776027663,
+    "S9_top50_mi": 0.30533612287069073,
+    "S10_redup": 0.0012027366764693485,
+    "S11u": 2.747425041331416,
+    "S12u": 0.6050806270379018
+   },
+   "inside": [
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 12.69
+  },
+  "vlswiki": {
+   "name": "West Flemish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 130.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9442208981604695,
+    "S3_hapax": 0.6777625257378176,
+    "S9_top50_mi": 0.24069871996106793,
+    "S10_redup": 0.0014289668419619334,
+    "S11u": 1.502471491277164,
+    "S12u": 0.7066272645679331
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 11.27
+  },
+  "vowiki": {
+   "name": "Volapük",
+   "unseg_share": 0.0,
+   "median_article_tokens": 17.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9311790178748826,
+    "S3_hapax": 0.6296656929568322,
+    "S9_top50_mi": 0.6863117766361054,
+    "S10_redup": 0.0016625814308872352,
+    "S11u": 2.4275968336842046,
+    "S12u": 0.5557387117328964
+   },
+   "inside": [
+    "S3_hapax",
+    "S11u"
+   ],
+   "stub_flag": true,
+   "dist": 28.43
+  },
+  "warwiki": {
+   "name": "Waray",
+   "unseg_share": 0.0,
+   "median_article_tokens": 73.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0791383432834702,
+    "S3_hapax": 0.595340282035561,
+    "S9_top50_mi": 0.6208289376138506,
+    "S10_redup": 0.00266389839490767,
+    "S11u": 1.475744857615361,
+    "S12u": 0.7583013006290154
+   },
+   "inside": [
+    "S2_zipf"
+   ],
+   "stub_flag": false,
+   "dist": 24.96
+  },
+  "wawiki": {
+   "name": "Walloon",
+   "unseg_share": 0.002,
+   "median_article_tokens": 62.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.073724262548157,
+    "S3_hapax": 0.6180159635119726,
+    "S9_top50_mi": 0.5274043031397122,
+    "S10_redup": 0.0033411664661366254,
+    "S11u": 1.6232726653956542,
+    "S12u": 0.9409148114868371
+   },
+   "inside": [
+    "S2_zipf",
+    "S3_hapax",
+    "S12u"
+   ],
+   "stub_flag": false,
+   "dist": 20.68
+  },
+  "wowiki": {
+   "name": "Wolof",
+   "unseg_share": 0.0,
+   "median_article_tokens": 10.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.0620389856910608,
+    "S3_hapax": 0.5804894863840055,
+    "S9_top50_mi": 0.2274202526901635,
+    "S10_redup": 0.006427184178223311,
+    "S11u": 2.221987188414639,
+    "S12u": 0.9111545020067805
+   },
+   "inside": [
+    "S2_zipf",
+    "S12u"
+   ],
+   "stub_flag": true,
+   "dist": 7.19
+  },
+  "wuuwiki": {
+   "name": "Wu",
+   "unseg_share": 0.681,
+   "median_article_tokens": 20.0,
+   "excluded": "unsegmented script"
+  },
+  "xalwiki": {
+   "name": "Kalmyk",
+   "unseg_share": 0.0,
+   "median_article_tokens": 13.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.023413334187848,
+    "S3_hapax": 0.7064666321779617,
+    "S9_top50_mi": 1.4988259590268684,
+    "S10_redup": 0.0010817879301422023,
+    "S11u": 6.3166087609848525,
+    "S12u": 0.38106453434402043
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 64.44
+  },
+  "xhwiki": {
+   "name": "Xhosa",
+   "unseg_share": 0.0,
+   "median_article_tokens": 72.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7382184984403003,
+    "S3_hapax": 0.7229884306163802,
+    "S9_top50_mi": 0.045996391088710765,
+    "S10_redup": 0.0012843672759161404,
+    "S11u": 7.964817893941898,
+    "S12u": 0.7710994112479979
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 18.44
+  },
+  "xmfwiki": {
+   "name": "Mingrelian",
+   "unseg_share": 0.0,
+   "median_article_tokens": 130.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7379305848512775,
+    "S3_hapax": 0.6954452753229096,
+    "S9_top50_mi": 0.0641872507165555,
+    "S10_redup": 0.001597989949763295,
+    "S11u": 2.5086806536246624,
+    "S12u": 0.7279138414718963
+   },
+   "inside": [
+    "S3_hapax",
+    "S9_top50_mi",
+    "S11u"
+   ],
+   "stub_flag": false,
+   "dist": 14.54
+  },
+  "yiwiki": {
+   "name": "Yiddish",
+   "unseg_share": 0.0,
+   "median_article_tokens": 173.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9642009693977259,
+    "S3_hapax": 0.5971542227662179,
+    "S9_top50_mi": 0.2776018499019041,
+    "S10_redup": 0.0006688067322919462,
+    "S11u": 1.5910146488298118,
+    "S12u": 0.6526546140487631
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 12.46
+  },
+  "yowiki": {
+   "name": "Yoruba",
+   "unseg_share": 0.0,
+   "median_article_tokens": 40.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.174606186183237,
+    "S3_hapax": 0.6215566648178961,
+    "S9_top50_mi": 0.5115267283711761,
+    "S10_redup": 0.0015900654166774557,
+    "S11u": 1.845391591130835,
+    "S12u": 0.6630864586747572
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 20.76
+  },
+  "zawiki": {
+   "name": "Zhuang",
+   "unseg_share": 0.025,
+   "median_article_tokens": 19.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9435565694247169,
+    "S3_hapax": 0.6759011021745606,
+    "S9_top50_mi": 0.6177009761555647,
+    "S10_redup": 0.0013605573722938137,
+    "S11u": 5.950771521323251,
+    "S12u": 0.6490730632263215
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 26.28
+  },
+  "zeawiki": {
+   "name": "Zeelandic",
+   "unseg_share": 0.0,
+   "median_article_tokens": 238.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.9639322364097134,
+    "S3_hapax": 0.6616243025418475,
+    "S9_top50_mi": 0.23772349559405917,
+    "S10_redup": 0.001973786091274366,
+    "S11u": 1.618873451195603,
+    "S12u": 0.7057545355740551
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": false,
+   "dist": 10.55
+  },
+  "zghwiki": {
+   "name": "Standard Moroccan Tamazight",
+   "unseg_share": 0.0,
+   "median_article_tokens": 58.5,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.8228075510315161,
+    "S3_hapax": 0.6286331972135479,
+    "S9_top50_mi": 0.24989597477747302,
+    "S10_redup": 0.0019266203442903362,
+    "S11u": 1.4797140208999255,
+    "S12u": 0.7846385055190898
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 14.05
+  },
+  "zh_classicalwiki": {
+   "name": "Literary Chinese",
+   "unseg_share": 0.995,
+   "median_article_tokens": 54.0,
+   "excluded": "unsegmented script"
+  },
+  "zh_min_nanwiki": {
+   "name": "Minnan",
+   "unseg_share": 0.005,
+   "median_article_tokens": 119.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -1.1606176988580919,
+    "S3_hapax": 0.47033567525370806,
+    "S9_top50_mi": 0.1893801068364468,
+    "S10_redup": 0.005320593949261781,
+    "S11u": 2.1704223713320103,
+    "S12u": 0.7197015675945563
+   },
+   "inside": [],
+   "stub_flag": false,
+   "dist": 7.54
+  },
+  "zh_yuewiki": {
+   "name": "Cantonese",
+   "unseg_share": 0.811,
+   "median_article_tokens": 40.5,
+   "excluded": "unsegmented script"
+  },
+  "zhwiki": {
+   "name": "Chinese",
+   "unseg_share": 0.883,
+   "median_article_tokens": 163.5,
+   "excluded": "unsegmented script"
+  },
+  "zuwiki": {
+   "name": "Zulu",
+   "unseg_share": 0.0,
+   "median_article_tokens": 45.0,
+   "tokens": 34985,
+   "stats": {
+    "S2_zipf": -0.7088801942882667,
+    "S3_hapax": 0.73753701875617,
+    "S9_top50_mi": 0.031807393747109246,
+    "S10_redup": 0.0008239427478975341,
+    "S11u": 7.00307398805032,
+    "S12u": 0.7468220747905413
+   },
+   "inside": [
+    "S3_hapax"
+   ],
+   "stub_flag": true,
+   "dist": 18.33
+  }
+ }
+}

@@ -1,0 +1,18 @@
+# auto-dump of hmm_Italian_N_16.pt: pruned < 0.05, rounded to 2 digits
+start s0=0.09 s2=0.06 s5=0.11 s6=0.12 s8=0.05 s9=0.16 s11=0.07 s12=0.13
+STATE s0 : emits n=0.29 ⏎=0.25 r=0.20 l=0.17 ; next s6=0.53 s10=0.18 s13=0.13 s12=0.07
+STATE s1 : emits r=1.00 ; next s5=0.39 s9=0.35 s12=0.25
+STATE s2 : emits s=0.38 n=0.25 l=0.12 t=0.12 r=0.10 ; next s11=0.82 s5=0.06 s9=0.05
+STATE s3 : emits i=0.74 u=0.15 n=0.08 ; next s5=0.48 s12=0.45
+STATE s4 : emits h=0.68 u=0.32 ; next s9=0.83 s3=0.10 s5=0.07
+STATE s5 : emits a=0.76 u=0.15 o=0.08 ; next s0=0.25 s2=0.16 s8=0.15 s6=0.15 s11=0.07 s9=0.05
+STATE s6 : emits d=0.27 s=0.14 l=0.13 n=0.13 v=0.11 m=0.06 p=0.06 f=0.05 ; next s9=0.52 s12=0.32 s5=0.11
+STATE s7 : emits c=1.00 ; next s12=0.50 s10=0.33 s4=0.06 s5=0.06
+STATE s8 : emits m=0.30 r=0.18 ⏎=0.16 p=0.14 v=0.13 b=0.06 ; next s9=0.43 s15=0.22 s5=0.15 s3=0.07 s1=0.07 s12=0.06
+STATE s9 : emits e=0.52 i=0.41 a=0.07 ; next s0=0.22 s6=0.20 s2=0.17 s8=0.08 s13=0.06
+STATE s10 : emits c=0.76 q=0.20 ; next s4=0.63 s12=0.23 s3=0.10
+STATE s11 : emits t=0.60 s=0.15 c=0.12 p=0.08 ; next s9=0.31 s12=0.30 s5=0.19 s1=0.14 s3=0.06
+STATE s12 : emits o=0.72 e=0.18 a=0.07 ; next s0=0.30 s8=0.16 s2=0.16 s6=0.15 s9=0.07
+STATE s13 : emits l=0.41 m=0.13 t=0.12 f=0.12 ; next s5=1.00
+STATE s14 : emits g=0.60 l=0.20 f=0.09 z=0.06 ; next s3=0.58 s14=0.18 s9=0.11 s1=0.11
+STATE s15 : emits p=0.40 b=0.23 m=0.18 e=0.11 ; next s12=0.26 s9=0.23 s5=0.21 s3=0.16 s1=0.14

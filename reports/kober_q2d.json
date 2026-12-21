@@ -1,0 +1,47 @@
+{
+ "lag1": {
+  "lag": 1,
+  "excess_real": 0.0523,
+  "excess_shuffled": [
+   0.0307,
+   0.0051
+  ],
+  "specific": 0.0216,
+  "z": 4.2,
+  "yn_ny_logratio": 0.499,
+  "shuffled": [
+   0.204,
+   0.048
+  ]
+ },
+ "lag2": {
+  "lag": 2,
+  "excess_real": 0.0482,
+  "excess_shuffled": [
+   0.0358,
+   0.0093
+  ],
+  "specific": 0.0125,
+  "z": 1.3,
+  "yn_ny_logratio": 0.233,
+  "shuffled": [
+   0.218,
+   0.045
+  ]
+ },
+ "lag3": {
+  "lag": 3,
+  "excess_real": 0.0169,
+  "excess_shuffled": [
+   0.0348,
+   0.0078
+  ],
+  "specific": -0.0179,
+  "z": -2.3,
+  "yn_ny_logratio": 0.28,
+  "shuffled": [
+   0.241,
+   0.068
+  ]
+ }
+}

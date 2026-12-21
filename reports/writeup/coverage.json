@@ -1,0 +1,45 @@
+{
+ "coverage": {
+  "headings": 479,
+  "mapped": 443,
+  "skipped": {
+   "prereg-only": 1,
+   "decision": 15,
+   "casey": 15,
+   "admin": 5
+  },
+  "missing": []
+ },
+ "nums": {
+  "NEGL": 189,
+  "VOIDL": 93,
+  "NL": 513,
+  "NC": 547,
+  "N": "1,060",
+  "REG": 354,
+  "NEG": 512,
+  "POS": 111,
+  "PART": 106,
+  "VOID": 130,
+  "LANG": "1,257",
+  "TEXTS": "1,714",
+  "DAYS": 34,
+  "NGPT": 467,
+  "NGEM": 80,
+  "NAUD": 32,
+  "LEAVES": 42,
+  "UNT": 4,
+  "REPO": "https://github.com/CHandmer/voynich-attempts",
+  "REPOS": "github.com/CHandmer/voynich-attempts"
+ },
+ "collab_rows": 547,
+ "status": {
+  "descriptive": 180,
+  "negative": 512,
+  "built": 21,
+  "inconclusive": 75,
+  "void": 55,
+  "positive": 111,
+  "partial": 106
+ }
+}

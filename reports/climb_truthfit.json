@@ -1,0 +1,22 @@
+{
+ "fresh:ita": {
+  "truth_fit_value": 0.2982,
+  "climb_final_fit_value": 0.2507,
+  "rank_start_fit_value": -0.0262
+ },
+ "fresh:frm": {
+  "truth_fit_value": 0.2614,
+  "climb_final_fit_value": 0.1365,
+  "rank_start_fit_value": 0.0462
+ },
+ "fresh:enm": {
+  "truth_fit_value": 0.3131,
+  "climb_final_fit_value": 0.1331,
+  "rank_start_fit_value": 0.0245
+ },
+ "fresh:lat": {
+  "truth_fit_value": 0.2538,
+  "climb_final_fit_value": 0.2916,
+  "rank_start_fit_value": 0.0377
+ }
+}

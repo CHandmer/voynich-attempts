@@ -1,0 +1,511 @@
+{
+ "lat_apicius": {
+  "n": 10003,
+  "Kstar": 29,
+  "null_mean": 10.19,
+  "z": 6.130614459955394,
+  "p": 0.004975124378109453,
+  "top": [
+   {
+    "u": "et",
+    "K": 29,
+    "excess": 18.91,
+    "left": [
+     "liquamen",
+     "asparges",
+     "oleo",
+     "mittis",
+     "liquamine",
+     "facies",
+     "aspargis",
+     "oleum"
+    ]
+   },
+   {
+    "u": "in",
+    "K": 12,
+    "excess": 7.33,
+    "left": [
+     "et",
+     "ius",
+     "adicies",
+     "mittis",
+     "mittes",
+     "aliter",
+     "exinanies",
+     "vel"
+    ]
+   },
+   {
+    "u": "mel",
+    "K": 6,
+    "excess": 5.55,
+    "left": [
+     "caryotam",
+     "suffundes",
+     "rutam",
+     "liquamen",
+     "adicies",
+     "dactylum",
+     "plusculum",
+     "suffundis"
+    ]
+   },
+   {
+    "u": "semen",
+    "K": 4,
+    "excess": 3.74,
+    "left": [
+     "apii",
+     "feniculi",
+     "coriandri",
+     "anethi",
+     "rutae",
+     "cuminum",
+     "accipies",
+     "vel"
+    ]
+   },
+   {
+    "u": "piper",
+    "K": 5,
+    "excess": 3.44,
+    "left": [
+     "teres",
+     "et",
+     "mortarium",
+     "addes",
+     "liquamen",
+     "desuper",
+     "teritur",
+     "obligas"
+    ]
+   }
+  ]
+ },
+ "enm_henslow": {
+  "n": 10011,
+  "Kstar": 54,
+  "null_mean": 11.915,
+  "z": 12.471189909016314,
+  "p": 0.004975124378109453,
+  "top": [
+   {
+    "u": "and",
+    "K": 54,
+    "excess": 42.08,
+    "left": [
+     "water",
+     "hit",
+     "gedre",
+     "to",
+     "hym",
+     "moche",
+     "of",
+     "wyn"
+    ]
+   },
+   {
+    "u": "hit",
+    "K": 14,
+    "excess": 12.1,
+    "left": [
+     "do",
+     "and",
+     "ley",
+     "tille",
+     "stampe",
+     "\u00feat",
+     "\u021dif",
+     "drynke"
+    ]
+   },
+   {
+    "u": "of",
+    "K": 13,
+    "excess": 11.49,
+    "left": [
+     "\u00feer",
+     "route",
+     "ius",
+     "poudre",
+     "wos",
+     "vnce",
+     "sed",
+     "pound"
+    ]
+   },
+   {
+    "u": "hym",
+    "K": 7,
+    "excess": 6.74,
+    "left": [
+     "stampe",
+     "\u021def",
+     "let",
+     "seb",
+     "lete",
+     "se\u00fe",
+     "tempere",
+     "\u021dif"
+    ]
+   },
+   {
+    "u": "\u00fee",
+    "K": 5,
+    "excess": 4.54,
+    "left": [
+     "to",
+     "take",
+     "of",
+     "for",
+     "and",
+     "on",
+     "in",
+     "out"
+    ]
+   }
+  ]
+ },
+ "gate": {
+  "lat_apicius": false,
+  "enm_henslow": false
+ },
+ "enm_cury": {
+  "n": 10008,
+  "Kstar": 52,
+  "null_mean": 11.52,
+  "z": 12.762922959622509,
+  "p": 0.004975124378109453,
+  "top": [
+   {
+    "u": "and",
+    "K": 52,
+    "excess": 40.49,
+    "left": [
+     "hem",
+     "salt",
+     "safroun",
+     "it",
+     "broth",
+     "water",
+     "sugur",
+     "brede"
+    ]
+   },
+   {
+    "u": "it",
+    "K": 24,
+    "excess": 19.91,
+    "left": [
+     "serue",
+     "see\u00fe",
+     "messe",
+     "colour",
+     "boile",
+     "lat",
+     "bake",
+     "grynde"
+    ]
+   },
+   {
+    "u": "hem",
+    "K": 15,
+    "excess": 12.72,
+    "left": [
+     "see\u00fe",
+     "grynde",
+     "drawe",
+     "do",
+     "smyte",
+     "cast",
+     "take",
+     "parboile"
+    ]
+   },
+   {
+    "u": "of",
+    "K": 13,
+    "excess": 9.64,
+    "left": [
+     "powdour",
+     "flour",
+     "zolkes",
+     "lyour",
+     "crustes",
+     "o\u00feer",
+     "quantite",
+     "whyte"
+    ]
+   },
+   {
+    "u": "with",
+    "K": 8,
+    "excess": 6.48,
+    "left": [
+     "it",
+     "up",
+     "hem",
+     "and",
+     "\u00feerto",
+     "forth",
+     "pot",
+     "o\u00feer"
+    ]
+   }
+  ]
+ },
+ "frm_menagier": {
+  "n": 10023,
+  "Kstar": 41,
+  "null_mean": 6.76,
+  "z": 15.527745867984322,
+  "p": 0.004975124378109453,
+  "top": [
+   {
+    "u": "et",
+    "K": 41,
+    "excess": 34.49,
+    "left": [
+     "eaue",
+     "vertjus",
+     "pot",
+     "char",
+     "vin",
+     "vinaigre",
+     "pain",
+     "estamine"
+    ]
+   },
+   {
+    "u": "de",
+    "K": 20,
+    "excess": 16.57,
+    "left": [
+     "jour",
+     "et",
+     "eaue",
+     "petit",
+     "boullon",
+     "ou",
+     "deffaites",
+     "vertjus"
+    ]
+   },
+   {
+    "u": "par",
+    "K": 8,
+    "excess": 7.85,
+    "left": [
+     "coulez",
+     "dr\u00e9ciez",
+     "despeciez",
+     "grain",
+     "couler",
+     "et",
+     "ou",
+     "pass\u00e9"
+    ]
+   },
+   {
+    "u": "en",
+    "K": 9,
+    "excess": 6.96,
+    "left": [
+     "l",
+     "et",
+     "cuire",
+     "ou",
+     "mettre",
+     "est",
+     "frisiez",
+     "qui"
+    ]
+   },
+   {
+    "u": "ou",
+    "K": 5,
+    "excess": 4.44,
+    "left": [
+     "char",
+     "beuf",
+     "est",
+     "tremp\u00e9",
+     "jours",
+     "veel",
+     "estamine",
+     "dessus"
+    ]
+   }
+  ]
+ },
+ "lat_celsus5": {
+  "n": 10000,
+  "Kstar": 13,
+  "null_mean": 10.7,
+  "z": 1.0806342671903613,
+  "p": 0.19900497512437812,
+  "top": [
+   {
+    "u": "est",
+    "K": 11,
+    "excess": 8.03,
+    "left": [
+     "quale",
+     "alienum",
+     "vulnus",
+     "utendum",
+     "satis",
+     "non",
+     "quo",
+     "plaga"
+    ]
+   },
+   {
+    "u": "singulorum",
+    "K": 5,
+    "excess": 2.42,
+    "left": [
+     "turis",
+     "cerae",
+     "aridae",
+     "scissilis",
+     "rotundi",
+     "terebinthinae",
+     "lacrimae",
+     "nitri"
+    ]
+   },
+   {
+    "u": "p",
+    "K": 13,
+    "excess": 2.3,
+    "left": [
+     "singulorum",
+     "cerae",
+     "argenti",
+     "ammoniaci",
+     "galbani",
+     "aeris",
+     "terebinthinae",
+     "aristolochiae"
+    ]
+   },
+   {
+    "u": "vel",
+    "K": 3,
+    "excess": 1.94,
+    "left": [
+     "quae",
+     "lenticula",
+     "est",
+     "vino",
+     "ruta",
+     "marrubio",
+     "alis",
+     "cartilago"
+    ]
+   },
+   {
+    "u": "ex",
+    "K": 3,
+    "excess": 1.9,
+    "left": [
+     "et",
+     "quod",
+     "vel",
+     "quae",
+     "constat",
+     "est",
+     "fit",
+     "sordes"
+    ]
+   }
+  ]
+ },
+ "ita_cucina": {
+  "n": 10010,
+  "Kstar": 66,
+  "null_mean": 17.12,
+  "z": 13.574845257589784,
+  "p": 0.004975124378109453,
+  "top": [
+   {
+    "u": "e",
+    "K": 66,
+    "excess": 48.88,
+    "left": [
+     "spezie",
+     "zaffarano",
+     "ova",
+     "pepe",
+     "acqua",
+     "oglio",
+     "sale",
+     "dibattute"
+    ]
+   },
+   {
+    "u": "con",
+    "K": 16,
+    "excess": 14.22,
+    "left": [
+     "cocere",
+     "e",
+     "distempera",
+     "friggere",
+     "cuocere",
+     "o",
+     "acqua",
+     "friggili"
+    ]
+   },
+   {
+    "u": "di",
+    "K": 11,
+    "excess": 9.2,
+    "left": [
+     "carne",
+     "e",
+     "o",
+     "poco",
+     "modo",
+     "latte",
+     "bianco",
+     "\u00e8"
+    ]
+   },
+   {
+    "u": "che",
+    "K": 4,
+    "excess": 3.85,
+    "left": [
+     "s\u00ec",
+     "poi",
+     "fine",
+     "tanto",
+     "grasso",
+     "nota",
+     "quello",
+     "f\u00e0"
+    ]
+   },
+   {
+    "u": "a",
+    "K": 5,
+    "excess": 3.8,
+    "left": [
+     "poni",
+     "metti",
+     "d\u00e0",
+     "e",
+     "mettili",
+     "mettile",
+     "polle",
+     "acqua"
+    ]
+   }
+  ]
+ },
+ "verdict": "VOID (validity gate failed)"
+}

@@ -1,0 +1,30 @@
+{
+ "fresh:ita": {
+  "n_blocks": 82,
+  "truth": 0.2945,
+  "sec_per_block": 0.125,
+  "rank_start": -0.0109,
+  "bigram_only": 0.1094
+ },
+ "fresh:frm": {
+  "n_blocks": 195,
+  "truth": 0.3162,
+  "sec_per_block": 0.127,
+  "rank_start": 0.0172,
+  "bigram_only": -0.033
+ },
+ "fresh:enm": {
+  "n_blocks": 185,
+  "truth": 0.2544,
+  "sec_per_block": 0.125,
+  "rank_start": 0.028,
+  "bigram_only": 0.0982
+ },
+ "fresh:lat": {
+  "n_blocks": 86,
+  "truth": 0.1905,
+  "sec_per_block": 0.127,
+  "rank_start": 0.0359,
+  "bigram_only": 0.1327
+ }
+}

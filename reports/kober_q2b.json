@@ -1,0 +1,42 @@
+{
+ "e2_k1": {
+  "n_pairs": 11542,
+  "excess_real": 0.0437,
+  "excess_shuffled": [
+   0.0257,
+   0.0057
+  ],
+  "adjacent_specific": 0.0181,
+  "z_vs_shuffles": 3.2
+ },
+ "e2_k2": {
+  "n_pairs": 9380,
+  "excess_real": 0.036,
+  "excess_shuffled": [
+   0.0236,
+   0.0049
+  ],
+  "adjacent_specific": 0.0124,
+  "z_vs_shuffles": 2.5
+ },
+ "e3_k1": {
+  "n_pairs": 7844,
+  "excess_real": 0.0927,
+  "excess_shuffled": [
+   0.0526,
+   0.0079
+  ],
+  "adjacent_specific": 0.0401,
+  "z_vs_shuffles": 5.1
+ },
+ "e3_k2": {
+  "n_pairs": 5546,
+  "excess_real": 0.0717,
+  "excess_shuffled": [
+   0.0456,
+   0.0057
+  ],
+  "adjacent_specific": 0.0261,
+  "z_vs_shuffles": 4.6
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "validity_36": "36/36",
+ "Currier-like": {
+  "cap": 9,
+  "length_top5": [
+   [
+    "med:heb_med",
+    0.0091
+   ],
+   [
+    "med:heb_med_pd",
+    0.0133
+   ],
+   [
+    "bible:Arabic",
+    0.0135
+   ],
+   [
+    "med:ara_cla",
+    0.0295
+   ],
+   [
+    "med:dum",
+    0.0316
+   ]
+  ],
+  "length_hebrew_rank": 1,
+  "pattern_top5": [
+   [
+    "genre:eng_simples",
+    0.0118
+   ],
+   [
+    "med:heb_med_pd",
+    0.0154
+   ],
+   [
+    "med:ces_old",
+    0.0162
+   ],
+   [
+    "med:gmh",
+    0.0175
+   ],
+   [
+    "med:heb_med",
+    0.0175
+   ]
+  ],
+  "pattern_hebrew_rank": 2,
+  "boot_hebrew_nearest_length": 1.0,
+  "boot_hebrew_nearest_pattern": 0.0,
+  "verdict": "reads word length"
+ },
+ "EVA": {
+  "cap": 10,
+  "length_top5": [
+   [
+    "bible:Indonesian",
+    0.0327
+   ],
+   [
+    "med:ara_cla",
+    0.0352
+   ],
+   [
+    "med:lat_med_herbal",
+    0.0396
+   ],
+   [
+    "med:dum",
+    0.0443
+   ],
+   [
+    "med:ces_old",
+    0.0469
+   ]
+  ],
+  "length_hebrew_rank": 12,
+  "pattern_top5": [
+   [
+    "med:ces_old",
+    0.0046
+   ],
+   [
+    "med:oci_old",
+    0.005
+   ],
+   [
+    "med:fro",
+    0.0068
+   ],
+   [
+    "med:grc",
+    0.0078
+   ],
+   [
+    "bible:Latin",
+    0.008
+   ]
+  ],
+  "pattern_hebrew_rank": 7,
+  "boot_hebrew_nearest_length": 0.0,
+  "boot_hebrew_nearest_pattern": 0.0,
+  "verdict": "mixed"
+ }
+}

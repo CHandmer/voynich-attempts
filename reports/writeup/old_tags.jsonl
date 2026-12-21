@@ -1,0 +1,306 @@
+{"i": 0, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["F5"]}
+{"i": 1, "language_scope": ["latin", "italian", "german", "english"], "by": "claude", "leaves": ["A1", "F1"]}
+{"i": 2, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 3, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 4, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["A1", "B1", "B1b"]}
+{"i": 5, "language_scope": ["latin", "romance_other", "italian", "german"], "by": "claude", "leaves": ["F2"], "note": "Corrected after review: paragraph starts taken from <%> (740 lines); p enrichment 7.4x, not 17x."}
+{"i": 6, "language_scope": ["latin", "romance_other", "italian", "german"], "by": "claude", "leaves": ["D4"]}
+{"i": 7, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["F3"]}
+{"i": 8, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["F3"], "note": "Earlier line 'transformer does not detect syntax' corrected: G lacks power."}
+{"i": 9, "language_scope": ["italian", "english"], "by": "claude", "leaves": ["F3", "F4"], "note": "Corrected: languages' long-context gain sits mostly at newlines, not word choice."}
+{"i": 10, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["A4", "F4"], "note": "'Compositional word grammar' headline withdrawn for 'line-structured, verse-like text'."}
+{"i": 11, "language_scope": ["latin", "romance_other", "italian"], "by": "claude", "leaves": ["F2"]}
+{"i": 12, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["F2", "F3"]}
+{"i": 13, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 14, "language_scope": ["italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 15, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["D1", "D4", "D2", "B4"]}
+{"i": 16, "language_scope": ["none"], "by": "claude", "leaves": ["D4"], "note": "'No natural-language-like word dependency is needed' withdrawn."}
+{"i": 17, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 18, "language_scope": ["none"], "by": "claude", "leaves": ["F4"], "note": "Claim that rare words are 'more regular than a 5-gram can produce' withdrawn."}
+{"i": 19, "language_scope": ["italian", "latin"], "by": "claude", "leaves": ["F2"], "note": "'Gradual vocabulary drift' reading withdrawn after a within-page null."}
+{"i": 20, "language_scope": ["none"], "by": "claude", "leaves": ["F3"], "note": "Paragraph-first explanation of the shuffle C gap withdrawn; gap unexplained."}
+{"i": 21, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 22, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F4"]}
+{"i": 23, "language_scope": ["none"], "by": "claude", "leaves": ["F4"], "note": "Synthesis later corrected 'hand_v1 does not beat bzip2'."}
+{"i": 24, "language_scope": ["none"], "by": "claude", "leaves": ["F2", "F4"]}
+{"i": 25, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 26, "language_scope": ["none"], "by": "claude", "leaves": ["F3"], "note": "Replaces an earlier context-ladder version withdrawn for an off-by-one."}
+{"i": 27, "language_scope": ["none"], "by": "claude", "leaves": ["F3"]}
+{"i": 28, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 29, "language_scope": ["latin"], "by": "claude", "leaves": ["F3"]}
+{"i": 30, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["A1"]}
+{"i": 31, "language_scope": ["none"], "by": "claude", "leaves": ["D2"]}
+{"i": 32, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["F4"]}
+{"i": 33, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["A2", "A6"]}
+{"i": 34, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["C1"]}
+{"i": 35, "language_scope": ["none"], "by": "claude", "leaves": ["F4"], "note": "Merged type count superseded: glyph encoder showed a/o, y/o, r/s distinct, so use 8,052."}
+{"i": 36, "language_scope": ["none"], "by": "claude", "leaves": ["C1"]}
+{"i": 37, "language_scope": ["latin", "romance_other", "german", "english", "slavic", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["A1"]}
+{"i": 38, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 39, "language_scope": ["latin", "italian", "romance_other", "german", "english", "slavic", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["A1"]}
+{"i": 40, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 41, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 42, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 43, "language_scope": ["none"], "by": "claude", "leaves": ["F5"], "note": "Run 1 invalid (CTC peaks ~23 px off the glyph); run 2 controls failed."}
+{"i": 44, "language_scope": ["none"], "by": "claude", "leaves": ["F5"], "note": "Run 1 superseded (word spaces not parsed); context-matched verdict rule added after registration."}
+{"i": 45, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 46, "language_scope": ["latin", "italian", "romance_other", "german", "english", "slavic", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["B4", "B7", "B13"]}
+{"i": 47, "language_scope": ["latin", "italian", "romance_other", "german", "english", "slavic", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["A2", "B5"]}
+{"i": 48, "language_scope": ["latin", "italian", "romance_other", "german", "english", "slavic", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["B6", "F3"]}
+{"i": 49, "language_scope": ["none"], "by": "claude", "leaves": ["F3"], "note": "'Copying in the same line most of all' withdrawn."}
+{"i": 50, "language_scope": ["none"], "by": "claude", "leaves": ["F3"]}
+{"i": 51, "language_scope": ["none"], "by": "claude", "leaves": ["F1"]}
+{"i": 52, "language_scope": ["none"], "by": "claude", "leaves": ["F3"], "note": "'shedy -> qokaiin high in every fold' withdrawn."}
+{"i": 53, "language_scope": ["none"], "by": "claude", "leaves": ["F3"], "note": "'Concentrated on B pages' withdrawn by follow-up (A and B residuals about equal)."}
+{"i": 54, "language_scope": ["none"], "by": "claude", "leaves": ["F1"]}
+{"i": 55, "language_scope": ["none"], "by": "claude", "leaves": ["F1"], "note": "Post-hoc A -ol <-> B -edy match withdrawn (vanishes with marginal-removed profiles)."}
+{"i": 56, "language_scope": ["none"], "by": "claude", "leaves": ["F6"]}
+{"i": 57, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 58, "language_scope": ["none"], "by": "claude", "leaves": ["F6"]}
+{"i": 59, "language_scope": ["none"], "by": "claude", "leaves": ["E4", "F1"]}
+{"i": 60, "language_scope": ["none"], "by": "claude", "leaves": ["F3"]}
+{"i": 61, "language_scope": ["none"], "by": "claude", "leaves": ["F3"]}
+{"i": 62, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 63, "language_scope": ["none"], "by": "claude", "leaves": ["E2"]}
+{"i": 64, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 65, "language_scope": ["none"], "by": "claude", "leaves": ["A1", "F1", "F5"]}
+{"i": 66, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 67, "language_scope": ["none"], "by": "claude", "leaves": ["E1"], "note": "Power control found flawed; test not powered, plant naming not ruled out."}
+{"i": 68, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 69, "language_scope": ["latin", "italian", "romance_other", "german", "english", "slavic", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic", "americas"], "by": "claude", "leaves": ["A1b", "A5"]}
+{"i": 70, "language_scope": ["latin", "italian", "romance_other", "german"], "by": "claude", "leaves": ["D2"], "note": "Verdict withdrawn: statistic symmetric by construction (void)."}
+{"i": 71, "language_scope": ["none"], "by": "claude", "leaves": ["D2"]}
+{"i": 72, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 73, "language_scope": ["latin", "italian", "german", "uralic", "semitic"], "by": "claude", "leaves": ["F4"]}
+{"i": 74, "language_scope": ["latin", "german", "english", "uralic", "italian"], "by": "claude", "leaves": ["F4"]}
+{"i": 75, "language_scope": ["english"], "by": "claude", "leaves": ["A1"]}
+{"i": 76, "language_scope": ["english", "east_asian"], "by": "claude", "leaves": ["A1"]}
+{"i": 77, "language_scope": ["none"], "by": "claude", "leaves": ["E1"], "note": "Correction: at most 20 items usable even with perfect label detection."}
+{"i": 78, "language_scope": ["none"], "by": "claude", "leaves": ["E2"]}
+{"i": 79, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A1b", "B1b", "A1"], "note": "Corrected: under merged inventories up to 8 small-inventory languages no longer outside on h2 (still separated by density except Vietnamese)."}
+{"i": 80, "language_scope": ["east_asian", "se_asian"], "by": "claude", "leaves": ["A2"], "note": "Corrected: not the first text to reach h2 and density (slot-table codes did)."}
+{"i": 81, "language_scope": ["turkic_mongolic", "indic", "east_asian", "se_asian", "africa_pacific", "americas", "constructed"], "by": "claude", "leaves": ["B5"]}
+{"i": 82, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 83, "language_scope": ["none"], "by": "claude", "leaves": ["E2"]}
+{"i": 84, "language_scope": ["latin"], "by": "claude", "leaves": ["B2"]}
+{"i": 85, "language_scope": ["latin"], "by": "claude", "leaves": ["B4"]}
+{"i": 86, "language_scope": ["none"], "by": "claude", "leaves": ["E2"]}
+{"i": 87, "language_scope": ["none"], "by": "claude", "leaves": ["E3"]}
+{"i": 88, "language_scope": ["none"], "by": "claude", "leaves": ["E2"]}
+{"i": 89, "language_scope": ["none"], "by": "claude", "leaves": ["E3"]}
+{"i": 90, "language_scope": ["none"], "by": "claude", "leaves": ["E2"]}
+{"i": 91, "language_scope": ["latin"], "by": "claude", "leaves": ["F4"], "note": "Later corrected: MDL inventory shows 1-2 chunks per word; 3-slot split overstated the middle slot."}
+{"i": 92, "language_scope": ["none"], "by": "claude", "leaves": ["B10", "E2"]}
+{"i": 93, "language_scope": ["none"], "by": "claude", "leaves": ["B10", "E2"]}
+{"i": 94, "language_scope": ["latin"], "by": "claude", "leaves": ["B9"]}
+{"i": 95, "language_scope": ["latin", "italian", "german"], "by": "claude", "leaves": ["C1", "F4"]}
+{"i": 96, "language_scope": ["latin", "italian", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 97, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 98, "language_scope": ["any"], "by": "claude", "leaves": ["B4", "B14"]}
+{"i": 99, "language_scope": ["latin", "italian", "german", "slavic", "uralic", "semitic"], "by": "claude", "leaves": ["C1", "F4"]}
+{"i": 100, "language_scope": ["latin", "italian", "slavic", "german"], "by": "claude", "leaves": ["B8"], "note": "'A fifth of words are two words fused' withdrawn after gibberish control."}
+{"i": 101, "language_scope": ["latin", "italian", "german", "slavic"], "by": "claude", "leaves": ["E4"], "note": "Later correction reduces anti-correlation finding to 'no evidence of topic structure distinct from copying'."}
+{"i": 102, "language_scope": ["latin", "italian", "romance_other", "german", "english", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["E4"]}
+{"i": 103, "language_scope": ["latin", "italian", "romance_other", "german", "english", "semitic", "greek", "norse_celtic", "iranian_caucasian", "uralic"], "by": "claude", "leaves": ["E4"], "note": "Later correction: negative mean may be partly mechanical."}
+{"i": 104, "language_scope": ["latin"], "by": "claude", "leaves": ["E4"], "note": "Post-hoc LOO reading withdrawn; redone LOPO shows language-like section prediction."}
+{"i": 105, "language_scope": ["none"], "by": "claude", "leaves": ["D2"]}
+{"i": 106, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 107, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 108, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 109, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 110, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 111, "language_scope": ["latin", "italian", "german", "slavic"], "by": "claude", "leaves": ["D4"]}
+{"i": 112, "language_scope": ["latin", "italian", "german", "slavic"], "by": "claude", "leaves": ["D4"]}
+{"i": 113, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F4"]}
+{"i": 114, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["B5"], "note": "Amendment v3.2: decode rule mis-measured, so v1 was not a test of a word-level slot cipher."}
+{"i": 115, "language_scope": ["latin", "italian", "romance_other", "german", "english", "slavic", "norse_celtic", "uralic"], "by": "claude", "leaves": ["B5"], "note": "Post-hoc: underpowered and partly artefact (penalty plateau, decode rule excluded whole-word encoding)."}
+{"i": 116, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["B5"]}
+{"i": 117, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "gpt", "audited": true, "leaves": ["A1", "A1b"]}
+{"i": 118, "language_scope": ["none"], "by": "claude", "leaves": ["A1"]}
+{"i": 119, "language_scope": ["latin", "italian", "english"], "by": "claude", "leaves": ["F2"]}
+{"i": 120, "language_scope": ["latin", "italian", "english"], "by": "claude", "leaves": ["F2"]}
+{"i": 121, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "uralic"], "by": "claude", "leaves": ["A4"], "note": "Also corrected the GA series (free711 S7 failure was a layout artefact)."}
+{"i": 122, "language_scope": ["latin", "romance_other", "english", "italian", "german", "slavic", "uralic"], "by": "claude", "leaves": ["B6"], "note": "S11/S12 biased by a length filter; corrected rerun (row 133) confirmed the negative."}
+{"i": 123, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "uralic", "latin"], "by": "claude", "leaves": ["B7"]}
+{"i": 124, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "uralic", "latin"], "by": "claude", "leaves": ["A2"]}
+{"i": 125, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "uralic", "latin"], "by": "claude", "leaves": ["B8"], "note": "Dante S12 1.171 claim withdrawn (length-filter artefact; corrected 0.72-0.90)."}
+{"i": 126, "language_scope": ["italian", "english", "german", "romance_other", "uralic"], "by": "claude", "leaves": ["B8"]}
+{"i": 127, "language_scope": ["none"], "by": "claude", "leaves": ["B10"]}
+{"i": 128, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A1", "A1b", "B6"], "note": "Qualified 2026-11-23: printed-line Latin hexameter reaches S12u."}
+{"i": 129, "language_scope": ["none"], "by": "gemini", "audited": true, "leaves": ["D3"]}
+{"i": 130, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 131, "language_scope": ["none"], "by": "claude", "leaves": ["D4"], "note": "S9 shuffle diagnostic later refined (~1/3 local order, ~40% positional drift)."}
+{"i": 132, "language_scope": ["indic", "east_asian", "semitic", "iranian_caucasian", "greek", "german"], "by": "claude", "leaves": ["A1", "A1b"]}
+{"i": 133, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A1", "A1b", "B6"], "note": "Withdrew re-cut S12 > 1 and 'two thirds of S9 is word order'."}
+{"i": 134, "language_scope": ["italian", "english", "german", "romance_other", "uralic"], "by": "claude", "leaves": ["B4"]}
+{"i": 135, "language_scope": ["latin", "english", "east_asian", "indic", "semitic"], "by": "claude", "leaves": ["B5"]}
+{"i": 136, "language_scope": ["indic"], "by": "claude", "leaves": ["B8"]}
+{"i": 137, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["B6"]}
+{"i": 138, "language_scope": ["latin", "italian", "romance_other", "german", "english"], "by": "claude", "leaves": ["B6", "D4"], "note": "'G12 comes closer than any plaintext' withdrawn; page-specific vocabulary removed from 'no plaintext has' list."}
+{"i": 139, "language_scope": ["latin", "english"], "by": "claude", "leaves": ["E4"]}
+{"i": 140, "language_scope": ["none"], "by": "claude", "leaves": ["E4"]}
+{"i": 141, "language_scope": ["slavic", "italian", "english"], "by": "claude", "leaves": ["F2"]}
+{"i": 142, "language_scope": ["slavic", "italian"], "by": "gpt", "audited": true, "leaves": ["A4"]}
+{"i": 143, "language_scope": ["latin", "slavic", "english"], "by": "claude", "leaves": ["F4"]}
+{"i": 144, "language_scope": ["italian", "english", "german", "romance_other", "uralic", "slavic", "indic", "semitic"], "by": "claude", "leaves": ["B4"]}
+{"i": 145, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["B6"]}
+{"i": 146, "language_scope": ["latin", "slavic", "english"], "by": "claude", "leaves": ["F4"]}
+{"i": 147, "language_scope": ["italian", "english", "german", "romance_other", "uralic", "slavic"], "by": "claude", "leaves": ["B6"]}
+{"i": 148, "language_scope": ["none"], "by": "claude", "leaves": ["F1"]}
+{"i": 149, "language_scope": ["africa_pacific", "latin", "english"], "by": "claude", "leaves": ["F3"]}
+{"i": 150, "language_scope": ["none"], "by": "claude", "leaves": ["F4"]}
+{"i": 151, "language_scope": ["latin", "italian", "slavic", "english", "german", "romance_other"], "by": "claude", "leaves": ["A2", "F4"]}
+{"i": 152, "language_scope": ["latin", "italian", "slavic", "german", "africa_pacific"], "by": "claude", "leaves": ["A2"]}
+{"i": 153, "language_scope": ["latin", "italian", "slavic", "english"], "by": "claude", "leaves": ["F3"]}
+{"i": 154, "language_scope": ["latin", "slavic"], "by": "claude", "leaves": ["F6"]}
+{"i": 155, "language_scope": ["none"], "by": "claude", "leaves": ["F6"]}
+{"i": 156, "language_scope": ["none"], "by": "claude", "leaves": ["F1"]}
+{"i": 157, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["D4", "D5"]}
+{"i": 158, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["D4", "D5"]}
+{"i": 159, "language_scope": ["latin", "italian", "slavic", "english", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 160, "language_scope": ["latin", "italian", "german", "slavic", "english", "romance_other", "uralic"], "by": "claude", "leaves": ["B3", "B12"], "note": "Corrected: S5/S6 'not found; rule underpowered' (planted Latin only z 1.2 / 2.6)."}
+{"i": 161, "language_scope": ["se_asian", "east_asian", "latin"], "by": "claude", "leaves": ["A2"]}
+{"i": 162, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 163, "language_scope": ["latin"], "by": "claude", "leaves": ["B5"]}
+{"i": 164, "language_scope": ["latin", "german", "italian"], "by": "claude", "leaves": ["B5"], "note": "Verdict corrected to 'not found; low power out of domain'."}
+{"i": 165, "language_scope": ["italian", "english", "semitic", "german", "latin"], "by": "gemini", "audited": true, "leaves": ["E4"]}
+{"i": 166, "language_scope": ["none"], "by": "gemini", "audited": true, "leaves": ["F2"]}
+{"i": 167, "language_scope": ["se_asian", "east_asian"], "by": "gpt", "audited": true, "leaves": ["A6", "F4"]}
+{"i": 168, "language_scope": ["latin", "italian", "german", "english", "semitic", "romance_other"], "by": "claude", "leaves": ["E4"]}
+{"i": 169, "language_scope": ["latin", "english", "greek"], "by": "claude", "leaves": ["E4"], "note": "Verdict downgraded from 'Excluded' to 'Disfavoured' after per-herbal planted checks."}
+{"i": 170, "language_scope": ["latin"], "by": "claude", "leaves": ["F4"], "note": "'Model mismatch' claim retracted by the unicity sweep (row 171)."}
+{"i": 171, "language_scope": ["latin"], "by": "claude", "leaves": ["F4"], "note": "Retracts 'model mismatch' from row 170."}
+{"i": 172, "language_scope": ["latin", "italian", "german", "slavic", "english", "romance_other", "uralic"], "by": "claude", "leaves": ["B3", "B9"], "note": "Mod-2 on S1 corrected to 'not found (rule underpowered)'."}
+{"i": 173, "language_scope": ["latin"], "by": "claude", "leaves": ["D2"]}
+{"i": 174, "language_scope": ["none"], "by": "gemini", "audited": true, "leaves": ["F6"]}
+{"i": 175, "language_scope": ["none"], "by": "gemini", "audited": true, "leaves": ["D3"], "note": "Later P3 found S11u outside against ZL."}
+{"i": 176, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 177, "language_scope": ["latin", "italian", "german", "slavic", "english", "romance_other", "uralic"], "by": "claude", "leaves": ["B3"]}
+{"i": 178, "language_scope": ["none"], "by": "claude", "leaves": ["D3"]}
+{"i": 179, "language_scope": ["latin", "italian", "german", "slavic", "english", "romance_other", "uralic"], "by": "claude", "leaves": ["B3", "B12"]}
+{"i": 180, "language_scope": ["indic", "east_asian", "latin", "italian", "german", "english", "semitic", "greek"], "by": "claude", "leaves": ["F2"], "note": "Wording corrected: LP measures edge marking ('line edges marked more strongly than any text tested'); later lp_all found verse at or above VMS."}
+{"i": 181, "language_scope": ["latin", "italian", "german", "indic"], "by": "claude", "leaves": ["F2"]}
+{"i": 182, "language_scope": ["latin"], "by": "claude", "leaves": ["F2"]}
+{"i": 183, "language_scope": ["latin", "italian", "german", "indic"], "by": "claude", "leaves": ["F3"], "note": "Raw readings suspended pending null correction (superseded by row 184)."}
+{"i": 184, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"], "note": "S9 'does not transfer' note retracted; reading weakened by Latin hexameter reaching the same level (row 186)."}
+{"i": 185, "language_scope": ["latin", "italian", "german"], "by": "claude", "leaves": ["B3"], "note": "XC/XW ~0.9 target withdrawn as size-dependent."}
+{"i": 186, "language_scope": ["latin", "italian", "german", "indic"], "by": "claude", "leaves": ["A4"], "note": "Weakens the held-out pair 'counts against language' reading (row 184)."}
+{"i": 187, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A4", "B7"]}
+{"i": 188, "language_scope": ["latin"], "by": "claude", "leaves": ["A4"]}
+{"i": 189, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"]}
+{"i": 190, "language_scope": ["africa_pacific"], "by": "claude", "leaves": ["F3"], "note": "Mid-frequency 1.5x excess and edge avoidance RETRACTED."}
+{"i": 191, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["A4", "F3"]}
+{"i": 192, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"], "note": "Inflected-stem explanation withdrawn as untested."}
+{"i": 193, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F3"], "note": "Earlier claim that recurring pairs are what frequencies predict withdrawn."}
+{"i": 194, "language_scope": ["latin"], "by": "claude", "leaves": ["A4"]}
+{"i": 195, "language_scope": ["none"], "by": "claude", "leaves": ["D3"]}
+{"i": 196, "language_scope": ["none"], "by": "claude", "leaves": ["D2"]}
+{"i": 197, "language_scope": ["none"], "by": "claude", "leaves": ["D2"]}
+{"i": 198, "language_scope": ["none"], "by": "claude", "leaves": ["D2"], "note": "Withdrawal of the Timm hapax miss was itself withdrawn after realistic noise model."}
+{"i": 199, "language_scope": ["italian", "latin", "english", "slavic", "german"], "by": "claude", "leaves": ["F2"]}
+{"i": 200, "language_scope": ["none"], "by": "claude", "leaves": ["F2"], "note": "H1 withdrawn as a composition artefact."}
+{"i": 201, "language_scope": ["none"], "by": "claude", "leaves": ["F2"], "note": "Wording corrected: descriptive regularity, not a held-out test."}
+{"i": 202, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 203, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 204, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 205, "language_scope": ["none"], "by": "gemini", "audited": true, "leaves": ["F6"]}
+{"i": 206, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 207, "language_scope": ["english", "italian", "latin"], "by": "claude", "leaves": ["F4"], "note": "Fragment-like verdicts for s, r, l WITHDRAWN; spacing undetermined."}
+{"i": 208, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 209, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"]}
+{"i": 210, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed", "east_asian", "indic"], "by": "claude", "leaves": ["F3"], "note": "'No natural text avoids self-repeats as weakly' withdrawn (classical Chinese in VMS range)."}
+{"i": 211, "language_scope": ["greek"], "by": "claude", "leaves": ["B8"], "note": "Proposed cause of the gate failure later marked unsupported."}
+{"i": 212, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "uralic", "latin", "se_asian", "east_asian"], "by": "claude", "leaves": ["A4"], "note": "1.5x JSD claim later partly reversed for line starts by the edge split (row 215)."}
+{"i": 213, "language_scope": ["italian", "german", "english", "romance_other", "slavic"], "by": "claude", "leaves": ["A4"]}
+{"i": 214, "language_scope": ["latin", "english", "slavic", "german", "italian", "romance_other", "uralic"], "by": "claude", "leaves": ["F2"], "note": "Registered 'lines composed as units' call downgraded to inconclusive by post-hoc noise calibration."}
+{"i": 215, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "indic"], "by": "claude", "leaves": ["A4", "F2"]}
+{"i": 216, "language_scope": ["latin", "english", "italian", "german", "romance_other", "slavic", "uralic"], "by": "claude", "leaves": ["F2"]}
+{"i": 217, "language_scope": ["latin", "italian", "german", "english", "romance_other", "slavic", "uralic"], "by": "claude", "leaves": ["F2"]}
+{"i": 218, "language_scope": ["latin", "english"], "by": "claude", "leaves": ["F2"]}
+{"i": 219, "language_scope": ["any", "italian", "latin", "english", "german", "semitic"], "by": "claude", "leaves": ["B2", "D1"]}
+{"i": 220, "language_scope": ["any", "italian", "latin", "english", "german", "semitic"], "by": "claude", "leaves": ["B2"]}
+{"i": 221, "language_scope": ["none"], "by": "gemini", "audited": true, "leaves": ["F3"]}
+{"i": 222, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 223, "language_scope": ["none"], "by": "claude", "leaves": ["F5"]}
+{"i": 224, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["D3", "F4"]}
+{"i": 225, "language_scope": ["none"], "by": "claude", "leaves": ["F4"]}
+{"i": 226, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"], "note": "'Natural texts don't' withdrawn (controls at bottom of onset-MI range)."}
+{"i": 227, "language_scope": ["none"], "by": "claude", "leaves": ["F4"]}
+{"i": 228, "language_scope": ["latin", "italian"], "by": "claude", "leaves": ["F3"], "note": "Stacked-mask flaw invalidated first word2 numbers; rerun with corrected masks."}
+{"i": 229, "language_scope": ["none"], "by": "claude", "leaves": ["F4"], "note": "Corrected for the mask flaw and redone as a tiered attribution."}
+{"i": 230, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 231, "language_scope": ["italian"], "by": "claude", "leaves": ["F4"], "note": "'4th glyph depends on 1st' reading withdrawn."}
+{"i": 232, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 233, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 234, "language_scope": ["none"], "by": "claude", "leaves": ["F1"]}
+{"i": 235, "language_scope": ["italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 236, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 237, "language_scope": ["none"], "by": "claude", "leaves": ["F2"]}
+{"i": 238, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"], "note": "XW3 and LINE later ruled void for method; END negative stands."}
+{"i": 239, "language_scope": ["italian"], "by": "claude", "leaves": ["F3"]}
+{"i": 240, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 241, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"], "note": "VMS-specificity later withdrawn (controls at bottom of onset-MI range)."}
+{"i": 242, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["D2", "F3"], "note": "Earlier '4-10x controls' claim withdrawn."}
+{"i": 243, "language_scope": ["latin", "romance_other", "africa_pacific"], "by": "claude", "leaves": ["F3"]}
+{"i": 244, "language_scope": ["german", "latin"], "by": "claude", "leaves": ["A4"]}
+{"i": 245, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["B11"]}
+{"i": 246, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A6"], "note": "Headline corrected to 'no power' (generators also inside)."}
+{"i": 247, "language_scope": ["latin", "slavic", "english", "german"], "by": "claude", "leaves": ["F4"], "note": "p/t candidate withdrawn as a line-type artefact."}
+{"i": 248, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A6"]}
+{"i": 249, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A6"]}
+{"i": 250, "language_scope": ["se_asian", "east_asian", "latin", "italian", "romance_other", "german", "english", "uralic", "turkic_mongolic"], "by": "claude", "leaves": ["A6"]}
+{"i": 251, "language_scope": ["latin", "english", "slavic"], "by": "claude", "leaves": ["E1", "E5"]}
+{"i": 252, "language_scope": ["none"], "by": "claude", "leaves": ["E1", "E5"]}
+{"i": 253, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"]}
+{"i": 254, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"]}
+{"i": 255, "language_scope": ["none"], "by": "claude", "leaves": ["D4"]}
+{"i": 256, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["F4"]}
+{"i": 257, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["F3"]}
+{"i": 258, "language_scope": ["none"], "by": "claude", "leaves": ["B10"]}
+{"i": 259, "language_scope": ["latin", "german"], "by": "claude", "leaves": ["E4"]}
+{"i": 260, "language_scope": ["any", "latin", "german"], "by": "claude", "leaves": ["B9"]}
+{"i": 261, "language_scope": ["none"], "by": "claude", "leaves": ["B9"]}
+{"i": 262, "language_scope": ["africa_pacific"], "by": "claude", "leaves": ["A5", "F6"]}
+{"i": 263, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A3", "A5"]}
+{"i": 264, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A3"]}
+{"i": 265, "language_scope": ["latin", "english", "german", "turkic_mongolic", "indic", "semitic", "africa_pacific", "slavic"], "by": "claude", "leaves": ["A3"]}
+{"i": 266, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "se_asian", "americas", "africa_pacific", "constructed"], "by": "gemini", "audited": true, "leaves": ["E4"], "note": "Gemini's 'PURE ZERO vs Latin herbal +8.158' contrast withdrawn from our reading."}
+{"i": 267, "language_scope": ["italian", "uralic", "german", "africa_pacific"], "by": "claude", "leaves": ["A3"]}
+{"i": 268, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "se_asian", "africa_pacific"], "by": "claude", "leaves": ["A3"]}
+{"i": 269, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "se_asian", "africa_pacific"], "by": "claude", "leaves": ["A3"], "note": "S11u reference later found inflated by A/B mixing (row 273)."}
+{"i": 270, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "se_asian", "africa_pacific"], "by": "claude", "leaves": ["D4"]}
+{"i": 271, "language_scope": ["latin", "english", "semitic"], "by": "claude", "leaves": ["D4"]}
+{"i": 272, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "se_asian", "africa_pacific"], "by": "claude", "leaves": ["D4"]}
+{"i": 273, "language_scope": ["none"], "by": "claude", "leaves": ["A3"]}
+{"i": 274, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "se_asian", "africa_pacific"], "by": "claude", "leaves": ["A3"]}
+{"i": 275, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A3"], "note": "Same-day withdrawal of the claim that earlier negatives had power ~0.3."}
+{"i": 276, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A3"], "note": "'Firm slope obstacle' framing withdrawn; modest negative only."}
+{"i": 277, "language_scope": ["english", "german", "romance_other", "italian", "latin", "slavic", "uralic", "americas", "africa_pacific", "indic"], "by": "claude", "leaves": ["B1"], "note": "'Essentially English' withdrawn."}
+{"i": 278, "language_scope": ["africa_pacific", "se_asian", "americas", "turkic_mongolic", "uralic", "indic", "semitic", "english"], "by": "claude", "leaves": ["B1"]}
+{"i": 279, "language_scope": ["latin"], "by": "gpt", "audited": true, "leaves": ["E1"]}
+{"i": 280, "language_scope": ["english", "latin", "italian", "german", "romance_other", "uralic", "turkic_mongolic", "africa_pacific"], "by": "gemini", "audited": true, "leaves": ["D2", "D3"], "note": "'Timm-page-like' withdrawn for 'intermediate, not evidence'."}
+{"i": 281, "language_scope": ["english", "latin", "italian", "german", "romance_other", "uralic", "turkic_mongolic", "africa_pacific"], "by": "claude", "leaves": ["D2"]}
+{"i": 282, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "greek", "semitic", "iranian_caucasian", "turkic_mongolic", "indic", "east_asian", "se_asian", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["A1", "A1b"]}
+{"i": 283, "language_scope": ["none"], "by": "claude", "leaves": ["D2", "F5"]}
+{"i": 284, "language_scope": ["none"], "by": "claude", "leaves": ["F3"], "note": "As-coded 'line-level' label withdrawn for 'mixed' after SE fix."}
+{"i": 285, "language_scope": ["africa_pacific", "english", "german", "italian", "latin", "romance_other", "slavic", "turkic_mongolic", "uralic"], "by": "claude", "leaves": ["D1"]}
+{"i": 286, "language_scope": ["english", "latin", "italian", "german", "romance_other", "uralic", "turkic_mongolic", "africa_pacific"], "by": "claude", "leaves": ["F2"]}
+{"i": 287, "language_scope": ["none"], "by": "claude", "leaves": ["F6"]}
+{"i": 288, "language_scope": ["none"], "by": "claude", "leaves": ["F1"]}
+{"i": 289, "language_scope": ["africa_pacific", "english", "german", "italian", "latin", "romance_other", "slavic", "turkic_mongolic", "uralic"], "by": "claude", "leaves": ["D4"]}
+{"i": 290, "language_scope": ["africa_pacific", "english", "german", "italian", "latin", "romance_other", "slavic", "turkic_mongolic", "uralic"], "by": "claude", "leaves": ["D1", "D4"], "note": "First census flag (W4) withdrawn in batch 3: grille and affix chain reproduce it."}
+{"i": 291, "language_scope": ["none"], "by": "claude", "leaves": ["B2", "D1", "D4"], "note": "Natural-text comparison withdrawn (VMS-specific affix lists)."}
+{"i": 292, "language_scope": ["africa_pacific", "english", "german", "italian", "latin", "romance_other", "slavic", "turkic_mongolic", "uralic", "norse_celtic", "greek", "semitic", "iranian_caucasian", "se_asian", "americas", "constructed"], "by": "claude", "leaves": ["D1", "D4"], "note": "'Candidate signature' reading withdrawn."}
+{"i": 293, "language_scope": ["italian", "german", "english", "romance_other", "slavic", "uralic"], "by": "claude", "leaves": ["A4", "D4", "F2"]}
+{"i": 294, "language_scope": ["africa_pacific", "english", "german", "italian", "latin", "romance_other", "slavic", "turkic_mongolic", "uralic"], "by": "claude", "leaves": ["D4"]}
+{"i": 295, "language_scope": ["none"], "by": "claude", "leaves": ["E1"]}
+{"i": 296, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["F4"], "note": "Heading corrected 2026-11-27 (dice gains less)."}
+{"i": 297, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["F4"]}
+{"i": 298, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["F4"]}
+{"i": 299, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["F4"]}
+{"i": 300, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["F4"]}
+{"i": 301, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["F4"], "note": "Attribution of Gemini's advantage to mixing withdrawn."}
+{"i": 302, "language_scope": ["latin", "italian", "uralic"], "by": "gemini", "audited": true, "leaves": ["F4"]}
+{"i": 303, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "indic", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["B1", "D2"]}
+{"i": 304, "language_scope": ["latin", "italian", "romance_other", "german", "english", "norse_celtic", "slavic", "uralic", "baltic_albanian_armenian", "indic", "americas", "africa_pacific", "constructed"], "by": "claude", "leaves": ["B1"]}
+{"i": 305, "language_scope": ["latin", "italian", "uralic"], "by": "claude", "leaves": ["B1", "D2"]}

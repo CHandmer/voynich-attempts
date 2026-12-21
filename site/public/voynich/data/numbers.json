@@ -1,0 +1,1391 @@
+{
+ "updated": "2026-12-09",
+ "intro": [
+  "These are all the places where the Voynich text looks like a list of signs rather than words: candidates for numerals, a counting system or a key.",
+  "Source scripts: scripts/explore/numeric_sequences.py, scripts/quantity_slot.py; NOTES entries dated 2026-12-04 and 2026-12-05. Everything here is exploratory unless marked registered."
+ ],
+ "coverage": [
+  "**Searched:** every column or run of single glyphs in the Zandbergen-Landini transliteration (ZL3b). That covers labels, margin columns, and in-line runs of four or more.",
+  "**Not searched:** marks the transliteration leaves out, number-like patterns inside words (for example runs of i strokes, as in aiin, aiiin), So this is every sequence the transliteration records, not necessarily every one in the manuscript.",
+  "**Image search of the scans (Gemini Phase 38A, audited by GPT, 2026-12-06):** a detector for margin columns of signs re-found the 4 known columns (f49v, f66r, f75v, f76r), but only after it was tuned on them; the version registered in advance found none of the 4. No new column turned up in the crops that were reviewed, and none in a random sample of 30. About 308 of 467 candidate spots were never inspected, so the scans are not known to be complete.",
+  "Later-hand numbering (folio numbers, quire marks, f49v's 1-5, f1r's alphabet) is listed only where it bears on reading the Voynich signs."
+ ],
+ "items": [
+  {
+   "id": "f49v",
+   "folio": "f49v",
+   "title": "f49v: margin column with 1 2 3 4 5 written beside it",
+   "hand": "1 (herbal, Currier A)",
+   "img": [
+    "data/numbers/f49v_numerals.jpg?v=14f5ebb7|data/numbers/f49v_numerals_full.jpg?v=14f5ebb7",
+    "data/numbers/f49v_column.jpg?v=7adf91a0|data/numbers/f49v_column_full.jpg?v=7adf91a0"
+   ],
+   "seq": "f o r y e @140 \u00b7 k s p o @192 y e \u00b7 @140 @164 p o \u00b7 @192 y e @140 d y e k y",
+   "notes": [
+    "One glyph beside each of the page's 26 text lines.",
+    "In lighter ink, someone wrote the numerals 1 2 3 4 5 beside the glyphs o r y e @140 on lines 2-6. Who wrote them, and when, is not known.",
+    "The same five-sign run appears three times: lines 2-6, 10-14 and 17-21. In the second and third copies a rare sign, @192, takes the place of r.",
+    "A gallows glyph, f or p, sits just before each copy. So the repeating unit is f/p, o, r/@192, y, e, @140.",
+    "The runs ignore paragraph breaks: the third crosses the break at line 18.",
+    "This is the only column in the manuscript with a repeating internal order, and the only one numbered by a reader."
+   ]
+  },
+  {
+   "id": "f57v",
+   "folio": "f57v",
+   "title": "f57v: an 18-sign sequence written four times around a ring",
+   "hand": "1 (cosmological; no Currier label)",
+   "img": [
+    "data/numbers/f57v_page.jpg?v=450b3717|data/numbers/f57v_page_full.jpg?v=450b3717"
+   ],
+   "seq": "o l d r v x k m f @169 v t r @170 @171 y c @172  (x4; f/p at position 9, c/I at position 17)",
+   "notes": [
+    "Ring 3 of four rings of text. The other rings are ordinary-looking words, except ring 5, which has a looser run of single glyphs: o v l r m \u2026 d @170 c f s y l k x l r @171 \u2026 o r a t l s d y.",
+    "The rare signs @169-@172 appear nowhere in the transliteration except here and on f66r."
+   ],
+   "reading": [
+    "Decoder (Casey, 2026-12-06): ring 3 (counting from the centre) read as numerals in order, using its second copy as the reference. Positions 10-11 (@169 and v) are one joined sign, so the ring has 17 signs, not 18. In the first copy, sign 16 is written differently, probably a scribe's slip; all the other signs are consistent across the four copies.",
+    "Key: o=1, l=2, d=3, r=4 (r occurs again at 12), v=5, x=6, k=7, m=8, f or p=9, @169+v=10, t=11, @170=13, @171=14, y=15, c=16, @172=17.",
+    "Casey's reading of ring 1 (innermost), from the scan with this key: first line 1 5 2 4 8 ? 3 13 16 9 4 15 2 7 6; second line 2 4 14 ? 4 1 17 15 11 2 4 3 15 3 1 12 11; the last line ends 6 4 2. Most of the key's values, reordered. He reads the signs ZL transcribes as s (or r) as 4 (r).",
+    "Caveat for any arithmetic: r appears twice in the key, at 4 and 12, so a lone r is 4 or 12."
+   ],
+   "panels": [
+    {
+     "title": "All four rings, unwrapped into rows",
+     "img": "data/numbers/f57v_rings_rows_full.jpg?v=b0bfb04d|data/numbers/f57v_rings_rows_full.jpg?v=b0bfb04d",
+     "text": "Each ring is unrolled from the radial start mark at about 10 o'clock and read clockwise, with letters upright. Ring 3 is cut where each copy of the sequence starts, so the four copies stack. The hand-drawn circles are not perfectly round, so some letters sit slightly high or low. Made by scripts/explore/rings/run.sh."
+    },
+    {
+     "title": "Ring 3 sign by sign: the four copies stacked, with the transcription",
+     "img": "data/numbers/ring3_grid.jpg?v=405b08c0|data/numbers/ring3_grid.jpg?v=405b08c0",
+     "text": "Columns are ZL's 18 positions; 10 and 11 are one joined sign (Casey), giving 17. Under each cut-out sign is the Zandbergen-Landini (ZL) reading in blue. Points to check by eye: at 10-11, @169 and v are written as one joined shape in every copy (ZL splits them); position 9 is f in copies 1-2 and p in 3-4; position 17 in copy 1 is read I, elsewhere c; position 3 in copy 1 is read d or j. Cell edges are halfway between neighbouring signs, so a cell can show a sliver of its neighbour."
+    },
+    {
+     "title": "Signs 5, 6 and 10 in all four copies, enlarged (the V / X question)",
+     "img": "data/numbers/signs_5_6_10.jpg?v=cae3a9d9|data/numbers/signs_5_6_10.jpg?v=cae3a9d9",
+     "text": "Casey (2026-12-06): 5 is an inverted V, and 10 looks like two Vs together, which matches the etymology of the Roman V (an open hand) and X (two Vs, one up, one down). The 5 sign occurs 15 times in the whole manuscript, 14 of them on this page; the 6 sign 41 times. So unlike most of the key they are not ordinary letters. To my eye, 10's right half is the same inverted V as 5, and 6 is that V with a bar across the top."
+    },
+    {
+     "title": "Decoder: ring 3, second copy, as the numerals 1-17",
+     "img": "data/numbers/key17.jpg?v=69f2a90c|data/numbers/key17.jpg?v=69f2a90c",
+     "text": "The reference copy (Casey). Brown: the number for each sign. Blue: the ZL transcription. Sign 10 is @169 joined to v."
+    },
+    {
+     "title": "Ring 1 (innermost): the run of single signs, with the 1-17 reading",
+     "img": "data/numbers/ring5_grid.jpg?v=ebe7c9c4|data/numbers/ring5_grid.jpg?v=ebe7c9c4",
+     "text": "Blue: the ZL reading (alternatives in brackets). Brown: the number under the 1-17 key (r = 4 or 12); '-' means the sign is not in ring 3. To my eye, the two signs ZL reads as 's (or r)' look like the r in cell 4, which would make them 4 (or 12) rather than unread; Casey reads them as 4."
+    }
+   ]
+  },
+  {
+   "id": "f66r",
+   "folio": "f66r",
+   "title": "f66r: margin column of single glyphs (and short words)",
+   "hand": "5 (text page, Currier B)",
+   "img": [
+    "data/numbers/f66r_margin.jpg?v=451c3031|data/numbers/f66r_margin_full.jpg?v=451c3031"
+   ],
+   "seq": "y o s sh y d o f @169 x air d sh y f f y o d s f c @172 x t o @195 l r t o x p d",
+   "notes": [
+    "Left of the text: 15 short words (rary, sals, qor, dary, ykeol, saly, salf, fary \u2026), then 34 single glyphs.",
+    "It shares the rare signs @169 and @172 with f57v, each with the same neighbour (f before @169, c before @172). Otherwise it does not follow the f57v order: 2 of 33 adjacent pairs match, which a shuffled column gives with p = 0.22.",
+    "The page also has a few words in a different hand and alphabet at the bottom left."
+   ],
+   "reading": [
+    "With the f57v ring 3 key (1-17): 15, 1, -, -, 15, 3, 1, 9, 10, 6, -, 3, -, 15, 9, 9, 15, 1, 3, -, 9, 16, 17, 6, 11, 1, -, 2, 4/12, 11, 1, 6, 9, 3.",
+    "Seven of the 34 signs are not in the key: s, sh, air and the rare sign @195. If the s signs are really r, as on f57v, they become 4/12. Values 5, 7, 8, 13 and 14 never occur.",
+    "Only two places put consecutive key values side by side: 9 10 (f @169) and 16 17 (c @172), the two neighbour pairs shared with f57v."
+   ],
+   "panels": [
+    {
+     "title": "The 34-sign column, cut out and laid in rows (read left to right = top to bottom)",
+     "img": "data/numbers/f66r_grid.jpg?v=4ab74b08|data/numbers/f66r_grid.jpg?v=4ab74b08",
+     "text": "Each cell is one sign from the column, in page order. Blue: the ZL reading. Brown: the number under the f57v 1-17 key. Grey: position in the column. Sign positions were placed by hand on the scan (scripts/explore/rings/f66grid2.py). To my eye, the signs ZL reads as s (cells 3 and 20) have the same shape as the r in f57v's ring 3; check by eye."
+    }
+   ]
+  },
+  {
+   "id": "f69r",
+   "folio": "f69r",
+   "title": "f69r: six single glyphs at the centre of a diagram",
+   "hand": "4 (cosmological; no Currier label)",
+   "img": [
+    "data/numbers/f69r_page.jpg?v=788a5e91|data/numbers/f69r_page_full.jpg?v=788a5e91"
+   ],
+   "seq": "y d o l s e/g",
+   "notes": [
+    "Six single glyphs in the centre of the 'organ pipes' diagram. The 1-6 numbering in the transliteration is Petersen's, not the manuscript's."
+   ]
+  },
+  {
+   "id": "f75v",
+   "folio": "f75v",
+   "title": "f75v: short margin column",
+   "hand": "2 (biological, Currier B)",
+   "img": [
+    "data/numbers/f75v_margin.jpg?v=5920e288|data/numbers/f75v_margin_full.jpg?v=5920e288"
+   ],
+   "seq": "s l l r s (one more glyph in ZL's count)",
+   "notes": [
+    "One glyph beside each of text lines 2-6."
+   ]
+  },
+  {
+   "id": "f76r",
+   "folio": "f76r",
+   "title": "f76r: margin column spread down the first paragraph",
+   "hand": "2 (text page, Currier B)",
+   "img": [
+    "data/numbers/f76r_margin.jpg?v=6054c736|data/numbers/f76r_margin_full.jpg?v=6054c736"
+   ],
+   "seq": "s d q s o l k r s",
+   "notes": [
+    "The glyphs sit beside lines 4, 6, 8, 11, 14, 17, 21, 24 and 29: irregular gaps of 2-5 lines. The column stops at the end of the first paragraph.",
+    "The transliteration notes it as a 'key-like' sequence and reads it 'sdqsolkrs'."
+   ]
+  },
+  {
+   "id": "singles",
+   "folio": "f57v",
+   "title": "Every key sign written as a word by itself (Casey, 2026-12-07)",
+   "hand": "all",
+   "img": [],
+   "seq": "all single-sign words in ZL whose sign is in the f57v 1-17 key; scripts/explore/rings/single_glyph_words.py -> reports/single_glyph_words.json",
+   "notes": [
+    "940 cases outside f57v ring 3, on 190 pages. Most are the five commonest: y 295, o 192, l 187, r 167, d 62. These letters often stand alone in ordinary text (750 of the 940 are in paragraphs), so on their own they say little.",
+    "The rarer key letters alone are few: k 16, t 14, m 11, x 11, f 10, v 8, p 7, c 6. Outside f57v, f66r and the f49v and f76r margin columns, they occur only singly, scattered between ordinary words in paragraph text (k on f5v, f24v, f40r, f95v1; t on f27r, f42v, f56r, f56v, f80r; m on f6v, f46r, f46v, f48v, f58r, f107r; p on f26r, f113v; c on f28v; f on f107r).",
+    "The special signs v and @169-@172 never stand alone anywhere except f57v and f66r. On f57v they also stand alone in the outer rings: v twice in ring 4, and x, @172 and v in ring 2.",
+    "Runs of three or more single-sign key words in a row exist only in f57v's rings, plus four places: fRos line 62 ('s y o d esha x k r', i.e. 15 1 3 and 6 7 4/12), f102v2 line 19 ('o l o r o l'), f111v line 18 ('o l r') and f115v line 38 ('o l r').",
+    "Curiosity: 'o l r' is the start of the key (o l d r = 1 2 3 4) without d. Exploratory chance check (scripts/explore/rings/olr_chance.py, shuffling words within each line, f57v excluded): 'o l r' occurs 2 times against 0.07 expected (p = 0.001), and runs of three single-letter words occur 13 times against 3.1 expected (p < 0.001). Single letters cluster together more than chance. But I chose 'o l r' after seeing it, so its p-value overstates the case. The clustering of single letters is the sturdier finding.",
+    "Checked on the scans (2026-12-07). f11r line 6 ('d s y') and f13v line 4 ('o l s') are each written as one word; the transcription marks those gaps only as uncertain spaces (commas). f111v line 18 and f115v line 38 really do show 'o l r' as three separate letters with word-sized gaps. Counting only definite spaces, runs of three single-letter words drop to 3 in the whole book (0.2 expected by chance), and 2 of the 3 are exactly 'o l r'. The third, fRos line 62, and the other foldout cases (fRos 94, f102v2 19) are not yet checked on the scans.",
+    "Cross-check against the other transcriptions (2026-12-07). f111v line 18 'o l r': ZL, RF and Takahashi all agree on three separate letters. f115v line 38: ZL and RF have 'o l r' and the scan agrees, but Takahashi joins it as one word, 'olr'. Rosettes line 62: RF independently has 's y o d' and 'x k r' with definite spaces, the same as ZL. Takahashi does not cover this circle, and I could not find the spot on the foldout scan. Rosettes line 94 ('or ar' in RF) and f102v2 line 19 ('o l or ol' / 'ol or ol') are not runs of three. Final count: 3 runs in the whole book outside f57v, 2 of them 'o l r' and one on the Rosettes foldout."
+   ]
+  },
+  {
+   "id": "freq",
+   "folio": "f57v",
+   "title": "How common is each letter, and how often does it stand alone? (Casey, 2026-12-08)",
+   "hand": "all",
+   "img": [],
+   "seq": "every glyph in ZL; scripts/explore/rings/letter_freq.py -> reports/letter_freq.json",
+   "notes": [
+    "194,431 glyphs in 38,254 words. EVA writes ch and sh as two glyphs each (c+h, s+h), which inflates c, h and s.",
+    "1,370 one-letter words (3.6% of words); 634 if only definite spaces count (ZL marks doubtful spaces with commas; on the scans several of those are not real gaps).",
+    "The ring-3 order is not frequency order: o (1) is the commonest glyph, but l (2) is rarer than d (3), and v (5) is one of the rarest signs in the book.",
+    "The key lacks several of the commonest glyphs (e, a, i, n, q, and the h of ch/sh), so it cannot be an alphabet for the main text.",
+    "o, l and r are ordinary letters that sometimes stand alone (0.8-2.2% of their uses). The special signs on f57v and f66r are the opposite: v, x and @170-@172 are written alone most or all of the time."
+   ],
+   "tables": [
+    {
+     "title": "Letter frequencies (every glyph seen 5 or more times, plus all key signs)",
+     "text": "Share = share of all glyphs. Key = value under the f57v ring-3 decoder.",
+     "head": [
+      "Glyph",
+      "Count",
+      "Share",
+      "Key value"
+     ],
+     "rows": [
+      [
+       "o",
+       25661,
+       "13.20%",
+       "1"
+      ],
+      [
+       "e",
+       20430,
+       "10.51%",
+       "-"
+      ],
+      [
+       "h",
+       18011,
+       "9.26%",
+       "-"
+      ],
+      [
+       "y",
+       17919,
+       "9.22%",
+       "15"
+      ],
+      [
+       "a",
+       14828,
+       "7.63%",
+       "-"
+      ],
+      [
+       "c",
+       13378,
+       "6.88%",
+       "16"
+      ],
+      [
+       "d",
+       13214,
+       "6.80%",
+       "3"
+      ],
+      [
+       "i",
+       11968,
+       "6.16%",
+       "-"
+      ],
+      [
+       "k",
+       11095,
+       "5.71%",
+       "7"
+      ],
+      [
+       "l",
+       10659,
+       "5.48%",
+       "2"
+      ],
+      [
+       "r",
+       7599,
+       "3.91%",
+       "4/12"
+      ],
+      [
+       "s",
+       7359,
+       "3.78%",
+       "-"
+      ],
+      [
+       "t",
+       7007,
+       "3.60%",
+       "11"
+      ],
+      [
+       "n",
+       6185,
+       "3.18%",
+       "-"
+      ],
+      [
+       "q",
+       5436,
+       "2.80%",
+       "-"
+      ],
+      [
+       "p",
+       1676,
+       "0.86%",
+       "9"
+      ],
+      [
+       "m",
+       1071,
+       "0.55%",
+       "8"
+      ],
+      [
+       "f",
+       503,
+       "0.26%",
+       "9"
+      ],
+      [
+       "g",
+       154,
+       "0.08%",
+       "-"
+      ],
+      [
+       "x",
+       41,
+       "0.02%",
+       "6"
+      ],
+      [
+       "v",
+       15,
+       "0.01%",
+       "5"
+      ],
+      [
+       "b",
+       15,
+       "0.01%",
+       "-"
+      ],
+      [
+       "j",
+       14,
+       "0.01%",
+       "-"
+      ],
+      [
+       "@133",
+       11,
+       "0.01%",
+       "-"
+      ],
+      [
+       "@132",
+       10,
+       "0.01%",
+       "-"
+      ],
+      [
+       "u",
+       9,
+       "0.00%",
+       "-"
+      ],
+      [
+       "z",
+       9,
+       "0.00%",
+       "-"
+      ],
+      [
+       "@172",
+       6,
+       "0.00%",
+       "17"
+      ],
+      [
+       "@175",
+       6,
+       "0.00%",
+       "-"
+      ],
+      [
+       "@196",
+       5,
+       "0.00%",
+       "-"
+      ],
+      [
+       "@169",
+       5,
+       "0.00%",
+       "10"
+      ],
+      [
+       "@170",
+       5,
+       "0.00%",
+       "13"
+      ],
+      [
+       "@171",
+       5,
+       "0.00%",
+       "14"
+      ]
+     ]
+    },
+    {
+     "title": "One-letter words",
+     "text": "Definite = counting only spaces ZL marks as certain (dots). Share of uses = how often that glyph, wherever it occurs, is a word by itself.",
+     "head": [
+      "Glyph",
+      "Alone",
+      "Definite",
+      "Share of uses",
+      "Key value"
+     ],
+     "rows": [
+      [
+       "s",
+       309,
+       174,
+       "4.2%",
+       "-"
+      ],
+      [
+       "y",
+       295,
+       91,
+       "1.6%",
+       "15"
+      ],
+      [
+       "o",
+       193,
+       77,
+       "0.8%",
+       "1"
+      ],
+      [
+       "l",
+       188,
+       56,
+       "1.8%",
+       "2"
+      ],
+      [
+       "r",
+       167,
+       86,
+       "2.2%",
+       "4/12"
+      ],
+      [
+       "d",
+       62,
+       31,
+       "0.5%",
+       "3"
+      ],
+      [
+       "k",
+       16,
+       12,
+       "0.1%",
+       "7"
+      ],
+      [
+       "g",
+       14,
+       9,
+       "9.1%",
+       "-"
+      ],
+      [
+       "t",
+       14,
+       7,
+       "0.2%",
+       "11"
+      ],
+      [
+       "a",
+       12,
+       5,
+       "0.1%",
+       "-"
+      ],
+      [
+       "m",
+       11,
+       8,
+       "1.0%",
+       "8"
+      ],
+      [
+       "x",
+       11,
+       10,
+       "26.8%",
+       "6"
+      ],
+      [
+       "f",
+       10,
+       9,
+       "2.0%",
+       "9"
+      ],
+      [
+       "v",
+       8,
+       7,
+       "53.3%",
+       "5"
+      ],
+      [
+       "p",
+       7,
+       5,
+       "0.4%",
+       "9"
+      ],
+      [
+       "e",
+       7,
+       5,
+       "0.0%",
+       "-"
+      ],
+      [
+       "c",
+       6,
+       6,
+       "0.0%",
+       "16"
+      ],
+      [
+       "@172",
+       6,
+       6,
+       "100.0%",
+       "17"
+      ],
+      [
+       "@170",
+       5,
+       5,
+       "100.0%",
+       "13"
+      ],
+      [
+       "@171",
+       5,
+       4,
+       "100.0%",
+       "14"
+      ],
+      [
+       "n",
+       3,
+       3,
+       "0.0%",
+       "-"
+      ],
+      [
+       "@243",
+       3,
+       3,
+       "100.0%",
+       "-"
+      ],
+      [
+       "@140",
+       3,
+       3,
+       "75.0%",
+       "-"
+      ],
+      [
+       "@192",
+       2,
+       2,
+       "50.0%",
+       "-"
+      ],
+      [
+       "@240",
+       2,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "@241",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "@147",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "@153",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "@164",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "I",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "@169",
+       1,
+       1,
+       "20.0%",
+       "10"
+      ],
+      [
+       "@195",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "q",
+       1,
+       1,
+       "0.0%",
+       "-"
+      ],
+      [
+       "@174",
+       1,
+       1,
+       "100.0%",
+       "-"
+      ],
+      [
+       "u",
+       1,
+       0,
+       "11.1%",
+       "-"
+      ],
+      [
+       "@206",
+       1,
+       0,
+       "25.0%",
+       "-"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rare_singles",
+   "folio": "f19r",
+   "title": "Other rare signs that stand alone as words (Casey, 2026-12-08)",
+   "hand": "various",
+   "img": [],
+   "seq": "every non-key glyph that occurs as a one-letter word; reports/letter_freq.json (other_single)",
+   "notes": [
+    "g: 14 times alone, 11 of them at the end of a line. g is a line-end sign in general (108 of its 154 uses end a line; m behaves the same, 717 of 1,071). On the scans, the lone g is the end-flourish of the line, sometimes touching the word before. Not a numeral.",
+    "@140, @192, @164: only in the f49v margin column (see the f49v entry above), plus @140 inside one word on f18v.",
+    "@243: 3 times, all alone. Twice it ends a line (f19r line 5, f20r line 5) as a sign shaped like a '2'; once mid-line on f49v line 46.",
+    "@240: twice in one circular line on f69v ('dair @240 chdy otoar ar @240 chy').",
+    "One-offs, each seen once: @241 (f19r line 2), @147 (f25v), @153 (f38v), @174 (f76r), @206 (f104v, twice in one line, once alone), @195 (f66r column), u (Rosettes), I (f57v ring 3 copy 1, the variant of sign 16).",
+    "None of these repeats as a set or in an order, and none appears among the f57v ring-3 signs. Apart from the f49v column, nothing here looks like a second number list. Image: six of the cases, located on the scans by line and checked against ZL by eye. The rest are listed but not shown, because automatic line-finding was unreliable on those pages."
+   ],
+   "panels": [
+    {
+     "title": "Rare single signs on the scans",
+     "text": "Each strip is the ZL line named above it. @243 is the '2'-like sign at the end of the f19r and f20r lines.",
+     "img": "data/numbers/rare_singles.jpg?v=961cbba5|data/numbers/rare_singles.jpg?v=961cbba5"
+    }
+   ]
+  },
+  {
+   "id": "numerals",
+   "folio": "f57v",
+   "title": "How 1-10 were said around 1400, in the languages a European traveller could meet (Casey, 2026-12-08)",
+   "hand": "-",
+   "img": [],
+   "seq": "reference table; reports/numerals_1_10.json (drafted by a subagent from its own knowledge, spot-checked by the lead)",
+   "notes": [
+    "Period pronunciations are scholarly reconstructions and the English respellings are rough guides only. Rows whose period says standard or modern use later forms because c. 1400 evidence is thin.",
+    "Each cell gives the native spelling, then a rough English respelling with stress in capitals. IPA is in the JSON file.",
+    "Rows marked 'modern standard' or 'standard' use later forms, because there is little evidence from about 1400. Medium confidence: Occitan, Portuguese, Middle Low German, Church Slavonic, Syriac, Cuman, Armenian, Middle Mongol. Old Norse stands in for Old Swedish.",
+    "Patterns: Persian, Middle French, Occitan and Catalan have nine one-syllable numerals out of ten; Semitic and Mongol have almost none. 6, 7 and 8 share a shape across Indo-European (sex/hex/shash, septem/hepta/haft, octo/acht/hasht). Ottoman Turkish and Cuman are almost the same.",
+    "Caution for matching against the Voynich: EVA letter names (o, l, d, r ...) are a modern convention, not sounds, so a numeral's sound can only be compared with a glyph through a proposed sound value for that glyph."
+   ],
+   "tables": [
+    {
+     "title": "1 to 10",
+     "text": "",
+     "head": [
+      "Language",
+      "Period / basis",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "rows": [
+      [
+       "Latin",
+       "c. 1400 ecclesiastical (Italianate)",
+       "unus \u00b7 OO-noos",
+       "duo \u00b7 DOO-oh",
+       "tres \u00b7 TRESS",
+       "quattuor \u00b7 KWAHT-too-or",
+       "quinque \u00b7 KWEEN-kweh",
+       "sex \u00b7 SEKS",
+       "septem \u00b7 SEP-tem",
+       "octo \u00b7 OK-toh",
+       "novem \u00b7 NOH-vem",
+       "decem \u00b7 DEH-chem"
+      ],
+      [
+       "Tuscan Italian",
+       "c. 1400 Florentine",
+       "uno \u00b7 OO-noh",
+       "due \u00b7 DOO-eh",
+       "tre \u00b7 TREH",
+       "quattro \u00b7 KWAHT-troh",
+       "cinque \u00b7 CHEEN-kweh",
+       "sei \u00b7 SAY",
+       "sette \u00b7 SET-teh",
+       "otto \u00b7 OT-toh",
+       "nove \u00b7 NOH-veh",
+       "dieci \u00b7 DYEH-chee"
+      ],
+      [
+       "Venetian",
+       "modern standard (Old Venetian similar)",
+       "un \u00b7 OON",
+       "do \u00b7 DOH",
+       "tre \u00b7 TREH",
+       "quatro \u00b7 KWAH-troh",
+       "sinque \u00b7 SEEN-kweh",
+       "sie \u00b7 SYEH",
+       "sete \u00b7 SEH-teh",
+       "oto \u00b7 OH-toh",
+       "nove \u00b7 NOH-veh",
+       "diese \u00b7 DYEH-zeh"
+      ],
+      [
+       "Middle French",
+       "c. 1400 Parisian (reconstructed)",
+       "un \u00b7 EWN",
+       "deux \u00b7 DUH",
+       "trois \u00b7 TRWEH",
+       "quatre \u00b7 KAH-truh",
+       "cinq \u00b7 SANK",
+       "six \u00b7 SEESS",
+       "sept \u00b7 SET",
+       "huit \u00b7 WEET",
+       "neuf \u00b7 NUF",
+       "dix \u00b7 DEESS"
+      ],
+      [
+       "Occitan",
+       "Old Occitan (14th c., reconstructed)",
+       "un \u00b7 EWN",
+       "dos \u00b7 DOSS",
+       "tres \u00b7 TRESS",
+       "quatre \u00b7 KAH-treh",
+       "cinc \u00b7 SINK",
+       "seis \u00b7 SAYSS",
+       "set \u00b7 SET",
+       "ueit \u00b7 WAYT",
+       "nou \u00b7 NOW",
+       "detz \u00b7 DETS"
+      ],
+      [
+       "Catalan",
+       "Old Catalan c. 1400",
+       "un \u00b7 OON",
+       "dos \u00b7 DOSS",
+       "tres \u00b7 TRESS",
+       "quatre \u00b7 KWAH-treh",
+       "cinc \u00b7 SEENK",
+       "sis \u00b7 SEESS",
+       "set \u00b7 SET",
+       "huyt \u00b7 OOYT",
+       "nou \u00b7 NOW",
+       "deu \u00b7 DEHW"
+      ],
+      [
+       "Castilian",
+       "Old Spanish c. 1400",
+       "uno \u00b7 OO-noh",
+       "dos \u00b7 DOSS",
+       "tres \u00b7 TRESS",
+       "quatro \u00b7 KWAH-troh",
+       "cinco \u00b7 TSEEN-koh",
+       "seys \u00b7 SAYSS",
+       "siete \u00b7 SYEH-teh",
+       "ocho \u00b7 OH-choh",
+       "nueve \u00b7 NWEH-veh",
+       "diez \u00b7 DYETS"
+      ],
+      [
+       "Portuguese",
+       "Old Portuguese c. 1400",
+       "h\u0169u \u00b7 OON-oo",
+       "dous \u00b7 DOHSS",
+       "tres \u00b7 TRESS",
+       "quatro \u00b7 KWAH-troh",
+       "cinco \u00b7 TSEEN-koh",
+       "seis \u00b7 SAYSS",
+       "sete \u00b7 SEH-teh",
+       "oito \u00b7 OY-toh",
+       "nove \u00b7 NOH-veh",
+       "dez \u00b7 DETS"
+      ],
+      [
+       "Romanian",
+       "modern standard (first texts 1521)",
+       "unu \u00b7 OO-noo",
+       "doi \u00b7 DOY",
+       "trei \u00b7 TRAY",
+       "patru \u00b7 PAH-troo",
+       "cinci \u00b7 CHEENCH",
+       "\u0219ase \u00b7 SHAH-seh",
+       "\u0219apte \u00b7 SHAHP-teh",
+       "opt \u00b7 OPT",
+       "nou\u0103 \u00b7 NOH-wuh",
+       "zece \u00b7 ZEH-cheh"
+      ],
+      [
+       "Middle High German",
+       "classical MHG (normalized, c. 1200-1350)",
+       "ein \u00b7 AYN",
+       "zwei \u00b7 TSVAY",
+       "dr\u00ee \u00b7 DREE",
+       "vier \u00b7 FEER",
+       "v\u00fcnf \u00b7 FUENF",
+       "sehs \u00b7 SEKHS",
+       "siben \u00b7 SEE-ben",
+       "aht \u00b7 AKHT",
+       "niun \u00b7 NUEN",
+       "zehen \u00b7 TSEH-hen"
+      ],
+      [
+       "Middle Low German",
+       "Hanseatic, 14th-15th c. (normalized)",
+       "\u00ean \u00b7 AYN",
+       "tw\u00ea \u00b7 TWAY",
+       "dr\u00ea \u00b7 DRAY",
+       "v\u00ear \u00b7 FAIR",
+       "v\u00eef \u00b7 FEEF",
+       "ses \u00b7 SESS",
+       "seven \u00b7 SAY-ven",
+       "acht \u00b7 AKHT",
+       "negen \u00b7 NAY-ghen",
+       "tein \u00b7 TAYN"
+      ],
+      [
+       "Middle Dutch",
+       "c. 1400 Flemish/Brabantine",
+       "een \u00b7 AYN",
+       "twee \u00b7 TWAY",
+       "drie \u00b7 DREE",
+       "vier \u00b7 VEER",
+       "vijf \u00b7 VEEF",
+       "ses \u00b7 SESS",
+       "seven \u00b7 SAY-ven",
+       "acht \u00b7 AKHT",
+       "negen \u00b7 NAY-ghen",
+       "tien \u00b7 TEEN"
+      ],
+      [
+       "Middle English",
+       "c. 1400 London (Chaucerian)",
+       "oon \u00b7 AWN",
+       "two \u00b7 TWAW",
+       "thre \u00b7 THRAY",
+       "foure \u00b7 FOO-ruh",
+       "fyve \u00b7 FEE-vuh",
+       "sixe \u00b7 SIK-suh",
+       "sevene \u00b7 SEV-uh-nuh",
+       "eighte \u00b7 AYKH-tuh",
+       "nyne \u00b7 NEE-nuh",
+       "ten \u00b7 TEN"
+      ],
+      [
+       "Old Norse",
+       "normalized Old Icelandic, 13th c.",
+       "einn \u00b7 AYN",
+       "tveir \u00b7 TWAYR",
+       "\u00fer\u00edr \u00b7 THREER",
+       "fj\u00f3rir \u00b7 FYOH-reer",
+       "fimm \u00b7 FIM",
+       "sex \u00b7 SEKS",
+       "sjau \u00b7 SYOW",
+       "\u00e1tta \u00b7 AHT-tah",
+       "n\u00edu \u00b7 NEE-oo",
+       "t\u00edu \u00b7 TEE-oo"
+      ],
+      [
+       "Old Czech",
+       "c. 1400 (Hus era)",
+       "jeden \u00b7 YEH-den",
+       "dva \u00b7 DVAH",
+       "t\u0159i \u00b7 TRZHEE",
+       "\u010dty\u0159i \u00b7 CHTIH-rzhih",
+       "p\u011bt \u00b7 PYET",
+       "\u0161est \u00b7 SHEST",
+       "sedm \u00b7 SEH-dum",
+       "osm \u00b7 OH-sum",
+       "dev\u011bt \u00b7 DEH-vyet",
+       "deset \u00b7 DEH-set"
+      ],
+      [
+       "Polish",
+       "modern standard (Old Polish noted)",
+       "jeden \u00b7 YEH-den",
+       "dwa \u00b7 DVAH",
+       "trzy \u00b7 TSHIH",
+       "cztery \u00b7 CHTEH-rih",
+       "pi\u0119\u0107 \u00b7 PYENCH",
+       "sze\u015b\u0107 \u00b7 SHESHCH",
+       "siedem \u00b7 SHEH-dem",
+       "osiem \u00b7 OH-shem",
+       "dziewi\u0119\u0107 \u00b7 JEH-vyench",
+       "dziesi\u0119\u0107 \u00b7 JEH-shench"
+      ],
+      [
+       "Croatian",
+       "standard (medieval chakavian very similar)",
+       "jedan \u00b7 YEH-dahn",
+       "dva \u00b7 DVAH",
+       "tri \u00b7 TREE",
+       "\u010detiri \u00b7 CHEH-tee-ree",
+       "pet \u00b7 PET",
+       "\u0161est \u00b7 SHEST",
+       "sedam \u00b7 SEH-dahm",
+       "osam \u00b7 OH-sahm",
+       "devet \u00b7 DEH-vet",
+       "deset \u00b7 DEH-set"
+      ],
+      [
+       "Church Slavonic",
+       "Russian recension, c. 1400 reading",
+       "\u0435\u0434\u0438\u043d\u044a (jedin\u016d) \u00b7 yeh-DEEN",
+       "\u0434\u0432\u0430 (dva) \u00b7 DVAH",
+       "\u0442\u0440\u0438 (tri) \u00b7 TREE",
+       "\u0447\u0435\u0442\u044b\u0440\u0435 (\u010detyre) \u00b7 cheh-TIH-reh",
+       "\u043f\u0467\u0442\u044c (p\u0119t') \u00b7 PYAHT",
+       "\u0448\u0435\u0441\u0442\u044c (\u0161est') \u00b7 SHEST",
+       "\u0441\u0435\u0434\u043c\u044c (sedm') \u00b7 SYEDM",
+       "\u043e\u0441\u043c\u044c (osm') \u00b7 OSM",
+       "\u0434\u0435\u0432\u0467\u0442\u044c (dev\u0119t') \u00b7 DYEH-vyaht",
+       "\u0434\u0435\u0441\u0467\u0442\u044c (des\u0119t') \u00b7 DYEH-syaht"
+      ],
+      [
+       "Hungarian",
+       "c. 1400 (modern spelling)",
+       "egy \u00b7 EDGE",
+       "kett\u0151 \u00b7 KET-tuh",
+       "h\u00e1rom \u00b7 HAH-rohm",
+       "n\u00e9gy \u00b7 NAYDJ",
+       "\u00f6t \u00b7 UHT",
+       "hat \u00b7 HOT",
+       "h\u00e9t \u00b7 HAYT",
+       "nyolc \u00b7 NYOLTS",
+       "kilenc \u00b7 KEE-lents",
+       "t\u00edz \u00b7 TEEZ"
+      ],
+      [
+       "Lithuanian",
+       "modern standard (first texts 1547)",
+       "vienas \u00b7 VYEH-nahs",
+       "du \u00b7 DOO",
+       "trys \u00b7 TREES",
+       "keturi \u00b7 keh-too-RIH",
+       "penki \u00b7 pen-KIH",
+       "\u0161e\u0161i \u00b7 sheh-SHIH",
+       "septyni \u00b7 sep-tee-NIH",
+       "a\u0161tuoni \u00b7 ahsh-twoh-NIH",
+       "devyni \u00b7 deh-vee-NIH",
+       "de\u0161imt \u00b7 DEH-shimt"
+      ],
+      [
+       "Albanian",
+       "modern standard (earliest text 1462)",
+       "nj\u00eb \u00b7 NYUH",
+       "dy \u00b7 DUE",
+       "tre \u00b7 TREH",
+       "kat\u00ebr \u00b7 KAH-tur",
+       "pes\u00eb \u00b7 PEH-suh",
+       "gjasht\u00eb \u00b7 DYAHSH-tuh",
+       "shtat\u00eb \u00b7 SHTAH-tuh",
+       "tet\u00eb \u00b7 TEH-tuh",
+       "n\u00ebnt\u00eb \u00b7 NUHN-tuh",
+       "dhjet\u00eb \u00b7 DHYEH-tuh"
+      ],
+      [
+       "Basque",
+       "modern standard (older forms noted)",
+       "bat \u00b7 baht",
+       "bi \u00b7 bee",
+       "hiru \u00b7 hee-roo",
+       "lau \u00b7 low",
+       "bost \u00b7 bohst",
+       "sei \u00b7 say",
+       "zazpi \u00b7 sahs-pee",
+       "zortzi \u00b7 sor-tsee",
+       "bederatzi \u00b7 beh-deh-rah-tsee",
+       "hamar \u00b7 hah-mar"
+      ],
+      [
+       "Byzantine Greek",
+       "c. 1400 learned forms, Byzantine pronunciation",
+       "\u03b5\u1f37\u03c2 (heis) \u00b7 EESS",
+       "\u03b4\u03cd\u03bf (dyo) \u00b7 DHEE-oh",
+       "\u03c4\u03c1\u03b5\u1fd6\u03c2 (treis) \u00b7 TREESS",
+       "\u03c4\u03ad\u03c3\u03c3\u03b1\u03c1\u03b5\u03c2 (tessares) \u00b7 TEH-sah-ress",
+       "\u03c0\u03ad\u03bd\u03c4\u03b5 (pente) \u00b7 PEN-deh",
+       "\u1f15\u03be (hex) \u00b7 EKS",
+       "\u1f11\u03c0\u03c4\u03ac (hepta) \u00b7 ep-TAH",
+       "\u1f40\u03ba\u03c4\u03ce (okto) \u00b7 ok-TOH",
+       "\u1f10\u03bd\u03bd\u03ad\u03b1 (ennea) \u00b7 eh-NEH-ah",
+       "\u03b4\u03ad\u03ba\u03b1 (deka) \u00b7 DHEH-kah"
+      ],
+      [
+       "Hebrew",
+       "Ashkenazi reading tradition (later evidence)",
+       "\u05d0\u05b6\u05d7\u05b8\u05d3 (echad) \u00b7 EH-khawd",
+       "\u05e9\u05b0\u05c1\u05e0\u05b7\u05d9\u05b4\u05dd (shnayim) \u00b7 SHNAH-yim",
+       "\u05e9\u05b0\u05c1\u05dc\u05b9\u05e9\u05b8\u05c1\u05d4 (shlosha) \u00b7 SHLOH-shaw",
+       "\u05d0\u05b7\u05e8\u05b0\u05d1\u05b8\u05bc\u05e2\u05b8\u05d4 (arba'a) \u00b7 ar-BAW-aw",
+       "\u05d7\u05b2\u05de\u05b4\u05e9\u05b8\u05bc\u05c1\u05d4 (chamisha) \u00b7 khah-MEE-shaw",
+       "\u05e9\u05b4\u05c1\u05e9\u05b8\u05bc\u05c1\u05d4 (shisha) \u00b7 SHEE-shaw",
+       "\u05e9\u05b4\u05c1\u05d1\u05b0\u05e2\u05b8\u05d4 (shiv'a) \u00b7 SHIV-aw",
+       "\u05e9\u05b0\u05c1\u05de\u05d5\u05b9\u05e0\u05b8\u05d4 (shmona) \u00b7 SHMOH-naw",
+       "\u05ea\u05b4\u05bc\u05e9\u05b0\u05c1\u05e2\u05b8\u05d4 (tish'a) \u00b7 TISH-aw",
+       "\u05e2\u05b2\u05e9\u05b8\u05c2\u05e8\u05b8\u05d4 (asara) \u00b7 ah-SAW-raw"
+      ],
+      [
+       "Arabic",
+       "Classical",
+       "\u0648\u0627\u062d\u062f (w\u0101\u1e25id) \u00b7 WAH-hid",
+       "\u0627\u062b\u0646\u0627\u0646 (ithn\u0101n) \u00b7 ith-NAAN",
+       "\u062b\u0644\u0627\u062b\u0629 (thal\u0101tha) \u00b7 tha-LAA-tha",
+       "\u0623\u0631\u0628\u0639\u0629 (arba\u02bfa) \u00b7 AR-ba-a",
+       "\u062e\u0645\u0633\u0629 (khamsa) \u00b7 KHAM-sa",
+       "\u0633\u062a\u0629 (sitta) \u00b7 SIT-ta",
+       "\u0633\u0628\u0639\u0629 (sab\u02bfa) \u00b7 SAB-a",
+       "\u062b\u0645\u0627\u0646\u064a\u0629 (tham\u0101niya) \u00b7 tha-MAA-ni-ya",
+       "\u062a\u0633\u0639\u0629 (tis\u02bfa) \u00b7 TIS-a",
+       "\u0639\u0634\u0631\u0629 (\u02bfashara) \u00b7 A-sha-ra"
+      ],
+      [
+       "Syriac",
+       "Classical (East Syriac vowels)",
+       "\u071a\u0715 (\u1e25ad) \u00b7 HAHD",
+       "\u072c\u072a\u071d\u0722 (tr\u0113n) \u00b7 TRAYN",
+       "\u072c\u0720\u072c\u0710 (tl\u0101th\u0101) \u00b7 TLAH-thah",
+       "\u0710\u072a\u0712\u0725\u0710 (arb\u02bf\u0101) \u00b7 AR-bah",
+       "\u071a\u0721\u072b\u0710 (\u1e25amsh\u0101) \u00b7 HAHM-shah",
+       "\u072b\u072c\u0710 (esht\u0101) \u00b7 ESH-tah",
+       "\u072b\u0712\u0725\u0710 (shab\u02bf\u0101) \u00b7 SHAHB-ah",
+       "\u072c\u0721\u0722\u071d\u0710 (tm\u0101ny\u0101) \u00b7 TMAHN-yah",
+       "\u072c\u072b\u0725\u0710 (tesh\u02bf\u0101) \u00b7 TESH-ah",
+       "\u0725\u0723\u072a\u0710 (\u02bfesr\u0101) \u00b7 ES-rah"
+      ],
+      [
+       "Ottoman Turkish",
+       "Old Anatolian Turkish c. 1400",
+       "\u0628\u0631 (bir) \u00b7 BEER",
+       "\u0627\u06cc\u06a9\u06cc (iki) \u00b7 ee-KEE",
+       "\u0627\u0648\u0686 (\u00fc\u00e7) \u00b7 UECH",
+       "\u062f\u0648\u0631\u062a (d\u00f6rt) \u00b7 DURT",
+       "\u0628\u0634 (be\u015f) \u00b7 BESH",
+       "\u0622\u0644\u062a\u06cc (alt\u0131) \u00b7 ahl-TUH",
+       "\u06cc\u062f\u06cc (yedi) \u00b7 yeh-DEE",
+       "\u0633\u06a9\u0632 (sekiz) \u00b7 seh-KEEZ",
+       "\u0637\u0642\u0648\u0632 (doquz) \u00b7 doh-KOOZ",
+       "\u0627\u0648\u0646 (on) \u00b7 ON"
+      ],
+      [
+       "Cuman (Kipchak)",
+       "c. 1300 (Codex Cumanicus), normalized",
+       "bir \u00b7 BEER",
+       "eki \u00b7 eh-KEE",
+       "\u00fc\u010d \u00b7 UECH",
+       "t\u00f6rt \u00b7 TURT",
+       "be\u0161 \u00b7 BESH",
+       "alt\u0131 \u00b7 ahl-TUH",
+       "yeti \u00b7 yeh-TEE",
+       "segiz \u00b7 seh-GEEZ",
+       "toquz \u00b7 toh-KOOZ",
+       "on \u00b7 ON"
+      ],
+      [
+       "Middle Mongol",
+       "13th-14th c. (Secret History)",
+       "nigen \u00b7 NEE-gen",
+       "qoyar \u00b7 KOH-yar",
+       "qurban \u00b7 KOOR-bahn",
+       "d\u00f6rben \u00b7 DUR-ben",
+       "tabun \u00b7 TAH-boon",
+       "jirqo'an \u00b7 JEER-koh-ahn",
+       "dolo'an \u00b7 DOH-loh-ahn",
+       "naiman \u00b7 NIGH-mahn",
+       "yis\u00fcn \u00b7 YEE-suen",
+       "harban \u00b7 HAR-bahn"
+      ],
+      [
+       "Persian",
+       "Classical (pre-modern vowels)",
+       "\u06cc\u06a9 (yak) \u00b7 YAK",
+       "\u062f\u0648 (du) \u00b7 DOO",
+       "\u0633\u0647 (sih) \u00b7 SIH",
+       "\u0686\u0647\u0627\u0631 (chah\u0101r) \u00b7 chah-HAAR",
+       "\u067e\u0646\u062c (panj) \u00b7 PANJ",
+       "\u0634\u0634 (shash) \u00b7 SHASH",
+       "\u0647\u0641\u062a (haft) \u00b7 HAFT",
+       "\u0647\u0634\u062a (hasht) \u00b7 HASHT",
+       "\u0646\u0647 (nuh) \u00b7 NOOH",
+       "\u062f\u0647 (dah) \u00b7 DAH"
+      ],
+      [
+       "Armenian",
+       "Classical forms, medieval reading",
+       "\u0574\u056b (mi) \u00b7 MEE",
+       "\u0565\u0580\u056f\u0578\u0582 (erku) \u00b7 yer-KOO",
+       "\u0565\u0580\u0565\u0584 (erek\u02bf) \u00b7 yeh-REK",
+       "\u0579\u0578\u0580\u0584 (\u010d\u02bfork\u02bf) \u00b7 CHORK",
+       "\u0570\u056b\u0576\u0563 (hing) \u00b7 HING",
+       "\u057e\u0565\u0581 (vec\u02bf) \u00b7 VETS",
+       "\u0565\u0582\u0569\u0576 (ewt\u02bfn) \u00b7 YEV-tuhn",
+       "\u0578\u0582\u0569 (ut\u02bf) \u00b7 OOT",
+       "\u056b\u0576\u0576 (inn) \u00b7 INN",
+       "\u057f\u0561\u057d\u0576 (tasn) \u00b7 TAH-suhn"
+      ],
+      [
+       "Georgian",
+       "standard (Old Georgian very close)",
+       "\u10d4\u10e0\u10d7\u10d8 (erti) \u00b7 ER-tee",
+       "\u10dd\u10e0\u10d8 (ori) \u00b7 OH-ree",
+       "\u10e1\u10d0\u10db\u10d8 (sami) \u00b7 SAH-mee",
+       "\u10dd\u10d7\u10ee\u10d8 (otkhi) \u00b7 OT-khee",
+       "\u10ee\u10e3\u10d7\u10d8 (khuti) \u00b7 KHOO-tee",
+       "\u10d4\u10e5\u10d5\u10e1\u10d8 (ekvsi) \u00b7 EKV-see",
+       "\u10e8\u10d5\u10d8\u10d3\u10d8 (shvidi) \u00b7 SHVEE-dee",
+       "\u10e0\u10d5\u10d0 (rva) \u00b7 RVAH",
+       "\u10ea\u10ee\u10e0\u10d0 (tskhra) \u00b7 TSKHRAH",
+       "\u10d0\u10d7\u10d8 (ati) \u00b7 AH-tee"
+      ]
+     ]
+    },
+    {
+     "title": "Notes per language",
+     "text": "",
+     "head": [
+      "Language",
+      "Script",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Latin",
+       "Latin",
+       "Italianate church reading: c before e/i as ch, qu as kw. Masculine forms. Classical Latin decem was DEH-kem. High confidence."
+      ],
+      [
+       "Tuscan Italian",
+       "Latin",
+       "Florentine forms essentially as modern Italian; old texts also show dui for 2. High confidence."
+      ],
+      [
+       "Venetian",
+       "Latin",
+       "Modern forms. Old Venetian wrote cinque, diexe; 5 and 10 probably had ts/dz affricates c. 1400. Medium confidence."
+      ],
+      [
+       "Middle French",
+       "Latin",
+       "Reconstructed: oi read [w\u025b], final -e still sounded, pausal final consonants kept in six, dix, cinq. Medium-high confidence."
+      ],
+      [
+       "Occitan",
+       "Latin",
+       "Troubadour-koine spellings, masculine. 8 varies regionally (ueit, uech, oit). Vowel values reconstructed. Medium confidence."
+      ],
+      [
+       "Catalan",
+       "Latin",
+       "Huyt is the medieval spelling of modern vuit. Unstressed final -e probably [e], later reduced to schwa. Medium-high confidence."
+      ],
+      [
+       "Castilian",
+       "Latin",
+       "Medieval c/z were affricates [ts]/[dz]; the theta of Castile is post-1500. Period spellings. High confidence."
+      ],
+      [
+       "Portuguese",
+       "Latin",
+       "H\u0169u was disyllabic; c/z affricates; final vowels not yet reduced. Reconstructed. Medium confidence."
+      ],
+      [
+       "Romanian",
+       "Latin (Cyrillic until the 19th c.)",
+       "No Romanian text before 1521, so modern forms. Old Romanian 16th-c. numerals were very close. Counting form unu."
+      ],
+      [
+       "Middle High German",
+       "Latin",
+       "Normalized MHG. By 1400 Bavarian-Austrian had diphthongized: drei, newn; also zwen/zwo by gender. High confidence for forms."
+      ],
+      [
+       "Middle Low German",
+       "Latin",
+       "Normalized dictionary forms; variants s\u00f6ven, t\u00ean, achte. Exact vowel qualities uncertain. Medium confidence."
+      ],
+      [
+       "Middle Dutch",
+       "Latin",
+       "ij still [i\u02d0] before the 16th-c. diphthongization; also sesse, achte, tiene. Medium-high confidence."
+      ],
+      [
+       "Middle English",
+       "Latin",
+       "Before the Great Vowel Shift. Final -e sounded in verse, often dropped in speech (then foure, fyve, nyne are monosyllables). High confidence."
+      ],
+      [
+       "Old Norse",
+       "Latin (runes in epigraphy)",
+       "Masculine forms. Chosen over Old Swedish; Old Swedish c. 1400 was close (fem, siu, nio, tio). High confidence."
+      ],
+      [
+       "Old Czech",
+       "Latin",
+       "Modern spelling; c. 1400 forms nearly identical and \u0159 already present. Masculine. Stress on first syllable. High confidence."
+      ],
+      [
+       "Polish",
+       "Latin",
+       "Modern pronunciation. Old Polish had siedm, o\u015bm, rz as a fricative trill, and different nasal vowels. Flagged: period values uncertain."
+      ],
+      [
+       "Croatian",
+       "Latin (Glagolitic and Cyrillic also used)",
+       "Standard forms; some chakavian areas had sedan, osan. Pitch accents omitted. Medium-high confidence."
+      ],
+      [
+       "Church Slavonic",
+       "Cyrillic",
+       "Jers silent, \u0467 read [ja]. 9th-c. Old Church Slavonic had d\u016dva, tr\u012dje (masc.). Medium confidence on reading values."
+      ],
+      [
+       "Hungarian",
+       "Latin",
+       "Forms essentially unchanged since Old Hungarian; medieval spellings varied (e.g. eg, het). Stress always first syllable. High confidence."
+      ],
+      [
+       "Lithuanian",
+       "Latin",
+       "No texts before 1547, so modern masculine forms; the system is archaic and likely little changed."
+      ],
+      [
+       "Albanian",
+       "Latin",
+       "Tosk-based standard. Northern Gheg: nji, n\u00e2nd\u00eb, dhet\u00eb. Final \u00eb often silent in speech. Period forms unattested; flagged."
+      ],
+      [
+       "Basque",
+       "Latin",
+       "16th-c. texts have laur (4), bortz (5). Initial h now silent in most dialects. Stress weak and dialectal, so unmarked."
+      ],
+      [
+       "Byzantine Greek",
+       "Greek",
+       "Iotacism, silent h, fricative d (DH as in this). Spoken vernacular c. 1400: enas, exi, efta, ochto, ennia. High confidence."
+      ],
+      [
+       "Hebrew",
+       "Hebrew",
+       "Forms used with masculine nouns. Qamats [\u0254], penultimate stress; holam later diphthongized. Sephardi: final stress, qamats [a] (shelosha, asara)."
+      ],
+      [
+       "Arabic",
+       "Arabic",
+       "Forms used with masculine nouns (3-10 end in -a, pausal -ah); case endings omitted. Stress follows later convention. High confidence."
+      ],
+      [
+       "Syriac",
+       "Syriac",
+       "Forms used with masculine nouns; 6 read esht\u0101 with prosthetic vowel (also sht\u0101). West Syriac reads \u0101 as o (tlotho). Medium confidence."
+      ],
+      [
+       "Ottoman Turkish",
+       "Arabic (Ottoman)",
+       "Arabic-script spellings varied. Pronunciation as modern Turkish apart from uvular q in doquz. Final-syllable stress. High confidence."
+      ],
+      [
+       "Cuman (Kipchak)",
+       "Latin (Codex Cumanicus)",
+       "Normalized Kipchak; the Codex's Italian/German-style spellings differ. Kipchak eki, t\u00f6rt, yeti, segiz vs Oghuz iki, d\u00f6rt, yedi, sekiz. Medium confidence."
+      ],
+      [
+       "Middle Mongol",
+       "Latin transliteration (Uyghur-Mongol script)",
+       "Apostrophe marks hiatus from a lost consonant. Initial h- of harban later lost (arban). Medium confidence on vowels."
+      ],
+      [
+       "Persian",
+       "Arabic (Persian)",
+       "Classical short vowels a, i, u. Modern Tehran: yek, do, se, chah\u00e2r, panj, shesh, haft, hasht, noh, dah. High confidence."
+      ],
+      [
+       "Armenian",
+       "Armenian",
+       "Initial e- read ye-; final stress, never on epenthetic schwa; inn has long n. Modern: chors, yot\u02bf, tas. Medium confidence."
+      ],
+      [
+       "Georgian",
+       "Georgian (Mkhedruli; Nuskhuri in church texts)",
+       "Standard forms; medieval forms very close. Stress weak, conventionally initial. Medium-high confidence."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "folio": "f1r",
+   "title": "Short runs and non-Voynich sequences",
+   "hand": "various",
+   "img": [],
+   "seq": "fRos line 94: o r a r \u00b7 f102v2 line 19: o l o r o l \u00b7 f1r right margin: a Latin alphabet a-r (later hand)",
+   "notes": [
+    "Two short in-line runs of single glyphs.",
+    "f1r: per the transliteration notes, a Latin alphabet a b c d e f g h i k (l m n unreadable) o p q r was added later in the right margin, perhaps an early reader trying to make a key. It is not a Voynich numeral."
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "name": "Ring 3 as the first 17 letters of every alphabet we hold (Casey: 'every language you have reference for'; registered)",
+   "result": "No",
+   "detail": "129 alphabets: 108 Bible translations, 20 medieval texts, and the 8 numeral orders, each in its own traditional letter order. 7 were skipped as not alphabetic. Gate passed (same-language pairs agree, rho 0.94-1.00). Across all 129 the median rho is 0.01 (ZL) and -0.02 (Takahashi). The best is Armenian (0.69, ZL) and Malayalam (0.65, Takahashi), but the best of 129 alphabets reaches that often by chance: p = 0.15 and 0.26. Armenian's earlier near-miss is what one should expect from the best of many tries. scripts/explore/rings/alpha_all.py, reports/alpha_all.json"
+  },
+  {
+   "name": "Is f57v ring 3 an alphabet in numeral order, used for the main text? (2026-12-09; registered)",
+   "result": "No (best: Armenian, not significant)",
+   "detail": "If ring 3 is an alphabet written in numeral order (Greek, Hebrew, Cyrillic, Glagolitic, Armenian, Arabic abjad, Syriac, or the f1r Latin a-r), how often each sign is used in the text should track how often its letter is used in that language. Gate passed (two corpora of one language agree, rho 0.94-0.99). Result, Spearman rho: Armenian 0.69, Latin a-r 0.00, Cyrillic -0.08, Glagolitic -0.24, Greek -0.27, Arabic and Syriac -0.35, Hebrew -0.46. Corrected for trying 8 alphabets, Armenian's p = 0.017 (ZL) and 0.05 (Takahashi), above the registered 0.01. Armenian's fit rests on its rare letters at 10, 13, 14, 17 matching signs that never occur in the text; it also puts Armenian's second-commonest letter (e, position 5) on a sign used once in the whole book. Signs 4 and 12 are distinct (Casey); both were left out because the transcriptions write both as r. scripts/explore/rings/alpha_numerals.py"
+  },
+  {
+   "name": "Are the single-letter words numerals? (Casey, 2026-12-09; registered)",
+   "result": "No",
+   "detail": "Three registered checks, list pages excluded, definite spaces only, Takahashi as the unseen replication. (1) 5 and 10 never stand alone (0 against about 10 expected from Latin prose number words; p = 5e-5 ZL, 2e-5 Takahashi). In Latin, 3 outnumbers 4; here 4 (r) is the commonest. (2) Against a word-edge baseline, the key letters stand alone LESS than their position in words predicts (o 0.18x, l 0.15x, d 0.2x, y 0.07x, r 0.9x; s 0.94x): no excess for small numbers. (3) Read as first sounds of number words, the key needs 9 distinct initials for 1-9 and one shared initial for 4 and 12; none of the 32 languages in the table has either (6 and 7 share s- in most of them). scripts/explore/rings/single_numerals.py, reports/single_numerals.json"
+  },
+  {
+   "name": "Do the sign lists share an order?",
+   "result": "No",
+   "detail": "If the lists were numerals or an alphabet, the same runs of signs should recur across lists. Across all seven lists, 12 adjacent pairs are shared (12.0 expected when each list is shuffled; p = 0.58) and 1 triple ('y d o', f66r and f69r; 0.9 expected; p = 0.59). Nothing of length 4 is shared."
+  },
+  {
+   "name": "Do f49v's rare signs appear elsewhere as numbers?",
+   "result": "No",
+   "detail": "@192 occurs elsewhere only inside words (f1r '@192chy', f72r3 label 'oto@192aiin'), @140 only in 'shy@140' (f18v), and @164 only as an alternative reading on f67r2. None sits where a number would."
+  },
+  {
+   "name": "Are the zodiac nymph labels day numbers?",
+   "result": "No sign of it (weak test)",
+   "detail": "Each sign has 30 labels, which fits degrees or days. If the labels were numbers, label k on one sign should resemble label k on the others at some rotation. 2 of 45 sign pairs reach p < 0.05, about chance (2.2). The test compares glyph pairs and would miss sparse number spellings."
+  },
+  {
+   "name": "Are the i-runs (ain, aiin, aiiin) tally strokes?",
+   "result": "Undecided; no upward-counting runs",
+   "detail": "Registered test on 6,596 words. The number of i's is almost binary (2: 4,051, 1: 2,373, 3: 171, 4: 1). It is only weakly fixed by the rest of the word, and it varies by page (p = 0.002), as page-level 'glyph climate' also predicts. Successive i-words in a line step up by one less often than chance (18% against 21%), so there are no counting runs (recipe quantities need not ascend, so this does not rule out numbers). It looks more like a scribal choice between ain and aiin, not a numeral."
+  },
+  {
+   "name": "Numbers written as words in the recipe-like paragraphs",
+   "result": "No valid test",
+   "detail": "A detector for a small set of words sitting next to unit words failed its check on real recipe texts twice: it found 'and'/'et' instead of numerals. Latin puts the unit first (uncias IV), and the English text mostly writes 'a pound'. So this is not a Voynich negative."
+  }
+ ],
+ "verdict": "f49v's repeating five-sign run is the only numeral-like object. The other sign lists each have their own content but share no order, so there is no single numeral alphabet running through the book."
+}

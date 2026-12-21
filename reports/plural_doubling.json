@@ -1,0 +1,57 @@
+{
+ "tau": 2.173,
+ "gate": {
+  "positive_ok": true,
+  "plant_ok": true,
+  "negatives_ok": true
+ },
+ "ZL": {
+  "pages": 202,
+  "pairs": 28906,
+  "repeat_rate": 0.879,
+  "words_used": 226,
+  "IE1": 2.865,
+  "IE2": 2.347,
+  "AI": 1.221,
+  "CI": [
+   0.939,
+   1.567
+  ],
+  "triples": {
+   "observed": 7,
+   "expected_chaining": 10.26,
+   "ratio": 0.68,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.017,
+   "n_splits": 20
+  },
+  "verdict": "disfavoured"
+ },
+ "Takahashi": {
+  "pages": 201,
+  "pairs": 28352,
+  "repeat_rate": 0.917,
+  "words_used": 228,
+  "IE1": 2.729,
+  "IE2": 2.252,
+  "AI": 1.212,
+  "CI": [
+   0.942,
+   1.561
+  ],
+  "triples": {
+   "observed": 8,
+   "expected_chaining": 10.32,
+   "ratio": 0.78,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.06,
+   "n_splits": 20
+  },
+  "verdict": "disfavoured"
+ },
+ "verdict": "disfavoured"
+}

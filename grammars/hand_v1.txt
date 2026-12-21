@@ -1,0 +1,25 @@
+# Hand-written glyph automaton for Voynich EVA text WITHOUT spaces (stream N), v1, 2026-11-18.
+# Written by reading the 16-state HMM (grammars/auto_VMS_N_16_p0.05.txt); state names are my interpretation.
+# Every number below was typed by hand, rounded to 0.05. Unlisted emissions/transitions share a floor (EPS = 0.03).
+# Reading guide: a "word" is roughly   [q] o [gallows] [e…|a…] [d] y   or   …a i…i n   or   …a l|r
+#
+# --- word openers ---
+STATE Q     : emits q=0.9 s=0.05 ; next O=1.0                                   # q is (almost) always followed by o
+STATE DS    : emits d=0.65 s=0.2 t=0.05 p=0.05 ; next A=0.7 C=0.1 Y=0.1 S=0.05   # d/s before a: dal, dar, sain…
+STATE CP    : emits c=0.55 p=0.2 t=0.1 f=0.05 l=0.05 ; next C=1.0                 # paragraph/line opener: pch, tch, cth…
+# --- vowel-like core ---
+STATE O     : emits o=0.9 y=0.05 ; next GAL=0.5 LR=0.3 DS=0.1 CP=0.05
+STATE A     : emits a=0.9 o=0.1 ; next LR=0.55 I=0.45
+STATE E     : emits e=0.95 o=0.05 ; next D=0.4 E=0.2 O=0.15 Y=0.15                 # e, ee, eee runs
+# --- consonant-like ---
+STATE GAL   : emits k=0.65 t=0.3 p=0.05 ; next E=0.4 A=0.4 C=0.1 Y=0.05           # gallows
+STATE C     : emits c=0.85 k=0.05 t=0.05 ; next H=1.0                              # bench c (also c-gallows)
+STATE S     : emits s=1.0 ; next H=1.0                                             # sh
+STATE H     : emits h=1.0 ; next E=0.5 O=0.2 Y=0.1 D=0.1 A=0.05                    # the h of ch/sh
+STATE I     : emits i=1.0 ; next I=0.4 N=0.6                                       # i-runs
+# --- word enders (and what follows them, i.e. the next word's opener) ---
+STATE D     : emits d=0.75 e=0.2 ; next Y=0.95                                     # -dy
+STATE Y     : emits y=1.0 ; next Q=0.25 O=0.2 C=0.1 DS=0.1 NL=0.1 GAL=0.05 S=0.05 LR=0.05
+STATE N     : emits n=0.9 r=0.1 ; next O=0.3 C=0.2 S=0.1 Q=0.1 DS=0.1 NL=0.1 A=0.05
+STATE LR    : emits l=0.55 r=0.35 m=0.1 ; next C=0.2 O=0.2 A=0.1 S=0.1 GAL=0.1 DS=0.1 NL=0.1 Y=0.05
+STATE NL    : emits ⏎=1.0 ; next DS=0.3 Q=0.2 Y=0.15 O=0.15 CP=0.1 S=0.05

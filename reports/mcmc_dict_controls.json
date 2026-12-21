@@ -1,0 +1,1224 @@
+{
+ "settings": {
+  "min_type_count": 25,
+  "swaps_per_type_per_sweep": 20,
+  "sweeps": 300,
+  "vocab": 2000,
+  "shuffles": 20,
+  "success": "held acc >= 0.30 and chain agreement >= 0.5",
+  "vms_rule": "agreement > every null's and >= 0.5 in both transcriptions (G reported only)"
+ },
+ "tau_G": 1.461,
+ "max_null_agreement": 0.0675,
+ "plants_succeeded": 0,
+ "gate_passed": false,
+ "runs": [
+  {
+   "types_mapped": 56,
+   "fit_tokens": 10764,
+   "held_tokens": 10070,
+   "held_coverage": 0.3423,
+   "held_pairs_scored": 974,
+   "bits_in_order": 6.8384,
+   "bits_shuffled": 7.8573,
+   "G": 1.019,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -25109.3
+    ],
+    [
+     "random 0 (annealed)",
+     -24950.5
+    ],
+    [
+     "random 1 (annealed)",
+     -24934.3
+    ],
+    [
+     "random 2 (annealed)",
+     -24911.2
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 51,
+   "objective_truth_key": -28367.2,
+   "held_invocab_pairs": {
+    "n": 837,
+    "bits_truth_key": 7.237,
+    "bits_found_key": 6.742
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     3764,
+     0.065
+    ]
+   },
+   "held_accuracy_rank_start": 0.0,
+   "held_accuracy": 0.0621,
+   "fit_accuracy": 0.0651,
+   "held_truth_in_vocab": 0.9428,
+   "kind": "plant",
+   "lm": "Latin",
+   "text": [
+    "gate:Latin",
+    "one-to-one"
+   ],
+   "seed": 3,
+   "minutes": 0.6,
+   "success": false
+  },
+  {
+   "types_mapped": 51,
+   "fit_tokens": 9565,
+   "held_tokens": 11269,
+   "held_coverage": 0.3315,
+   "held_pairs_scored": 966,
+   "bits_in_order": 6.6536,
+   "bits_shuffled": 7.846,
+   "G": 1.1924,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -20850.9
+    ],
+    [
+     "random 0 (annealed)",
+     -20813.0
+    ],
+    [
+     "random 1 (annealed)",
+     -21196.1
+    ],
+    [
+     "random 2 (annealed)",
+     -21319.1
+    ]
+   ],
+   "best_chain": "random 0 (annealed)",
+   "distinct_words_used": 47,
+   "objective_truth_key": -23824.6,
+   "held_invocab_pairs": {
+    "n": 861,
+    "bits_truth_key": 7.158,
+    "bits_found_key": 6.661
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     3185,
+     0.262
+    ]
+   },
+   "held_accuracy_rank_start": 0.132,
+   "held_accuracy": 0.2698,
+   "fit_accuracy": 0.2615,
+   "held_truth_in_vocab": 0.9566,
+   "kind": "plant",
+   "lm": "Latin",
+   "text": [
+    "gate:Latin",
+    "one-to-one"
+   ],
+   "seed": 4,
+   "minutes": 0.6,
+   "success": false
+  },
+  {
+   "types_mapped": 50,
+   "fit_tokens": 10764,
+   "held_tokens": 10070,
+   "held_coverage": 0.2469,
+   "held_pairs_scored": 409,
+   "bits_in_order": 6.7944,
+   "bits_shuffled": 8.1365,
+   "G": 1.3421,
+   "chain_agreement": 0.0461,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -18808.9
+    ],
+    [
+     "random 0 (annealed)",
+     -18649.5
+    ],
+    [
+     "random 1 (annealed)",
+     -18660.4
+    ],
+    [
+     "random 2 (annealed)",
+     -18589.0
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 44,
+   "objective_truth_key": -22059.4,
+   "held_invocab_pairs": {
+    "n": 409,
+    "bits_truth_key": 6.704,
+    "bits_found_key": 6.794
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     2777,
+     0.224
+    ]
+   },
+   "held_accuracy_rank_start": 0.0809,
+   "held_accuracy": 0.2277,
+   "fit_accuracy": 0.2243,
+   "held_truth_in_vocab": 1.0,
+   "kind": "plant",
+   "lm": "Latin",
+   "text": [
+    "gate:Latin",
+    "homophone2"
+   ],
+   "seed": 3,
+   "minutes": 0.5,
+   "success": false
+  },
+  {
+   "types_mapped": 39,
+   "fit_tokens": 9565,
+   "held_tokens": 11269,
+   "held_coverage": 0.2289,
+   "held_pairs_scored": 336,
+   "bits_in_order": 6.6276,
+   "bits_shuffled": 7.8972,
+   "G": 1.2696,
+   "chain_agreement": 0.1015,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -14168.3
+    ],
+    [
+     "random 0 (annealed)",
+     -14095.5
+    ],
+    [
+     "random 1 (annealed)",
+     -14074.6
+    ],
+    [
+     "random 2 (annealed)",
+     -14020.7
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 33,
+   "objective_truth_key": -16673.7,
+   "held_invocab_pairs": {
+    "n": 336,
+    "bits_truth_key": 6.541,
+    "bits_found_key": 6.628
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     2147,
+     0.271
+    ]
+   },
+   "held_accuracy_rank_start": 0.1109,
+   "held_accuracy": 0.2644,
+   "fit_accuracy": 0.2711,
+   "held_truth_in_vocab": 1.0,
+   "kind": "plant",
+   "lm": "Latin",
+   "text": [
+    "gate:Latin",
+    "homophone2"
+   ],
+   "seed": 4,
+   "minutes": 0.4,
+   "success": false
+  },
+  {
+   "types_mapped": 85,
+   "fit_tokens": 15927,
+   "held_tokens": 16963,
+   "held_coverage": 0.4703,
+   "held_pairs_scored": 2597,
+   "bits_in_order": 6.8901,
+   "bits_shuffled": 8.9659,
+   "G": 2.0757,
+   "chain_agreement": 0.0829,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -51900.6
+    ],
+    [
+     "random 0 (annealed)",
+     -52201.1
+    ],
+    [
+     "random 1 (annealed)",
+     -51578.3
+    ],
+    [
+     "random 2 (annealed)",
+     -51169.4
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 82,
+   "objective_truth_key": -56918.1,
+   "held_invocab_pairs": {
+    "n": 2354,
+    "bits_truth_key": 7.858,
+    "bits_found_key": 6.923
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     7622,
+     0.24
+    ]
+   },
+   "held_accuracy_rank_start": 0.154,
+   "held_accuracy": 0.2461,
+   "fit_accuracy": 0.2401,
+   "held_truth_in_vocab": 0.962,
+   "kind": "plant",
+   "lm": "Italian",
+   "text": [
+    "gate:Italian",
+    "one-to-one"
+   ],
+   "seed": 3,
+   "minutes": 1.0,
+   "success": false
+  },
+  {
+   "types_mapped": 84,
+   "fit_tokens": 15824,
+   "held_tokens": 17066,
+   "held_coverage": 0.4809,
+   "held_pairs_scored": 2792,
+   "bits_in_order": 6.9702,
+   "bits_shuffled": 9.2084,
+   "G": 2.2383,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -52328.8
+    ],
+    [
+     "random 0 (annealed)",
+     -53061.2
+    ],
+    [
+     "random 1 (annealed)",
+     -53138.6
+    ],
+    [
+     "random 2 (annealed)",
+     -51792.9
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 83,
+   "objective_truth_key": -57402.2,
+   "held_invocab_pairs": {
+    "n": 2533,
+    "bits_truth_key": 7.814,
+    "bits_found_key": 6.972
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     7830,
+     0.259
+    ]
+   },
+   "held_accuracy_rank_start": 0.0713,
+   "held_accuracy": 0.2562,
+   "fit_accuracy": 0.2591,
+   "held_truth_in_vocab": 0.9613,
+   "kind": "plant",
+   "lm": "Italian",
+   "text": [
+    "gate:Italian",
+    "one-to-one"
+   ],
+   "seed": 4,
+   "minutes": 1.0,
+   "success": false
+  },
+  {
+   "types_mapped": 88,
+   "fit_tokens": 15927,
+   "held_tokens": 16963,
+   "held_coverage": 0.3914,
+   "held_pairs_scored": 1598,
+   "bits_in_order": 6.8118,
+   "bits_shuffled": 9.2347,
+   "G": 2.4228,
+   "chain_agreement": 0.0631,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -43610.0
+    ],
+    [
+     "random 0 (annealed)",
+     -43282.5
+    ],
+    [
+     "random 1 (annealed)",
+     -43735.8
+    ],
+    [
+     "random 2 (annealed)",
+     -43460.3
+    ]
+   ],
+   "best_chain": "random 0 (annealed)",
+   "distinct_words_used": 83,
+   "objective_truth_key": -49391.8,
+   "held_invocab_pairs": {
+    "n": 1447,
+    "bits_truth_key": 7.316,
+    "bits_found_key": 6.888
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     6294,
+     0.238
+    ]
+   },
+   "held_accuracy_rank_start": 0.0846,
+   "held_accuracy": 0.2416,
+   "fit_accuracy": 0.2385,
+   "held_truth_in_vocab": 0.9712,
+   "kind": "plant",
+   "lm": "Italian",
+   "text": [
+    "gate:Italian",
+    "homophone2"
+   ],
+   "seed": 3,
+   "minutes": 1.0,
+   "success": false
+  },
+  {
+   "types_mapped": 84,
+   "fit_tokens": 15824,
+   "held_tokens": 17066,
+   "held_coverage": 0.3976,
+   "held_pairs_scored": 1672,
+   "bits_in_order": 7.0288,
+   "bits_shuffled": 9.3462,
+   "G": 2.3174,
+   "chain_agreement": 0.0097,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -44512.1
+    ],
+    [
+     "random 0 (annealed)",
+     -44788.0
+    ],
+    [
+     "random 1 (annealed)",
+     -44214.8
+    ],
+    [
+     "random 2 (annealed)",
+     -44654.2
+    ]
+   ],
+   "best_chain": "random 1 (annealed)",
+   "distinct_words_used": 79,
+   "objective_truth_key": -50927.6,
+   "held_invocab_pairs": {
+    "n": 1567,
+    "bits_truth_key": 7.406,
+    "bits_found_key": 7.215
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     6491,
+     0.263
+    ]
+   },
+   "held_accuracy_rank_start": 0.0,
+   "held_accuracy": 0.2533,
+   "fit_accuracy": 0.2634,
+   "held_truth_in_vocab": 0.9832,
+   "kind": "plant",
+   "lm": "Italian",
+   "text": [
+    "gate:Italian",
+    "homophone2"
+   ],
+   "seed": 4,
+   "minutes": 1.0,
+   "success": false
+  },
+  {
+   "types_mapped": 90,
+   "fit_tokens": 15927,
+   "held_tokens": 16963,
+   "held_coverage": 0.478,
+   "held_pairs_scored": 3012,
+   "bits_in_order": 6.2769,
+   "bits_shuffled": 7.6521,
+   "G": 1.3752,
+   "chain_agreement": 0.0134,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -51386.1
+    ],
+    [
+     "random 0 (annealed)",
+     -51098.9
+    ],
+    [
+     "random 1 (annealed)",
+     -53505.6
+    ],
+    [
+     "random 2 (annealed)",
+     -51244.0
+    ]
+   ],
+   "best_chain": "random 0 (annealed)",
+   "distinct_words_used": 90,
+   "objective_truth_key": -51107.5,
+   "held_invocab_pairs": {
+    "n": 3012,
+    "bits_truth_key": 6.187,
+    "bits_found_key": 6.277
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     7605,
+     0.899
+    ]
+   },
+   "held_accuracy_rank_start": 0.1997,
+   "held_accuracy": 0.9069,
+   "fit_accuracy": 0.8993,
+   "held_truth_in_vocab": 1.0,
+   "kind": "plant",
+   "lm": "German",
+   "text": [
+    "gate:German",
+    "one-to-one"
+   ],
+   "seed": 3,
+   "minutes": 1.2,
+   "success": false
+  },
+  {
+   "types_mapped": 85,
+   "fit_tokens": 15824,
+   "held_tokens": 17066,
+   "held_coverage": 0.4669,
+   "held_pairs_scored": 2940,
+   "bits_in_order": 6.2806,
+   "bits_shuffled": 7.6038,
+   "G": 1.3233,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -49871.4
+    ],
+    [
+     "random 0 (annealed)",
+     -52429.1
+    ],
+    [
+     "random 1 (annealed)",
+     -51963.2
+    ],
+    [
+     "random 2 (annealed)",
+     -49893.3
+    ]
+   ],
+   "best_chain": "rank-match (cold)",
+   "distinct_words_used": 84,
+   "objective_truth_key": -49869.1,
+   "held_invocab_pairs": {
+    "n": 2940,
+    "bits_truth_key": 6.166,
+    "bits_found_key": 6.281
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     7473,
+     0.901
+    ]
+   },
+   "held_accuracy_rank_start": 0.247,
+   "held_accuracy": 0.9074,
+   "fit_accuracy": 0.9006,
+   "held_truth_in_vocab": 1.0,
+   "kind": "plant",
+   "lm": "German",
+   "text": [
+    "gate:German",
+    "one-to-one"
+   ],
+   "seed": 4,
+   "minutes": 1.1,
+   "success": false
+  },
+  {
+   "types_mapped": 97,
+   "fit_tokens": 15927,
+   "held_tokens": 16963,
+   "held_coverage": 0.3888,
+   "held_pairs_scored": 1859,
+   "bits_in_order": 7.0388,
+   "bits_shuffled": 7.7711,
+   "G": 0.7323,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -45386.3
+    ],
+    [
+     "random 0 (annealed)",
+     -45241.6
+    ],
+    [
+     "random 1 (annealed)",
+     -45255.4
+    ],
+    [
+     "random 2 (annealed)",
+     -44988.6
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 85,
+   "objective_truth_key": -45415.8,
+   "held_invocab_pairs": {
+    "n": 1859,
+    "bits_truth_key": 5.762,
+    "bits_found_key": 7.039
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     6188,
+     0.331
+    ]
+   },
+   "held_accuracy_rank_start": 0.0294,
+   "held_accuracy": 0.354,
+   "fit_accuracy": 0.3308,
+   "held_truth_in_vocab": 1.0,
+   "kind": "plant",
+   "lm": "German",
+   "text": [
+    "gate:German",
+    "homophone2"
+   ],
+   "seed": 3,
+   "minutes": 1.2,
+   "success": false
+  },
+  {
+   "types_mapped": 101,
+   "fit_tokens": 15824,
+   "held_tokens": 17066,
+   "held_coverage": 0.3917,
+   "held_pairs_scored": 1893,
+   "bits_in_order": 6.9446,
+   "bits_shuffled": 7.6979,
+   "G": 0.7533,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -46335.4
+    ],
+    [
+     "random 0 (annealed)",
+     -46171.7
+    ],
+    [
+     "random 1 (annealed)",
+     -46343.4
+    ],
+    [
+     "random 2 (annealed)",
+     -45854.8
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 86,
+   "objective_truth_key": -46315.2,
+   "held_invocab_pairs": {
+    "n": 1893,
+    "bits_truth_key": 5.833,
+    "bits_found_key": 6.945
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     6297,
+     0.452
+    ]
+   },
+   "held_accuracy_rank_start": 0.0619,
+   "held_accuracy": 0.4544,
+   "fit_accuracy": 0.4521,
+   "held_truth_in_vocab": 1.0,
+   "kind": "plant",
+   "lm": "German",
+   "text": [
+    "gate:German",
+    "homophone2"
+   ],
+   "seed": 4,
+   "minutes": 1.2,
+   "success": false
+  },
+  {
+   "types_mapped": 107,
+   "fit_tokens": 16167,
+   "held_tokens": 16723,
+   "held_coverage": 0.4356,
+   "held_pairs_scored": 2997,
+   "bits_in_order": 8.5196,
+   "bits_shuffled": 8.5085,
+   "G": -0.0111,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -57811.5
+    ],
+    [
+     "random 0 (annealed)",
+     -57692.2
+    ],
+    [
+     "random 1 (annealed)",
+     -57559.0
+    ],
+    [
+     "random 2 (annealed)",
+     -57670.4
+    ]
+   ],
+   "best_chain": "random 1 (annealed)",
+   "distinct_words_used": 100,
+   "kind": "null",
+   "lm": "Latin",
+   "text": "VMS shuffled within lines",
+   "seed": 1,
+   "minutes": 1.5
+  },
+  {
+   "types_mapped": 107,
+   "fit_tokens": 16167,
+   "held_tokens": 16723,
+   "held_coverage": 0.4356,
+   "held_pairs_scored": 2997,
+   "bits_in_order": 9.4314,
+   "bits_shuffled": 9.3506,
+   "G": -0.0809,
+   "chain_agreement": 0.048,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -58780.6
+    ],
+    [
+     "random 0 (annealed)",
+     -58692.0
+    ],
+    [
+     "random 1 (annealed)",
+     -58671.0
+    ],
+    [
+     "random 2 (annealed)",
+     -58621.9
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 103,
+   "kind": "null",
+   "lm": "Italian",
+   "text": "VMS shuffled within lines",
+   "seed": 1,
+   "minutes": 1.5
+  },
+  {
+   "types_mapped": 107,
+   "fit_tokens": 16167,
+   "held_tokens": 16723,
+   "held_coverage": 0.4356,
+   "held_pairs_scored": 2997,
+   "bits_in_order": 8.0357,
+   "bits_shuffled": 8.029,
+   "G": -0.0067,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -55294.0
+    ],
+    [
+     "random 0 (annealed)",
+     -55263.0
+    ],
+    [
+     "random 1 (annealed)",
+     -55273.4
+    ],
+    [
+     "random 2 (annealed)",
+     -55219.6
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 104,
+   "kind": "null",
+   "lm": "German",
+   "text": "VMS shuffled within lines",
+   "seed": 1,
+   "minutes": 1.5
+  },
+  {
+   "types_mapped": 135,
+   "fit_tokens": 21987,
+   "held_tokens": 13018,
+   "held_coverage": 0.5511,
+   "held_pairs_scored": 3730,
+   "bits_in_order": 8.3149,
+   "bits_shuffled": 8.7293,
+   "G": 0.4144,
+   "chain_agreement": 0.0675,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -100161.8
+    ],
+    [
+     "random 0 (annealed)",
+     -99789.3
+    ],
+    [
+     "random 1 (annealed)",
+     -100098.2
+    ],
+    [
+     "random 2 (annealed)",
+     -99630.1
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 131,
+   "kind": "null",
+   "lm": "Latin",
+   "text": "Timm",
+   "seed": 1,
+   "minutes": 2.2
+  },
+  {
+   "types_mapped": 135,
+   "fit_tokens": 21987,
+   "held_tokens": 13018,
+   "held_coverage": 0.5511,
+   "held_pairs_scored": 3730,
+   "bits_in_order": 8.7775,
+   "bits_shuffled": 9.2456,
+   "G": 0.4681,
+   "chain_agreement": 0.005,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -102498.5
+    ],
+    [
+     "random 0 (annealed)",
+     -101984.3
+    ],
+    [
+     "random 1 (annealed)",
+     -101798.2
+    ],
+    [
+     "random 2 (annealed)",
+     -102007.2
+    ]
+   ],
+   "best_chain": "random 1 (annealed)",
+   "distinct_words_used": 132,
+   "kind": "null",
+   "lm": "Italian",
+   "text": "Timm",
+   "seed": 1,
+   "minutes": 2.3
+  },
+  {
+   "types_mapped": 135,
+   "fit_tokens": 21987,
+   "held_tokens": 13018,
+   "held_coverage": 0.5511,
+   "held_pairs_scored": 3730,
+   "bits_in_order": 7.777,
+   "bits_shuffled": 8.0208,
+   "G": 0.2438,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -94494.6
+    ],
+    [
+     "random 0 (annealed)",
+     -94768.8
+    ],
+    [
+     "random 1 (annealed)",
+     -94487.6
+    ],
+    [
+     "random 2 (annealed)",
+     -94598.3
+    ]
+   ],
+   "best_chain": "random 1 (annealed)",
+   "distinct_words_used": 135,
+   "kind": "null",
+   "lm": "German",
+   "text": "Timm",
+   "seed": 1,
+   "minutes": 2.2
+  },
+  {
+   "types_mapped": 101,
+   "fit_tokens": 16167,
+   "held_tokens": 16723,
+   "held_coverage": 0.471,
+   "held_pairs_scored": 3465,
+   "bits_in_order": 8.297,
+   "bits_shuffled": 8.4403,
+   "G": 0.1433,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -58110.2
+    ],
+    [
+     "random 0 (annealed)",
+     -58111.9
+    ],
+    [
+     "random 1 (annealed)",
+     -58226.6
+    ],
+    [
+     "random 2 (annealed)",
+     -58008.6
+    ]
+   ],
+   "best_chain": "random 2 (annealed)",
+   "distinct_words_used": 94,
+   "kind": "null",
+   "lm": "Latin",
+   "text": "Dstream",
+   "seed": 1,
+   "minutes": 1.4
+  },
+  {
+   "types_mapped": 101,
+   "fit_tokens": 16167,
+   "held_tokens": 16723,
+   "held_coverage": 0.471,
+   "held_pairs_scored": 3465,
+   "bits_in_order": 9.1818,
+   "bits_shuffled": 9.2854,
+   "G": 0.1036,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -59464.4
+    ],
+    [
+     "random 0 (annealed)",
+     -59251.5
+    ],
+    [
+     "random 1 (annealed)",
+     -59372.9
+    ],
+    [
+     "random 2 (annealed)",
+     -59311.2
+    ]
+   ],
+   "best_chain": "random 0 (annealed)",
+   "distinct_words_used": 99,
+   "kind": "null",
+   "lm": "Italian",
+   "text": "Dstream",
+   "seed": 1,
+   "minutes": 1.5
+  },
+  {
+   "types_mapped": 101,
+   "fit_tokens": 16167,
+   "held_tokens": 16723,
+   "held_coverage": 0.471,
+   "held_pairs_scored": 3465,
+   "bits_in_order": 7.9179,
+   "bits_shuffled": 7.982,
+   "G": 0.0641,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -55621.2
+    ],
+    [
+     "random 0 (annealed)",
+     -55702.5
+    ],
+    [
+     "random 1 (annealed)",
+     -55744.2
+    ],
+    [
+     "random 2 (annealed)",
+     -55666.5
+    ]
+   ],
+   "best_chain": "rank-match (cold)",
+   "distinct_words_used": 101,
+   "kind": "null",
+   "lm": "German",
+   "text": "Dstream",
+   "seed": 1,
+   "minutes": 1.4
+  },
+  {
+   "types_mapped": 56,
+   "fit_tokens": 10764,
+   "held_tokens": 10070,
+   "held_coverage": 0.3423,
+   "held_pairs_scored": 974,
+   "bits_in_order": 7.7478,
+   "bits_shuffled": 9.2089,
+   "G": 1.461,
+   "chain_agreement": 0.0,
+   "chains": [
+    [
+     "rank-match (cold)",
+     -25296.9
+    ],
+    [
+     "random 0 (annealed)",
+     -25572.1
+    ],
+    [
+     "random 1 (annealed)",
+     -25325.1
+    ],
+    [
+     "random 2 (annealed)",
+     -25314.4
+    ]
+   ],
+   "best_chain": "rank-match (cold)",
+   "distinct_words_used": 55,
+   "objective_truth_key": -28663.5,
+   "held_invocab_pairs": {
+    "n": 104,
+    "bits_truth_key": 7.354,
+    "bits_found_key": 6.091
+   },
+   "fit_accuracy_by_type_count": {
+    "2-2": [
+     0,
+     0.0
+    ],
+    "3-5": [
+     0,
+     0.0
+    ],
+    "6-20": [
+     0,
+     0.0
+    ],
+    "21-up": [
+     3764,
+     0.0
+    ]
+   },
+   "held_accuracy_rank_start": 0.0,
+   "held_accuracy": 0.0,
+   "fit_accuracy": 0.0,
+   "held_truth_in_vocab": 0.2895,
+   "kind": "null-wronglang",
+   "lm": "Italian",
+   "text": [
+    "gate:Latin",
+    "one-to-one"
+   ],
+   "seed": 3,
+   "minutes": 0.6
+  }
+ ]
+}

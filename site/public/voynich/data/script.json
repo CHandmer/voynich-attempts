@@ -1,0 +1,1018 @@
+{
+ "intro": [
+  "The Voynich script has about 20\u201325 distinct glyphs. Several look like 15th-century Latin minuscule letters (o, a, i, l, r, s), some like numerals or the shorthand marks Latin scribes used for abbreviations (a 4, an 8, a 9-shaped tail), and some, the tall 'gallows' and the joined 'benches', have no clear counterpart in any known script. That mix is why it looks almost Latin but not quite.",
+  "To work with the text, researchers transcribe each glyph into Latin letters. This page uses EVA (the European Voynich Alphabet, Landini and Zandbergen, 1998). EVA letters were chosen to look like the glyphs, so that a transcription can be checked against the page by eye. They say nothing about sound or meaning: EVA 'a' is just the glyph that looks like an a.",
+  "EVA deliberately splits some shapes that may really be one sign: the bench is written ch (two letters), a gallows through a bench is cth, and runs of minims are written i, ii or iii. Other alphabets (Currier's, FSG) group these differently, which changes statistics such as entropy. Our own tests found that the low entropy holds under every grouping, and that a vs o, o vs y and r vs s are visibly different shapes in the ink, not transcriber choices.",
+  "Every example image below was cut from the Beinecke scans by our own handwriting recogniser, with the glyph highlighted. Frequencies and positions are counted on our own machine reading (about 35,000 words), not on a published transcription. The recogniser was trained on lines matched to the ZL transcription, so it uses EVA's letter boundaries."
+ ],
+ "words": 34985,
+ "units": 156445,
+ "rows": [
+  {
+   "eva": "o",
+   "name": "o",
+   "looks": "A small closed loop, like Latin o.",
+   "where": "The commonest glyph. Appears everywhere in a word.",
+   "count": 22946,
+   "share": 0.14667135415002078,
+   "pos": {
+    "start": 0.3200993637235248,
+    "middle": 0.6300880327725965,
+    "end": 0.04462651442517215,
+    "alone": 0.005186089078706529
+   },
+   "examples": [
+    {
+     "img": "data/script/o_0.png",
+     "word": "oteol"
+    },
+    {
+     "img": "data/script/o_1.png",
+     "word": "cho"
+    },
+    {
+     "img": "data/script/o_2.png",
+     "word": "qodaiin"
+    },
+    {
+     "img": "data/script/o_3.png",
+     "word": "qokal"
+    },
+    {
+     "img": "data/script/o_4.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/o_5.png",
+     "word": "qoty"
+    }
+   ],
+   "say": "o"
+  },
+  {
+   "eva": "a",
+   "name": "a",
+   "looks": "Like a Latin a: a loop with a short stroke on the right.",
+   "where": "Almost always followed by i-strokes (aiin, ain) or by l, r, m.",
+   "count": 12853,
+   "share": 0.08215666847773978,
+   "pos": {
+    "start": 0.13366529214969267,
+    "middle": 0.862366762623512,
+    "end": 0.003734536684042636,
+    "alone": 0.00023340854275266475
+   },
+   "examples": [
+    {
+     "img": "data/script/a_0.png",
+     "word": "qodaiin"
+    },
+    {
+     "img": "data/script/a_1.png",
+     "word": "qokal"
+    },
+    {
+     "img": "data/script/a_2.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/a_3.png",
+     "word": "ralom"
+    },
+    {
+     "img": "data/script/a_4.png",
+     "word": "otaiin"
+    },
+    {
+     "img": "data/script/a_5.png",
+     "word": "olkain"
+    }
+   ],
+   "say": "ah"
+  },
+  {
+   "eva": "y",
+   "name": "9-like",
+   "looks": "A loop with a descending tail, like the numeral 9. Latin scribes used a very similar 9-shaped mark as an abbreviation (for con- or -us).",
+   "where": "Overwhelmingly at the end of words (dy, chy, chedy).",
+   "count": 16258,
+   "share": 0.10392150596056123,
+   "pos": {
+    "start": 0.08961741911674252,
+    "middle": 0.02743264854225612,
+    "end": 0.8698486898757535,
+    "alone": 0.013101242465247877
+   },
+   "examples": [
+    {
+     "img": "data/script/y_0.png",
+     "word": "shedy"
+    },
+    {
+     "img": "data/script/y_1.png",
+     "word": "kchdy"
+    },
+    {
+     "img": "data/script/y_2.png",
+     "word": "lkeedy"
+    },
+    {
+     "img": "data/script/y_3.png",
+     "word": "qoty"
+    },
+    {
+     "img": "data/script/y_4.png",
+     "word": "ychor"
+    },
+    {
+     "img": "data/script/y_5.png",
+     "word": "sheey"
+    }
+   ],
+   "say": "ee"
+  },
+  {
+   "eva": "d",
+   "name": "8-like",
+   "looks": "Like an 8 with an open top, or a looped Latin d.",
+   "where": "Frequent before y and aiin (dy, daiin).",
+   "count": 11973,
+   "share": 0.07653168845281089,
+   "pos": {
+    "start": 0.27211225256827865,
+    "middle": 0.6775244299674267,
+    "end": 0.04668838219326819,
+    "alone": 0.0036749352710264763
+   },
+   "examples": [
+    {
+     "img": "data/script/d_0.png",
+     "word": "shedy"
+    },
+    {
+     "img": "data/script/d_1.png",
+     "word": "qodaiin"
+    },
+    {
+     "img": "data/script/d_2.png",
+     "word": "kchdy"
+    },
+    {
+     "img": "data/script/d_3.png",
+     "word": "lkeedy"
+    },
+    {
+     "img": "data/script/d_4.png",
+     "word": "cheykedy"
+    },
+    {
+     "img": "data/script/d_5.png",
+     "word": "dol"
+    }
+   ],
+   "say": "d"
+  },
+  {
+   "eva": "q",
+   "name": "4-like",
+   "looks": "Like the numeral 4.",
+   "where": "Almost only at the very start of a word and almost always followed by o (qo-: qokeedy, qokain).",
+   "count": 5295,
+   "share": 0.033845760490907345,
+   "pos": {
+    "start": 0.9922568460812087,
+    "middle": 0.0073654390934844195,
+    "end": 0.0,
+    "alone": 0.00037771482530689327
+   },
+   "examples": [
+    {
+     "img": "data/script/q_0.png",
+     "word": "qodaiin"
+    },
+    {
+     "img": "data/script/q_1.png",
+     "word": "qokal"
+    },
+    {
+     "img": "data/script/q_2.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/q_3.png",
+     "word": "qoty"
+    },
+    {
+     "img": "data/script/q_4.png",
+     "word": "qokar"
+    },
+    {
+     "img": "data/script/q_5.png",
+     "word": "qokain"
+    }
+   ],
+   "say": "k (qo = ko)"
+  },
+  {
+   "eva": "i",
+   "name": "minim",
+   "looks": "A single short vertical stroke (a minim), as in Latin i, m, n.",
+   "where": "Comes in runs of 1\u20133 before n or r: in, iin, iiin, ir. How many minims a run has is one of the hardest things to read.",
+   "count": 10858,
+   "share": 0.06940458308031576,
+   "pos": {
+    "start": 0.001841959845275373,
+    "middle": 0.9966844722785043,
+    "end": 0.0014735678762202984,
+    "alone": 0.0
+   },
+   "examples": [
+    {
+     "img": "data/script/i_0.png",
+     "word": "qodaiin"
+    },
+    {
+     "img": "data/script/i_1.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/i_2.png",
+     "word": "otaiin"
+    },
+    {
+     "img": "data/script/i_3.png",
+     "word": "olkain"
+    },
+    {
+     "img": "data/script/i_4.png",
+     "word": "qokain"
+    },
+    {
+     "img": "data/script/i_5.png",
+     "word": "chedain"
+    }
+   ],
+   "say": "ee"
+  },
+  {
+   "eva": "n",
+   "name": "n-like",
+   "looks": "A minim with a curl at the top, like a Latin n or the final flourish of an n.",
+   "where": "Ends words, after i-strokes (aiin, ain).",
+   "count": 5773,
+   "share": 0.03690114736808463,
+   "pos": {
+    "start": 0.00017322016282695306,
+    "middle": 0.016109475142906636,
+    "end": 0.9823315433916507,
+    "alone": 0.0013857613026156245
+   },
+   "examples": [
+    {
+     "img": "data/script/n_0.png",
+     "word": "qodaiin"
+    },
+    {
+     "img": "data/script/n_1.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/n_2.png",
+     "word": "otaiin"
+    },
+    {
+     "img": "data/script/n_3.png",
+     "word": "olkain"
+    },
+    {
+     "img": "data/script/n_4.png",
+     "word": "qokain"
+    },
+    {
+     "img": "data/script/n_5.png",
+     "word": "chedain"
+    }
+   ],
+   "say": "n"
+  },
+  {
+   "eva": "r",
+   "name": "2-like r",
+   "looks": "Like Latin r rotunda (a 2-shaped r).",
+   "where": "Ends words (ar, or, chor).",
+   "count": 6683,
+   "share": 0.04271788807568155,
+   "pos": {
+    "start": 0.05207242256471645,
+    "middle": 0.16908573993715398,
+    "end": 0.7572946281610056,
+    "alone": 0.021547209337124045
+   },
+   "examples": [
+    {
+     "img": "data/script/r_0.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/r_1.png",
+     "word": "ychor"
+    },
+    {
+     "img": "data/script/r_2.png",
+     "word": "ralom"
+    },
+    {
+     "img": "data/script/r_3.png",
+     "word": "alkar"
+    },
+    {
+     "img": "data/script/r_4.png",
+     "word": "otar"
+    },
+    {
+     "img": "data/script/r_5.png",
+     "word": "qokar"
+    }
+   ],
+   "say": "r"
+  },
+  {
+   "eva": "s",
+   "name": "s-like",
+   "looks": "A curved stroke like a Latin s, sometimes like a 2 with a hook. Our encoder separates it from r in the ink.",
+   "where": "Starts words or forms sh; also alone.",
+   "count": 2340,
+   "share": 0.014957333248106363,
+   "pos": {
+    "start": 0.4012820512820513,
+    "middle": 0.12008547008547009,
+    "end": 0.37264957264957266,
+    "alone": 0.10598290598290598
+   },
+   "examples": [
+    {
+     "img": "data/script/s_0.png",
+     "word": "schokey"
+    },
+    {
+     "img": "data/script/s_1.png",
+     "word": "qotches"
+    },
+    {
+     "img": "data/script/s_2.png",
+     "word": "otalsy"
+    },
+    {
+     "img": "data/script/s_3.png",
+     "word": "ysheos"
+    },
+    {
+     "img": "data/script/s_4.png",
+     "word": "sky"
+    },
+    {
+     "img": "data/script/s_5.png",
+     "word": "sol"
+    }
+   ],
+   "say": "s"
+  },
+  {
+   "eva": "l",
+   "name": "l-like",
+   "looks": "A tall stroke with a loop, like a Latin l.",
+   "where": "Ends words (ol, al, chol) and starts some (lchedy).",
+   "count": 9654,
+   "share": 0.06170858768257215,
+   "pos": {
+    "start": 0.1278226641806505,
+    "middle": 0.3046405634969961,
+    "end": 0.5521027553345763,
+    "alone": 0.015434016987777088
+   },
+   "examples": [
+    {
+     "img": "data/script/l_0.png",
+     "word": "oteol"
+    },
+    {
+     "img": "data/script/l_1.png",
+     "word": "qokal"
+    },
+    {
+     "img": "data/script/l_2.png",
+     "word": "lkeedy"
+    },
+    {
+     "img": "data/script/l_3.png",
+     "word": "ralom"
+    },
+    {
+     "img": "data/script/l_4.png",
+     "word": "ckheol"
+    },
+    {
+     "img": "data/script/l_5.png",
+     "word": "olkain"
+    }
+   ],
+   "say": "l"
+  },
+  {
+   "eva": "e",
+   "name": "c-like hook",
+   "looks": "A small c-shaped hook. Often doubled (ee).",
+   "where": "Inside words, after benches and gallows (chedy, qokeedy).",
+   "count": 18276,
+   "share": 0.11682060788136406,
+   "pos": {
+    "start": 0.005307507113153863,
+    "middle": 0.9899321514554608,
+    "end": 0.004596191726854892,
+    "alone": 0.00016414970453053183
+   },
+   "examples": [
+    {
+     "img": "data/script/e_0.png",
+     "word": "oteol"
+    },
+    {
+     "img": "data/script/e_1.png",
+     "word": "shedy"
+    },
+    {
+     "img": "data/script/e_2.png",
+     "word": "lkeedy"
+    },
+    {
+     "img": "data/script/e_3.png",
+     "word": "sheey"
+    },
+    {
+     "img": "data/script/e_4.png",
+     "word": "ckheol"
+    },
+    {
+     "img": "data/script/e_5.png",
+     "word": "schokey"
+    }
+   ],
+   "say": "eh"
+  },
+  {
+   "eva": "m",
+   "name": "m-like",
+   "looks": "Like a Latin m, or an n with an extra tail.",
+   "where": "Rare; at word ends.",
+   "count": 905,
+   "share": 0.005784780593818914,
+   "pos": {
+    "start": 0.0,
+    "middle": 0.032044198895027624,
+    "end": 0.9613259668508287,
+    "alone": 0.0066298342541436465
+   },
+   "examples": [
+    {
+     "img": "data/script/m_0.png",
+     "word": "ralom"
+    },
+    {
+     "img": "data/script/m_1.png",
+     "word": "ykam"
+    },
+    {
+     "img": "data/script/m_2.png",
+     "word": "cpharom"
+    },
+    {
+     "img": "data/script/m_3.png",
+     "word": "dam"
+    },
+    {
+     "img": "data/script/m_4.png",
+     "word": "lkam"
+    },
+    {
+     "img": "data/script/m_5.png",
+     "word": "okam"
+    }
+   ],
+   "say": "m"
+  },
+  {
+   "eva": "ch",
+   "name": "bench",
+   "looks": "Two c-shapes joined across the top by a bar, the 'bench'. It looks like a ligature; EVA writes it as two letters, c + h.",
+   "where": "Very common at word starts (chol, chedy, chey).",
+   "count": 10207,
+   "share": 0.0652433762664195,
+   "pos": {
+    "start": 0.5521700793573038,
+    "middle": 0.4460664250024493,
+    "end": 0.0009797198001371607,
+    "alone": 0.0007837758401097286
+   },
+   "examples": [
+    {
+     "img": "data/script/ch_0.png",
+     "word": "cho"
+    },
+    {
+     "img": "data/script/ch_1.png",
+     "word": "kchdy"
+    },
+    {
+     "img": "data/script/ch_2.png",
+     "word": "ychor"
+    },
+    {
+     "img": "data/script/ch_3.png",
+     "word": "schokey"
+    },
+    {
+     "img": "data/script/ch_4.png",
+     "word": "cheykedy"
+    },
+    {
+     "img": "data/script/ch_5.png",
+     "word": "chedain"
+    }
+   ],
+   "say": "ch"
+  },
+  {
+   "eva": "sh",
+   "name": "bench with plume",
+   "looks": "A bench whose first stroke carries a small hook or plume on top.",
+   "where": "Like ch, mostly word-initial (shedy, shol).",
+   "count": 4199,
+   "share": 0.02684010355076864,
+   "pos": {
+    "start": 0.7161228864015242,
+    "middle": 0.27744701119314125,
+    "end": 0.0028578232912598238,
+    "alone": 0.00357227911407478
+   },
+   "examples": [
+    {
+     "img": "data/script/sh_0.png",
+     "word": "shedy"
+    },
+    {
+     "img": "data/script/sh_1.png",
+     "word": "sheey"
+    },
+    {
+     "img": "data/script/sh_2.png",
+     "word": "shedain"
+    },
+    {
+     "img": "data/script/sh_3.png",
+     "word": "shy"
+    },
+    {
+     "img": "data/script/sh_4.png",
+     "word": "shey"
+    },
+    {
+     "img": "data/script/sh_5.png",
+     "word": "shckhey"
+    }
+   ],
+   "say": "sh"
+  },
+  {
+   "eva": "k",
+   "name": "gallows",
+   "looks": "A tall letter with two loops on the left, one of the four 'gallows'. No clear Latin counterpart.",
+   "where": "Inside words, often after qo- or o- (qokeedy, okaiin).",
+   "count": 9396,
+   "share": 0.06005944581162709,
+   "pos": {
+    "start": 0.12867177522349937,
+    "middle": 0.862813963388676,
+    "end": 0.007769263516389954,
+    "alone": 0.000744997871434653
+   },
+   "examples": [
+    {
+     "img": "data/script/k_0.png",
+     "word": "kchdy"
+    },
+    {
+     "img": "data/script/k_1.png",
+     "word": "qokal"
+    },
+    {
+     "img": "data/script/k_2.png",
+     "word": "lkeedy"
+    },
+    {
+     "img": "data/script/k_3.png",
+     "word": "olkain"
+    },
+    {
+     "img": "data/script/k_4.png",
+     "word": "schokey"
+    },
+    {
+     "img": "data/script/k_5.png",
+     "word": "alkar"
+    }
+   ],
+   "say": "k"
+  },
+  {
+   "eva": "t",
+   "name": "gallows",
+   "looks": "A gallows like k but with a single loop. Our label-free encoder separates k from t in the ink with the neighbouring glyphs held fixed (strongly, though not a clean pass of the pre-registered rule), so they are very probably different glyphs.",
+   "where": "Like k (qotedy, otaiin).",
+   "count": 5133,
+   "share": 0.032810252804499986,
+   "pos": {
+    "start": 0.18566140658484317,
+    "middle": 0.8010909799337619,
+    "end": 0.01207870640950711,
+    "alone": 0.0011689070718877848
+   },
+   "examples": [
+    {
+     "img": "data/script/t_0.png",
+     "word": "oteol"
+    },
+    {
+     "img": "data/script/t_1.png",
+     "word": "qotarain"
+    },
+    {
+     "img": "data/script/t_2.png",
+     "word": "qoty"
+    },
+    {
+     "img": "data/script/t_3.png",
+     "word": "otaiin"
+    },
+    {
+     "img": "data/script/t_4.png",
+     "word": "otar"
+    },
+    {
+     "img": "data/script/t_5.png",
+     "word": "qotches"
+    }
+   ],
+   "say": "t"
+  },
+  {
+   "eva": "p",
+   "name": "gallows, wide",
+   "looks": "A gallows with a long horizontal stroke to the right.",
+   "where": "Mostly on the first line of a paragraph.",
+   "count": 1240,
+   "share": 0.007926108216945253,
+   "pos": {
+    "start": 0.4096774193548387,
+    "middle": 0.5693548387096774,
+    "end": 0.01935483870967742,
+    "alone": 0.0016129032258064516
+   },
+   "examples": [
+    {
+     "img": "data/script/p_0.png",
+     "word": "opal"
+    },
+    {
+     "img": "data/script/p_1.png",
+     "word": "opoly"
+    },
+    {
+     "img": "data/script/p_2.png",
+     "word": "qopaiin"
+    },
+    {
+     "img": "data/script/p_3.png",
+     "word": "opchedy"
+    },
+    {
+     "img": "data/script/p_4.png",
+     "word": "pchedal"
+    },
+    {
+     "img": "data/script/p_5.png",
+     "word": "pchol"
+    }
+   ],
+   "say": "p"
+  },
+  {
+   "eva": "f",
+   "name": "gallows, wide",
+   "looks": "Like p, with a second loop. The rarest gallows.",
+   "where": "Mostly on the first line of a paragraph.",
+   "count": 332,
+   "share": 0.002122151554859535,
+   "pos": {
+    "start": 0.3313253012048193,
+    "middle": 0.6234939759036144,
+    "end": 0.04216867469879518,
+    "alone": 0.0030120481927710845
+   },
+   "examples": [
+    {
+     "img": "data/script/f_0.png",
+     "word": "fchaiin"
+    },
+    {
+     "img": "data/script/f_1.png",
+     "word": "yfchey"
+    },
+    {
+     "img": "data/script/f_2.png",
+     "word": "ofchey"
+    },
+    {
+     "img": "data/script/f_3.png",
+     "word": "chefchy"
+    },
+    {
+     "img": "data/script/f_4.png",
+     "word": "fchdy"
+    },
+    {
+     "img": "data/script/f_5.png",
+     "word": "shoefy"
+    }
+   ],
+   "say": "f"
+  },
+  {
+   "eva": "cth",
+   "name": "bench gallows",
+   "looks": "A gallows (t) drawn through a bench, a 'pedestal' ligature. EVA writes three letters for one shape.",
+   "where": "Mostly on A-type pages (cthy, cthol).",
+   "count": 855,
+   "share": 0.0054651794560388635,
+   "pos": {
+    "start": 0.5403508771929825,
+    "middle": 0.4584795321637427,
+    "end": 0.0011695906432748538,
+    "alone": 0.0
+   },
+   "examples": [
+    {
+     "img": "data/script/cth_0.png",
+     "word": "chocthy"
+    },
+    {
+     "img": "data/script/cth_1.png",
+     "word": "cthol"
+    },
+    {
+     "img": "data/script/cth_2.png",
+     "word": "cthhy"
+    },
+    {
+     "img": "data/script/cth_3.png",
+     "word": "cthey"
+    },
+    {
+     "img": "data/script/cth_4.png",
+     "word": "cthy"
+    },
+    {
+     "img": "data/script/cth_5.png",
+     "word": "cthaiin"
+    }
+   ],
+   "say": "kt"
+  },
+  {
+   "eva": "ckh",
+   "name": "bench gallows",
+   "looks": "A k drawn through a bench.",
+   "where": "Inside words (chckhy).",
+   "count": 899,
+   "share": 0.005746428457285308,
+   "pos": {
+    "start": 0.21802002224694106,
+    "middle": 0.7775305895439377,
+    "end": 0.004449388209121246,
+    "alone": 0.0
+   },
+   "examples": [
+    {
+     "img": "data/script/ckh_0.png",
+     "word": "ckheol"
+    },
+    {
+     "img": "data/script/ckh_1.png",
+     "word": "ockhedy"
+    },
+    {
+     "img": "data/script/ckh_2.png",
+     "word": "chckhy"
+    },
+    {
+     "img": "data/script/ckh_3.png",
+     "word": "checkhey"
+    },
+    {
+     "img": "data/script/ckh_4.png",
+     "word": "shckhey"
+    },
+    {
+     "img": "data/script/ckh_5.png",
+     "word": "ckhy"
+    }
+   ],
+   "say": "kh"
+  },
+  {
+   "eva": "cph",
+   "name": "bench gallows",
+   "looks": "A p drawn through a bench.",
+   "where": "Rare, paragraph-first lines.",
+   "count": 191,
+   "share": 0.0012208763463197928,
+   "pos": {
+    "start": 0.6596858638743456,
+    "middle": 0.3403141361256545,
+    "end": 0.0,
+    "alone": 0.0
+   },
+   "examples": [
+    {
+     "img": "data/script/cph_0.png",
+     "word": "cpharom"
+    },
+    {
+     "img": "data/script/cph_1.png",
+     "word": "chcphey"
+    },
+    {
+     "img": "data/script/cph_2.png",
+     "word": "ocphy"
+    },
+    {
+     "img": "data/script/cph_3.png",
+     "word": "cphaiin"
+    },
+    {
+     "img": "data/script/cph_4.png",
+     "word": "chcphedy"
+    },
+    {
+     "img": "data/script/cph_5.png",
+     "word": "chocphar"
+    }
+   ],
+   "say": "p"
+  },
+  {
+   "eva": "cfh",
+   "name": "bench gallows",
+   "looks": "An f drawn through a bench.",
+   "where": "Rare.",
+   "count": 56,
+   "share": 0.0003579532743136566,
+   "pos": {
+    "start": 0.4107142857142857,
+    "middle": 0.5892857142857143,
+    "end": 0.0,
+    "alone": 0.0
+   },
+   "examples": [
+    {
+     "img": "data/script/cfh_0.png",
+     "word": "ocfhdy"
+    },
+    {
+     "img": "data/script/cfh_1.png",
+     "word": "cfhy"
+    },
+    {
+     "img": "data/script/cfh_2.png",
+     "word": "chcfhor"
+    },
+    {
+     "img": "data/script/cfh_3.png",
+     "word": "cfhdarol"
+    },
+    {
+     "img": "data/script/cfh_4.png",
+     "word": "cfheey"
+    },
+    {
+     "img": "data/script/cfh_5.png",
+     "word": "chcfhhy"
+    }
+   ],
+   "say": "f"
+  },
+  {
+   "eva": "g",
+   "name": "rare",
+   "looks": "A rare glyph, sometimes read as a variant of d or m.",
+   "where": "Rare.",
+   "count": 109,
+   "share": 0.0006967304803605101,
+   "pos": {
+    "start": 0.0,
+    "middle": 0.05504587155963303,
+    "end": 0.908256880733945,
+    "alone": 0.03669724770642202
+   },
+   "examples": [
+    {
+     "img": "data/script/g_0.png",
+     "word": "dchog"
+    },
+    {
+     "img": "data/script/g_1.png",
+     "word": "org"
+    },
+    {
+     "img": "data/script/g_2.png",
+     "word": "dag"
+    },
+    {
+     "img": "data/script/g_3.png",
+     "word": "lsheg"
+    },
+    {
+     "img": "data/script/g_4.png",
+     "word": "qotcholg"
+    },
+    {
+     "img": "data/script/g_5.png",
+     "word": "dorg"
+    }
+   ],
+   "say": "g"
+  },
+  {
+   "eva": "x",
+   "name": "rare; sign 6 of the f57v ring",
+   "looks": "An inverted V (like the sign ZL writes v) with a short bar across the top, much like a Chinese \u4eba with a lid. It is the same sign as number 6 in the 17-sign sequence written four times around the f57v ring (Casey's 1\u201317 reading, Numbers tab); the first two pictures are that sign from the ring.",
+   "where": "Rare: about 40 times in ZL. Half are on the f57v and f66r sign lists and the Rosettes foldout; it also stands alone as a word 11 times.",
+   "count": 14,
+   "share": 8.948831857841415e-05,
+   "pos": {
+    "start": 0.35714285714285715,
+    "middle": 0.2857142857142857,
+    "end": 0.35714285714285715,
+    "alone": 0.0
+   },
+   "examples": [
+    {
+     "img": "data/script/x_ring0.png",
+     "word": "f57v sign 6, copy 2"
+    },
+    {
+     "img": "data/script/x_ring1.png",
+     "word": "f57v sign 6, copy 3"
+    },
+    {
+     "img": "data/script/x_0.png",
+     "word": "xol"
+    },
+    {
+     "img": "data/script/x_1.png",
+     "word": "todaihx"
+    },
+    {
+     "img": "data/script/x_2.png",
+     "word": "xaloeees"
+    },
+    {
+     "img": "data/script/x_3.png",
+     "word": "xar"
+    }
+   ],
+   "say": "x"
+  }
+ ],
+ "patterns": [
+  [
+   "qo-",
+   "4o",
+   "A word-initial pair: q is almost never anything but the first glyph, and almost always followed by o. About one word in seven starts with qo."
+  ],
+  [
+   "-aiin, -ain",
+   "a + minims + n",
+   "A very common word ending (daiin, okaiin, qokain). The number of minims varies, which may or may not be meaningful."
+  ],
+  [
+   "-edy, -eedy",
+   "hook(s) + 8 + 9",
+   "The signature ending of B-type pages (chedy, shedy, qokeedy). On A-type pages the same stems end in -ol or -or instead."
+  ],
+  [
+   "-ol, -or",
+   "o + l / r",
+   "The common endings on A-type pages (chol, chor, shol)."
+  ]
+ ]
+}

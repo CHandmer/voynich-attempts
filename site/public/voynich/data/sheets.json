@@ -1,0 +1,2826 @@
+{
+ "title": "Sheets: were the quires gathered later?",
+ "intro": [
+  "A sheet (bifolio) is one piece of vellum folded in half: two leaves, four pages. A quire is a nest of sheets. If the scribes wrote on loose sheets and the quires were gathered afterwards, the order to recover is the order of the sheets within each scribe's work, not the order of the quires.",
+  "Everything here uses the Zandbergen-Landini transcription (ZL) and its page headers (quire, sheet, Lisa Fagin Davis's hand, Currier language). Each test was written down before it was run (NOTES.md, 2026-12-16). The loose-sheet idea itself was published this year by Layfield and Davis (see 'Published reorderings' below)."
+ ],
+ "evidence": [
+  "49 of the 52 sheets carry a single hand and a single Currier language. The three exceptions are special pages (the f57v ring page, the Rosettes, and one unassigned page).",
+  "Seven quires mix hands, always by whole sheets. In quires D and G the second scribe's sheet is the second from the outside, and in F the sheets alternate between three scribes, so in binding order the hand changes four to six times inside one quire, each time exactly at a sheet edge (table below). That is natural if loose sheets were handed out and gathered later, and awkward if quires were written in their bound order.",
+  "Weaker: the two pages that lie side by side on the open, unfolded sheet share glyph-pair habits more than the sheet's other pairs (p = 0.007, and 0.011 on our own OCR reading), but the registered whole-word version of that test did not pass (p = 0.16). A hint that sheets were written flat.",
+  "Each sheet's text is recognisable: half its lines pick out the other half among all the same scribe's sheets 20 times in 23 for hand 1 (chance 1 in 23)."
+ ],
+ "method": "Within each scribe, every sheet's glyph-pair profile is compared with every other's and the sheets are laid along the single line that best fits their similarities (spectral seriation). The check that an earlier reordering failed: the order computed from each sheet's odd lines must match the order computed from its even lines far better than chance. It does for all three scribes (Kendall tau below, against the 95th percentile of shuffled runs). The numbers under each sheet are its position and a 90% range from resampling its lines: the ends of each order are firm, the middle is soft.",
+ "published": {
+  "intro": "Checked only after our orders were fixed and committed. Layfield and Davis, 'Singulion Structure and the Voynich Manuscript', Digital Medievalist 19 (2026), doi:10.4000/16k0a, argue the same thing from a different method (latent semantic analysis of whole pages, with two Latin manuscripts as controls): the book was meant as a stack of loose sheets. In the Voynich the two halves of a sheet are the most alike pages, the reverse of the controls. Davis (2020) had already found each sheet written by one scribe except 57|66 and 85|86, and they make the scribes-mixing-within-quires argument too, so our first two evidence points repeat theirs. They also note painting that crosses the gutter between a sheet's own pages (33v|40r, 58v|65r, 76v|83r, 78v|81r): decorated before nesting.",
+  "rows": [
+   [
+    "Bathing quire (13): ours vs their preferred order",
+    "ours M3 M2 M5 M1 M4; theirs M2 M3 M5 M1 M4 (76|83, 77|82, 79|80, 75|84, 78|81)",
+    "agree except the first two (Kendall tau 0.80; p 0.08 with only 5 sheets)"
+   ],
+   [
+    "Bathing quire (13): ours vs their top-scoring order",
+    "theirs M3 M4 M1 M2 M5",
+    "no agreement (tau 0.00)"
+   ],
+   [
+    "Stars quire (20)",
+    "ours T4 T5 T1 T2 T3 T6; theirs T3 T2 T4 T5 T6 T1",
+    "no agreement (tau 0.07)"
+   ],
+   [
+    "Herbal sheets",
+    "not ordered by them",
+    "our hand-1 order is new"
+   ]
+  ],
+  "note": "Their orders maximise how alike the pages are where one sheet meets the next; ours lays all of a scribe's sheets along one gradient of spelling habit. They answer different questions, so partial disagreement is not a contradiction, but neither order is confirmed by the other."
+ },
+ "offsets": [
+  "Paint sometimes transferred to the facing page, leaving a faint mirror-image ghost (for example, f25v's leaves show on f26r). A ghost on a page that does not face its source today would show the two were once adjacent. Stolfi's survey found offsets only on today's facing pages, some shifted by about 8 mm, and Layfield and Davis also read the offsets as made in the present arrangement.",
+  "Our automatic pilot (herbal quires A-G, 110 pages) first had to show it could find the offsets between pages that face today. It could not: its scores for facing pages were no higher than for any other pair (AUC 0.51). So it says nothing about past adjacency, and we stopped there as registered. The ghosts are clear by eye; the coarse matching method was the problem. A finer second version would need its own registration."
+ ],
+ "patterns": [
+  "You can now page through the manuscript in this order: in the Viewer, switch 'Binding order' to 'Proposed sheet order' (or open ?tab=ms&order=sheets). Pages are grouped by scribe; within hands 1, 2 and 3 the sheets follow the orders above, and everything else stays in binding order.",
+  "Does anything other than the text change along hand 1's order? We registered five non-text checks before looking: position in today's binding, the share of plants drawn in a stylised rather than naturalistic way, and the amounts of blue, red and green paint. None tracks the order (all corrected p >= 0.59). Today's binding is only weakly related (Spearman 0.34, p 0.12), so the order cuts across the quires.",
+  "Descriptively, the text grows along the order: about 60-85 words per page at the eo-poor end and 85-110 at the eo-rich end (Spearman 0.55), with more paragraphs. By eye, the eo-poor end has big single plants under short text, and the eo-rich end (sheets G3, Q1, O1) has denser text and many of the large figurative or animal-like roots. The book's first page, f1r, sits at position 16 of 23, not at either end.",
+  "So the order is a real, repeatable gradient in the writing, but nothing physical confirms that it is the order of work. The painting may have been done in a separate pass, or the gradient may reflect something other than time."
+ ],
+ "caveats": [
+  "An order along a gradient is not a direction: which end came first is unknown.",
+  "A gradient in spelling habit is a writing order only if the habit drifted steadily over time. Topic could also produce it; nothing here separates the two.",
+  "Scribes may have worked in parallel, so there is one order per scribe, not one for the whole book. Small groups (hands 4 and 5, pharma sheets) are not ordered."
+ ],
+ "hands": [
+  {
+   "title": "Hand 1, herbal (Currier A), 23 sheets",
+   "note": "The order follows one spelling habit almost exactly: the share of words containing eo (Spearman 0.91). Shown from the eo-poor end; the eo-rich end holds sheets from quires O and Q, which also look more like Currier B. Which end came first is not known.",
+   "gates": {
+    "recog": "20 of 23",
+    "tau": 0.76,
+    "null95": 0.29
+   },
+   "sheets": [
+    {
+     "id": "C2",
+     "quire": "C",
+     "bif": "2",
+     "pos": 1,
+     "ci": [
+      1,
+      8
+     ],
+     "words": 354,
+     "pages": [
+      {
+       "f": "f18r",
+       "i": 34
+      },
+      {
+       "f": "f18v",
+       "i": 35
+      },
+      {
+       "f": "f23r",
+       "i": 44
+      },
+      {
+       "f": "f23v",
+       "i": 45
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "quire": "B",
+     "bif": "3",
+     "pos": 2,
+     "ci": [
+      1,
+      7
+     ],
+     "words": 256,
+     "pages": [
+      {
+       "f": "f11r",
+       "i": 22
+      },
+      {
+       "f": "f11v",
+       "i": 23
+      },
+      {
+       "f": "f14r",
+       "i": 26
+      },
+      {
+       "f": "f14v",
+       "i": 27
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "quire": "C",
+     "bif": "3",
+     "pos": 3,
+     "ci": [
+      1,
+      5
+     ],
+     "words": 339,
+     "pages": [
+      {
+       "f": "f19r",
+       "i": 36
+      },
+      {
+       "f": "f19v",
+       "i": 37
+      },
+      {
+       "f": "f22r",
+       "i": 42
+      },
+      {
+       "f": "f22v",
+       "i": 43
+      }
+     ]
+    },
+    {
+     "id": "E4",
+     "quire": "E",
+     "bif": "4",
+     "pos": 4,
+     "ci": [
+      1,
+      6
+     ],
+     "words": 304,
+     "pages": [
+      {
+       "f": "f36r",
+       "i": 70
+      },
+      {
+       "f": "f36v",
+       "i": 71
+      },
+      {
+       "f": "f37r",
+       "i": 72
+      },
+      {
+       "f": "f37v",
+       "i": 73
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "quire": "B",
+     "bif": "2",
+     "pos": 5,
+     "ci": [
+      3,
+      8
+     ],
+     "words": 310,
+     "pages": [
+      {
+       "f": "f10r",
+       "i": 20
+      },
+      {
+       "f": "f10v",
+       "i": 21
+      },
+      {
+       "f": "f15r",
+       "i": 28
+      },
+      {
+       "f": "f15v",
+       "i": 29
+      }
+     ]
+    },
+    {
+     "id": "E3",
+     "quire": "E",
+     "bif": "3",
+     "pos": 6,
+     "ci": [
+      3,
+      11
+     ],
+     "words": 294,
+     "pages": [
+      {
+       "f": "f35r",
+       "i": 68
+      },
+      {
+       "f": "f35v",
+       "i": 69
+      },
+      {
+       "f": "f38r",
+       "i": 74
+      },
+      {
+       "f": "f38v",
+       "i": 75
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "quire": "D",
+     "bif": "1",
+     "pos": 7,
+     "ci": [
+      2,
+      10
+     ],
+     "words": 270,
+     "pages": [
+      {
+       "f": "f25r",
+       "i": 48
+      },
+      {
+       "f": "f25v",
+       "i": 49
+      },
+      {
+       "f": "f32r",
+       "i": 62
+      },
+      {
+       "f": "f32v",
+       "i": 63
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "quire": "B",
+     "bif": "1",
+     "pos": 8,
+     "ci": [
+      5,
+      10
+     ],
+     "words": 330,
+     "pages": [
+      {
+       "f": "f9r",
+       "i": 18
+      },
+      {
+       "f": "f9v",
+       "i": 19
+      },
+      {
+       "f": "f16r",
+       "i": 30
+      },
+      {
+       "f": "f16v",
+       "i": 31
+      }
+     ]
+    },
+    {
+     "id": "D4",
+     "quire": "D",
+     "bif": "4",
+     "pos": 9,
+     "ci": [
+      5,
+      12
+     ],
+     "words": 295,
+     "pages": [
+      {
+       "f": "f28r",
+       "i": 54
+      },
+      {
+       "f": "f28v",
+       "i": 55
+      },
+      {
+       "f": "f29r",
+       "i": 56
+      },
+      {
+       "f": "f29v",
+       "i": 57
+      }
+     ]
+    },
+    {
+     "id": "F4",
+     "quire": "F",
+     "bif": "4",
+     "pos": 10,
+     "ci": [
+      4,
+      12
+     ],
+     "words": 344,
+     "pages": [
+      {
+       "f": "f44r",
+       "i": 86
+      },
+      {
+       "f": "f44v",
+       "i": 87
+      },
+      {
+       "f": "f45r",
+       "i": 88
+      },
+      {
+       "f": "f45v",
+       "i": 89
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "quire": "A",
+     "bif": "4",
+     "pos": 11,
+     "ci": [
+      9,
+      16
+     ],
+     "words": 248,
+     "pages": [
+      {
+       "f": "f4r",
+       "i": 8
+      },
+      {
+       "f": "f4v",
+       "i": 9
+      },
+      {
+       "f": "f5r",
+       "i": 10
+      },
+      {
+       "f": "f5v",
+       "i": 11
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "quire": "A",
+     "bif": "2",
+     "pos": 12,
+     "ci": [
+      11,
+      15
+     ],
+     "words": 306,
+     "pages": [
+      {
+       "f": "f2r",
+       "i": 4
+      },
+      {
+       "f": "f2v",
+       "i": 5
+      },
+      {
+       "f": "f7r",
+       "i": 14
+      },
+      {
+       "f": "f7v",
+       "i": 15
+      }
+     ]
+    },
+    {
+     "id": "F2",
+     "quire": "F",
+     "bif": "2",
+     "pos": 13,
+     "ci": [
+      11,
+      16
+     ],
+     "words": 410,
+     "pages": [
+      {
+       "f": "f42r",
+       "i": 82
+      },
+      {
+       "f": "f42v",
+       "i": 83
+      },
+      {
+       "f": "f47r",
+       "i": 92
+      },
+      {
+       "f": "f47v",
+       "i": 93
+      }
+     ]
+    },
+    {
+     "id": "G1",
+     "quire": "G",
+     "bif": "1",
+     "pos": 14,
+     "ci": [
+      12,
+      17
+     ],
+     "words": 448,
+     "pages": [
+      {
+       "f": "f49r",
+       "i": 96
+      },
+      {
+       "f": "f49v",
+       "i": 97
+      },
+      {
+       "f": "f56r",
+       "i": 110
+      },
+      {
+       "f": "f56v",
+       "i": 111
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "quire": "C",
+     "bif": "4",
+     "pos": 15,
+     "ci": [
+      12,
+      18
+     ],
+     "words": 334,
+     "pages": [
+      {
+       "f": "f20r",
+       "i": 38
+      },
+      {
+       "f": "f20v",
+       "i": 39
+      },
+      {
+       "f": "f21r",
+       "i": 40
+      },
+      {
+       "f": "f21v",
+       "i": 41
+      }
+     ]
+    },
+    {
+     "id": "A1",
+     "quire": "A",
+     "bif": "1",
+     "pos": 16,
+     "ci": [
+      13,
+      18
+     ],
+     "words": 565,
+     "pages": [
+      {
+       "f": "f1r",
+       "i": 2
+      },
+      {
+       "f": "f1v",
+       "i": 3
+      },
+      {
+       "f": "f8r",
+       "i": 16
+      },
+      {
+       "f": "f8v",
+       "i": 17
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "quire": "D",
+     "bif": "3",
+     "pos": 17,
+     "ci": [
+      13,
+      22
+     ],
+     "words": 315,
+     "pages": [
+      {
+       "f": "f27r",
+       "i": 52
+      },
+      {
+       "f": "f27v",
+       "i": 53
+      },
+      {
+       "f": "f30r",
+       "i": 58
+      },
+      {
+       "f": "f30v",
+       "i": 59
+      }
+     ]
+    },
+    {
+     "id": "G4",
+     "quire": "G",
+     "bif": "4",
+     "pos": 18,
+     "ci": [
+      13,
+      20
+     ],
+     "words": 281,
+     "pages": [
+      {
+       "f": "f52r",
+       "i": 102
+      },
+      {
+       "f": "f52v",
+       "i": 103
+      },
+      {
+       "f": "f53r",
+       "i": 104
+      },
+      {
+       "f": "f53v",
+       "i": 105
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "quire": "A",
+     "bif": "3",
+     "pos": 19,
+     "ci": [
+      14,
+      21
+     ],
+     "words": 401,
+     "pages": [
+      {
+       "f": "f3r",
+       "i": 6
+      },
+      {
+       "f": "f3v",
+       "i": 7
+      },
+      {
+       "f": "f6r",
+       "i": 12
+      },
+      {
+       "f": "f6v",
+       "i": 13
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "quire": "C",
+     "bif": "1",
+     "pos": 20,
+     "ci": [
+      17,
+      21
+     ],
+     "words": 404,
+     "pages": [
+      {
+       "f": "f17r",
+       "i": 32
+      },
+      {
+       "f": "f17v",
+       "i": 33
+      },
+      {
+       "f": "f24r",
+       "i": 46
+      },
+      {
+       "f": "f24v",
+       "i": 47
+      }
+     ]
+    },
+    {
+     "id": "G3",
+     "quire": "G",
+     "bif": "3",
+     "pos": 21,
+     "ci": [
+      18,
+      21
+     ],
+     "words": 373,
+     "pages": [
+      {
+       "f": "f51r",
+       "i": 100
+      },
+      {
+       "f": "f51v",
+       "i": 101
+      },
+      {
+       "f": "f54r",
+       "i": 106
+      },
+      {
+       "f": "f54v",
+       "i": 107
+      }
+     ]
+    },
+    {
+     "id": "Q1",
+     "quire": "Q",
+     "bif": "1",
+     "pos": 22,
+     "ci": [
+      21,
+      22
+     ],
+     "words": 379,
+     "pages": [
+      {
+       "f": "f93r",
+       "i": 166
+      },
+      {
+       "f": "f93v",
+       "i": 167
+      },
+      {
+       "f": "f96r",
+       "i": 172
+      },
+      {
+       "f": "f96v",
+       "i": 173
+      }
+     ]
+    },
+    {
+     "id": "O1",
+     "quire": "O",
+     "bif": "1",
+     "pos": 23,
+     "ci": [
+      23,
+      23
+     ],
+     "words": 470,
+     "pages": [
+      {
+       "f": "f87r",
+       "i": 158
+      },
+      {
+       "f": "f87v",
+       "i": 159
+      },
+      {
+       "f": "f90r1",
+       "i": 164
+      },
+      {
+       "f": "f90v2",
+       "i": 165
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hand 2 (Currier B), 11 sheets",
+   "note": "Mostly a section split: the bathing sheets (quire M) at one end, the herbal-B sheets at the other, the Rosettes foldout sheet between. It follows the -edy share.",
+   "gates": {
+    "recog": "9 of 11",
+    "tau": 0.78,
+    "null95": 0.45
+   },
+   "sheets": [
+    {
+     "id": "M3",
+     "quire": "M",
+     "bif": "3",
+     "pos": 1,
+     "ci": [
+      1,
+      4
+     ],
+     "words": 1225,
+     "pages": [
+      {
+       "f": "f77r",
+       "i": 138
+      },
+      {
+       "f": "f77v",
+       "i": 139
+      },
+      {
+       "f": "f82r",
+       "i": 148
+      },
+      {
+       "f": "f82v",
+       "i": 149
+      }
+     ]
+    },
+    {
+     "id": "M2",
+     "quire": "M",
+     "bif": "2",
+     "pos": 2,
+     "ci": [
+      2,
+      4
+     ],
+     "words": 1552,
+     "pages": [
+      {
+       "f": "f76r",
+       "i": 136
+      },
+      {
+       "f": "f76v",
+       "i": 137
+      },
+      {
+       "f": "f83r",
+       "i": 150
+      },
+      {
+       "f": "f83v",
+       "i": 151
+      }
+     ]
+    },
+    {
+     "id": "M5",
+     "quire": "M",
+     "bif": "5",
+     "pos": 3,
+     "ci": [
+      2,
+      6
+     ],
+     "words": 1546,
+     "pages": [
+      {
+       "f": "f79r",
+       "i": 142
+      },
+      {
+       "f": "f79v",
+       "i": 143
+      },
+      {
+       "f": "f80r",
+       "i": 144
+      },
+      {
+       "f": "f80v",
+       "i": 145
+      }
+     ]
+    },
+    {
+     "id": "M1",
+     "quire": "M",
+     "bif": "1",
+     "pos": 4,
+     "ci": [
+      2,
+      6
+     ],
+     "words": 1435,
+     "pages": [
+      {
+       "f": "f75r",
+       "i": 134
+      },
+      {
+       "f": "f75v",
+       "i": 135
+      },
+      {
+       "f": "f84r",
+       "i": 152
+      },
+      {
+       "f": "f84v",
+       "i": 153
+      }
+     ]
+    },
+    {
+     "id": "M4",
+     "quire": "M",
+     "bif": "4",
+     "pos": 5,
+     "ci": [
+      3,
+      6
+     ],
+     "words": 1042,
+     "pages": [
+      {
+       "f": "f78r",
+       "i": 140
+      },
+      {
+       "f": "f78v",
+       "i": 141
+      },
+      {
+       "f": "f81r",
+       "i": 146
+      },
+      {
+       "f": "f81v",
+       "i": 147
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "quire": "D",
+     "bif": "2",
+     "pos": 6,
+     "ci": [
+      1,
+      6
+     ],
+     "words": 392,
+     "pages": [
+      {
+       "f": "f26r",
+       "i": 50
+      },
+      {
+       "f": "f26v",
+       "i": 51
+      },
+      {
+       "f": "f31r",
+       "i": 60
+      },
+      {
+       "f": "f31v",
+       "i": 61
+      }
+     ]
+    },
+    {
+     "id": "F3",
+     "quire": "F",
+     "bif": "3",
+     "pos": 7,
+     "ci": [
+      5,
+      7
+     ],
+     "words": 576,
+     "pages": [
+      {
+       "f": "f43r",
+       "i": 84
+      },
+      {
+       "f": "f43v",
+       "i": 85
+      },
+      {
+       "f": "f46r",
+       "i": 90
+      },
+      {
+       "f": "f46v",
+       "i": 91
+      }
+     ]
+    },
+    {
+     "id": "N1",
+     "quire": "N",
+     "bif": "1",
+     "pos": 8,
+     "ci": [
+      7,
+      9
+     ],
+     "words": 1692,
+     "pages": [
+      {
+       "f": "f85r1",
+       "i": 155
+      },
+      {
+       "f": "fRos",
+       "i": 157
+      },
+      {
+       "f": "f86v4",
+       "i": 156
+      }
+     ]
+    },
+    {
+     "id": "E2",
+     "quire": "E",
+     "bif": "2",
+     "pos": 9,
+     "ci": [
+      8,
+      9
+     ],
+     "words": 563,
+     "pages": [
+      {
+       "f": "f34r",
+       "i": 66
+      },
+      {
+       "f": "f34v",
+       "i": 67
+      },
+      {
+       "f": "f39r",
+       "i": 76
+      },
+      {
+       "f": "f39v",
+       "i": 77
+      }
+     ]
+    },
+    {
+     "id": "E1",
+     "quire": "E",
+     "bif": "1",
+     "pos": 10,
+     "ci": [
+      10,
+      11
+     ],
+     "words": 395,
+     "pages": [
+      {
+       "f": "f33r",
+       "i": 64
+      },
+      {
+       "f": "f33v",
+       "i": 65
+      },
+      {
+       "f": "f40r",
+       "i": 78
+      },
+      {
+       "f": "f40v",
+       "i": 79
+      }
+     ]
+    },
+    {
+     "id": "G2",
+     "quire": "G",
+     "bif": "2",
+     "pos": 11,
+     "ci": [
+      10,
+      11
+     ],
+     "words": 419,
+     "pages": [
+      {
+       "f": "f50r",
+       "i": 98
+      },
+      {
+       "f": "f50v",
+       "i": 99
+      },
+      {
+       "f": "f55r",
+       "i": 108
+      },
+      {
+       "f": "f55v",
+       "i": 109
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hand 3 (stars section), 8 sheets",
+   "note": "Follows the -edy share. Small; the word-level version of the replication check fails for this hand.",
+   "gates": {
+    "recog": "8 of 8",
+    "tau": 0.71,
+    "null95": 0.5
+   },
+   "sheets": [
+    {
+     "id": "H2",
+     "quire": "H",
+     "bif": "2",
+     "pos": 1,
+     "ci": [
+      1,
+      1
+     ],
+     "words": 795,
+     "pages": [
+      {
+       "f": "f58r",
+       "i": 114
+      },
+      {
+       "f": "f58v",
+       "i": 115
+      },
+      {
+       "f": "f65r",
+       "i": 116
+      },
+      {
+       "f": "f65v",
+       "i": 117
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "quire": "Q",
+     "bif": "2",
+     "pos": 2,
+     "ci": [
+      2,
+      4
+     ],
+     "words": 532,
+     "pages": [
+      {
+       "f": "f94r",
+       "i": 168
+      },
+      {
+       "f": "f94v",
+       "i": 169
+      },
+      {
+       "f": "f95v2",
+       "i": 171
+      }
+     ]
+    },
+    {
+     "id": "T4",
+     "quire": "T",
+     "bif": "4",
+     "pos": 3,
+     "ci": [
+      2,
+      3
+     ],
+     "words": 1902,
+     "pages": [
+      {
+       "f": "f106r",
+       "i": 188
+      },
+      {
+       "f": "f106v",
+       "i": 189
+      },
+      {
+       "f": "f113r",
+       "i": 198
+      },
+      {
+       "f": "f113v",
+       "i": 199
+      }
+     ]
+    },
+    {
+     "id": "T5",
+     "quire": "T",
+     "bif": "5",
+     "pos": 4,
+     "ci": [
+      3,
+      4
+     ],
+     "words": 1764,
+     "pages": [
+      {
+       "f": "f107r",
+       "i": 190
+      },
+      {
+       "f": "f107v",
+       "i": 191
+      },
+      {
+       "f": "f112r",
+       "i": 196
+      },
+      {
+       "f": "f112v",
+       "i": 197
+      }
+     ]
+    },
+    {
+     "id": "T1",
+     "quire": "T",
+     "bif": "1",
+     "pos": 5,
+     "ci": [
+      5,
+      7
+     ],
+     "words": 1521,
+     "pages": [
+      {
+       "f": "f103r",
+       "i": 182
+      },
+      {
+       "f": "f103v",
+       "i": 183
+      },
+      {
+       "f": "f116r",
+       "i": 204
+      },
+      {
+       "f": "f116v",
+       "i": 205
+      }
+     ]
+    },
+    {
+     "id": "T2",
+     "quire": "T",
+     "bif": "2",
+     "pos": 6,
+     "ci": [
+      5,
+      7
+     ],
+     "words": 1788,
+     "pages": [
+      {
+       "f": "f104r",
+       "i": 184
+      },
+      {
+       "f": "f104v",
+       "i": 185
+      },
+      {
+       "f": "f115r",
+       "i": 202
+      },
+      {
+       "f": "f115v",
+       "i": 203
+      }
+     ]
+    },
+    {
+     "id": "T3",
+     "quire": "T",
+     "bif": "3",
+     "pos": 7,
+     "ci": [
+      5,
+      8
+     ],
+     "words": 1603,
+     "pages": [
+      {
+       "f": "f105r",
+       "i": 186
+      },
+      {
+       "f": "f105v",
+       "i": 187
+      },
+      {
+       "f": "f114r",
+       "i": 200
+      },
+      {
+       "f": "f114v",
+       "i": 201
+      }
+     ]
+    },
+    {
+     "id": "T6",
+     "quire": "T",
+     "bif": "6",
+     "pos": 8,
+     "ci": [
+      6,
+      8
+     ],
+     "words": 2258,
+     "pages": [
+      {
+       "f": "f108r",
+       "i": 192
+      },
+      {
+       "f": "f108v",
+       "i": 193
+      },
+      {
+       "f": "f111r",
+       "i": 194
+      },
+      {
+       "f": "f111v",
+       "i": 195
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mixed": [
+  {
+   "quire": "D",
+   "leaves": [
+    {
+     "leaf": "f25",
+     "bif": "1",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f26",
+     "bif": "2",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f27",
+     "bif": "3",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f28",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f29",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f30",
+     "bif": "3",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f31",
+     "bif": "2",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f32",
+     "bif": "1",
+     "hand": "1",
+     "lang": "A"
+    }
+   ]
+  },
+  {
+   "quire": "E",
+   "leaves": [
+    {
+     "leaf": "f33",
+     "bif": "1",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f34",
+     "bif": "2",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f35",
+     "bif": "3",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f36",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f37",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f38",
+     "bif": "3",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f39",
+     "bif": "2",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f40",
+     "bif": "1",
+     "hand": "2",
+     "lang": "B"
+    }
+   ]
+  },
+  {
+   "quire": "F",
+   "leaves": [
+    {
+     "leaf": "f41",
+     "bif": "1",
+     "hand": "5",
+     "lang": "B"
+    },
+    {
+     "leaf": "f42",
+     "bif": "2",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f43",
+     "bif": "3",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f44",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f45",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f46",
+     "bif": "3",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f47",
+     "bif": "2",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f48",
+     "bif": "1",
+     "hand": "5",
+     "lang": "B"
+    }
+   ]
+  },
+  {
+   "quire": "G",
+   "leaves": [
+    {
+     "leaf": "f49",
+     "bif": "1",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f50",
+     "bif": "2",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f51",
+     "bif": "3",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f52",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f53",
+     "bif": "4",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f54",
+     "bif": "3",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f55",
+     "bif": "2",
+     "hand": "2",
+     "lang": "B"
+    },
+    {
+     "leaf": "f56",
+     "bif": "1",
+     "hand": "1",
+     "lang": "A"
+    }
+   ]
+  },
+  {
+   "quire": "Q",
+   "leaves": [
+    {
+     "leaf": "f93",
+     "bif": "1",
+     "hand": "1",
+     "lang": "A"
+    },
+    {
+     "leaf": "f94",
+     "bif": "2",
+     "hand": "3",
+     "lang": "B"
+    },
+    {
+     "leaf": "f95",
+     "bif": "2",
+     "hand": "3",
+     "lang": "B"
+    },
+    {
+     "leaf": "f96",
+     "bif": "1",
+     "hand": "1",
+     "lang": "A"
+    }
+   ]
+  }
+ ],
+ "viewer": {
+  "note": "Pages grouped by scribe. Within hands 1 (herbal), 2 and 3, sheets follow the proposed order from the Sheets tab; which end came first is unknown, and so is the order of the groups. Everything else is in binding order.",
+  "pages": [
+   {
+    "i": 0,
+    "part": "front",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 1,
+    "part": "front",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 34,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C2",
+    "pos": 1
+   },
+   {
+    "i": 35,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C2",
+    "pos": 1
+   },
+   {
+    "i": 44,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C2",
+    "pos": 1
+   },
+   {
+    "i": 45,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C2",
+    "pos": 1
+   },
+   {
+    "i": 22,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B3",
+    "pos": 2
+   },
+   {
+    "i": 23,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B3",
+    "pos": 2
+   },
+   {
+    "i": 26,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B3",
+    "pos": 2
+   },
+   {
+    "i": 27,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B3",
+    "pos": 2
+   },
+   {
+    "i": 36,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C3",
+    "pos": 3
+   },
+   {
+    "i": 37,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C3",
+    "pos": 3
+   },
+   {
+    "i": 42,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C3",
+    "pos": 3
+   },
+   {
+    "i": 43,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C3",
+    "pos": 3
+   },
+   {
+    "i": 70,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E4",
+    "pos": 4
+   },
+   {
+    "i": 71,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E4",
+    "pos": 4
+   },
+   {
+    "i": 72,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E4",
+    "pos": 4
+   },
+   {
+    "i": 73,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E4",
+    "pos": 4
+   },
+   {
+    "i": 20,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B2",
+    "pos": 5
+   },
+   {
+    "i": 21,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B2",
+    "pos": 5
+   },
+   {
+    "i": 28,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B2",
+    "pos": 5
+   },
+   {
+    "i": 29,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B2",
+    "pos": 5
+   },
+   {
+    "i": 68,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E3",
+    "pos": 6
+   },
+   {
+    "i": 69,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E3",
+    "pos": 6
+   },
+   {
+    "i": 74,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E3",
+    "pos": 6
+   },
+   {
+    "i": 75,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "E3",
+    "pos": 6
+   },
+   {
+    "i": 48,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D1",
+    "pos": 7
+   },
+   {
+    "i": 49,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D1",
+    "pos": 7
+   },
+   {
+    "i": 62,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D1",
+    "pos": 7
+   },
+   {
+    "i": 63,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D1",
+    "pos": 7
+   },
+   {
+    "i": 18,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B1",
+    "pos": 8
+   },
+   {
+    "i": 19,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B1",
+    "pos": 8
+   },
+   {
+    "i": 30,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B1",
+    "pos": 8
+   },
+   {
+    "i": 31,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "B1",
+    "pos": 8
+   },
+   {
+    "i": 54,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D4",
+    "pos": 9
+   },
+   {
+    "i": 55,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D4",
+    "pos": 9
+   },
+   {
+    "i": 56,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D4",
+    "pos": 9
+   },
+   {
+    "i": 57,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D4",
+    "pos": 9
+   },
+   {
+    "i": 86,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F4",
+    "pos": 10
+   },
+   {
+    "i": 87,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F4",
+    "pos": 10
+   },
+   {
+    "i": 88,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F4",
+    "pos": 10
+   },
+   {
+    "i": 89,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F4",
+    "pos": 10
+   },
+   {
+    "i": 8,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A4",
+    "pos": 11
+   },
+   {
+    "i": 9,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A4",
+    "pos": 11
+   },
+   {
+    "i": 10,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A4",
+    "pos": 11
+   },
+   {
+    "i": 11,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A4",
+    "pos": 11
+   },
+   {
+    "i": 4,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A2",
+    "pos": 12
+   },
+   {
+    "i": 5,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A2",
+    "pos": 12
+   },
+   {
+    "i": 14,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A2",
+    "pos": 12
+   },
+   {
+    "i": 15,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A2",
+    "pos": 12
+   },
+   {
+    "i": 82,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F2",
+    "pos": 13
+   },
+   {
+    "i": 83,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F2",
+    "pos": 13
+   },
+   {
+    "i": 92,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F2",
+    "pos": 13
+   },
+   {
+    "i": 93,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "F2",
+    "pos": 13
+   },
+   {
+    "i": 96,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G1",
+    "pos": 14
+   },
+   {
+    "i": 97,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G1",
+    "pos": 14
+   },
+   {
+    "i": 110,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G1",
+    "pos": 14
+   },
+   {
+    "i": 111,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G1",
+    "pos": 14
+   },
+   {
+    "i": 38,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C4",
+    "pos": 15
+   },
+   {
+    "i": 39,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C4",
+    "pos": 15
+   },
+   {
+    "i": 40,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C4",
+    "pos": 15
+   },
+   {
+    "i": 41,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C4",
+    "pos": 15
+   },
+   {
+    "i": 2,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A1",
+    "pos": 16
+   },
+   {
+    "i": 3,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A1",
+    "pos": 16
+   },
+   {
+    "i": 16,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A1",
+    "pos": 16
+   },
+   {
+    "i": 17,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A1",
+    "pos": 16
+   },
+   {
+    "i": 52,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D3",
+    "pos": 17
+   },
+   {
+    "i": 53,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D3",
+    "pos": 17
+   },
+   {
+    "i": 58,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D3",
+    "pos": 17
+   },
+   {
+    "i": 59,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "D3",
+    "pos": 17
+   },
+   {
+    "i": 102,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G4",
+    "pos": 18
+   },
+   {
+    "i": 103,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G4",
+    "pos": 18
+   },
+   {
+    "i": 104,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G4",
+    "pos": 18
+   },
+   {
+    "i": 105,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G4",
+    "pos": 18
+   },
+   {
+    "i": 6,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A3",
+    "pos": 19
+   },
+   {
+    "i": 7,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A3",
+    "pos": 19
+   },
+   {
+    "i": 12,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A3",
+    "pos": 19
+   },
+   {
+    "i": 13,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "A3",
+    "pos": 19
+   },
+   {
+    "i": 32,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C1",
+    "pos": 20
+   },
+   {
+    "i": 33,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C1",
+    "pos": 20
+   },
+   {
+    "i": 46,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C1",
+    "pos": 20
+   },
+   {
+    "i": 47,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "C1",
+    "pos": 20
+   },
+   {
+    "i": 100,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G3",
+    "pos": 21
+   },
+   {
+    "i": 101,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G3",
+    "pos": 21
+   },
+   {
+    "i": 106,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G3",
+    "pos": 21
+   },
+   {
+    "i": 107,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "G3",
+    "pos": 21
+   },
+   {
+    "i": 166,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "Q1",
+    "pos": 22
+   },
+   {
+    "i": 167,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "Q1",
+    "pos": 22
+   },
+   {
+    "i": 172,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "Q1",
+    "pos": 22
+   },
+   {
+    "i": 173,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "Q1",
+    "pos": 22
+   },
+   {
+    "i": 158,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "O1",
+    "pos": 23
+   },
+   {
+    "i": 159,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "O1",
+    "pos": 23
+   },
+   {
+    "i": 164,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "O1",
+    "pos": 23
+   },
+   {
+    "i": 165,
+    "part": "Hand 1, herbal (proposed order)",
+    "sheet": "O1",
+    "pos": 23
+   },
+   {
+    "i": 24,
+    "part": "Hand 1, herbal (not ordered)",
+    "sheet": "B4",
+    "pos": null
+   },
+   {
+    "i": 25,
+    "part": "Hand 1, herbal (not ordered)",
+    "sheet": "B4",
+    "pos": null
+   },
+   {
+    "i": 113,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "H1",
+    "pos": null
+   },
+   {
+    "i": 160,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "O2",
+    "pos": null
+   },
+   {
+    "i": 161,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "O2",
+    "pos": null
+   },
+   {
+    "i": 162,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "O2",
+    "pos": null
+   },
+   {
+    "i": 163,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "O2",
+    "pos": null
+   },
+   {
+    "i": 174,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S1",
+    "pos": null
+   },
+   {
+    "i": 175,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S1",
+    "pos": null
+   },
+   {
+    "i": 176,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S2",
+    "pos": null
+   },
+   {
+    "i": 177,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S2",
+    "pos": null
+   },
+   {
+    "i": 178,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S2",
+    "pos": null
+   },
+   {
+    "i": 179,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S2",
+    "pos": null
+   },
+   {
+    "i": 180,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S1",
+    "pos": null
+   },
+   {
+    "i": 181,
+    "part": "Hand 1, pharmaceutical (binding order)",
+    "sheet": "S1",
+    "pos": null
+   },
+   {
+    "i": 138,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M3",
+    "pos": 1
+   },
+   {
+    "i": 139,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M3",
+    "pos": 1
+   },
+   {
+    "i": 148,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M3",
+    "pos": 1
+   },
+   {
+    "i": 149,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M3",
+    "pos": 1
+   },
+   {
+    "i": 136,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M2",
+    "pos": 2
+   },
+   {
+    "i": 137,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M2",
+    "pos": 2
+   },
+   {
+    "i": 150,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M2",
+    "pos": 2
+   },
+   {
+    "i": 151,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M2",
+    "pos": 2
+   },
+   {
+    "i": 142,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M5",
+    "pos": 3
+   },
+   {
+    "i": 143,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M5",
+    "pos": 3
+   },
+   {
+    "i": 144,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M5",
+    "pos": 3
+   },
+   {
+    "i": 145,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M5",
+    "pos": 3
+   },
+   {
+    "i": 134,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M1",
+    "pos": 4
+   },
+   {
+    "i": 135,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M1",
+    "pos": 4
+   },
+   {
+    "i": 152,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M1",
+    "pos": 4
+   },
+   {
+    "i": 153,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M1",
+    "pos": 4
+   },
+   {
+    "i": 140,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M4",
+    "pos": 5
+   },
+   {
+    "i": 141,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M4",
+    "pos": 5
+   },
+   {
+    "i": 146,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M4",
+    "pos": 5
+   },
+   {
+    "i": 147,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "M4",
+    "pos": 5
+   },
+   {
+    "i": 50,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "D2",
+    "pos": 6
+   },
+   {
+    "i": 51,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "D2",
+    "pos": 6
+   },
+   {
+    "i": 60,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "D2",
+    "pos": 6
+   },
+   {
+    "i": 61,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "D2",
+    "pos": 6
+   },
+   {
+    "i": 84,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "F3",
+    "pos": 7
+   },
+   {
+    "i": 85,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "F3",
+    "pos": 7
+   },
+   {
+    "i": 90,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "F3",
+    "pos": 7
+   },
+   {
+    "i": 91,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "F3",
+    "pos": 7
+   },
+   {
+    "i": 155,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "N1",
+    "pos": 8
+   },
+   {
+    "i": 156,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "N1",
+    "pos": 8
+   },
+   {
+    "i": 157,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "N1",
+    "pos": 8
+   },
+   {
+    "i": 66,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E2",
+    "pos": 9
+   },
+   {
+    "i": 67,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E2",
+    "pos": 9
+   },
+   {
+    "i": 76,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E2",
+    "pos": 9
+   },
+   {
+    "i": 77,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E2",
+    "pos": 9
+   },
+   {
+    "i": 64,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E1",
+    "pos": 10
+   },
+   {
+    "i": 65,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E1",
+    "pos": 10
+   },
+   {
+    "i": 78,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E1",
+    "pos": 10
+   },
+   {
+    "i": 79,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "E1",
+    "pos": 10
+   },
+   {
+    "i": 98,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "G2",
+    "pos": 11
+   },
+   {
+    "i": 99,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "G2",
+    "pos": 11
+   },
+   {
+    "i": 108,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "G2",
+    "pos": 11
+   },
+   {
+    "i": 109,
+    "part": "Hand 2 (proposed order)",
+    "sheet": "G2",
+    "pos": 11
+   },
+   {
+    "i": 114,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "H2",
+    "pos": 1
+   },
+   {
+    "i": 115,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "H2",
+    "pos": 1
+   },
+   {
+    "i": 116,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "H2",
+    "pos": 1
+   },
+   {
+    "i": 117,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "H2",
+    "pos": 1
+   },
+   {
+    "i": 168,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "Q2",
+    "pos": 2
+   },
+   {
+    "i": 169,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "Q2",
+    "pos": 2
+   },
+   {
+    "i": 171,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "Q2",
+    "pos": 2
+   },
+   {
+    "i": 188,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T4",
+    "pos": 3
+   },
+   {
+    "i": 189,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T4",
+    "pos": 3
+   },
+   {
+    "i": 198,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T4",
+    "pos": 3
+   },
+   {
+    "i": 199,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T4",
+    "pos": 3
+   },
+   {
+    "i": 190,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T5",
+    "pos": 4
+   },
+   {
+    "i": 191,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T5",
+    "pos": 4
+   },
+   {
+    "i": 196,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T5",
+    "pos": 4
+   },
+   {
+    "i": 197,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T5",
+    "pos": 4
+   },
+   {
+    "i": 182,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T1",
+    "pos": 5
+   },
+   {
+    "i": 183,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T1",
+    "pos": 5
+   },
+   {
+    "i": 204,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T1",
+    "pos": 5
+   },
+   {
+    "i": 205,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T1",
+    "pos": 5
+   },
+   {
+    "i": 184,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T2",
+    "pos": 6
+   },
+   {
+    "i": 185,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T2",
+    "pos": 6
+   },
+   {
+    "i": 202,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T2",
+    "pos": 6
+   },
+   {
+    "i": 203,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T2",
+    "pos": 6
+   },
+   {
+    "i": 186,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T3",
+    "pos": 7
+   },
+   {
+    "i": 187,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T3",
+    "pos": 7
+   },
+   {
+    "i": 200,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T3",
+    "pos": 7
+   },
+   {
+    "i": 201,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T3",
+    "pos": 7
+   },
+   {
+    "i": 192,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T6",
+    "pos": 8
+   },
+   {
+    "i": 193,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T6",
+    "pos": 8
+   },
+   {
+    "i": 194,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T6",
+    "pos": 8
+   },
+   {
+    "i": 195,
+    "part": "Hand 3 (proposed order)",
+    "sheet": "T6",
+    "pos": 8
+   },
+   {
+    "i": 120,
+    "part": "Hand 4 (binding order)",
+    "sheet": "I1",
+    "pos": null
+   },
+   {
+    "i": 121,
+    "part": "Hand 4 (binding order)",
+    "sheet": "I1",
+    "pos": null
+   },
+   {
+    "i": 122,
+    "part": "Hand 4 (binding order)",
+    "sheet": "I1",
+    "pos": null
+   },
+   {
+    "i": 123,
+    "part": "Hand 4 (binding order)",
+    "sheet": "I1",
+    "pos": null
+   },
+   {
+    "i": 124,
+    "part": "Hand 4 (binding order)",
+    "sheet": "J1",
+    "pos": null
+   },
+   {
+    "i": 125,
+    "part": "Hand 4 (binding order)",
+    "sheet": "J1",
+    "pos": null
+   },
+   {
+    "i": 126,
+    "part": "Hand 4 (binding order)",
+    "sheet": "J1",
+    "pos": null
+   },
+   {
+    "i": 127,
+    "part": "Hand 4 (binding order)",
+    "sheet": "J1",
+    "pos": null
+   },
+   {
+    "i": 128,
+    "part": "Hand 4 (binding order)",
+    "sheet": "K1",
+    "pos": null
+   },
+   {
+    "i": 129,
+    "part": "Hand 4 (binding order)",
+    "sheet": "K1",
+    "pos": null
+   },
+   {
+    "i": 130,
+    "part": "Hand 4 (binding order)",
+    "sheet": "K1",
+    "pos": null
+   },
+   {
+    "i": 131,
+    "part": "Hand 4 (binding order)",
+    "sheet": "K1",
+    "pos": null
+   },
+   {
+    "i": 132,
+    "part": "Hand 4 (binding order)",
+    "sheet": "L1",
+    "pos": null
+   },
+   {
+    "i": 133,
+    "part": "Hand 4 (binding order)",
+    "sheet": "L1",
+    "pos": null
+   },
+   {
+    "i": 80,
+    "part": "Other hands (binding order)",
+    "sheet": "F1",
+    "pos": null
+   },
+   {
+    "i": 81,
+    "part": "Other hands (binding order)",
+    "sheet": "F1",
+    "pos": null
+   },
+   {
+    "i": 94,
+    "part": "Other hands (binding order)",
+    "sheet": "F1",
+    "pos": null
+   },
+   {
+    "i": 95,
+    "part": "Other hands (binding order)",
+    "sheet": "F1",
+    "pos": null
+   },
+   {
+    "i": 112,
+    "part": "Other hands (binding order)",
+    "sheet": "H1",
+    "pos": null
+   },
+   {
+    "i": 118,
+    "part": "Other hands (binding order)",
+    "sheet": "H1",
+    "pos": null
+   },
+   {
+    "i": 119,
+    "part": "Other hands (binding order)",
+    "sheet": "H1",
+    "pos": null
+   },
+   {
+    "i": 154,
+    "part": "Other hands (binding order)",
+    "sheet": "N1",
+    "pos": null
+   },
+   {
+    "i": 170,
+    "part": "Other hands (binding order)",
+    "sheet": "Q2",
+    "pos": null
+   },
+   {
+    "i": 206,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 207,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 208,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 209,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 210,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 211,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   },
+   {
+    "i": 212,
+    "part": "back",
+    "sheet": null,
+    "pos": null
+   }
+  ]
+ }
+}

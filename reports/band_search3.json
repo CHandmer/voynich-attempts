@@ -1,0 +1,53 @@
+{
+ "A": {
+  "fresh:ita": {
+   "start_share_fit": 0.3041,
+   "end_share_fit": 0.2767,
+   "start_share_held": 0.3041,
+   "end_share_held": 0.2624,
+   "end_fit": 0.1438,
+   "truth_fit": 0.2358,
+   "held_end_minus_truth": [
+    -0.0733,
+    [
+     -0.1439,
+     0.0003
+    ]
+   ],
+   "held_end_minus_start": [
+    0.0474,
+    [
+     0.0021,
+     0.0926
+    ]
+   ],
+   "evals": 600,
+   "minutes": 70.8
+  },
+  "fresh:frm": {
+   "start_share_fit": 0.2961,
+   "end_share_fit": 0.2083,
+   "start_share_held": 0.3012,
+   "end_share_held": 0.2136,
+   "end_fit": 0.1231,
+   "truth_fit": 0.185,
+   "held_end_minus_truth": [
+    -0.1452,
+    [
+     -0.2094,
+     -0.0836
+    ]
+   ],
+   "held_end_minus_start": [
+    0.0068,
+    [
+     -0.0401,
+     0.0589
+    ]
+   ],
+   "evals": 600,
+   "minutes": 154.7
+  }
+ },
+ "B": {}
+}

@@ -1,0 +1,166 @@
+{
+ "words": 2235,
+ "gap_per_word": 0.06437411324014534,
+ "by_word_index": {
+  "0": {
+   "words": 262,
+   "gap_per_word": 0.156,
+   "share_of_gap": 0.284,
+   "in_word": 0.146,
+   "separator": 0.01
+  },
+  "1": {
+   "words": 261,
+   "gap_per_word": 0.155,
+   "share_of_gap": 0.282,
+   "in_word": 0.213,
+   "separator": -0.058
+  },
+  "2": {
+   "words": 255,
+   "gap_per_word": 0.084,
+   "share_of_gap": 0.149,
+   "in_word": 0.08,
+   "separator": 0.004
+  },
+  "3": {
+   "words": 238,
+   "gap_per_word": 0.161,
+   "share_of_gap": 0.267,
+   "in_word": 0.143,
+   "separator": 0.019
+  },
+  "4": {
+   "words": 217,
+   "gap_per_word": 0.163,
+   "share_of_gap": 0.246,
+   "in_word": 0.177,
+   "separator": -0.013
+  },
+  "5": {
+   "words": 190,
+   "gap_per_word": 0.03,
+   "share_of_gap": 0.04,
+   "in_word": 0.022,
+   "separator": 0.008
+  },
+  "6": {
+   "words": 549,
+   "gap_per_word": 0.053,
+   "share_of_gap": 0.201,
+   "in_word": 0.117,
+   "separator": -0.065
+  },
+  "last": {
+   "words": 263,
+   "gap_per_word": -0.257,
+   "share_of_gap": -0.469,
+   "in_word": -0.181,
+   "separator": -0.076
+  }
+ },
+ "by_line_type": {
+  "not first word": {
+   "words": 1973,
+   "gap_per_word": 0.052,
+   "share_of_gap": 0.716,
+   "in_word": 0.086,
+   "separator": -0.034
+  },
+  "other line, first word": {
+   "words": 226,
+   "gap_per_word": 0.304,
+   "share_of_gap": 0.477,
+   "in_word": 0.329,
+   "separator": -0.025
+  },
+  "para-first line, first word": {
+   "words": 36,
+   "gap_per_word": -0.771,
+   "share_of_gap": -0.193,
+   "in_word": -1.004,
+   "separator": 0.233
+  }
+ },
+ "by_page_first_line": {
+  "later line": {
+   "words": 2092,
+   "gap_per_word": 0.047,
+   "share_of_gap": 0.686,
+   "in_word": 0.081,
+   "separator": -0.034
+  },
+  "page's first line": {
+   "words": 143,
+   "gap_per_word": 0.316,
+   "share_of_gap": 0.314,
+   "in_word": 0.259,
+   "separator": 0.057
+  }
+ },
+ "by_length": {
+  "1": {
+   "words": 69,
+   "gap_per_word": -0.292,
+   "share_of_gap": -0.14,
+   "in_word": -0.112,
+   "separator": -0.18
+  },
+  "2": {
+   "words": 126,
+   "gap_per_word": -0.344,
+   "share_of_gap": -0.301,
+   "in_word": -0.308,
+   "separator": -0.036
+  },
+  "3": {
+   "words": 214,
+   "gap_per_word": -0.153,
+   "share_of_gap": -0.228,
+   "in_word": -0.05,
+   "separator": -0.103
+  },
+  "4": {
+   "words": 406,
+   "gap_per_word": 0.088,
+   "share_of_gap": 0.247,
+   "in_word": 0.06,
+   "separator": 0.027
+  },
+  "5": {
+   "words": 610,
+   "gap_per_word": 0.114,
+   "share_of_gap": 0.485,
+   "in_word": 0.107,
+   "separator": 0.007
+  },
+  "6": {
+   "words": 430,
+   "gap_per_word": 0.131,
+   "share_of_gap": 0.391,
+   "in_word": 0.187,
+   "separator": -0.056
+  },
+  "7": {
+   "words": 242,
+   "gap_per_word": 0.041,
+   "share_of_gap": 0.068,
+   "in_word": 0.115,
+   "separator": -0.075
+  },
+  "8": {
+   "words": 86,
+   "gap_per_word": 0.243,
+   "share_of_gap": 0.145,
+   "in_word": 0.244,
+   "separator": -0.001
+  },
+  "9": {
+   "words": 52,
+   "gap_per_word": 0.92,
+   "share_of_gap": 0.332,
+   "in_word": 0.878,
+   "separator": 0.042
+  }
+ }
+}

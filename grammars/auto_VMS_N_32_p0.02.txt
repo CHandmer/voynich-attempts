@@ -1,0 +1,34 @@
+# auto-dump of hmm_VMS_N_32.pt: pruned < 0.02, rounded to 2 digits
+start s3=0.03 s4=0.03 s5=0.06 s7=0.08 s8=0.07 s9=0.02 s10=0.06 s11=0.05 s13=0.03 s14=0.06 s15=0.02 s18=0.03 s19=0.02 s20=0.03 s23=0.06 s24=0.08 s26=0.06 s28=0.03 s29=0.04 s30=0.04
+STATE s0 : emits k=0.46 t=0.42 p=0.08 f=0.03 ; next s3=0.98
+STATE s1 : emits p=0.20 s=0.19 t=0.19 y=0.15 d=0.14 k=0.05 o=0.03 f=0.03 l=0.02 ; next s23=0.55 s26=0.28 s10=0.12
+STATE s2 : emits a=1.00 ; next s28=0.45 s29=0.30 s27=0.17 s21=0.03
+STATE s3 : emits h=1.00 ; next s7=0.32 s26=0.22 s24=0.18 s11=0.16 s10=0.04 s15=0.03 s2=0.02
+STATE s4 : emits d=0.80 s=0.17 r=0.02 ; next s10=0.68 s15=0.10 s26=0.06 s12=0.03 s7=0.03 s19=0.02
+STATE s5 : emits o=0.99 ; next s8=0.64 s9=0.22 s31=0.07
+STATE s6 : emits r=0.99 ; next s5=0.56 s26=0.23 s13=0.06 s8=0.05 s7=0.05
+STATE s7 : emits y=0.99 ; next s13=0.30 s5=0.17 s23=0.16 s4=0.10 s19=0.06 s31=0.05 s15=0.02 s22=0.02 s26=0.02 s8=0.02
+STATE s8 : emits k=0.70 t=0.27 ; next s24=0.48 s10=0.38 s26=0.04 s7=0.03 s12=0.03
+STATE s9 : emits t=0.39 k=0.37 p=0.17 f=0.04 ; next s12=0.55 s26=0.14 s10=0.10 s2=0.08 s16=0.04 s15=0.04 s7=0.03
+STATE s10 : emits a=0.98 o=0.02 ; next s18=0.41 s28=0.17 s30=0.16 s29=0.16 s27=0.07
+STATE s11 : emits d=0.72 e=0.24 k=0.03 ; next s7=0.95
+STATE s12 : emits c=0.90 s=0.10 ; next s3=0.72 s14=0.28
+STATE s13 : emits q=0.99 ; next s5=0.99
+STATE s14 : emits h=1.00 ; next s24=0.55 s26=0.18 s22=0.05 s5=0.05 s11=0.03 s2=0.03 s4=0.02 s10=0.02
+STATE s15 : emits y=0.93 o=0.03 g=0.02 ; next s19=0.30 s8=0.29 s9=0.20 s23=0.08 s4=0.07
+STATE s16 : emits y=0.89 o=0.06 a=0.03 ; next s4=0.52 s12=0.46
+STATE s17 : emits s=0.95 c=0.03 ; next s3=0.99
+STATE s18 : emits i=1.00 ; next s30=0.88 s28=0.07 s6=0.03
+STATE s19 : emits ⏎=1.00 ; next s1=0.45 s4=0.12 s13=0.11 s15=0.09 s5=0.07 s23=0.06 s26=0.04 s17=0.02
+STATE s20 : emits n=0.99 ; next s23=0.34 s5=0.18 s19=0.10 s13=0.08 s4=0.07 s26=0.06 s15=0.05 s22=0.04 s2=0.03
+STATE s21 : emits i=0.98 ; next s18=0.50 s0=0.33 s15=0.05 s4=0.03 s24=0.03
+STATE s22 : emits c=0.99 ; next s0=0.99
+STATE s23 : emits c=0.66 s=0.34 ; next s14=1.00
+STATE s24 : emits e=0.99 ; next s11=0.37 s24=0.20 s26=0.17 s7=0.10 s4=0.05 s15=0.03
+STATE s25 : emits ⏎=1.00 ; next s13=0.58 s5=0.39 s22=0.02
+STATE s26 : emits o=1.00 ; next s29=0.40 s28=0.25 s4=0.11 s11=0.08 s9=0.02 s27=0.02 s22=0.02
+STATE s27 : emits m=0.57 l=0.25 r=0.11 n=0.04 g=0.02 ; next s19=0.68 s23=0.07 s5=0.07 s4=0.04 s13=0.03 s15=0.03 s12=0.03
+STATE s28 : emits r=0.89 l=0.07 s=0.03 ; next s23=0.28 s10=0.15 s26=0.11 s5=0.10 s15=0.07 s2=0.07 s4=0.04 s19=0.04 s13=0.03 s22=0.02
+STATE s29 : emits l=0.97 ; next s23=0.25 s4=0.16 s8=0.10 s5=0.08 s26=0.07 s13=0.06 s15=0.05 s19=0.03 s12=0.03 s10=0.02 s9=0.02 s7=0.02 s11=0.02
+STATE s30 : emits i=1.00 ; next s20=0.94 s30=0.02 s28=0.02
+STATE s31 : emits l=0.96 e=0.03 ; next s8=0.47 s23=0.32 s26=0.08 s10=0.05 s1=0.02 s28=0.02

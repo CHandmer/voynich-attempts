@@ -1,0 +1,18 @@
+{
+ "glossary": 4063,
+ "token_coverage": 0.9059754718622249,
+ "S_vms": -0.9817744007139249,
+ "pairs": 9355,
+ "shuffle_p99": -0.9671360261997793,
+ "shuffle_mean": -0.9848531425968979,
+ "p_shuffle": 0.343,
+ "permglossary_p99": -0.9157804886306725,
+ "permglossary_mean": -0.9774910771181327,
+ "p_permglossary": 0.585,
+ "validity_herbal": {
+  "S": -0.31636021575335227,
+  "shuffle_p99": -0.7662109879786405,
+  "passes": true
+ },
+ "latin_word_order": false
+}

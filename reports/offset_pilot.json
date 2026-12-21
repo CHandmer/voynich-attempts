@@ -1,0 +1,11 @@
+{
+ "pages": 110,
+ "facing_pairs": 106,
+ "nonfacing_pairs": 11884,
+ "auc": 0.5133404355308866,
+ "p": 0.31787603238843487,
+ "gate": false,
+ "facing_median": 0.19666836492420445,
+ "nonfacing_median": 0.19836021893302982,
+ "nonfacing_p99": 0.3608486641338538
+}

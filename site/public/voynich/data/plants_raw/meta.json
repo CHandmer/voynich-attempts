@@ -1,0 +1,18 @@
+{
+  "updated": "2026-11-17",
+  "method": "Each of the 125 herbal-section scans (2000 px Beinecke derivatives) was looked at by a Claude model instance, which recorded growth habit, leaf shape and arrangement, flower type and colour, fruit, root and drawing style in a fixed vocabulary, wrote a short description, and named a real plant only where the drawing itself resembles one on visible features (at most two, confidence low or medium, never high). The viewers saw the whole page but were told not to use names from the Voynich literature and never to connect a drawing to the text or labels. Four viewers split the pages; raw output is in data/plants_raw/. Unlike the sections above, no script regenerates this: it is a model reading, and a rerun would differ (see the agreement table). Medium confidence was used by only one of the four viewers, so it reflects that viewer's calibration rather than a stronger match. Plant parts in the pharmaceutical section are not included yet.",
+  "caveat": "These are visual descriptions plus resemblance guesses, not identifications. Nothing has been checked against period herbals or by a botanist, many drawings are stylised or composite, and none of this says anything about what the text means. The resemblance names are the weakest part: when two viewers read the same page blind they named the same plant only 2 times out of 7. Two pages drew a 'sunflower' resemblance, which is a New World plant and cannot be right for a manuscript carbon-dated 1404-1438; that is a measure of how loose visual resemblance is. Use a resemblance as a hypothesis to test, for example whether pages resembling the same plant share label words.",
+  "agreement": {
+    "caption": "12 scans (14 plants) were described twice by independent viewers who did not see each other's work. The table counts plants on which both chose the same category. Roots and leaf details are the least repeatable; the named resemblance is much less repeatable than any category.",
+    "rows": [
+      {"field": "growth habit", "agree": 12, "of": 14},
+      {"field": "flower type", "agree": 12, "of": 14},
+      {"field": "fruit", "agree": 14, "of": 14},
+      {"field": "leaf shape", "agree": 11, "of": 14},
+      {"field": "leaf arrangement", "agree": 11, "of": 14},
+      {"field": "drawing style", "agree": 11, "of": 14},
+      {"field": "root", "agree": 9, "of": 14},
+      {"field": "same plant named (where either named one)", "agree": 2, "of": 7}
+    ]
+  }
+}

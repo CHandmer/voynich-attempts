@@ -1,0 +1,18 @@
+# auto-dump of hmm_VMS_N_16.pt: pruned < 0.05, rounded to 2 digits
+start s3=0.07 s5=0.08 s6=0.09 s7=0.09 s8=0.10 s9=0.06 s11=0.10 s12=0.08 s13=0.10
+STATE s0 : emits n=0.88 r=0.10 ; next s11=0.32 s3=0.21 s14=0.11 s15=0.09 s4=0.07 s10=0.07 s7=0.05
+STATE s1 : emits d=0.76 e=0.19 ; next s6=0.93
+STATE s2 : emits c=0.52 p=0.20 t=0.09 l=0.05 ; next s3=0.96
+STATE s3 : emits c=0.84 k=0.07 t=0.07 ; next s8=1.00
+STATE s4 : emits q=0.91 ; next s11=0.99
+STATE s5 : emits l=0.57 r=0.35 m=0.06 ; next s3=0.18 s11=0.17 s7=0.12 s14=0.10 s12=0.09 s10=0.09 s15=0.09 s6=0.05
+STATE s6 : emits y=0.98 ; next s4=0.24 s11=0.19 s3=0.12 s10=0.12 s15=0.11 s12=0.06 s14=0.05 s5=0.05
+STATE s7 : emits a=0.87 o=0.13 ; next s5=0.54 s9=0.44
+STATE s8 : emits h=1.00 ; next s13=0.49 s11=0.20 s6=0.12 s1=0.07 s7=0.05
+STATE s9 : emits i=1.00 ; next s0=0.57 s9=0.40
+STATE s10 : emits d=0.64 s=0.19 t=0.06 ; next s7=0.72 s3=0.07 s6=0.05 s14=0.05
+STATE s11 : emits o=0.93 y=0.05 ; next s12=0.48 s5=0.32 s10=0.07 s2=0.05
+STATE s12 : emits k=0.65 t=0.32 ; next s13=0.41 s7=0.39 s3=0.11 s6=0.06
+STATE s13 : emits e=0.94 ; next s1=0.41 s13=0.20 s11=0.15 s6=0.12
+STATE s14 : emits s=1.00 ; next s8=0.98
+STATE s15 : emits ⏎=1.00 ; next s10=0.31 s4=0.19 s6=0.13 s11=0.13 s2=0.09

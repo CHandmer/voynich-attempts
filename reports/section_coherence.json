@@ -1,0 +1,227 @@
+{
+ "Latin": {
+  "labels": [
+   "herbal",
+   "recipe",
+   "medical",
+   "liturgical"
+  ],
+  "derangement": {
+   "herbal": "recipe",
+   "recipe": "herbal",
+   "medical": "liturgical",
+   "liturgical": "medical"
+  },
+  "types_mapped": 301,
+  "truth_in_vocab": 0.631,
+  "truth_sc": [
+   1.1475,
+   0.1352
+  ],
+  "fitted_true_labels": {
+   "sc": [
+    2.2091,
+    0.0821
+   ],
+   "held_acc": 0.0176
+  },
+  "fitted_deranged_labels": {
+   "sc": [
+    2.3182,
+    0.0564
+   ],
+   "held_acc": 0.0
+  },
+  "truth_minus_deranged": [
+   -1.1707,
+   0.1399
+  ],
+  "verifies": false,
+  "curve": [
+   {
+    "acc": 1.0,
+    "sc": 1.1475
+   },
+   {
+    "acc": 1.0,
+    "sc": 1.1475
+   },
+   {
+    "acc": 1.0,
+    "sc": 1.1475
+   },
+   {
+    "acc": 0.765,
+    "sc": 0.3393
+   },
+   {
+    "acc": 0.844,
+    "sc": 0.5731
+   },
+   {
+    "acc": 0.829,
+    "sc": 0.3954
+   },
+   {
+    "acc": 0.569,
+    "sc": -0.0678
+   },
+   {
+    "acc": 0.532,
+    "sc": -0.1295
+   },
+   {
+    "acc": 0.516,
+    "sc": -0.5191
+   },
+   {
+    "acc": 0.404,
+    "sc": -1.1756
+   },
+   {
+    "acc": 0.443,
+    "sc": -0.8071
+   },
+   {
+    "acc": 0.333,
+    "sc": -0.8657
+   },
+   {
+    "acc": 0.137,
+    "sc": -1.6323
+   },
+   {
+    "acc": 0.183,
+    "sc": -1.5117
+   },
+   {
+    "acc": 0.177,
+    "sc": -1.9872
+   },
+   {
+    "acc": 0.001,
+    "sc": -2.6392
+   },
+   {
+    "acc": 0.0,
+    "sc": -2.1648
+   },
+   {
+    "acc": 0.0,
+    "sc": -2.4009
+   }
+  ]
+ },
+ "English": {
+  "labels": [
+   "recipe",
+   "medical",
+   "scripture"
+  ],
+  "derangement": {
+   "recipe": "medical",
+   "medical": "scripture",
+   "scripture": "recipe"
+  },
+  "types_mapped": 227,
+  "truth_in_vocab": 0.767,
+  "truth_sc": [
+   1.0998,
+   0.0896
+  ],
+  "fitted_true_labels": {
+   "sc": [
+    2.6224,
+    0.0881
+   ],
+   "held_acc": 0.0361
+  },
+  "fitted_deranged_labels": {
+   "sc": [
+    2.3822,
+    0.114
+   ],
+   "held_acc": 0.0
+  },
+  "truth_minus_deranged": [
+   -1.2824,
+   0.1738
+  ],
+  "verifies": false,
+  "curve": [
+   {
+    "acc": 1.0,
+    "sc": 1.0998
+   },
+   {
+    "acc": 1.0,
+    "sc": 1.0998
+   },
+   {
+    "acc": 1.0,
+    "sc": 1.0998
+   },
+   {
+    "acc": 0.854,
+    "sc": 0.323
+   },
+   {
+    "acc": 0.862,
+    "sc": 0.5441
+   },
+   {
+    "acc": 0.753,
+    "sc": 0.1234
+   },
+   {
+    "acc": 0.647,
+    "sc": -0.3144
+   },
+   {
+    "acc": 0.474,
+    "sc": -0.4324
+   },
+   {
+    "acc": 0.493,
+    "sc": -0.5623
+   },
+   {
+    "acc": 0.437,
+    "sc": -1.3511
+   },
+   {
+    "acc": 0.288,
+    "sc": -1.4472
+   },
+   {
+    "acc": 0.319,
+    "sc": -1.6583
+   },
+   {
+    "acc": 0.207,
+    "sc": -1.9207
+   },
+   {
+    "acc": 0.103,
+    "sc": -2.0995
+   },
+   {
+    "acc": 0.155,
+    "sc": -2.533
+   },
+   {
+    "acc": 0.0,
+    "sc": -2.6566
+   },
+   {
+    "acc": 0.0,
+    "sc": -2.6071
+   },
+   {
+    "acc": 0.0,
+    "sc": -2.9953
+   }
+  ]
+ },
+ "gate_passed": false
+}

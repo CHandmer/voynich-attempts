@@ -1,0 +1,954 @@
+{
+ "note": "Structural page-matching only (fragment number -> herbal folio). No species identifications extracted or used.",
+ "rows": {
+  "f88r": [
+   {
+    "row": 1,
+    "items": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     10,
+     11
+    ],
+    "starred": [
+     11
+    ]
+   },
+   {
+    "row": 4,
+    "items": [
+     12
+    ],
+    "starred": []
+   }
+  ],
+  "f88v": [
+   {
+    "row": 1,
+    "items": [
+     13,
+     14,
+     15,
+     16
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     17,
+     18,
+     19
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     20,
+     21,
+     22
+    ],
+    "starred": [
+     22
+    ]
+   }
+  ],
+  "f89r1": [
+   {
+    "row": 1,
+    "items": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "starred": [
+     25
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     27,
+     28,
+     29
+    ],
+    "starred": [
+     28
+    ]
+   },
+   {
+    "row": 3,
+    "items": [
+     30,
+     31,
+     32
+    ],
+    "starred": [
+     31
+    ]
+   }
+  ],
+  "f89r2": [
+   {
+    "row": 1,
+    "items": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "starred": [
+     35
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     37,
+     38
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     40,
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "starred": []
+   },
+   {
+    "row": 4,
+    "items": [
+     46,
+     47,
+     48,
+     49
+    ],
+    "starred": []
+   }
+  ],
+  "f89v2": [
+   {
+    "row": 1,
+    "items": [
+     50,
+     51,
+     52,
+     53,
+     54
+    ],
+    "starred": [
+     50,
+     54
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     55,
+     56,
+     57
+    ],
+    "starred": [
+     56
+    ]
+   },
+   {
+    "row": 3,
+    "items": [
+     58,
+     59,
+     60,
+     61
+    ],
+    "starred": [
+     61
+    ]
+   }
+  ],
+  "f89v1": [
+   {
+    "row": 1,
+    "items": [
+     62,
+     63,
+     64
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     65,
+     66,
+     67
+    ],
+    "starred": []
+   }
+  ],
+  "f99r": [
+   {
+    "row": 1,
+    "items": [
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     77,
+     78,
+     79
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86
+    ],
+    "starred": [
+     80
+    ]
+   },
+   {
+    "row": 4,
+    "items": [
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93
+    ],
+    "starred": []
+   },
+   {
+    "row": 5,
+    "items": [
+     94
+    ],
+    "starred": [
+     94
+    ]
+   }
+  ],
+  "f99v": [
+   {
+    "row": 1,
+    "items": [
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102
+    ],
+    "starred": [
+     95
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     103,
+     104,
+     105,
+     106,
+     107,
+     108
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     109,
+     110,
+     111,
+     112,
+     113
+    ],
+    "starred": [
+     110
+    ]
+   },
+   {
+    "row": 4,
+    "items": [
+     114
+    ],
+    "starred": []
+   }
+  ],
+  "f100r": [
+   {
+    "row": 1,
+    "items": [
+     115,
+     116,
+     117,
+     118,
+     119
+    ],
+    "starred": [
+     116
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     120,
+     121,
+     122,
+     123,
+     124,
+     125
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     126,
+     127,
+     128,
+     129,
+     130
+    ],
+    "starred": []
+   }
+  ],
+  "f100v": [
+   {
+    "row": 1,
+    "items": [
+     131,
+     132,
+     133,
+     134
+    ],
+    "starred": [
+     133
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     135,
+     136,
+     137,
+     138,
+     139
+    ],
+    "starred": [
+     136
+    ]
+   },
+   {
+    "row": 3,
+    "items": [
+     140,
+     141,
+     142,
+     143
+    ],
+    "starred": []
+   }
+  ],
+  "f101r": [
+   {
+    "row": 1,
+    "items": [
+     144,
+     145,
+     146,
+     147,
+     148,
+     158,
+     159,
+     160,
+     161,
+     162
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     149,
+     150,
+     151,
+     152,
+     153,
+     163,
+     164,
+     165,
+     166,
+     167
+    ],
+    "starred": [
+     150
+    ]
+   },
+   {
+    "row": 3,
+    "items": [
+     154,
+     155,
+     156,
+     157,
+     168,
+     169,
+     170,
+     171,
+     172
+    ],
+    "starred": [
+     155,
+     168
+    ]
+   }
+  ],
+  "f101v": [
+   {
+    "row": 1,
+    "items": [
+     173,
+     174,
+     175,
+     176,
+     186,
+     187,
+     188,
+     189,
+     190
+    ],
+    "starred": [
+     188
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     177,
+     178,
+     179,
+     180,
+     191,
+     192,
+     193,
+     194,
+     195
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     181,
+     182,
+     183,
+     184,
+     185,
+     196,
+     197,
+     198,
+     199,
+     200
+    ],
+    "starred": []
+   }
+  ],
+  "f102r1": [
+   {
+    "row": 1,
+    "items": [
+     201
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     202
+    ],
+    "starred": []
+   },
+   {
+    "row": 3,
+    "items": [
+     203,
+     204
+    ],
+    "starred": [
+     203,
+     204
+    ]
+   }
+  ],
+  "f102r2": [
+   {
+    "row": 1,
+    "items": [
+     205,
+     206
+    ],
+    "starred": [
+     205,
+     206
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     207,
+     208,
+     209,
+     210,
+     211
+    ],
+    "starred": [
+     209
+    ]
+   },
+   {
+    "row": 3,
+    "items": [
+     212,
+     213
+    ],
+    "starred": [
+     212,
+     213
+    ]
+   }
+  ],
+  "f102v2": [
+   {
+    "row": 1,
+    "items": [
+     214,
+     215,
+     216,
+     217,
+     218,
+     219,
+     220
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     221,
+     222,
+     223,
+     224,
+     225,
+     226,
+     227
+    ],
+    "starred": [
+     225
+    ]
+   },
+   {
+    "row": 3,
+    "items": [
+     229,
+     230,
+     231,
+     232,
+     233
+    ],
+    "starred": []
+   }
+  ],
+  "f102v1": [
+   {
+    "row": 1,
+    "items": [
+     234,
+     235,
+     236,
+     237,
+     238
+    ],
+    "starred": []
+   },
+   {
+    "row": 2,
+    "items": [
+     239,
+     240,
+     241
+    ],
+    "starred": [
+     240
+    ]
+   }
+  ]
+ },
+ "pairs": [
+  {
+   "frag": 11,
+   "herbal": "f90r2",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f88r",
+   "herbal_canvas": null,
+   "herbal_canvas_shared": true,
+   "candidates": [],
+   "use": false
+  },
+  {
+   "frag": 22,
+   "herbal": "f94v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f88v",
+   "herbal_canvas": null,
+   "herbal_canvas_shared": true,
+   "candidates": [
+    169
+   ],
+   "use": false
+  },
+  {
+   "frag": 25,
+   "herbal": "f57r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f89r1",
+   "herbal_canvas": 112,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 28,
+   "herbal": "f30r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f89r1",
+   "herbal_canvas": 58,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 31,
+   "herbal": "f33r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f89r1",
+   "herbal_canvas": 64,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 35,
+   "herbal": "f35v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f89r2",
+   "herbal_canvas": 69,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 50,
+   "herbal": "f10v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f89v2",
+   "herbal_canvas": 21,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 56,
+   "herbal": "f24r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f89v2",
+   "herbal_canvas": 46,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 54,
+   "herbal": "f48v",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f89v2",
+   "herbal_canvas": 95,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 61,
+   "herbal": "f48r",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f89v2",
+   "herbal_canvas": 94,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 8,
+   "herbal": "f15v",
+   "source": "Petersen via voynich.nu",
+   "to_be_checked": false,
+   "pharma_page": "f88r",
+   "herbal_canvas": 29,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 26,
+   "herbal": "f43v",
+   "source": "Petersen via voynich.nu",
+   "to_be_checked": true,
+   "pharma_page": "f89r1",
+   "herbal_canvas": 85,
+   "herbal_canvas_shared": false,
+   "use": false
+  },
+  {
+   "frag": 40,
+   "herbal": "f87v",
+   "source": "Petersen via voynich.nu",
+   "to_be_checked": false,
+   "pharma_page": "f89r2",
+   "herbal_canvas": 159,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 52,
+   "herbal": "f40v",
+   "source": "Petersen via voynich.nu",
+   "to_be_checked": false,
+   "pharma_page": "f89v2",
+   "herbal_canvas": 79,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 80,
+   "herbal": "f51r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f99r",
+   "herbal_canvas": 100,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 94,
+   "herbal": "f96v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f99r",
+   "herbal_canvas": 173,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 95,
+   "herbal": "f44r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f99v",
+   "herbal_canvas": 86,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 110,
+   "herbal": "f34v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f99v",
+   "herbal_canvas": 67,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 116,
+   "herbal": "f96v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f100r",
+   "herbal_canvas": 173,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 133,
+   "herbal": "f13v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f100v",
+   "herbal_canvas": 25,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 136,
+   "herbal": "f90v2",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f100v",
+   "herbal_canvas": null,
+   "herbal_canvas_shared": true,
+   "candidates": [],
+   "use": false
+  },
+  {
+   "frag": 150,
+   "herbal": "f30v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f101r",
+   "herbal_canvas": 59,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 155,
+   "herbal": "f49r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f101r",
+   "herbal_canvas": 96,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 168,
+   "herbal": "f4v",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f101r",
+   "herbal_canvas": 9,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 188,
+   "herbal": "f37r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f101v",
+   "herbal_canvas": 72,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 209,
+   "herbal": "f53r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f102r2",
+   "herbal_canvas": 104,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 225,
+   "herbal": "f36r",
+   "source": "Zandbergen (voynich.nu): 'some similarity'",
+   "pharma_page": "f102v2",
+   "herbal_canvas": 70,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 203,
+   "herbal": "f37v",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102r1",
+   "herbal_canvas": 73,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 204,
+   "herbal": "f1v",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102r1",
+   "herbal_canvas": 3,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 205,
+   "herbal": "f47v",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102r2",
+   "herbal_canvas": 93,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 206,
+   "herbal": "f32v",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102r2",
+   "herbal_canvas": 63,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 212,
+   "herbal": "f18v",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102r2",
+   "herbal_canvas": 35,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 213,
+   "herbal": "f23r",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102r2",
+   "herbal_canvas": 44,
+   "herbal_canvas_shared": false,
+   "use": true
+  },
+  {
+   "frag": 240,
+   "herbal": "f19r",
+   "source": "Zandbergen (voynich.nu): 'same plant'",
+   "pharma_page": "f102v1",
+   "herbal_canvas": 36,
+   "herbal_canvas_shared": false,
+   "use": true
+  }
+ ]
+}

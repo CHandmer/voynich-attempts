@@ -1,0 +1,880 @@
+{
+ "tests": {
+  "F1": {
+   "rho": 0.33498023715415026,
+   "p": 0.11758824117588242,
+   "n": 23,
+   "holm": 0.5879412058794121,
+   "tracks": false
+  },
+  "F2": {
+   "rho": 0.15866035879463164,
+   "p": 0.47665233476652336,
+   "n": 23,
+   "holm": 1,
+   "tracks": false
+  },
+  "F3": {
+   "rho": -0.25395256916996045,
+   "p": 0.23557644235576441,
+   "n": 23,
+   "holm": 0.9423057694230577,
+   "tracks": false
+  },
+  "F4": {
+   "rho": 0.0009881422924901185,
+   "p": 0.9975002499750025,
+   "n": 23,
+   "holm": 1,
+   "tracks": false
+  },
+  "F5": {
+   "rho": -0.11462450592885376,
+   "p": 0.6024397560243976,
+   "n": 23,
+   "holm": 1,
+   "tracks": false
+  }
+ },
+ "descriptive": {
+  "words_pp": {
+   "rho": 0.5465777285714737
+  },
+  "paras_pp": {
+   "rho": 0.4712338690139531
+  }
+ },
+ "sheets": [
+  {
+   "id": "C2",
+   "pos": 1,
+   "F1": 22,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.0017869334273824208,
+   "F4": 0.0009328569155348284,
+   "F5": 0.032283589359583406,
+   "words_pp": 84.75,
+   "paras_pp": 11.5,
+   "roots": [
+    "fibrous",
+    "rhizome",
+    "rhizome",
+    "branched_woody"
+   ],
+   "leaves": [
+    "lanceolate",
+    "palmate_lobed",
+    "palmate_lobed",
+    "ovate_round"
+   ],
+   "styles": [
+    "naturalistic",
+    "stylised",
+    "stylised",
+    "naturalistic"
+   ],
+   "folios": [
+    "f18r",
+    "f18v",
+    "f23r",
+    "f23v"
+   ]
+  },
+  {
+   "id": "B3",
+   "pos": 2,
+   "F1": 13,
+   "F2": 1.0,
+   "n_plants": 4,
+   "F3": 0.0014012449415044077,
+   "F4": 0.005091586610289569,
+   "F5": 0.017144683734794497,
+   "words_pp": 61.75,
+   "paras_pp": 8.75,
+   "roots": [
+    "stylised_block",
+    "fibrous",
+    "rhizome",
+    "branched_woody"
+   ],
+   "leaves": [
+    "other",
+    "other",
+    "lanceolate",
+    "toothed_spiny"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "stylised"
+   ],
+   "folios": [
+    "f11r",
+    "f11v",
+    "f14r",
+    "f14v"
+   ]
+  },
+  {
+   "id": "C3",
+   "pos": 3,
+   "F1": 23,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.00125519220316057,
+   "F4": 0.003800042946877919,
+   "F5": 0.021031662592406478,
+   "words_pp": 82.75,
+   "paras_pp": 13.5,
+   "roots": [
+    "fibrous",
+    "stylised_block",
+    "fibrous",
+    "rhizome"
+   ],
+   "leaves": [
+    "pinnate_compound",
+    "toothed_spiny",
+    "ovate_round",
+    "other"
+   ],
+   "styles": [
+    "composite_fantastic",
+    "stylised",
+    "composite_fantastic",
+    "stylised"
+   ],
+   "folios": [
+    "f19r",
+    "f19v",
+    "f22r",
+    "f22v"
+   ]
+  },
+  {
+   "id": "E4",
+   "pos": 4,
+   "F1": 44,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 0.00042155819831967735,
+   "F4": 0.0006454691478344784,
+   "F5": 0.03431030996382996,
+   "words_pp": 72.25,
+   "paras_pp": 11.75,
+   "roots": [
+    "bulb_tuber",
+    "taproot",
+    "fibrous",
+    "taproot"
+   ],
+   "leaves": [
+    "palmate_lobed",
+    "palmate_lobed",
+    "lanceolate",
+    "ovate_round"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "naturalistic",
+    "stylised"
+   ],
+   "folios": [
+    "f36r",
+    "f36v",
+    "f37r",
+    "f37v"
+   ]
+  },
+  {
+   "id": "B2",
+   "pos": 5,
+   "F1": 12,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 0.0023306446472723744,
+   "F4": 0.005379326548252671,
+   "F5": 0.04175567507741712,
+   "words_pp": 73.25,
+   "paras_pp": 11.5,
+   "roots": [
+    "bulb_tuber",
+    "bulb_tuber",
+    "taproot",
+    "fibrous"
+   ],
+   "leaves": [
+    "ovate_round",
+    "ovate_round",
+    "pinnate_compound",
+    "ovate_round"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "composite_fantastic",
+    "stylised"
+   ],
+   "folios": [
+    "f10r",
+    "f10v",
+    "f15r",
+    "f15v"
+   ]
+  },
+  {
+   "id": "E3",
+   "pos": 6,
+   "F1": 43,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 0.0011209751845995286,
+   "F4": 0.0003949028187605445,
+   "F5": 0.049042036563830535,
+   "words_pp": 70.0,
+   "paras_pp": 12.5,
+   "roots": [
+    "other",
+    "rhizome",
+    "fibrous",
+    "stylised_block"
+   ],
+   "leaves": [
+    "other",
+    "palmate_lobed",
+    "toothed_spiny",
+    "other"
+   ],
+   "styles": [
+    "composite_fantastic",
+    "stylised",
+    "stylised",
+    "stylised"
+   ],
+   "folios": [
+    "f35r",
+    "f35v",
+    "f38r",
+    "f38v"
+   ]
+  },
+  {
+   "id": "D1",
+   "pos": 7,
+   "F1": 31,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.000782625992076352,
+   "F4": 0.0006269145568463456,
+   "F5": 0.03140809896773399,
+   "words_pp": 64.0,
+   "paras_pp": 10.75,
+   "roots": [
+    "taproot",
+    "fibrous",
+    "stylised_block",
+    "taproot"
+   ],
+   "leaves": [
+    "ovate_round",
+    "lanceolate",
+    "ovate_round",
+    "palmate_lobed"
+   ],
+   "styles": [
+    "naturalistic",
+    "stylised",
+    "naturalistic",
+    "stylised"
+   ],
+   "folios": [
+    "f25r",
+    "f25v",
+    "f32r",
+    "f32v"
+   ]
+  },
+  {
+   "id": "B1",
+   "pos": 8,
+   "F1": 11,
+   "F2": 0.25,
+   "n_plants": 4,
+   "F3": 0.006063719527019154,
+   "F4": 0.021576243365697856,
+   "F5": 0.03171684512568307,
+   "words_pp": 76.25,
+   "paras_pp": 11.5,
+   "roots": [
+    "taproot",
+    "fibrous",
+    "branched_woody",
+    "stylised_block"
+   ],
+   "leaves": [
+    "palmate_lobed",
+    "toothed_spiny",
+    "palmate_lobed",
+    "none_visible"
+   ],
+   "styles": [
+    "naturalistic",
+    "naturalistic",
+    "naturalistic",
+    "stylised"
+   ],
+   "folios": [
+    "f9r",
+    "f9v",
+    "f16r",
+    "f16v"
+   ]
+  },
+  {
+   "id": "D4",
+   "pos": 9,
+   "F1": 34,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 0.0003205018011337318,
+   "F4": 0.002431479114512249,
+   "F5": 0.0297360764926521,
+   "words_pp": 64.0,
+   "paras_pp": 9.5,
+   "roots": [
+    "stylised_block",
+    "bulb_tuber",
+    "other",
+    "rhizome"
+   ],
+   "leaves": [
+    "other",
+    "lanceolate",
+    "toothed_spiny",
+    "dissected_fine"
+   ],
+   "styles": [
+    "composite_fantastic",
+    "stylised",
+    "stylised",
+    "stylised"
+   ],
+   "folios": [
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v"
+   ]
+  },
+  {
+   "id": "F4",
+   "pos": 10,
+   "F1": 54,
+   "F2": 1.0,
+   "n_plants": 4,
+   "F3": 0.0028379195178243567,
+   "F4": 0.0010142760853526444,
+   "F5": 0.010674719483874412,
+   "words_pp": 84.0,
+   "paras_pp": 11.5,
+   "roots": [
+    "zoomorphic_or_figurative",
+    "branched_woody",
+    "stylised_block",
+    "rhizome"
+   ],
+   "leaves": [
+    "strap_tongue",
+    "toothed_spiny",
+    "lanceolate",
+    "lanceolate"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "stylised"
+   ],
+   "folios": [
+    "f44r",
+    "f44v",
+    "f45r",
+    "f45v"
+   ]
+  },
+  {
+   "id": "A4",
+   "pos": 11,
+   "F1": 4,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.0006638783672606217,
+   "F4": 0.0009483805249836312,
+   "F5": 0.018061138591272403,
+   "words_pp": 60.5,
+   "paras_pp": 10.0,
+   "roots": [
+    "fibrous",
+    "bulb_tuber",
+    "rhizome",
+    "bulb_tuber"
+   ],
+   "leaves": [
+    "lanceolate",
+    "linear_grass",
+    "ovate_round",
+    "palmate_lobed"
+   ],
+   "styles": [
+    "naturalistic",
+    "stylised",
+    "stylised",
+    "naturalistic"
+   ],
+   "folios": [
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v"
+   ]
+  },
+  {
+   "id": "A2",
+   "pos": 12,
+   "F1": 2,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 6.444697709757951e-05,
+   "F4": 0.003277978034404383,
+   "F5": 0.057317245504903615,
+   "words_pp": 66.75,
+   "paras_pp": 10.0,
+   "roots": [
+    "fibrous",
+    "rhizome",
+    "taproot",
+    "taproot"
+   ],
+   "leaves": [
+    "palmate_lobed",
+    "cordate",
+    "lanceolate",
+    "ovate_round"
+   ],
+   "styles": [
+    "naturalistic",
+    "stylised",
+    "stylised",
+    "naturalistic"
+   ],
+   "folios": [
+    "f2r",
+    "f2v",
+    "f7r",
+    "f7v"
+   ]
+  },
+  {
+   "id": "F2",
+   "pos": 13,
+   "F1": 52,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 0.0005290629754401218,
+   "F4": 0.006053839468463305,
+   "F5": 0.10050969012747864,
+   "words_pp": 96.75,
+   "paras_pp": 15.0,
+   "roots": [
+    "rhizome",
+    "fibrous",
+    "bulb_tuber",
+    "taproot"
+   ],
+   "leaves": [
+    "ovate_round",
+    "ovate_round",
+    "ovate_round",
+    "ovate_round"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "naturalistic"
+   ],
+   "folios": [
+    "f42r",
+    "f42v",
+    "f47r",
+    "f47v"
+   ]
+  },
+  {
+   "id": "G1",
+   "pos": 14,
+   "F1": 61,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 0.005435980157083258,
+   "F4": 0.002296310731612611,
+   "F5": 0.0556028875945597,
+   "words_pp": 109.0,
+   "paras_pp": 20.5,
+   "roots": [
+    "zoomorphic_or_figurative",
+    "bulb_tuber",
+    "stylised_block",
+    "stylised_block"
+   ],
+   "leaves": [
+    "ovate_round",
+    "other",
+    "other",
+    "other"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "composite_fantastic",
+    "stylised"
+   ],
+   "folios": [
+    "f49r",
+    "f49v",
+    "f56r",
+    "f56v"
+   ]
+  },
+  {
+   "id": "C4",
+   "pos": 15,
+   "F1": 24,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.0014868506525494872,
+   "F4": 0.0007614545988476437,
+   "F5": 0.009104753973551222,
+   "words_pp": 83.75,
+   "paras_pp": 11.0,
+   "roots": [
+    "fibrous",
+    "other",
+    "fibrous",
+    "stylised_block"
+   ],
+   "leaves": [
+    "pinnate_compound",
+    "linear_grass",
+    "ovate_round",
+    "pinnate_compound"
+   ],
+   "styles": [
+    "naturalistic",
+    "stylised",
+    "naturalistic",
+    "stylised"
+   ],
+   "folios": [
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v"
+   ]
+  },
+  {
+   "id": "A1",
+   "pos": 16,
+   "F1": 1,
+   "F2": 0.6666666666666666,
+   "n_plants": 3,
+   "F3": 5.5967111690003256e-05,
+   "F4": 0.0002725167050850397,
+   "F5": 0.01188188755994463,
+   "words_pp": 133.0,
+   "paras_pp": 17.25,
+   "roots": [
+    "stylised_block",
+    "fibrous",
+    "stylised_block"
+   ],
+   "leaves": [
+    "ovate_round",
+    "cordate",
+    "ovate_round"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "naturalistic"
+   ],
+   "folios": [
+    "f1r",
+    "f1v",
+    "f8r",
+    "f8v"
+   ]
+  },
+  {
+   "id": "D3",
+   "pos": 17,
+   "F1": 33,
+   "F2": 0.6,
+   "n_plants": 5,
+   "F3": 0.0002845950809455892,
+   "F4": 0.0003334618142723093,
+   "F5": 0.04959227634895295,
+   "words_pp": 73.5,
+   "paras_pp": 11.0,
+   "roots": [
+    "fibrous",
+    "fibrous",
+    "stylised_block",
+    "fibrous",
+    "rhizome"
+   ],
+   "leaves": [
+    "lanceolate",
+    "ovate_round",
+    "lanceolate",
+    "lanceolate",
+    "ovate_round"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "naturalistic",
+    "naturalistic"
+   ],
+   "folios": [
+    "f27r",
+    "f27v",
+    "f30r",
+    "f30v"
+   ]
+  },
+  {
+   "id": "G4",
+   "pos": 18,
+   "F1": 64,
+   "F2": 1.0,
+   "n_plants": 4,
+   "F3": 0.0004665972605532729,
+   "F4": 0.008896221256510734,
+   "F5": 0.025844204894728155,
+   "words_pp": 67.25,
+   "paras_pp": 11.0,
+   "roots": [
+    "zoomorphic_or_figurative",
+    "taproot",
+    "stylised_block",
+    "fibrous"
+   ],
+   "leaves": [
+    "lanceolate",
+    "toothed_spiny",
+    "toothed_spiny",
+    "lanceolate"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "stylised"
+   ],
+   "folios": [
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v"
+   ]
+  },
+  {
+   "id": "A3",
+   "pos": 19,
+   "F1": 3,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.004445008001068245,
+   "F4": 0.004853286825027097,
+   "F5": 0.03411974213343817,
+   "words_pp": 97.0,
+   "paras_pp": 17.25,
+   "roots": [
+    "fibrous",
+    "rhizome",
+    "fibrous",
+    "fibrous"
+   ],
+   "leaves": [
+    "other",
+    "toothed_spiny",
+    "pinnate_compound",
+    "palmate_lobed"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "composite_fantastic",
+    "naturalistic"
+   ],
+   "folios": [
+    "f3r",
+    "f3v",
+    "f6r",
+    "f6v"
+   ]
+  },
+  {
+   "id": "C1",
+   "pos": 20,
+   "F1": 21,
+   "F2": 0.5,
+   "n_plants": 4,
+   "F3": 0.0021628082370965217,
+   "F4": 0.001535150505868275,
+   "F5": 0.02093930971976801,
+   "words_pp": 100.75,
+   "paras_pp": 17.5,
+   "roots": [
+    "fibrous",
+    "bulb_tuber",
+    "fibrous",
+    "bulb_tuber"
+   ],
+   "leaves": [
+    "strap_tongue",
+    "ovate_round",
+    "other",
+    "ovate_round"
+   ],
+   "styles": [
+    "stylised",
+    "naturalistic",
+    "composite_fantastic",
+    "stylised"
+   ],
+   "folios": [
+    "f17r",
+    "f17v",
+    "f24r",
+    "f24v"
+   ]
+  },
+  {
+   "id": "G3",
+   "pos": 21,
+   "F1": 63,
+   "F2": 1.0,
+   "n_plants": 4,
+   "F3": 0.0013565079072408702,
+   "F4": 0.00379412427670334,
+   "F5": 0.01678341055573105,
+   "words_pp": 88.25,
+   "paras_pp": 14.0,
+   "roots": [
+    "zoomorphic_or_figurative",
+    "branched_woody",
+    "other",
+    "bulb_tuber"
+   ],
+   "leaves": [
+    "other",
+    "strap_tongue",
+    "toothed_spiny",
+    "lanceolate"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "stylised"
+   ],
+   "folios": [
+    "f51r",
+    "f51v",
+    "f54r",
+    "f54v"
+   ]
+  },
+  {
+   "id": "Q1",
+   "pos": 22,
+   "F1": 161,
+   "F2": 0.75,
+   "n_plants": 4,
+   "F3": 1.6160310277957337e-05,
+   "F4": 0.002218375674706401,
+   "F5": 0.03544611500414005,
+   "words_pp": 87.0,
+   "paras_pp": 17.0,
+   "roots": [
+    "fibrous",
+    "bulb_tuber",
+    "other",
+    "rhizome"
+   ],
+   "leaves": [
+    "strap_tongue",
+    "linear_grass",
+    "linear_grass",
+    "cordate"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "composite_fantastic",
+    "stylised"
+   ],
+   "folios": [
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v"
+   ]
+  },
+  {
+   "id": "O1",
+   "pos": 23,
+   "F1": 141,
+   "F2": 0.8,
+   "n_plants": 5,
+   "F3": 0.0003947300278605047,
+   "F4": 0.0013703052304093034,
+   "F5": 0.019495182754265445,
+   "words_pp": 106.75,
+   "paras_pp": 16.25,
+   "roots": [
+    "branched_woody",
+    "zoomorphic_or_figurative",
+    "branched_woody",
+    "branched_woody",
+    "zoomorphic_or_figurative"
+   ],
+   "leaves": [
+    "ovate_round",
+    "ovate_round",
+    "pinnate_compound",
+    "pinnate_compound",
+    "toothed_spiny"
+   ],
+   "styles": [
+    "stylised",
+    "stylised",
+    "stylised",
+    "naturalistic",
+    "stylised"
+   ],
+   "folios": [
+    "f87r",
+    "f87v",
+    "f90r1",
+    "f90v2"
+   ]
+  }
+ ]
+}

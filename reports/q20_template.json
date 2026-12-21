@@ -1,0 +1,129 @@
+{
+ "paragraphs": 185,
+ "eligible_words": 4470,
+ "mi": 0.03965747130564935,
+ "null_mean": 0.03544163152409584,
+ "null_sd": 0.0032902759929217275,
+ "z": 1.2813027814757563,
+ "p": 0.09845077461269365,
+ "template": false,
+ "len_rho": -0.0053306572858515915,
+ "len_null_mean": 0.0024794375116276948,
+ "len_p_two": 0.5807096451774113,
+ "top_excess": [
+  {
+   "bin": 3,
+   "word": "otain",
+   "obs": 15,
+   "exp": 8.3,
+   "z": 2.33
+  },
+  {
+   "bin": 4,
+   "word": "okeey",
+   "obs": 17,
+   "exp": 10.9,
+   "z": 1.86
+  },
+  {
+   "bin": 4,
+   "word": "chckhy",
+   "obs": 10,
+   "exp": 5.9,
+   "z": 1.71
+  },
+  {
+   "bin": 2,
+   "word": "lkeey",
+   "obs": 9,
+   "exp": 5.5,
+   "z": 1.46
+  },
+  {
+   "bin": 3,
+   "word": "daiin",
+   "obs": 19,
+   "exp": 13.6,
+   "z": 1.45
+  },
+  {
+   "bin": 3,
+   "word": "otar",
+   "obs": 13,
+   "exp": 8.8,
+   "z": 1.44
+  },
+  {
+   "bin": 1,
+   "word": "shey",
+   "obs": 12,
+   "exp": 8.0,
+   "z": 1.41
+  },
+  {
+   "bin": 2,
+   "word": "qokeedy",
+   "obs": 23,
+   "exp": 17.2,
+   "z": 1.4
+  },
+  {
+   "bin": 1,
+   "word": "or",
+   "obs": 12,
+   "exp": 8.1,
+   "z": 1.37
+  },
+  {
+   "bin": 4,
+   "word": "okaiin",
+   "obs": 17,
+   "exp": 12.5,
+   "z": 1.29
+  }
+ ],
+ "top_deficit": [
+  {
+   "bin": 3,
+   "word": "cheol",
+   "obs": 1,
+   "exp": 7.7,
+   "z": -2.41
+  },
+  {
+   "bin": 1,
+   "word": "qokedy",
+   "obs": 1,
+   "exp": 5.8,
+   "z": -2.0
+  },
+  {
+   "bin": 2,
+   "word": "otain",
+   "obs": 4,
+   "exp": 8.7,
+   "z": -1.59
+  },
+  {
+   "bin": 4,
+   "word": "oteedy",
+   "obs": 2,
+   "exp": 5.8,
+   "z": -1.58
+  },
+  {
+   "bin": 4,
+   "word": "or",
+   "obs": 5,
+   "exp": 10.0,
+   "z": -1.57
+  },
+  {
+   "bin": 4,
+   "word": "daiin",
+   "obs": 6,
+   "exp": 11.2,
+   "z": -1.56
+  }
+ ]
+}

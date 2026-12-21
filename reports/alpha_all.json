@@ -1,0 +1,455 @@
+{
+ "gate": {
+  "bible:Latin vs medieval:lat_med_herbal": 0.991,
+  "bible:Greek vs medieval:grc": 0.941,
+  "bible:Hebrew vs medieval:heb_med": 0.985,
+  "bible:Arabic vs medieval:ara_cla": 0.983,
+  "bible:English vs bible:English-WEB": 1.0
+ },
+ "n_alphabets": 129,
+ "skipped": [
+  [
+   "bible:Akawaio-NT",
+   "LATIN",
+   "not alphabetic / fewer than 17 letters"
+  ],
+  [
+   "bible:Chinese-tok",
+   "CJK",
+   "not alphabetic / fewer than 17 letters"
+  ],
+  [
+   "bible:Chinese",
+   "CJK",
+   "not alphabetic / fewer than 17 letters"
+  ],
+  [
+   "bible:Japanese-tok",
+   "HIRAGANA",
+   "not alphabetic / fewer than 17 letters"
+  ],
+  [
+   "bible:Japanese",
+   "HIRAGANA",
+   "not alphabetic / fewer than 17 letters"
+  ],
+  [
+   "bible:Potawatomi-PART",
+   "LATIN",
+   "not alphabetic / fewer than 17 letters"
+  ],
+  [
+   "bible:Shuar-NT",
+   "LATIN",
+   "not alphabetic / fewer than 17 letters"
+  ]
+ ],
+ "results": {
+  "ZL": {
+   "best": "bible:Armenian-PART",
+   "best_rho": 0.694,
+   "p_max": 0.15123848761512385,
+   "top10": [
+    [
+     "bible:Armenian-PART",
+     "աբգդեզէըթժիլխծկհձ",
+     0.694
+    ],
+    [
+     "numeral order:Armenian",
+     "աբգդեզէըթժիլխծկհձ",
+     0.694
+    ],
+    [
+     "bible:Malayalam",
+     "അആഇഈഉഊഎഏഒഔകഖഗഘങചഛ",
+     0.652
+    ],
+    [
+     "bible:Maori",
+     "adeghijkmnoprstuv",
+     0.49
+    ],
+    [
+     "bible:Nepali",
+     "अआइईउऊएओकखगघङचछजझ",
+     0.476
+    ],
+    [
+     "medieval:nah",
+     "acdehilmnopqrstuv",
+     0.452
+    ],
+    [
+     "bible:Wolaytta-NT",
+     "abcdefghijklmnopq",
+     0.396
+    ],
+    [
+     "bible:Cebuano",
+     "abcdefghijklmnopq",
+     0.391
+    ],
+    [
+     "bible:Galela-NT",
+     "abcdefghijklmnopq",
+     0.38
+    ],
+    [
+     "bible:Q'eqchi'",
+     "abcdefghijklmnopq",
+     0.373
+    ]
+   ],
+   "bottom3": [
+    [
+     "medieval:heb_med",
+     -0.454
+    ],
+    [
+     "numeral order:Hebrew",
+     -0.461
+    ],
+    [
+     "bible:Hebrew",
+     -0.474
+    ]
+   ],
+   "median_rho": 0.011,
+   "all": {
+    "bible:Armenian-PART": 0.694,
+    "numeral order:Armenian": 0.694,
+    "bible:Malayalam": 0.652,
+    "bible:Maori": 0.49,
+    "bible:Nepali": 0.476,
+    "medieval:nah": 0.452,
+    "bible:Wolaytta-NT": 0.396,
+    "bible:Cebuano": 0.391,
+    "bible:Galela-NT": 0.38,
+    "bible:Q'eqchi'": 0.373,
+    "bible:Gaelic-PART": 0.359,
+    "bible:Gujarati-NT": 0.351,
+    "bible:Tagalog": 0.337,
+    "bible:Somali": 0.323,
+    "bible:Romani-NT": 0.317,
+    "bible:Ojibwa-NT": 0.315,
+    "medieval:fas_cla": 0.315,
+    "bible:Amharic": 0.292,
+    "bible:Quichua-NT": 0.285,
+    "bible:Korean": 0.272,
+    "bible:Burmese": 0.268,
+    "bible:Xhosa": 0.267,
+    "bible:Ashaninka-NT": 0.265,
+    "bible:Manx-PART": 0.263,
+    "bible:Greek": 0.249,
+    "bible:Uspanteco-NT": 0.247,
+    "medieval:ara_cla": 0.241,
+    "bible:Jakalteko-NT": 0.236,
+    "bible:English": 0.231,
+    "bible:English-WEB": 0.231,
+    "bible:Uma-NT": 0.229,
+    "bible:Zulu-NT": 0.22,
+    "bible:Thai": 0.218,
+    "bible:Thai-tok": 0.218,
+    "bible:Arabic": 0.211,
+    "bible:K'iche'-NT-SIL": 0.207,
+    "bible:K'iche'-NT": 0.196,
+    "bible:Farsi": 0.195,
+    "bible:Zarma": 0.189,
+    "bible:Cherokee-NT": 0.187,
+    "bible:German": 0.177,
+    "medieval:dum": 0.166,
+    "medieval:fin": 0.166,
+    "bible:Cakchiquel-NT": 0.153,
+    "bible:Shona": 0.151,
+    "bible:Swahili-NT": 0.148,
+    "bible:Tachelhit-NT": 0.146,
+    "medieval:grc": 0.142,
+    "bible:Danish": 0.133,
+    "bible:Coptic-NT": 0.115,
+    "bible:Polish": 0.11,
+    "bible:Indonesian": 0.105,
+    "bible:Basque-NT": 0.085,
+    "bible:Hungarian": 0.077,
+    "bible:Slovak": 0.061,
+    "medieval:fro": 0.052,
+    "bible:Kannada": 0.049,
+    "bible:Romanian": 0.043,
+    "bible:Afrikaans": 0.034,
+    "bible:French": 0.031,
+    "bible:Esperanto": 0.027,
+    "bible:Lithuanian": 0.018,
+    "bible:Serbian": 0.018,
+    "bible:Swedish": 0.016,
+    "bible:Aguaruna-NT": 0.011,
+    "numeral order:Latin a-r (f1r)": 0.004,
+    "bible:Paite": 0.004,
+    "medieval:lat_med_herbal": -0.004,
+    "bible:Croatian": -0.004,
+    "bible:Italian": -0.014,
+    "bible:Creole": -0.016,
+    "medieval:cat_med": -0.02,
+    "medieval:non": -0.023,
+    "bible:Telugu": -0.027,
+    "bible:Vietnamese": -0.029,
+    "bible:Vietnamese-tok": -0.029,
+    "bible:Cabecar-NT": -0.04,
+    "medieval:oci_old": -0.041,
+    "bible:Camsa-NT": -0.041,
+    "bible:Czech": -0.041,
+    "bible:Chamorro-PART": -0.049,
+    "medieval:gmh": -0.058,
+    "bible:Dutch": -0.074,
+    "numeral order:Cyrillic numerals": -0.078,
+    "bible:Estonian-PART": -0.079,
+    "medieval:por_old": -0.086,
+    "bible:Nahuatl-NT": -0.094,
+    "bible:Portuguese": -0.097,
+    "bible:Albanian": -0.099,
+    "bible:Slovene": -0.101,
+    "bible:Ewe-NT": -0.103,
+    "bible:Latin": -0.105,
+    "bible:Finnish": -0.108,
+    "medieval:spa_old": -0.114,
+    "bible:Mam-NT": -0.117,
+    "bible:Kabyle-NT": -0.123,
+    "bible:Hindi": -0.123,
+    "bible:Spanish": -0.124,
+    "bible:Wolof-NT": -0.132,
+    "bible:Tuareg-PART": -0.132,
+    "bible:Ukranian-NT": -0.139,
+    "bible:Malagasy": -0.146,
+    "bible:Chinantec-NT": -0.155,
+    "bible:Lukpa-NT": -0.182,
+    "bible:Turkish": -0.182,
+    "bible:Barasana-NT": -0.195,
+    "bible:Latvian-NT": -0.2,
+    "bible:Amuzgo-NT": -0.209,
+    "medieval:yid": -0.214,
+    "bible:Achuar-NT": -0.222,
+    "bible:Bulgarian": -0.222,
+    "medieval:enm": -0.225,
+    "bible:Aukan-NT": -0.229,
+    "medieval:ces_old": -0.229,
+    "bible:Norwegian": -0.232,
+    "numeral order:Glagolitic order": -0.24,
+    "numeral order:Greek": -0.267,
+    "bible:Dinka-NT": -0.286,
+    "bible:Russian": -0.29,
+    "bible:Icelandic": -0.292,
+    "bible:Marathi": -0.303,
+    "numeral order:Syriac": -0.351,
+    "bible:Syriac-NT": -0.351,
+    "numeral order:Arabic abjad": -0.351,
+    "medieval:ces_old_prose": -0.377,
+    "medieval:heb_med_pd": -0.454,
+    "medieval:heb_med": -0.454,
+    "numeral order:Hebrew": -0.461,
+    "bible:Hebrew": -0.474
+   }
+  },
+  "Takahashi": {
+   "best": "bible:Malayalam",
+   "best_rho": 0.647,
+   "p_max": 0.25871741282587174,
+   "top10": [
+    [
+     "bible:Malayalam",
+     "അആഇഈഉഊഎഏഒഔകഖഗഘങചഛ",
+     0.647
+    ],
+    [
+     "bible:Armenian-PART",
+     "աբգդեզէըթժիլխծկհձ",
+     0.618
+    ],
+    [
+     "numeral order:Armenian",
+     "աբգդեզէըթժիլխծկհձ",
+     0.618
+    ],
+    [
+     "bible:Maori",
+     "adeghijkmnoprstuv",
+     0.469
+    ],
+    [
+     "bible:Nepali",
+     "अआइईउऊएओकखगघङचछजझ",
+     0.44
+    ],
+    [
+     "medieval:nah",
+     "acdehilmnopqrstuv",
+     0.436
+    ],
+    [
+     "bible:Cebuano",
+     "abcdefghijklmnopq",
+     0.411
+    ],
+    [
+     "bible:Gujarati-NT",
+     "અઆઇઈઉઊએઓકખગઘચછજઝઞ",
+     0.371
+    ],
+    [
+     "bible:Tagalog",
+     "abcdefghijklmnopr",
+     0.367
+    ],
+    [
+     "medieval:fas_cla",
+     "ابپتثجچحخدذرزژسشص",
+     0.356
+    ]
+   ],
+   "bottom3": [
+    [
+     "medieval:heb_med",
+     -0.48
+    ],
+    [
+     "numeral order:Hebrew",
+     -0.487
+    ],
+    [
+     "bible:Hebrew",
+     -0.498
+    ]
+   ],
+   "median_rho": -0.015,
+   "all": {
+    "bible:Malayalam": 0.647,
+    "bible:Armenian-PART": 0.618,
+    "numeral order:Armenian": 0.618,
+    "bible:Maori": 0.469,
+    "bible:Nepali": 0.44,
+    "medieval:nah": 0.436,
+    "bible:Cebuano": 0.411,
+    "bible:Gujarati-NT": 0.371,
+    "bible:Tagalog": 0.367,
+    "medieval:fas_cla": 0.356,
+    "bible:Galela-NT": 0.353,
+    "bible:Wolaytta-NT": 0.346,
+    "bible:Q'eqchi'": 0.346,
+    "bible:Ojibwa-NT": 0.338,
+    "bible:Gaelic-PART": 0.32,
+    "bible:Quichua-NT": 0.32,
+    "bible:Somali": 0.295,
+    "bible:Korean": 0.284,
+    "bible:Amharic": 0.284,
+    "bible:Romani-NT": 0.262,
+    "bible:Farsi": 0.258,
+    "bible:Uspanteco-NT": 0.24,
+    "medieval:ara_cla": 0.225,
+    "bible:Ashaninka-NT": 0.215,
+    "bible:Jakalteko-NT": 0.215,
+    "bible:Burmese": 0.211,
+    "bible:Greek": 0.211,
+    "bible:Xhosa": 0.211,
+    "bible:Manx-PART": 0.204,
+    "bible:Uma-NT": 0.204,
+    "bible:Arabic": 0.196,
+    "bible:Zulu-NT": 0.182,
+    "bible:K'iche'-NT-SIL": 0.178,
+    "bible:Tachelhit-NT": 0.175,
+    "bible:Zarma": 0.171,
+    "bible:English-WEB": 0.164,
+    "bible:English": 0.164,
+    "bible:K'iche'-NT": 0.164,
+    "bible:Cherokee-NT": 0.16,
+    "bible:Thai": 0.145,
+    "bible:Thai-tok": 0.145,
+    "bible:Shona": 0.138,
+    "bible:Swahili-NT": 0.131,
+    "bible:Cakchiquel-NT": 0.124,
+    "medieval:fin": 0.12,
+    "bible:German": 0.116,
+    "medieval:dum": 0.109,
+    "medieval:grc": 0.105,
+    "bible:Coptic-NT": 0.08,
+    "bible:Danish": 0.076,
+    "bible:Kannada": 0.069,
+    "bible:Indonesian": 0.065,
+    "bible:Polish": 0.062,
+    "bible:Basque-NT": 0.044,
+    "bible:Hungarian": 0.029,
+    "bible:Slovak": 0.029,
+    "bible:Aguaruna-NT": 0.011,
+    "bible:Esperanto": 0.007,
+    "bible:Romanian": 0.004,
+    "medieval:fro": 0.0,
+    "bible:Serbian": -0.007,
+    "bible:Lithuanian": -0.011,
+    "bible:Estonian-PART": -0.011,
+    "bible:Afrikaans": -0.015,
+    "bible:Paite": -0.015,
+    "bible:Vietnamese": -0.018,
+    "bible:Vietnamese-tok": -0.018,
+    "bible:Telugu": -0.018,
+    "bible:Swedish": -0.022,
+    "bible:French": -0.022,
+    "bible:Croatian": -0.029,
+    "medieval:non": -0.036,
+    "bible:Finnish": -0.036,
+    "numeral order:Latin a-r (f1r)": -0.044,
+    "medieval:lat_med_herbal": -0.051,
+    "bible:Chamorro-PART": -0.055,
+    "bible:Creole": -0.058,
+    "bible:Ewe-NT": -0.062,
+    "bible:Italian": -0.062,
+    "medieval:cat_med": -0.065,
+    "bible:Cabecar-NT": -0.069,
+    "bible:Camsa-NT": -0.073,
+    "medieval:oci_old": -0.084,
+    "bible:Czech": -0.087,
+    "bible:Tuareg-PART": -0.105,
+    "bible:Malagasy": -0.105,
+    "medieval:gmh": -0.105,
+    "bible:Ukranian-NT": -0.113,
+    "bible:Nahuatl-NT": -0.113,
+    "bible:Lukpa-NT": -0.116,
+    "bible:Dutch": -0.116,
+    "numeral order:Cyrillic numerals": -0.12,
+    "bible:Mam-NT": -0.124,
+    "bible:Hindi": -0.127,
+    "medieval:por_old": -0.131,
+    "bible:Slovene": -0.142,
+    "bible:Portuguese": -0.142,
+    "bible:Albanian": -0.149,
+    "bible:Latin": -0.153,
+    "medieval:spa_old": -0.156,
+    "bible:Wolof-NT": -0.164,
+    "bible:Spanish": -0.164,
+    "bible:Kabyle-NT": -0.175,
+    "bible:Chinantec-NT": -0.182,
+    "bible:Norwegian": -0.189,
+    "medieval:yid": -0.189,
+    "bible:Barasana-NT": -0.196,
+    "bible:Bulgarian": -0.204,
+    "bible:Aukan-NT": -0.207,
+    "bible:Achuar-NT": -0.211,
+    "bible:Turkish": -0.218,
+    "bible:Latvian-NT": -0.222,
+    "bible:Amuzgo-NT": -0.222,
+    "numeral order:Glagolitic order": -0.233,
+    "bible:Marathi": -0.258,
+    "bible:Russian": -0.262,
+    "medieval:ces_old": -0.269,
+    "medieval:enm": -0.273,
+    "bible:Icelandic": -0.276,
+    "numeral order:Greek": -0.302,
+    "bible:Dinka-NT": -0.324,
+    "numeral order:Arabic abjad": -0.342,
+    "numeral order:Syriac": -0.353,
+    "bible:Syriac-NT": -0.353,
+    "medieval:ces_old_prose": -0.415,
+    "medieval:heb_med_pd": -0.48,
+    "medieval:heb_med": -0.48,
+    "numeral order:Hebrew": -0.487,
+    "bible:Hebrew": -0.498
+   }
+  }
+ }
+}

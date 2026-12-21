@@ -1,0 +1,31 @@
+{
+ "overall": 0.90625,
+ "fit long -> sealed short": 0.625,
+ "fit short -> sealed long": 0.75,
+ "fit no-herbal -> sealed herbal ciphers": 0.75,
+ "fit without native -> sealed native": 0.8125,
+ "fit without respaced -> sealed respaced": 0.5625,
+ "externals as copier": 0.6153846153846154,
+ "external probs": {
+  "Timm port page_seed11_35k": 0.6874945773387577,
+  "Timm port page_seed1_35k": 0.8404991236228824,
+  "Timm port page_seed3_35k": 0.8122329550032648,
+  "Timm port page_seed55_35k": 0.7380835642651682,
+  "Timm port page_seed7_35k": 0.6665992743729977,
+  "Timm port position_seed11_35k": 0.44748173095465055,
+  "Timm port position_seed1_35k": 0.332626589725989,
+  "Timm port position_seed3_35k": 0.38189028487558585,
+  "Timm port position_seed55_35k": 0.32770162342809617,
+  "Timm port position_seed7_35k": 0.33273013837651877,
+  "Gemini generator seed 42": 0.41588115692943145,
+  "Gemini generator seed 43": 0.3670504670354829,
+  "Gemini generator seed 44": 0.33198830619295433
+ },
+ "passed": false,
+ "coef": {
+  "F1": -0.5768361001998051,
+  "F2": -2.2812448964526273,
+  "F3": -0.09595041047548025,
+  "F4": 0.6976750281112212
+ }
+}

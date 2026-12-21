@@ -1,0 +1,3227 @@
+{
+ "ZL": {
+  "tokens": 32890,
+  "types": 7320,
+  "adjacent_pairs": 28906,
+  "observed_repeats": 254,
+  "repeat_rate": 0.00879,
+  "expected": {
+   "global": 94.4,
+   "page": 198.1,
+   "line": 257.8
+  },
+  "ratio": {
+   "global": 2.69,
+   "page": 1.28,
+   "line": 0.99
+  },
+  "types_repeating": 102,
+  "near_observed": 1006,
+  "near_expected_page": 716.6,
+  "near_ratio_page": 1.4,
+  "k_page": 1.28,
+  "heterogeneity": {
+   "G": 171.4,
+   "df": 44,
+   "p": 6.124983046728145e-17,
+   "note": "Poisson LR of O_w against k*E_w (page shuffle); small p = words differ in their excess"
+  },
+  "bands": [
+   {
+    "band": "1-9",
+    "types": 6865,
+    "obs": 9,
+    "exp": 1.8,
+    "ratio": 5.01
+   },
+   {
+    "band": "10-29",
+    "types": 283,
+    "obs": 17,
+    "exp": 7.0,
+    "ratio": 2.41
+   },
+   {
+    "band": "30-99",
+    "types": 122,
+    "obs": 61,
+    "exp": 27.9,
+    "ratio": 2.19
+   },
+   {
+    "band": "100-299",
+    "types": 41,
+    "obs": 102,
+    "exp": 77.7,
+    "ratio": 1.31
+   },
+   {
+    "band": "300+",
+    "types": 9,
+    "obs": 65,
+    "exp": 83.7,
+    "ratio": 0.78
+   }
+  ],
+  "shape": {
+   "start": {
+    "qo": {
+     "obs": 72,
+     "exp": 40.3,
+     "ratio": 1.79
+    },
+    "d": {
+     "obs": 18,
+     "exp": 36.8,
+     "ratio": 0.49
+    },
+    "o": {
+     "obs": 56,
+     "exp": 35.7,
+     "ratio": 1.57
+    },
+    "ch": {
+     "obs": 51,
+     "exp": 33.2,
+     "ratio": 1.54
+    },
+    "other": {
+     "obs": 27,
+     "exp": 30.0,
+     "ratio": 0.9
+    },
+    "sh": {
+     "obs": 22,
+     "exp": 19.0,
+     "ratio": 1.16
+    },
+    "y": {
+     "obs": 8,
+     "exp": 3.2,
+     "ratio": 2.47
+    }
+   },
+   "end": {
+    "aiin": {
+     "obs": 29,
+     "exp": 43.8,
+     "ratio": 0.66
+    },
+    "dy": {
+     "obs": 76,
+     "exp": 43.8,
+     "ratio": 1.74
+    },
+    "ol": {
+     "obs": 52,
+     "exp": 29.7,
+     "ratio": 1.75
+    },
+    "ey": {
+     "obs": 29,
+     "exp": 17.8,
+     "ratio": 1.63
+    },
+    "ain": {
+     "obs": 9,
+     "exp": 10.8,
+     "ratio": 0.83
+    },
+    "ar": {
+     "obs": 14,
+     "exp": 10.8,
+     "ratio": 1.3
+    },
+    "y": {
+     "obs": 13,
+     "exp": 10.8,
+     "ratio": 1.21
+    },
+    "other": {
+     "obs": 6,
+     "exp": 10.7,
+     "ratio": 0.56
+    },
+    "or": {
+     "obs": 14,
+     "exp": 9.9,
+     "ratio": 1.42
+    },
+    "al": {
+     "obs": 10,
+     "exp": 9.1,
+     "ratio": 1.1
+    },
+    "am": {
+     "obs": 2,
+     "exp": 0.9,
+     "ratio": 2.17
+    }
+   }
+  },
+  "concentration": {
+   "top10_words": [
+    "chol",
+    "qokeedy",
+    "qokedy",
+    "daiin",
+    "qokeey",
+    "ol",
+    "chedy",
+    "chor",
+    "ar",
+    "shol"
+   ],
+   "top10_share_obs": 0.421,
+   "top10_share_exp": 0.408
+  },
+  "ratio_vs_freq_spearman": -0.224,
+  "excess_ge2": 9,
+  "n_ge2": 22,
+  "most_over": [
+   {
+    "w": "chol",
+    "n": 353,
+    "obs": 21,
+    "exp": 7.29,
+    "ratio": 2.88
+   },
+   {
+    "w": "shol",
+    "n": 160,
+    "obs": 6,
+    "exp": 2.12,
+    "ratio": 2.83
+   },
+   {
+    "w": "qokeedy",
+    "n": 293,
+    "obs": 18,
+    "exp": 6.67,
+    "ratio": 2.7
+   },
+   {
+    "w": "chor",
+    "n": 190,
+    "obs": 7,
+    "exp": 2.62,
+    "ratio": 2.68
+   },
+   {
+    "w": "qokedy",
+    "n": 253,
+    "obs": 11,
+    "exp": 5.25,
+    "ratio": 2.1
+   },
+   {
+    "w": "qokeey",
+    "n": 290,
+    "obs": 10,
+    "exp": 5.0,
+    "ratio": 2.0
+   },
+   {
+    "w": "ar",
+    "n": 316,
+    "obs": 7,
+    "exp": 4.3,
+    "ratio": 1.63
+   },
+   {
+    "w": "dy",
+    "n": 193,
+    "obs": 3,
+    "exp": 2.17,
+    "ratio": 1.39
+   },
+   {
+    "w": "qokal",
+    "n": 175,
+    "obs": 3,
+    "exp": 2.96,
+    "ratio": 1.02
+   },
+   {
+    "w": "chedy",
+    "n": 454,
+    "obs": 8,
+    "exp": 9.12,
+    "ratio": 0.88
+   },
+   {
+    "w": "dar",
+    "n": 248,
+    "obs": 2,
+    "exp": 2.48,
+    "ratio": 0.81
+   },
+   {
+    "w": "ol",
+    "n": 490,
+    "obs": 9,
+    "exp": 12.43,
+    "ratio": 0.72
+   }
+  ],
+  "most_under": [
+   {
+    "w": "aiin",
+    "n": 443,
+    "obs": 0,
+    "exp": 7.34,
+    "ratio": 0.0
+   },
+   {
+    "w": "s",
+    "n": 263,
+    "obs": 0,
+    "exp": 3.54,
+    "ratio": 0.0
+   },
+   {
+    "w": "shey",
+    "n": 242,
+    "obs": 0,
+    "exp": 2.75,
+    "ratio": 0.0
+   },
+   {
+    "w": "qokaiin",
+    "n": 259,
+    "obs": 1,
+    "exp": 3.76,
+    "ratio": 0.27
+   },
+   {
+    "w": "daiin",
+    "n": 745,
+    "obs": 10,
+    "exp": 26.07,
+    "ratio": 0.38
+   },
+   {
+    "w": "al",
+    "n": 204,
+    "obs": 1,
+    "exp": 2.08,
+    "ratio": 0.48
+   },
+   {
+    "w": "qokain",
+    "n": 261,
+    "obs": 3,
+    "exp": 6.16,
+    "ratio": 0.49
+   },
+   {
+    "w": "shedy",
+    "n": 380,
+    "obs": 5,
+    "exp": 9.05,
+    "ratio": 0.55
+   },
+   {
+    "w": "chey",
+    "n": 312,
+    "obs": 2,
+    "exp": 3.51,
+    "ratio": 0.57
+   },
+   {
+    "w": "or",
+    "n": 341,
+    "obs": 3,
+    "exp": 4.62,
+    "ratio": 0.65
+   },
+   {
+    "w": "ol",
+    "n": 490,
+    "obs": 9,
+    "exp": 12.43,
+    "ratio": 0.72
+   },
+   {
+    "w": "dar",
+    "n": 248,
+    "obs": 2,
+    "exp": 2.48,
+    "ratio": 0.81
+   }
+  ],
+  "top30": [
+   {
+    "w": "daiin",
+    "n": 745,
+    "obs": 10,
+    "exp": 26.07,
+    "ratio": 0.38
+   },
+   {
+    "w": "ol",
+    "n": 490,
+    "obs": 9,
+    "exp": 12.43,
+    "ratio": 0.72
+   },
+   {
+    "w": "chedy",
+    "n": 454,
+    "obs": 8,
+    "exp": 9.12,
+    "ratio": 0.88
+   },
+   {
+    "w": "aiin",
+    "n": 443,
+    "obs": 0,
+    "exp": 7.34,
+    "ratio": 0.0
+   },
+   {
+    "w": "shedy",
+    "n": 380,
+    "obs": 5,
+    "exp": 9.05,
+    "ratio": 0.55
+   },
+   {
+    "w": "chol",
+    "n": 353,
+    "obs": 21,
+    "exp": 7.29,
+    "ratio": 2.88
+   },
+   {
+    "w": "or",
+    "n": 341,
+    "obs": 3,
+    "exp": 4.62,
+    "ratio": 0.65
+   },
+   {
+    "w": "ar",
+    "n": 316,
+    "obs": 7,
+    "exp": 4.3,
+    "ratio": 1.63
+   },
+   {
+    "w": "chey",
+    "n": 312,
+    "obs": 2,
+    "exp": 3.51,
+    "ratio": 0.57
+   },
+   {
+    "w": "qokeedy",
+    "n": 293,
+    "obs": 18,
+    "exp": 6.67,
+    "ratio": 2.7
+   },
+   {
+    "w": "qokeey",
+    "n": 290,
+    "obs": 10,
+    "exp": 5.0,
+    "ratio": 2.0
+   },
+   {
+    "w": "s",
+    "n": 263,
+    "obs": 0,
+    "exp": 3.54,
+    "ratio": 0.0
+   },
+   {
+    "w": "qokain",
+    "n": 261,
+    "obs": 3,
+    "exp": 6.16,
+    "ratio": 0.49
+   },
+   {
+    "w": "qokaiin",
+    "n": 259,
+    "obs": 1,
+    "exp": 3.76,
+    "ratio": 0.27
+   },
+   {
+    "w": "qokedy",
+    "n": 253,
+    "obs": 11,
+    "exp": 5.25,
+    "ratio": 2.1
+   },
+   {
+    "w": "dar",
+    "n": 248,
+    "obs": 2,
+    "exp": 2.48,
+    "ratio": 0.81
+   },
+   {
+    "w": "shey",
+    "n": 242,
+    "obs": 0,
+    "exp": 2.75,
+    "ratio": 0.0
+   },
+   {
+    "w": "y",
+    "n": 239,
+    "obs": 0,
+    "exp": 1.73,
+    "ratio": 0.0
+   },
+   {
+    "w": "al",
+    "n": 204,
+    "obs": 1,
+    "exp": 2.08,
+    "ratio": 0.48
+   },
+   {
+    "w": "okaiin",
+    "n": 196,
+    "obs": 6,
+    "exp": 1.69,
+    "ratio": 3.56
+   },
+   {
+    "w": "dy",
+    "n": 193,
+    "obs": 3,
+    "exp": 2.17,
+    "ratio": 1.39
+   },
+   {
+    "w": "chor",
+    "n": 190,
+    "obs": 7,
+    "exp": 2.62,
+    "ratio": 2.68
+   },
+   {
+    "w": "dal",
+    "n": 190,
+    "obs": 1,
+    "exp": 1.91,
+    "ratio": 0.52
+   },
+   {
+    "w": "qokal",
+    "n": 175,
+    "obs": 3,
+    "exp": 2.96,
+    "ratio": 1.02
+   },
+   {
+    "w": "dain",
+    "n": 174,
+    "obs": 0,
+    "exp": 1.4,
+    "ratio": 0.0
+   },
+   {
+    "w": "cheey",
+    "n": 173,
+    "obs": 0,
+    "exp": 1.11,
+    "ratio": 0.0
+   },
+   {
+    "w": "shol",
+    "n": 160,
+    "obs": 6,
+    "exp": 2.12,
+    "ratio": 2.83
+   },
+   {
+    "w": "l",
+    "n": 158,
+    "obs": 0,
+    "exp": 1.33,
+    "ratio": 0.0
+   },
+   {
+    "w": "cheol",
+    "n": 157,
+    "obs": 2,
+    "exp": 1.3,
+    "ratio": 1.53
+   },
+   {
+    "w": "okeey",
+    "n": 154,
+    "obs": 5,
+    "exp": 1.69,
+    "ratio": 2.97
+   }
+  ]
+ },
+ "Takahashi": {
+  "tokens": 32323,
+  "types": 7285,
+  "adjacent_pairs": 28352,
+  "observed_repeats": 260,
+  "repeat_rate": 0.00917,
+  "expected": {
+   "global": 90.3,
+   "page": 195.1,
+   "line": 244.6
+  },
+  "ratio": {
+   "global": 2.88,
+   "page": 1.33,
+   "line": 1.06
+  },
+  "types_repeating": 104,
+  "near_observed": 947,
+  "near_expected_page": 687.1,
+  "near_ratio_page": 1.38,
+  "k_page": 1.33,
+  "heterogeneity": {
+   "G": 142.7,
+   "df": 41,
+   "p": 3.6656688510221004e-13,
+   "note": "Poisson LR of O_w against k*E_w (page shuffle); small p = words differ in their excess"
+  },
+  "bands": [
+   {
+    "band": "1-9",
+    "types": 6827,
+    "obs": 9,
+    "exp": 2.3,
+    "ratio": 3.97
+   },
+   {
+    "band": "10-29",
+    "types": 286,
+    "obs": 17,
+    "exp": 7.9,
+    "ratio": 2.16
+   },
+   {
+    "band": "30-99",
+    "types": 122,
+    "obs": 57,
+    "exp": 25.0,
+    "ratio": 2.28
+   },
+   {
+    "band": "100-299",
+    "types": 42,
+    "obs": 116,
+    "exp": 79.2,
+    "ratio": 1.47
+   },
+   {
+    "band": "300+",
+    "types": 8,
+    "obs": 61,
+    "exp": 80.8,
+    "ratio": 0.75
+   }
+  ],
+  "shape": {
+   "start": {
+    "qo": {
+     "obs": 68,
+     "exp": 40.5,
+     "ratio": 1.68
+    },
+    "d": {
+     "obs": 24,
+     "exp": 38.7,
+     "ratio": 0.62
+    },
+    "o": {
+     "obs": 54,
+     "exp": 34.3,
+     "ratio": 1.57
+    },
+    "ch": {
+     "obs": 50,
+     "exp": 33.4,
+     "ratio": 1.5
+    },
+    "other": {
+     "obs": 33,
+     "exp": 26.8,
+     "ratio": 1.23
+    },
+    "sh": {
+     "obs": 23,
+     "exp": 19.3,
+     "ratio": 1.19
+    },
+    "y": {
+     "obs": 8,
+     "exp": 2.2,
+     "ratio": 3.7
+    }
+   },
+   "end": {
+    "aiin": {
+     "obs": 34,
+     "exp": 45.0,
+     "ratio": 0.76
+    },
+    "dy": {
+     "obs": 75,
+     "exp": 44.5,
+     "ratio": 1.68
+    },
+    "ol": {
+     "obs": 50,
+     "exp": 29.5,
+     "ratio": 1.7
+    },
+    "ey": {
+     "obs": 27,
+     "exp": 18.0,
+     "ratio": 1.5
+    },
+    "ain": {
+     "obs": 10,
+     "exp": 11.0,
+     "ratio": 0.91
+    },
+    "or": {
+     "obs": 12,
+     "exp": 10.3,
+     "ratio": 1.16
+    },
+    "y": {
+     "obs": 13,
+     "exp": 9.9,
+     "ratio": 1.31
+    },
+    "ar": {
+     "obs": 18,
+     "exp": 9.9,
+     "ratio": 1.82
+    },
+    "al": {
+     "obs": 11,
+     "exp": 9.3,
+     "ratio": 1.18
+    },
+    "other": {
+     "obs": 7,
+     "exp": 6.8,
+     "ratio": 1.03
+    },
+    "am": {
+     "obs": 3,
+     "exp": 0.9,
+     "ratio": 3.47
+    }
+   }
+  },
+  "concentration": {
+   "top10_words": [
+    "chol",
+    "qokeedy",
+    "daiin",
+    "qokeey",
+    "ol",
+    "chedy",
+    "qokedy",
+    "ar",
+    "chor",
+    "okaiin"
+   ],
+   "top10_share_obs": 0.423,
+   "top10_share_exp": 0.418
+  },
+  "ratio_vs_freq_spearman": -0.005,
+  "excess_ge2": 8,
+  "n_ge2": 21,
+  "most_over": [
+   {
+    "w": "qokeedy",
+    "n": 292,
+    "obs": 18,
+    "exp": 6.69,
+    "ratio": 2.69
+   },
+   {
+    "w": "chol",
+    "n": 359,
+    "obs": 19,
+    "exp": 7.72,
+    "ratio": 2.46
+   },
+   {
+    "w": "chor",
+    "n": 197,
+    "obs": 6,
+    "exp": 2.61,
+    "ratio": 2.3
+   },
+   {
+    "w": "ar",
+    "n": 275,
+    "obs": 8,
+    "exp": 3.5,
+    "ratio": 2.29
+   },
+   {
+    "w": "qokeey",
+    "n": 290,
+    "obs": 10,
+    "exp": 5.07,
+    "ratio": 1.97
+   },
+   {
+    "w": "qokedy",
+    "n": 249,
+    "obs": 9,
+    "exp": 5.36,
+    "ratio": 1.68
+   },
+   {
+    "w": "dar",
+    "n": 244,
+    "obs": 3,
+    "exp": 2.31,
+    "ratio": 1.3
+   },
+   {
+    "w": "qokal",
+    "n": 171,
+    "obs": 3,
+    "exp": 2.74,
+    "ratio": 1.09
+   },
+   {
+    "w": "chedy",
+    "n": 450,
+    "obs": 9,
+    "exp": 9.17,
+    "ratio": 0.98
+   },
+   {
+    "w": "dy",
+    "n": 189,
+    "obs": 2,
+    "exp": 2.09,
+    "ratio": 0.96
+   },
+   {
+    "w": "ol",
+    "n": 480,
+    "obs": 9,
+    "exp": 11.65,
+    "ratio": 0.77
+   },
+   {
+    "w": "daiin",
+    "n": 757,
+    "obs": 16,
+    "exp": 28.06,
+    "ratio": 0.57
+   }
+  ],
+  "most_under": [
+   {
+    "w": "aiin",
+    "n": 407,
+    "obs": 0,
+    "exp": 6.83,
+    "ratio": 0.0
+   },
+   {
+    "w": "shey",
+    "n": 245,
+    "obs": 0,
+    "exp": 2.9,
+    "ratio": 0.0
+   },
+   {
+    "w": "s",
+    "n": 173,
+    "obs": 0,
+    "exp": 2.17,
+    "ratio": 0.0
+   },
+   {
+    "w": "chey",
+    "n": 304,
+    "obs": 1,
+    "exp": 3.43,
+    "ratio": 0.29
+   },
+   {
+    "w": "qokaiin",
+    "n": 256,
+    "obs": 1,
+    "exp": 3.39,
+    "ratio": 0.29
+   },
+   {
+    "w": "or",
+    "n": 323,
+    "obs": 2,
+    "exp": 4.73,
+    "ratio": 0.42
+   },
+   {
+    "w": "dal",
+    "n": 197,
+    "obs": 1,
+    "exp": 2.25,
+    "ratio": 0.45
+   },
+   {
+    "w": "qokain",
+    "n": 261,
+    "obs": 3,
+    "exp": 6.57,
+    "ratio": 0.46
+   },
+   {
+    "w": "shedy",
+    "n": 376,
+    "obs": 5,
+    "exp": 9.27,
+    "ratio": 0.54
+   },
+   {
+    "w": "daiin",
+    "n": 757,
+    "obs": 16,
+    "exp": 28.06,
+    "ratio": 0.57
+   },
+   {
+    "w": "ol",
+    "n": 480,
+    "obs": 9,
+    "exp": 11.65,
+    "ratio": 0.77
+   },
+   {
+    "w": "dy",
+    "n": 189,
+    "obs": 2,
+    "exp": 2.09,
+    "ratio": 0.96
+   }
+  ],
+  "top30": [
+   {
+    "w": "daiin",
+    "n": 757,
+    "obs": 16,
+    "exp": 28.06,
+    "ratio": 0.57
+   },
+   {
+    "w": "ol",
+    "n": 480,
+    "obs": 9,
+    "exp": 11.65,
+    "ratio": 0.77
+   },
+   {
+    "w": "chedy",
+    "n": 450,
+    "obs": 9,
+    "exp": 9.17,
+    "ratio": 0.98
+   },
+   {
+    "w": "aiin",
+    "n": 407,
+    "obs": 0,
+    "exp": 6.83,
+    "ratio": 0.0
+   },
+   {
+    "w": "shedy",
+    "n": 376,
+    "obs": 5,
+    "exp": 9.27,
+    "ratio": 0.54
+   },
+   {
+    "w": "chol",
+    "n": 359,
+    "obs": 19,
+    "exp": 7.72,
+    "ratio": 2.46
+   },
+   {
+    "w": "or",
+    "n": 323,
+    "obs": 2,
+    "exp": 4.73,
+    "ratio": 0.42
+   },
+   {
+    "w": "chey",
+    "n": 304,
+    "obs": 1,
+    "exp": 3.43,
+    "ratio": 0.29
+   },
+   {
+    "w": "qokeedy",
+    "n": 292,
+    "obs": 18,
+    "exp": 6.69,
+    "ratio": 2.69
+   },
+   {
+    "w": "qokeey",
+    "n": 290,
+    "obs": 10,
+    "exp": 5.07,
+    "ratio": 1.97
+   },
+   {
+    "w": "ar",
+    "n": 275,
+    "obs": 8,
+    "exp": 3.5,
+    "ratio": 2.29
+   },
+   {
+    "w": "qokain",
+    "n": 261,
+    "obs": 3,
+    "exp": 6.57,
+    "ratio": 0.46
+   },
+   {
+    "w": "qokaiin",
+    "n": 256,
+    "obs": 1,
+    "exp": 3.39,
+    "ratio": 0.29
+   },
+   {
+    "w": "qokedy",
+    "n": 249,
+    "obs": 9,
+    "exp": 5.36,
+    "ratio": 1.68
+   },
+   {
+    "w": "shey",
+    "n": 245,
+    "obs": 0,
+    "exp": 2.9,
+    "ratio": 0.0
+   },
+   {
+    "w": "dar",
+    "n": 244,
+    "obs": 3,
+    "exp": 2.31,
+    "ratio": 1.3
+   },
+   {
+    "w": "al",
+    "n": 199,
+    "obs": 2,
+    "exp": 1.99,
+    "ratio": 1.01
+   },
+   {
+    "w": "chor",
+    "n": 197,
+    "obs": 6,
+    "exp": 2.61,
+    "ratio": 2.3
+   },
+   {
+    "w": "dal",
+    "n": 197,
+    "obs": 1,
+    "exp": 2.25,
+    "ratio": 0.45
+   },
+   {
+    "w": "okaiin",
+    "n": 195,
+    "obs": 6,
+    "exp": 1.83,
+    "ratio": 3.27
+   },
+   {
+    "w": "dy",
+    "n": 189,
+    "obs": 2,
+    "exp": 2.09,
+    "ratio": 0.96
+   },
+   {
+    "w": "s",
+    "n": 173,
+    "obs": 0,
+    "exp": 2.17,
+    "ratio": 0.0
+   },
+   {
+    "w": "dain",
+    "n": 172,
+    "obs": 0,
+    "exp": 1.21,
+    "ratio": 0.0
+   },
+   {
+    "w": "qokal",
+    "n": 171,
+    "obs": 3,
+    "exp": 2.74,
+    "ratio": 1.09
+   },
+   {
+    "w": "cheey",
+    "n": 163,
+    "obs": 0,
+    "exp": 1.06,
+    "ratio": 0.0
+   },
+   {
+    "w": "shol",
+    "n": 160,
+    "obs": 5,
+    "exp": 1.65,
+    "ratio": 3.03
+   },
+   {
+    "w": "okeey",
+    "n": 153,
+    "obs": 4,
+    "exp": 1.41,
+    "ratio": 2.84
+   },
+   {
+    "w": "cheol",
+    "n": 151,
+    "obs": 2,
+    "exp": 1.31,
+    "ratio": 1.53
+   },
+   {
+    "w": "qokar",
+    "n": 137,
+    "obs": 0,
+    "exp": 0.96,
+    "ratio": 0.0
+   },
+   {
+    "w": "otaiin",
+    "n": 136,
+    "obs": 3,
+    "exp": 1.23,
+    "ratio": 2.45
+   }
+  ]
+ },
+ "ZL definite spaces": {
+  "tokens": 30538,
+  "types": 8191,
+  "adjacent_pairs": 26554,
+  "observed_repeats": 227,
+  "repeat_rate": 0.00855,
+  "expected": {
+   "global": 73.8,
+   "page": 163.1,
+   "line": 208.1
+  },
+  "ratio": {
+   "global": 3.08,
+   "page": 1.39,
+   "line": 1.09
+  },
+  "types_repeating": 96,
+  "near_observed": 812,
+  "near_expected_page": 565.8,
+  "near_ratio_page": 1.44,
+  "k_page": 1.39,
+  "heterogeneity": {
+   "G": 139.9,
+   "df": 40,
+   "p": 5.176302740829232e-13,
+   "note": "Poisson LR of O_w against k*E_w (page shuffle); small p = words differ in their excess"
+  },
+  "bands": [
+   {
+    "band": "1-9",
+    "types": 7763,
+    "obs": 10,
+    "exp": 2.1,
+    "ratio": 4.85
+   },
+   {
+    "band": "10-29",
+    "types": 272,
+    "obs": 17,
+    "exp": 7.9,
+    "ratio": 2.15
+   },
+   {
+    "band": "30-99",
+    "types": 115,
+    "obs": 61,
+    "exp": 28.4,
+    "ratio": 2.15
+   },
+   {
+    "band": "100-299",
+    "types": 36,
+    "obs": 95,
+    "exp": 73.4,
+    "ratio": 1.29
+   },
+   {
+    "band": "300+",
+    "types": 5,
+    "obs": 44,
+    "exp": 51.3,
+    "ratio": 0.86
+   }
+  ],
+  "shape": {
+   "start": {
+    "qo": {
+     "obs": 70,
+     "exp": 41.0,
+     "ratio": 1.71
+    },
+    "d": {
+     "obs": 15,
+     "exp": 31.2,
+     "ratio": 0.48
+    },
+    "ch": {
+     "obs": 44,
+     "exp": 28.7,
+     "ratio": 1.54
+    },
+    "o": {
+     "obs": 49,
+     "exp": 27.3,
+     "ratio": 1.79
+    },
+    "other": {
+     "obs": 22,
+     "exp": 17.9,
+     "ratio": 1.23
+    },
+    "sh": {
+     "obs": 20,
+     "exp": 15.5,
+     "ratio": 1.29
+    },
+    "y": {
+     "obs": 7,
+     "exp": 1.6,
+     "ratio": 4.4
+    }
+   },
+   "end": {
+    "dy": {
+     "obs": 70,
+     "exp": 40.6,
+     "ratio": 1.72
+    },
+    "aiin": {
+     "obs": 29,
+     "exp": 37.9,
+     "ratio": 0.76
+    },
+    "ol": {
+     "obs": 43,
+     "exp": 20.6,
+     "ratio": 2.09
+    },
+    "ey": {
+     "obs": 29,
+     "exp": 15.8,
+     "ratio": 1.84
+    },
+    "ain": {
+     "obs": 9,
+     "exp": 11.0,
+     "ratio": 0.82
+    },
+    "y": {
+     "obs": 13,
+     "exp": 8.6,
+     "ratio": 1.51
+    },
+    "or": {
+     "obs": 9,
+     "exp": 8.1,
+     "ratio": 1.12
+    },
+    "ar": {
+     "obs": 11,
+     "exp": 8.0,
+     "ratio": 1.37
+    },
+    "al": {
+     "obs": 7,
+     "exp": 7.1,
+     "ratio": 0.99
+    },
+    "other": {
+     "obs": 5,
+     "exp": 4.7,
+     "ratio": 1.07
+    },
+    "am": {
+     "obs": 2,
+     "exp": 0.8,
+     "ratio": 2.6
+    }
+   }
+  },
+  "concentration": {
+   "top10_words": [
+    "chol",
+    "qokeedy",
+    "qokedy",
+    "daiin",
+    "qokeey",
+    "shol",
+    "okaiin",
+    "ar",
+    "chedy",
+    "chor"
+   ],
+   "top10_share_obs": 0.432,
+   "top10_share_exp": 0.395
+  },
+  "ratio_vs_freq_spearman": -0.076,
+  "excess_ge2": 8,
+  "n_ge2": 18,
+  "most_over": [
+   {
+    "w": "chol",
+    "n": 301,
+    "obs": 20,
+    "exp": 6.05,
+    "ratio": 3.31
+   },
+   {
+    "w": "okaiin",
+    "n": 196,
+    "obs": 6,
+    "exp": 2.09,
+    "ratio": 2.87
+   },
+   {
+    "w": "qokeedy",
+    "n": 290,
+    "obs": 18,
+    "exp": 7.16,
+    "ratio": 2.51
+   },
+   {
+    "w": "ar",
+    "n": 223,
+    "obs": 6,
+    "exp": 2.67,
+    "ratio": 2.25
+   },
+   {
+    "w": "qokeey",
+    "n": 286,
+    "obs": 10,
+    "exp": 4.94,
+    "ratio": 2.02
+   },
+   {
+    "w": "qokedy",
+    "n": 248,
+    "obs": 11,
+    "exp": 5.78,
+    "ratio": 1.9
+   },
+   {
+    "w": "chor",
+    "n": 175,
+    "obs": 5,
+    "exp": 2.71,
+    "ratio": 1.85
+   },
+   {
+    "w": "qokal",
+    "n": 166,
+    "obs": 3,
+    "exp": 2.89,
+    "ratio": 1.04
+   },
+   {
+    "w": "chedy",
+    "n": 406,
+    "obs": 6,
+    "exp": 7.63,
+    "ratio": 0.79
+   },
+   {
+    "w": "chey",
+    "n": 263,
+    "obs": 2,
+    "exp": 2.95,
+    "ratio": 0.68
+   },
+   {
+    "w": "ol",
+    "n": 336,
+    "obs": 4,
+    "exp": 6.52,
+    "ratio": 0.61
+   },
+   {
+    "w": "shedy",
+    "n": 334,
+    "obs": 4,
+    "exp": 7.4,
+    "ratio": 0.54
+   }
+  ],
+  "most_under": [
+   {
+    "w": "aiin",
+    "n": 274,
+    "obs": 0,
+    "exp": 3.31,
+    "ratio": 0.0
+   },
+   {
+    "w": "shey",
+    "n": 205,
+    "obs": 0,
+    "exp": 2.03,
+    "ratio": 0.0
+   },
+   {
+    "w": "qokaiin",
+    "n": 257,
+    "obs": 1,
+    "exp": 3.75,
+    "ratio": 0.27
+   },
+   {
+    "w": "or",
+    "n": 235,
+    "obs": 1,
+    "exp": 2.87,
+    "ratio": 0.35
+   },
+   {
+    "w": "daiin",
+    "n": 696,
+    "obs": 10,
+    "exp": 23.73,
+    "ratio": 0.42
+   },
+   {
+    "w": "qokain",
+    "n": 260,
+    "obs": 3,
+    "exp": 6.85,
+    "ratio": 0.44
+   },
+   {
+    "w": "shedy",
+    "n": 334,
+    "obs": 4,
+    "exp": 7.4,
+    "ratio": 0.54
+   },
+   {
+    "w": "ol",
+    "n": 336,
+    "obs": 4,
+    "exp": 6.52,
+    "ratio": 0.61
+   },
+   {
+    "w": "chey",
+    "n": 263,
+    "obs": 2,
+    "exp": 2.95,
+    "ratio": 0.68
+   },
+   {
+    "w": "chedy",
+    "n": 406,
+    "obs": 6,
+    "exp": 7.63,
+    "ratio": 0.79
+   },
+   {
+    "w": "qokal",
+    "n": 166,
+    "obs": 3,
+    "exp": 2.89,
+    "ratio": 1.04
+   },
+   {
+    "w": "chor",
+    "n": 175,
+    "obs": 5,
+    "exp": 2.71,
+    "ratio": 1.85
+   }
+  ],
+  "top30": [
+   {
+    "w": "daiin",
+    "n": 696,
+    "obs": 10,
+    "exp": 23.73,
+    "ratio": 0.42
+   },
+   {
+    "w": "chedy",
+    "n": 406,
+    "obs": 6,
+    "exp": 7.63,
+    "ratio": 0.79
+   },
+   {
+    "w": "ol",
+    "n": 336,
+    "obs": 4,
+    "exp": 6.52,
+    "ratio": 0.61
+   },
+   {
+    "w": "shedy",
+    "n": 334,
+    "obs": 4,
+    "exp": 7.4,
+    "ratio": 0.54
+   },
+   {
+    "w": "chol",
+    "n": 301,
+    "obs": 20,
+    "exp": 6.05,
+    "ratio": 3.31
+   },
+   {
+    "w": "qokeedy",
+    "n": 290,
+    "obs": 18,
+    "exp": 7.16,
+    "ratio": 2.51
+   },
+   {
+    "w": "qokeey",
+    "n": 286,
+    "obs": 10,
+    "exp": 4.94,
+    "ratio": 2.02
+   },
+   {
+    "w": "aiin",
+    "n": 274,
+    "obs": 0,
+    "exp": 3.31,
+    "ratio": 0.0
+   },
+   {
+    "w": "chey",
+    "n": 263,
+    "obs": 2,
+    "exp": 2.95,
+    "ratio": 0.68
+   },
+   {
+    "w": "qokain",
+    "n": 260,
+    "obs": 3,
+    "exp": 6.85,
+    "ratio": 0.44
+   },
+   {
+    "w": "qokaiin",
+    "n": 257,
+    "obs": 1,
+    "exp": 3.75,
+    "ratio": 0.27
+   },
+   {
+    "w": "qokedy",
+    "n": 248,
+    "obs": 11,
+    "exp": 5.78,
+    "ratio": 1.9
+   },
+   {
+    "w": "or",
+    "n": 235,
+    "obs": 1,
+    "exp": 2.87,
+    "ratio": 0.35
+   },
+   {
+    "w": "ar",
+    "n": 223,
+    "obs": 6,
+    "exp": 2.67,
+    "ratio": 2.25
+   },
+   {
+    "w": "dar",
+    "n": 212,
+    "obs": 2,
+    "exp": 1.68,
+    "ratio": 1.19
+   },
+   {
+    "w": "shey",
+    "n": 205,
+    "obs": 0,
+    "exp": 2.03,
+    "ratio": 0.0
+   },
+   {
+    "w": "okaiin",
+    "n": 196,
+    "obs": 6,
+    "exp": 2.09,
+    "ratio": 2.87
+   },
+   {
+    "w": "chor",
+    "n": 175,
+    "obs": 5,
+    "exp": 2.71,
+    "ratio": 1.85
+   },
+   {
+    "w": "qokal",
+    "n": 166,
+    "obs": 3,
+    "exp": 2.89,
+    "ratio": 1.04
+   },
+   {
+    "w": "dain",
+    "n": 155,
+    "obs": 0,
+    "exp": 1.11,
+    "ratio": 0.0
+   },
+   {
+    "w": "dal",
+    "n": 154,
+    "obs": 0,
+    "exp": 1.51,
+    "ratio": 0.0
+   },
+   {
+    "w": "okeey",
+    "n": 150,
+    "obs": 5,
+    "exp": 1.41,
+    "ratio": 3.55
+   },
+   {
+    "w": "shol",
+    "n": 149,
+    "obs": 6,
+    "exp": 1.68,
+    "ratio": 3.57
+   },
+   {
+    "w": "cheey",
+    "n": 145,
+    "obs": 0,
+    "exp": 0.75,
+    "ratio": 0.0
+   },
+   {
+    "w": "s",
+    "n": 140,
+    "obs": 0,
+    "exp": 1.55,
+    "ratio": 0.0
+   },
+   {
+    "w": "cheol",
+    "n": 134,
+    "obs": 1,
+    "exp": 1.1,
+    "ratio": 0.91
+   },
+   {
+    "w": "qokar",
+    "n": 134,
+    "obs": 0,
+    "exp": 1.08,
+    "ratio": 0.0
+   },
+   {
+    "w": "otaiin",
+    "n": 132,
+    "obs": 4,
+    "exp": 1.16,
+    "ratio": 3.45
+   },
+   {
+    "w": "saiin",
+    "n": 130,
+    "obs": 0,
+    "exp": 0.58,
+    "ratio": 0.0
+   },
+   {
+    "w": "otedy",
+    "n": 129,
+    "obs": 1,
+    "exp": 1.27,
+    "ratio": 0.79
+   }
+  ]
+ },
+ "control lat_med_herbal": {
+  "tokens": 32636,
+  "types": 9231,
+  "adjacent_pairs": 29009,
+  "observed_repeats": 5,
+  "repeat_rate": 0.00017,
+  "expected": {
+   "global": 97.2,
+   "page": 169.3,
+   "line": 128.9
+  },
+  "ratio": {
+   "global": 0.05,
+   "page": 0.03,
+   "line": 0.04
+  },
+  "types_repeating": 5,
+  "near_observed": 106,
+  "near_expected_page": 127.8,
+  "near_ratio_page": 0.83,
+  "k_page": 0.03,
+  "heterogeneity": {
+   "G": 5.1,
+   "df": 1,
+   "p": 0.024122007179377018,
+   "note": "Poisson LR of O_w against k*E_w (page shuffle); small p = words differ in their excess"
+  },
+  "bands": [
+   {
+    "band": "1-9",
+    "types": 8736,
+    "obs": 3,
+    "exp": 7.9,
+    "ratio": 0.38
+   },
+   {
+    "band": "10-29",
+    "types": 379,
+    "obs": 1,
+    "exp": 9.8,
+    "ratio": 0.1
+   },
+   {
+    "band": "30-99",
+    "types": 87,
+    "obs": 0,
+    "exp": 17.0,
+    "ratio": 0.0
+   },
+   {
+    "band": "100-299",
+    "types": 23,
+    "obs": 0,
+    "exp": 21.5,
+    "ratio": 0.0
+   },
+   {
+    "band": "300+",
+    "types": 6,
+    "obs": 1,
+    "exp": 113.1,
+    "ratio": 0.01
+   }
+  ],
+  "shape": {
+   "start": {
+    "other": {
+     "obs": 5,
+     "exp": 164.4,
+     "ratio": 0.03
+    },
+    "d": {
+     "obs": 0,
+     "exp": 4.2,
+     "ratio": 0.0
+    },
+    "o": {
+     "obs": 0,
+     "exp": 0.7,
+     "ratio": 0.0
+    },
+    "ch": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": null
+    },
+    "y": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": null
+    }
+   },
+   "end": {
+    "other": {
+     "obs": 4,
+     "exp": 166.8,
+     "ratio": 0.02
+    },
+    "am": {
+     "obs": 1,
+     "exp": 2.1,
+     "ratio": 0.49
+    },
+    "or": {
+     "obs": 0,
+     "exp": 0.5,
+     "ratio": 0.0
+    },
+    "ar": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": 0.0
+    },
+    "ol": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": 0.0
+    },
+    "al": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": null
+    }
+   }
+  },
+  "concentration": {
+   "top10_words": [
+    "sponsa",
+    "est",
+    "aliam",
+    "alia",
+    "sectilis"
+   ],
+   "top10_share_obs": 1.0,
+   "top10_share_exp": 0.055
+  },
+  "ratio_vs_freq_spearman": 0.204,
+  "excess_ge2": 0,
+  "n_ge2": 7,
+  "most_over": [
+   {
+    "w": "est",
+    "n": 488,
+    "obs": 1,
+    "exp": 9.28,
+    "ratio": 0.11
+   },
+   {
+    "w": "et",
+    "n": 1305,
+    "obs": 0,
+    "exp": 67.5,
+    "ratio": 0.0
+   },
+   {
+    "w": "in",
+    "n": 564,
+    "obs": 0,
+    "exp": 12.97,
+    "ratio": 0.0
+   },
+   {
+    "w": "si",
+    "n": 427,
+    "obs": 0,
+    "exp": 8.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "quod",
+    "n": 408,
+    "obs": 0,
+    "exp": 8.2,
+    "ratio": 0.0
+   },
+   {
+    "w": "cum",
+    "n": 402,
+    "obs": 0,
+    "exp": 7.0,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 197,
+    "obs": 0,
+    "exp": 2.5,
+    "ratio": 0.0
+   }
+  ],
+  "most_under": [
+   {
+    "w": "et",
+    "n": 1305,
+    "obs": 0,
+    "exp": 67.5,
+    "ratio": 0.0
+   },
+   {
+    "w": "in",
+    "n": 564,
+    "obs": 0,
+    "exp": 12.97,
+    "ratio": 0.0
+   },
+   {
+    "w": "si",
+    "n": 427,
+    "obs": 0,
+    "exp": 8.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "quod",
+    "n": 408,
+    "obs": 0,
+    "exp": 8.2,
+    "ratio": 0.0
+   },
+   {
+    "w": "cum",
+    "n": 402,
+    "obs": 0,
+    "exp": 7.0,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 197,
+    "obs": 0,
+    "exp": 2.5,
+    "ratio": 0.0
+   },
+   {
+    "w": "est",
+    "n": 488,
+    "obs": 1,
+    "exp": 9.28,
+    "ratio": 0.11
+   }
+  ],
+  "top30": [
+   {
+    "w": "et",
+    "n": 1305,
+    "obs": 0,
+    "exp": 67.5,
+    "ratio": 0.0
+   },
+   {
+    "w": "in",
+    "n": 564,
+    "obs": 0,
+    "exp": 12.97,
+    "ratio": 0.0
+   },
+   {
+    "w": "est",
+    "n": 488,
+    "obs": 1,
+    "exp": 9.28,
+    "ratio": 0.11
+   },
+   {
+    "w": "si",
+    "n": 427,
+    "obs": 0,
+    "exp": 8.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "quod",
+    "n": 408,
+    "obs": 0,
+    "exp": 8.2,
+    "ratio": 0.0
+   },
+   {
+    "w": "cum",
+    "n": 402,
+    "obs": 0,
+    "exp": 7.0,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 197,
+    "obs": 0,
+    "exp": 2.5,
+    "ratio": 0.0
+   },
+   {
+    "w": "non",
+    "n": 182,
+    "obs": 0,
+    "exp": 1.0,
+    "ratio": 0.0
+   },
+   {
+    "w": "de",
+    "n": 170,
+    "obs": 0,
+    "exp": 1.63,
+    "ratio": 0.0
+   },
+   {
+    "w": "quae",
+    "n": 162,
+    "obs": 0,
+    "exp": 1.08,
+    "ratio": 0.0
+   },
+   {
+    "w": "sic",
+    "n": 159,
+    "obs": 0,
+    "exp": 0.95,
+    "ratio": 0.0
+   },
+   {
+    "w": "vel",
+    "n": 149,
+    "obs": 0,
+    "exp": 0.67,
+    "ratio": 0.0
+   },
+   {
+    "w": "ut",
+    "n": 147,
+    "obs": 0,
+    "exp": 0.73,
+    "ratio": 0.0
+   },
+   {
+    "w": "ex",
+    "n": 142,
+    "obs": 0,
+    "exp": 1.07,
+    "ratio": 0.0
+   },
+   {
+    "w": "hoc",
+    "n": 136,
+    "obs": 0,
+    "exp": 0.67,
+    "ratio": 0.0
+   },
+   {
+    "w": "sed",
+    "n": 135,
+    "obs": 0,
+    "exp": 0.87,
+    "ratio": 0.0
+   },
+   {
+    "w": "vino",
+    "n": 133,
+    "obs": 0,
+    "exp": 1.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "sunt",
+    "n": 132,
+    "obs": 0,
+    "exp": 1.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "autem",
+    "n": 131,
+    "obs": 0,
+    "exp": 1.26,
+    "ratio": 0.0
+   },
+   {
+    "w": "ejus",
+    "n": 130,
+    "obs": 0,
+    "exp": 1.2,
+    "ratio": 0.0
+   },
+   {
+    "w": "qui",
+    "n": 122,
+    "obs": 0,
+    "exp": 0.63,
+    "ratio": 0.0
+   },
+   {
+    "w": "haec",
+    "n": 121,
+    "obs": 0,
+    "exp": 0.53,
+    "ratio": 0.0
+   },
+   {
+    "w": "quam",
+    "n": 119,
+    "obs": 0,
+    "exp": 0.56,
+    "ratio": 0.0
+   },
+   {
+    "w": "dicunt",
+    "n": 118,
+    "obs": 0,
+    "exp": 0.69,
+    "ratio": 0.0
+   },
+   {
+    "w": "ad",
+    "n": 117,
+    "obs": 0,
+    "exp": 0.58,
+    "ratio": 0.0
+   },
+   {
+    "w": "per",
+    "n": 113,
+    "obs": 0,
+    "exp": 1.01,
+    "ratio": 0.0
+   },
+   {
+    "w": "eius",
+    "n": 106,
+    "obs": 0,
+    "exp": 0.88,
+    "ratio": 0.0
+   },
+   {
+    "w": "quia",
+    "n": 97,
+    "obs": 0,
+    "exp": 0.57,
+    "ratio": 0.0
+   },
+   {
+    "w": "enim",
+    "n": 88,
+    "obs": 0,
+    "exp": 0.52,
+    "ratio": 0.0
+   },
+   {
+    "w": "nec",
+    "n": 78,
+    "obs": 0,
+    "exp": 0.68,
+    "ratio": 0.0
+   }
+  ]
+ },
+ "control gmh": {
+  "error": "division by zero"
+ },
+ "control oci_old": {
+  "tokens": 40000,
+  "types": 6809,
+  "adjacent_pairs": 35555,
+  "observed_repeats": 10,
+  "repeat_rate": 0.00028,
+  "expected": {
+   "global": 308.2,
+   "page": 365.4,
+   "line": 365.1
+  },
+  "ratio": {
+   "global": 0.03,
+   "page": 0.03,
+   "line": 0.03
+  },
+  "types_repeating": 7,
+  "near_observed": 886,
+  "near_expected_page": 1534.8,
+  "near_ratio_page": 0.58,
+  "k_page": 0.03,
+  "heterogeneity": {
+   "G": 13.5,
+   "df": 2,
+   "p": 0.001179008956416651,
+   "note": "Poisson LR of O_w against k*E_w (page shuffle); small p = words differ in their excess"
+  },
+  "bands": [
+   {
+    "band": "1-9",
+    "types": 6333,
+    "obs": 0,
+    "exp": 3.3,
+    "ratio": 0.0
+   },
+   {
+    "band": "10-29",
+    "types": 316,
+    "obs": 0,
+    "exp": 6.1,
+    "ratio": 0.0
+   },
+   {
+    "band": "30-99",
+    "types": 107,
+    "obs": 1,
+    "exp": 12.0,
+    "ratio": 0.08
+   },
+   {
+    "band": "100-299",
+    "types": 36,
+    "obs": 0,
+    "exp": 34.0,
+    "ratio": 0.0
+   },
+   {
+    "band": "300+",
+    "types": 17,
+    "obs": 9,
+    "exp": 310.1,
+    "ratio": 0.03
+   }
+  ],
+  "shape": {
+   "start": {
+    "other": {
+     "obs": 10,
+     "exp": 321.5,
+     "ratio": 0.03
+    },
+    "d": {
+     "obs": 0,
+     "exp": 41.7,
+     "ratio": 0.0
+    },
+    "o": {
+     "obs": 0,
+     "exp": 2.2,
+     "ratio": 0.0
+    },
+    "y": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": null
+    },
+    "ch": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": null
+    }
+   },
+   "end": {
+    "other": {
+     "obs": 9,
+     "exp": 360.5,
+     "ratio": 0.02
+    },
+    "or": {
+     "obs": 1,
+     "exp": 3.1,
+     "ratio": 0.33
+    },
+    "ar": {
+     "obs": 0,
+     "exp": 0.9,
+     "ratio": 0.0
+    },
+    "al": {
+     "obs": 0,
+     "exp": 0.8,
+     "ratio": 0.0
+    },
+    "ol": {
+     "obs": 0,
+     "exp": 0.2,
+     "ratio": 0.0
+    },
+    "am": {
+     "obs": 0,
+     "exp": 0.1,
+     "ratio": 0.0
+    },
+    "y": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": null
+    }
+   }
+  },
+  "concentration": {
+   "top10_words": [
+    "es",
+    "el",
+    "en",
+    "i",
+    "lor",
+    "a",
+    "montfort"
+   ],
+   "top10_share_obs": 1.0,
+   "top10_share_exp": 0.139
+  },
+  "ratio_vs_freq_spearman": 0.067,
+  "excess_ge2": 0,
+  "n_ge2": 22,
+  "most_over": [
+   {
+    "w": "es",
+    "n": 443,
+    "obs": 3,
+    "exp": 6.43,
+    "ratio": 0.47
+   },
+   {
+    "w": "el",
+    "n": 444,
+    "obs": 2,
+    "exp": 5.03,
+    "ratio": 0.4
+   },
+   {
+    "w": "lor",
+    "n": 300,
+    "obs": 1,
+    "exp": 2.89,
+    "ratio": 0.35
+   },
+   {
+    "w": "i",
+    "n": 387,
+    "obs": 1,
+    "exp": 4.15,
+    "ratio": 0.24
+   },
+   {
+    "w": "a",
+    "n": 814,
+    "obs": 1,
+    "exp": 16.05,
+    "ratio": 0.06
+   },
+   {
+    "w": "en",
+    "n": 801,
+    "obs": 1,
+    "exp": 15.99,
+    "ratio": 0.06
+   },
+   {
+    "w": "e",
+    "n": 2398,
+    "obs": 0,
+    "exp": 142.03,
+    "ratio": 0.0
+   },
+   {
+    "w": "de",
+    "n": 1246,
+    "obs": 0,
+    "exp": 37.22,
+    "ratio": 0.0
+   },
+   {
+    "w": "que",
+    "n": 1137,
+    "obs": 0,
+    "exp": 28.63,
+    "ratio": 0.0
+   },
+   {
+    "w": "la",
+    "n": 738,
+    "obs": 0,
+    "exp": 12.94,
+    "ratio": 0.0
+   },
+   {
+    "w": "lo",
+    "n": 679,
+    "obs": 0,
+    "exp": 11.48,
+    "ratio": 0.0
+   },
+   {
+    "w": "l",
+    "n": 551,
+    "obs": 0,
+    "exp": 7.18,
+    "ratio": 0.0
+   }
+  ],
+  "most_under": [
+   {
+    "w": "e",
+    "n": 2398,
+    "obs": 0,
+    "exp": 142.03,
+    "ratio": 0.0
+   },
+   {
+    "w": "de",
+    "n": 1246,
+    "obs": 0,
+    "exp": 37.22,
+    "ratio": 0.0
+   },
+   {
+    "w": "que",
+    "n": 1137,
+    "obs": 0,
+    "exp": 28.63,
+    "ratio": 0.0
+   },
+   {
+    "w": "la",
+    "n": 738,
+    "obs": 0,
+    "exp": 12.94,
+    "ratio": 0.0
+   },
+   {
+    "w": "lo",
+    "n": 679,
+    "obs": 0,
+    "exp": 11.48,
+    "ratio": 0.0
+   },
+   {
+    "w": "l",
+    "n": 551,
+    "obs": 0,
+    "exp": 7.18,
+    "ratio": 0.0
+   },
+   {
+    "w": "no",
+    "n": 455,
+    "obs": 0,
+    "exp": 5.13,
+    "ratio": 0.0
+   },
+   {
+    "w": "per",
+    "n": 450,
+    "obs": 0,
+    "exp": 5.42,
+    "ratio": 0.0
+   },
+   {
+    "w": "li",
+    "n": 353,
+    "obs": 0,
+    "exp": 3.69,
+    "ratio": 0.0
+   },
+   {
+    "w": "ni",
+    "n": 332,
+    "obs": 0,
+    "exp": 3.44,
+    "ratio": 0.0
+   },
+   {
+    "w": "s",
+    "n": 303,
+    "obs": 0,
+    "exp": 2.42,
+    "ratio": 0.0
+   },
+   {
+    "w": "ab",
+    "n": 298,
+    "obs": 0,
+    "exp": 2.5,
+    "ratio": 0.0
+   }
+  ],
+  "top30": [
+   {
+    "w": "e",
+    "n": 2398,
+    "obs": 0,
+    "exp": 142.03,
+    "ratio": 0.0
+   },
+   {
+    "w": "de",
+    "n": 1246,
+    "obs": 0,
+    "exp": 37.22,
+    "ratio": 0.0
+   },
+   {
+    "w": "que",
+    "n": 1137,
+    "obs": 0,
+    "exp": 28.63,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 814,
+    "obs": 1,
+    "exp": 16.05,
+    "ratio": 0.06
+   },
+   {
+    "w": "en",
+    "n": 801,
+    "obs": 1,
+    "exp": 15.99,
+    "ratio": 0.06
+   },
+   {
+    "w": "la",
+    "n": 738,
+    "obs": 0,
+    "exp": 12.94,
+    "ratio": 0.0
+   },
+   {
+    "w": "lo",
+    "n": 679,
+    "obs": 0,
+    "exp": 11.48,
+    "ratio": 0.0
+   },
+   {
+    "w": "l",
+    "n": 551,
+    "obs": 0,
+    "exp": 7.18,
+    "ratio": 0.0
+   },
+   {
+    "w": "no",
+    "n": 455,
+    "obs": 0,
+    "exp": 5.13,
+    "ratio": 0.0
+   },
+   {
+    "w": "per",
+    "n": 450,
+    "obs": 0,
+    "exp": 5.42,
+    "ratio": 0.0
+   },
+   {
+    "w": "el",
+    "n": 444,
+    "obs": 2,
+    "exp": 5.03,
+    "ratio": 0.4
+   },
+   {
+    "w": "es",
+    "n": 443,
+    "obs": 3,
+    "exp": 6.43,
+    "ratio": 0.47
+   },
+   {
+    "w": "i",
+    "n": 387,
+    "obs": 1,
+    "exp": 4.15,
+    "ratio": 0.24
+   },
+   {
+    "w": "li",
+    "n": 353,
+    "obs": 0,
+    "exp": 3.69,
+    "ratio": 0.0
+   },
+   {
+    "w": "ni",
+    "n": 332,
+    "obs": 0,
+    "exp": 3.44,
+    "ratio": 0.0
+   },
+   {
+    "w": "s",
+    "n": 303,
+    "obs": 0,
+    "exp": 2.42,
+    "ratio": 0.0
+   },
+   {
+    "w": "lor",
+    "n": 300,
+    "obs": 1,
+    "exp": 2.89,
+    "ratio": 0.35
+   },
+   {
+    "w": "ab",
+    "n": 298,
+    "obs": 0,
+    "exp": 2.5,
+    "ratio": 0.0
+   },
+   {
+    "w": "si",
+    "n": 297,
+    "obs": 0,
+    "exp": 2.03,
+    "ratio": 0.0
+   },
+   {
+    "w": "d",
+    "n": 291,
+    "obs": 0,
+    "exp": 2.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "los",
+    "n": 263,
+    "obs": 0,
+    "exp": 2.31,
+    "ratio": 0.0
+   },
+   {
+    "w": "coms",
+    "n": 259,
+    "obs": 0,
+    "exp": 2.11,
+    "ratio": 0.0
+   },
+   {
+    "w": "qu",
+    "n": 252,
+    "obs": 0,
+    "exp": 1.65,
+    "ratio": 0.0
+   },
+   {
+    "w": "son",
+    "n": 222,
+    "obs": 0,
+    "exp": 1.43,
+    "ratio": 0.0
+   },
+   {
+    "w": "an",
+    "n": 219,
+    "obs": 0,
+    "exp": 1.67,
+    "ratio": 0.0
+   },
+   {
+    "w": "so",
+    "n": 215,
+    "obs": 0,
+    "exp": 0.91,
+    "ratio": 0.0
+   },
+   {
+    "w": "las",
+    "n": 195,
+    "obs": 0,
+    "exp": 1.53,
+    "ratio": 0.0
+   },
+   {
+    "w": "els",
+    "n": 179,
+    "obs": 0,
+    "exp": 1.07,
+    "ratio": 0.0
+   },
+   {
+    "w": "o",
+    "n": 173,
+    "obs": 0,
+    "exp": 1.35,
+    "ratio": 0.0
+   },
+   {
+    "w": "n",
+    "n": 171,
+    "obs": 0,
+    "exp": 0.92,
+    "ratio": 0.0
+   }
+  ]
+ },
+ "control enm": {
+  "tokens": 40000,
+  "types": 5280,
+  "adjacent_pairs": 35555,
+  "observed_repeats": 6,
+  "repeat_rate": 0.00017,
+  "expected": {
+   "global": 326.4,
+   "page": 406.6,
+   "line": 364.7
+  },
+  "ratio": {
+   "global": 0.02,
+   "page": 0.01,
+   "line": 0.02
+  },
+  "types_repeating": 6,
+  "near_observed": 297,
+  "near_expected_page": 549.3,
+  "near_ratio_page": 0.54,
+  "k_page": 0.01,
+  "heterogeneity": {
+   "G": 3.0,
+   "df": 1,
+   "p": 0.08358681714638147,
+   "note": "Poisson LR of O_w against k*E_w (page shuffle); small p = words differ in their excess"
+  },
+  "bands": [
+   {
+    "band": "1-9",
+    "types": 4780,
+    "obs": 3,
+    "exp": 4.7,
+    "ratio": 0.64
+   },
+   {
+    "band": "10-29",
+    "types": 340,
+    "obs": 1,
+    "exp": 6.8,
+    "ratio": 0.15
+   },
+   {
+    "band": "30-99",
+    "types": 108,
+    "obs": 1,
+    "exp": 15.8,
+    "ratio": 0.06
+   },
+   {
+    "band": "100-299",
+    "types": 34,
+    "obs": 0,
+    "exp": 37.0,
+    "ratio": 0.0
+   },
+   {
+    "band": "300+",
+    "types": 18,
+    "obs": 1,
+    "exp": 342.3,
+    "ratio": 0.0
+   }
+  ],
+  "shape": {
+   "start": {
+    "other": {
+     "obs": 6,
+     "exp": 367.6,
+     "ratio": 0.02
+    },
+    "o": {
+     "obs": 0,
+     "exp": 30.0,
+     "ratio": 0.0
+    },
+    "sh": {
+     "obs": 0,
+     "exp": 4.9,
+     "ratio": 0.0
+    },
+    "y": {
+     "obs": 0,
+     "exp": 2.7,
+     "ratio": 0.0
+    },
+    "d": {
+     "obs": 0,
+     "exp": 1.3,
+     "ratio": 0.0
+    },
+    "ch": {
+     "obs": 0,
+     "exp": 0.1,
+     "ratio": 0.0
+    }
+   },
+   "end": {
+    "other": {
+     "obs": 5,
+     "exp": 387.2,
+     "ratio": 0.01
+    },
+    "or": {
+     "obs": 1,
+     "exp": 8.7,
+     "ratio": 0.12
+    },
+    "y": {
+     "obs": 0,
+     "exp": 5.7,
+     "ratio": 0.0
+    },
+    "al": {
+     "obs": 0,
+     "exp": 3.0,
+     "ratio": 0.0
+    },
+    "ey": {
+     "obs": 0,
+     "exp": 1.4,
+     "ratio": 0.0
+    },
+    "ol": {
+     "obs": 0,
+     "exp": 0.4,
+     "ratio": 0.0
+    },
+    "ar": {
+     "obs": 0,
+     "exp": 0.1,
+     "ratio": 0.0
+    },
+    "dy": {
+     "obs": 0,
+     "exp": 0.1,
+     "ratio": 0.0
+    },
+    "am": {
+     "obs": 0,
+     "exp": 0.0,
+     "ratio": 0.0
+    }
+   }
+  },
+  "concentration": {
+   "top10_words": [
+    "two",
+    "for",
+    "water",
+    "force",
+    "stand",
+    "ha"
+   ],
+   "top10_share_obs": 1.0,
+   "top10_share_exp": 0.019
+  },
+  "ratio_vs_freq_spearman": -0.02,
+  "excess_ge2": 0,
+  "n_ge2": 20,
+  "most_over": [
+   {
+    "w": "for",
+    "n": 571,
+    "obs": 1,
+    "exp": 7.59,
+    "ratio": 0.13
+   },
+   {
+    "w": "and",
+    "n": 1998,
+    "obs": 0,
+    "exp": 89.77,
+    "ratio": 0.0
+   },
+   {
+    "w": "the",
+    "n": 1326,
+    "obs": 0,
+    "exp": 49.9,
+    "ratio": 0.0
+   },
+   {
+    "w": "of",
+    "n": 1034,
+    "obs": 0,
+    "exp": 26.3,
+    "ratio": 0.0
+   },
+   {
+    "w": "that",
+    "n": 993,
+    "obs": 0,
+    "exp": 22.29,
+    "ratio": 0.0
+   },
+   {
+    "w": "he",
+    "n": 924,
+    "obs": 0,
+    "exp": 27.79,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 844,
+    "obs": 0,
+    "exp": 21.41,
+    "ratio": 0.0
+   },
+   {
+    "w": "his",
+    "n": 808,
+    "obs": 0,
+    "exp": 20.68,
+    "ratio": 0.0
+   },
+   {
+    "w": "to",
+    "n": 760,
+    "obs": 0,
+    "exp": 13.67,
+    "ratio": 0.0
+   },
+   {
+    "w": "in",
+    "n": 753,
+    "obs": 0,
+    "exp": 13.11,
+    "ratio": 0.0
+   },
+   {
+    "w": "was",
+    "n": 594,
+    "obs": 0,
+    "exp": 11.39,
+    "ratio": 0.0
+   },
+   {
+    "w": "i",
+    "n": 537,
+    "obs": 0,
+    "exp": 10.51,
+    "ratio": 0.0
+   }
+  ],
+  "most_under": [
+   {
+    "w": "and",
+    "n": 1998,
+    "obs": 0,
+    "exp": 89.77,
+    "ratio": 0.0
+   },
+   {
+    "w": "the",
+    "n": 1326,
+    "obs": 0,
+    "exp": 49.9,
+    "ratio": 0.0
+   },
+   {
+    "w": "of",
+    "n": 1034,
+    "obs": 0,
+    "exp": 26.3,
+    "ratio": 0.0
+   },
+   {
+    "w": "that",
+    "n": 993,
+    "obs": 0,
+    "exp": 22.29,
+    "ratio": 0.0
+   },
+   {
+    "w": "he",
+    "n": 924,
+    "obs": 0,
+    "exp": 27.79,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 844,
+    "obs": 0,
+    "exp": 21.41,
+    "ratio": 0.0
+   },
+   {
+    "w": "his",
+    "n": 808,
+    "obs": 0,
+    "exp": 20.68,
+    "ratio": 0.0
+   },
+   {
+    "w": "to",
+    "n": 760,
+    "obs": 0,
+    "exp": 13.67,
+    "ratio": 0.0
+   },
+   {
+    "w": "in",
+    "n": 753,
+    "obs": 0,
+    "exp": 13.11,
+    "ratio": 0.0
+   },
+   {
+    "w": "was",
+    "n": 594,
+    "obs": 0,
+    "exp": 11.39,
+    "ratio": 0.0
+   },
+   {
+    "w": "i",
+    "n": 537,
+    "obs": 0,
+    "exp": 10.51,
+    "ratio": 0.0
+   },
+   {
+    "w": "as",
+    "n": 478,
+    "obs": 0,
+    "exp": 5.76,
+    "ratio": 0.0
+   }
+  ],
+  "top30": [
+   {
+    "w": "and",
+    "n": 1998,
+    "obs": 0,
+    "exp": 89.77,
+    "ratio": 0.0
+   },
+   {
+    "w": "the",
+    "n": 1326,
+    "obs": 0,
+    "exp": 49.9,
+    "ratio": 0.0
+   },
+   {
+    "w": "of",
+    "n": 1034,
+    "obs": 0,
+    "exp": 26.3,
+    "ratio": 0.0
+   },
+   {
+    "w": "that",
+    "n": 993,
+    "obs": 0,
+    "exp": 22.29,
+    "ratio": 0.0
+   },
+   {
+    "w": "he",
+    "n": 924,
+    "obs": 0,
+    "exp": 27.79,
+    "ratio": 0.0
+   },
+   {
+    "w": "a",
+    "n": 844,
+    "obs": 0,
+    "exp": 21.41,
+    "ratio": 0.0
+   },
+   {
+    "w": "his",
+    "n": 808,
+    "obs": 0,
+    "exp": 20.68,
+    "ratio": 0.0
+   },
+   {
+    "w": "to",
+    "n": 760,
+    "obs": 0,
+    "exp": 13.67,
+    "ratio": 0.0
+   },
+   {
+    "w": "in",
+    "n": 753,
+    "obs": 0,
+    "exp": 13.11,
+    "ratio": 0.0
+   },
+   {
+    "w": "was",
+    "n": 594,
+    "obs": 0,
+    "exp": 11.39,
+    "ratio": 0.0
+   },
+   {
+    "w": "for",
+    "n": 571,
+    "obs": 1,
+    "exp": 7.59,
+    "ratio": 0.13
+   },
+   {
+    "w": "i",
+    "n": 537,
+    "obs": 0,
+    "exp": 10.51,
+    "ratio": 0.0
+   },
+   {
+    "w": "as",
+    "n": 478,
+    "obs": 0,
+    "exp": 5.76,
+    "ratio": 0.0
+   },
+   {
+    "w": "this",
+    "n": 436,
+    "obs": 0,
+    "exp": 4.78,
+    "ratio": 0.0
+   },
+   {
+    "w": "with",
+    "n": 419,
+    "obs": 0,
+    "exp": 4.86,
+    "ratio": 0.0
+   },
+   {
+    "w": "hir",
+    "n": 373,
+    "obs": 0,
+    "exp": 6.42,
+    "ratio": 0.0
+   },
+   {
+    "w": "is",
+    "n": 356,
+    "obs": 0,
+    "exp": 4.06,
+    "ratio": 0.0
+   },
+   {
+    "w": "al",
+    "n": 325,
+    "obs": 0,
+    "exp": 1.98,
+    "ratio": 0.0
+   },
+   {
+    "w": "it",
+    "n": 277,
+    "obs": 0,
+    "exp": 1.82,
+    "ratio": 0.0
+   },
+   {
+    "w": "ther",
+    "n": 266,
+    "obs": 0,
+    "exp": 2.16,
+    "ratio": 0.0
+   },
+   {
+    "w": "him",
+    "n": 264,
+    "obs": 0,
+    "exp": 2.14,
+    "ratio": 0.0
+   },
+   {
+    "w": "so",
+    "n": 260,
+    "obs": 0,
+    "exp": 1.64,
+    "ratio": 0.0
+   },
+   {
+    "w": "but",
+    "n": 253,
+    "obs": 0,
+    "exp": 1.38,
+    "ratio": 0.0
+   },
+   {
+    "w": "on",
+    "n": 251,
+    "obs": 0,
+    "exp": 1.69,
+    "ratio": 0.0
+   },
+   {
+    "w": "she",
+    "n": 216,
+    "obs": 0,
+    "exp": 3.7,
+    "ratio": 0.0
+   },
+   {
+    "w": "by",
+    "n": 215,
+    "obs": 0,
+    "exp": 1.25,
+    "ratio": 0.0
+   },
+   {
+    "w": "ful",
+    "n": 213,
+    "obs": 0,
+    "exp": 1.34,
+    "ratio": 0.0
+   },
+   {
+    "w": "wel",
+    "n": 184,
+    "obs": 0,
+    "exp": 0.95,
+    "ratio": 0.0
+   },
+   {
+    "w": "or",
+    "n": 174,
+    "obs": 0,
+    "exp": 1.06,
+    "ratio": 0.0
+   },
+   {
+    "w": "my",
+    "n": 170,
+    "obs": 0,
+    "exp": 1.79,
+    "ratio": 0.0
+   }
+  ]
+ }
+}

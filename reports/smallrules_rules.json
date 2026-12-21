@@ -1,0 +1,253 @@
+{
+ "rules": {
+  "prefix": {
+   "o": 1.0,
+   "": 1.0,
+   "ch": 1.0,
+   "qo": 1.0,
+   "d": 0.5,
+   "sh": 0.5
+  },
+  "core": {
+   "k": 1.0,
+   "e": 0.7071067811865476,
+   "t": 0.5,
+   "o": 0.5,
+   "a": 0.3535533905932738,
+   "ai": 0.3535533905932738,
+   "l": 0.25,
+   "y": 0.1767766952966369,
+   "r": 0.1767766952966369,
+   "d": 0.125,
+   "ch": 0.125,
+   "tch": 0.125,
+   "kch": 0.125,
+   "cth": 0.125,
+   "ckh": 0.125,
+   "s": 0.08838834764831845,
+   "ke": 0.08838834764831845,
+   "pch": 0.0625,
+   "sh": 0.0625,
+   "lk": 0.0625,
+   "ed": 0.04419417382415922,
+   "ek": 0.04419417382415922,
+   "eo": 0.04419417382415922,
+   "lch": 0.03125,
+   "ok": 0.03125,
+   "ee": 0.03125,
+   "eckh": 0.03125,
+   "ot": 0.03125,
+   "te": 0.03125,
+   "od": 0.03125,
+   "kee": 0.03125,
+   "al": 0.03125,
+   "ar": 0.03125,
+   "keo": 0.03125,
+   "ksh": 0.02209708691207961,
+   "cph": 0.02209708691207961,
+   "et": 0.02209708691207961,
+   "p": 0.02209708691207961,
+   "ol": 0.02209708691207961,
+   "aii": 0.02209708691207961
+  },
+  "suffix": {
+   "y": 1.0,
+   "": 1.0,
+   "dy": 0.5,
+   "in": 0.5,
+   "edy": 0.5,
+   "ol": 0.3535533905932738,
+   "aiin": 0.3535533905932738,
+   "ey": 0.3535533905932738,
+   "r": 0.3535533905932738,
+   "l": 0.25,
+   "ar": 0.25,
+   "eey": 0.25,
+   "ain": 0.25,
+   "or": 0.25
+  },
+  "inventory": {
+   "prefix": 10,
+   "core": 1394,
+   "suffix": 22
+  },
+  "coverage": {
+   "prefix": 0.893447892921854,
+   "core": 0.7852592202934128,
+   "suffix": 0.8736922087790052
+  },
+  "junction": {
+   "y": {
+    "favour": [
+     "qo"
+    ],
+    "p": 0.1418510649004877
+   },
+   "n": {
+    "favour": [
+     "ch",
+     "sh"
+    ],
+    "p": 0.24973989440488228
+   },
+   "l": {
+    "favour": [
+     "ch",
+     "sh"
+    ],
+    "p": 0.1418510649004877
+   },
+   "r": {
+    "favour": [
+     "sh"
+    ],
+    "p": 0.039165722796764356
+   }
+  },
+  "core_open": {
+   "o": {
+    "opens": [
+     "k",
+     "t",
+     "l"
+    ],
+    "p": 0.7310585786300049
+   },
+   "": {
+    "opens": [
+     "a"
+    ],
+    "p": 0.24973989440488228
+   },
+   "ch": {
+    "opens": [
+     "e",
+     "o"
+    ],
+    "p": 0.7310585786300049
+   },
+   "qo": {
+    "opens": [
+     "k",
+     "t"
+    ],
+    "p": 0.8455347349164652
+   },
+   "d": {
+    "opens": [
+     "a"
+    ],
+    "p": 0.7310585786300049
+   },
+   "sh": {
+    "opens": [
+     "e",
+     "o"
+    ],
+    "p": 0.8455347349164652
+   }
+  },
+  "suffix_after": {
+   "ch": {
+    "suffixes": [
+     "y",
+     "edy"
+    ],
+    "p": 0.40131233988754794
+   },
+   "a": {
+    "suffixes": [
+     "in",
+     "r",
+     "l"
+    ],
+    "p": 0.8455347349164652
+   },
+   "e": {
+    "suffixes": [
+     "y",
+     "dy",
+     "ol"
+    ],
+    "p": 0.5744425168116589
+   },
+   "l": {
+    "suffixes": [
+     "y",
+     ""
+    ],
+    "p": 0.7310585786300049
+   },
+   "t": {
+    "suffixes": [
+     "y"
+    ],
+    "p": 0.1418510649004877
+   },
+   "i": {
+    "suffixes": [
+     "in",
+     "r"
+    ],
+    "p": 0.9568927450589139
+   },
+   "o": {
+    "suffixes": [
+     "dy",
+     "r",
+     "l"
+    ],
+    "p": 0.7310585786300049
+   },
+   "d": {
+    "suffixes": [
+     "",
+     "aiin"
+    ],
+    "p": 0.40131233988754794
+   }
+  },
+  "core_open_glyph_inventory": 29,
+  "final_glyph_inventory": 26,
+  "core_end_glyph_inventory": 29,
+  "repeat": {
+   "raw_prev": 0.010603751076943469,
+   "raw_earlier": 0.04014375286741092,
+   "chance_prev": 0.007661210153091656,
+   "chance_earlier": 0.032451445175103226,
+   "prev": 0.0024726231566347743,
+   "earlier": 0.009951801866904324
+  }
+ },
+ "bits": {
+  "lists": 500.2,
+  "list weights (4 bits each)": 240,
+  "junction": 50.3,
+  "core_open": 77.4,
+  "suffix_after": 139.4,
+  "repeat": 8,
+  "total": 1015.3,
+  "brief formula (60 items x log2 inventory + 4 bits per probability, list weights excluded)": 580.2,
+  "items listed in all tables": 95,
+  "probabilities": 20
+ },
+ "split": {
+  "fit_words": 17109,
+  "held_words": 17754,
+  "fit_leaves": 50,
+  "held_leaves": 48,
+  "fit_pages": 105,
+  "held_pages": 102
+ },
+ "text": [
+  "1. Build each word as prefix + core + suffix; write as many words as the line holds.",
+  "2. Pick a prefix from these 6, weighted: o:1.00, (none):1.00, ch:1.00, qo:1.00, d:0.50, sh:0.50.",
+  "3. Junction: look at how the previous word ended; with probability p take the prefix from the favoured set instead: after -y, favour qo (p=0.142); after -n, favour ch/sh (p=0.250); after -l, favour ch/sh (p=0.142); after -r, favour sh (p=0.039).",
+  "4. Pick a core from these 40, weighted: k:1.00, e:0.71, t:0.50, o:0.50, a:0.35, ai:0.35, l:0.25, y:0.18, r:0.18, d:0.12, ch:0.12, tch:0.12, kch:0.12, cth:0.12, ckh:0.12, s:0.09, ke:0.09, pch:0.06, sh:0.06, lk:0.06, ed:0.04, ek:0.04, eo:0.04, lch:0.03, ok:0.03, ee:0.03, eckh:0.03, ot:0.03, te:0.03, od:0.03, kee:0.03, al:0.03, ar:0.03, keo:0.03, ksh:0.02, cph:0.02, et:0.02, p:0.02, ol:0.02, aii:0.02.",
+  "5. After the prefix, the core usually opens with that prefix's glyphs (with probability p, else with some other glyph): o- -> k/t/l (p=0.731); (none)- -> a (p=0.250); ch- -> e/o (p=0.731); qo- -> k/t (p=0.846); d- -> a (p=0.731); sh- -> e/o (p=0.846).",
+  "6. Pick a suffix from these 14, weighted: y:1.00, (none):1.00, dy:0.50, in:0.50, edy:0.50, ol:0.35, aiin:0.35, ey:0.35, r:0.35, l:0.25, ar:0.25, eey:0.25, ain:0.25, or:0.25.",
+  "7. The suffix usually suits the core's last glyph (with probability p, else another listed suffix): core ends -ch -> y/edy (p=0.401); core ends -a -> in/r/l (p=0.846); core ends -e -> y/dy/ol (p=0.574); core ends -l -> y/(none) (p=0.731); core ends -t -> y (p=0.142); core ends -i -> in/r (p=0.957); core ends -o -> dy/r/l (p=0.731); core ends -d -> (none)/aiin (p=0.401).",
+  "8. Sometimes write the previous word again (p=0.0025).",
+  "9. Otherwise, sometimes repeat an earlier word of the same line, not the previous one (p=0.0100)."
+ ]
+}

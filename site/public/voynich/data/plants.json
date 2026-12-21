@@ -1,0 +1,2967 @@
+{
+  "updated": "2026-11-17",
+  "method": "Each of the 125 herbal-section scans (2000 px Beinecke derivatives) was looked at by a Claude model instance, which recorded growth habit, leaf shape and arrangement, flower type and colour, fruit, root and drawing style in a fixed vocabulary, wrote a short description, and named a real plant only where the drawing itself resembles one on visible features (at most two, confidence low or medium, never high). The viewers saw the whole page but were told not to use names from the Voynich literature and never to connect a drawing to the text or labels. Four viewers split the pages; raw output is in data/plants_raw/. Unlike the sections above, no script regenerates this: it is a model reading, and a rerun would differ (see the agreement table). Medium confidence was used by only one of the four viewers, so it reflects that viewer's calibration rather than a stronger match. Plant parts in the pharmaceutical section are not included yet.",
+  "caveat": "These are visual descriptions plus resemblance guesses, not identifications. Nothing has been checked against period herbals or by a botanist, many drawings are stylised or composite, and none of this says anything about what the text means. The resemblance names are the weakest part: when two viewers read the same page blind they named the same plant only 2 times out of 7. Two pages drew a 'sunflower' resemblance, which is a New World plant and cannot be right for a manuscript carbon-dated 1404-1438; that is a measure of how loose visual resemblance is. Use a resemblance as a hypothesis to test, for example whether pages resembling the same plant share label words.",
+  "agreement": {
+    "caption": "12 scans (14 plants) were described twice by independent viewers who did not see each other's work. The table counts plants on which both chose the same category. Roots and leaf details are the least repeatable; the named resemblance is much less repeatable than any category.",
+    "rows": [
+      {
+        "field": "growth habit",
+        "agree": 12,
+        "of": 14
+      },
+      {
+        "field": "flower type",
+        "agree": 12,
+        "of": 14
+      },
+      {
+        "field": "fruit",
+        "agree": 14,
+        "of": 14
+      },
+      {
+        "field": "leaf shape",
+        "agree": 11,
+        "of": 14
+      },
+      {
+        "field": "leaf arrangement",
+        "agree": 11,
+        "of": 14
+      },
+      {
+        "field": "drawing style",
+        "agree": 11,
+        "of": 14
+      },
+      {
+        "field": "root",
+        "agree": 9,
+        "of": 14
+      },
+      {
+        "field": "same plant named (where either named one)",
+        "agree": 2,
+        "of": 7
+      }
+    ]
+  },
+  "canvases": {
+    "3": {
+      "label": "1v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Upright stem with two arching side branches bearing elliptic-ovate leaves painted alternately green and tan, with small notches at the leaf bases. A single unpainted scalloped flower or cup at the top is capped by a dark brown rounded mass; the base is a large hatched, scaly mound-like root block.",
+          "candidates": []
+        }
+      ]
+    },
+    "4": {
+      "label": "2r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Branched stem with red-lined stalks and leaves deeply divided into narrow pointed lanceolate segments radiating from the petiole. Three long-stalked thistle-like heads with fringed pale-brown florets sit on ovoid green involucres marked with red spots; the root is a short red mass with a few curling branches.",
+          "candidates": [
+            {
+              "name": "Centaurea (knapweed)",
+              "confidence": "low",
+              "basis": "solitary composite heads with fringed florets on ovoid, scale-marked involucres atop long stalks"
+            }
+          ]
+        }
+      ]
+    },
+    "5": {
+      "label": "2v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "cordate",
+          "leaf_arrangement": "basal",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "white_unpainted",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "A single very large round leaf with a deep narrow basal sinus where the long stalk attaches. Behind it a slender stalk carries an unpainted funnel- or trumpet-shaped flower with toothed rim on a green star-like calyx; at the base a horizontal band of rounded dotted nodules forms a creeping root.",
+          "candidates": []
+        }
+      ]
+    },
+    "6": {
+      "label": "3r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "unclear",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A single sinuous stem ends in a tall plume-like head made of stacked wavy horizontal bands painted alternately green and red, each band with dotted edges and upturned pointed tips, sitting on two broad ovate green leaves. The root is a spray of tapering orange-brown branches.",
+          "candidates": []
+        }
+      ]
+    },
+    "7": {
+      "label": "3v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "other",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "other",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Straight stem with paired green leaves shaped like irregular stars with long curved spiny points. At the top two stalks end in large dark-blue cap-shaped structures, each with a pale oval dotted disc on its side like a seed-bearing face; the root is a long horizontal orange segmented rhizome with pale rings and a hooked end.",
+          "candidates": []
+        }
+      ]
+    },
+    "8": {
+      "label": "4r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "capsule",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Several erect branches from a common base densely covered with small narrow lanceolate leaves painted alternately red and green. Small unpainted nodding bell-shaped flowers or capsules with crown-like tips are clustered at the main top and borne singly at branch tips; roots are fine fibrous strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "9": {
+      "label": "4v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "linear_grass",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Sinuous stem with side branches bearing small crescent-shaped curved green leaves; along the stem are two or three green spiky star-like rosettes of narrow bracts. At the top is a single large blue bell-shaped flower with white-edged recurved lobes, crowned by a small green star; the root is a brown double-swollen tuber with spreading roots.",
+          "candidates": [
+            {
+              "name": "Campanula (bellflower)",
+              "confidence": "low",
+              "basis": "single large blue bell-shaped flower with flared lobes on a slender stem"
+            }
+          ]
+        }
+      ]
+    },
+    "10": {
+      "label": "5r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted",
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "A thin straight stem passes through an umbrella-like whorl of broad overlapping green leaves forming a rounded dome. Above it a small flower with pale recurved petals and a blue arched top sits on a green base; the root is a thin horizontal runner with dotted rounded swellings at its ends.",
+          "candidates": []
+        }
+      ]
+    },
+    "11": {
+      "label": "5v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "red",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "naturalistic",
+          "description": "Branched herb with many three-lobed, sharply toothed green leaves on long stalks. Small red five-petalled star-shaped flowers with dark blue sepals are borne singly or in pairs on long stalks; the root is a pale brown double lump with a few thin trailing roots.",
+          "candidates": [
+            {
+              "name": "Geranium (crane's-bill)",
+              "confidence": "low",
+              "basis": "palmately lobed toothed leaves and small red five-petalled flowers on long stalks, often paired"
+            }
+          ]
+        }
+      ]
+    },
+    "12": {
+      "label": "6r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "other",
+          "flower_colours": [
+            "red",
+            "green"
+          ],
+          "fruit": "other",
+          "root": "fibrous",
+          "style": "composite_fantastic",
+          "description": "Lower part bears three large leaves deeply pinnately lobed into wavy finger-like segments. The upper stem carries four club- or tube-shaped green organs, each ending in a red-rimmed open mouth and bearing a small pale hairy bud on its side; roots are pale twisted fibrous strands from a ringed collar.",
+          "candidates": []
+        }
+      ]
+    },
+    "13": {
+      "label": "6v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "other",
+          "flower_colours": [
+            "blue",
+            "green"
+          ],
+          "fruit": "capsule",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Branched stem with large star-shaped leaves palmately divided into 5 to 7 narrow pointed serrate lobes. Branch tips carry round green heads ringed with blue and surrounded by spines, like burrs; one larger green spiny ball sits among the leaves; roots are a spreading fibrous mass.",
+          "candidates": [
+            {
+              "name": "Ricinus (castor bean)",
+              "confidence": "med",
+              "basis": "large palmately divided star-shaped leaves with serrate lobes and spiny globular capsules on branched stems"
+            }
+          ]
+        }
+      ]
+    },
+    "14": {
+      "label": "7r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted",
+            "red",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "A long bare stem topped by a star of eight long lanceolate green leaves radiating from one point, each overlaid by a narrower unpainted segment with fine red lines and hatching; the pale inner segments read as a large star-shaped flower, though they could be inner leaves. The root is a brown stump that splits into two long horizontal arms.",
+          "candidates": []
+        }
+      ]
+    },
+    "15": {
+      "label": "7v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "rosette",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "basal",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "capsule",
+          "root": "taproot",
+          "style": "naturalistic",
+          "description": "Basal rosette of obovate leaves with hairy fringed margins, each marked with one or two blue dots; a slender stem rises with a few alternate leaves, two of them painted red. The stem ends in a small cluster of three or four stalked brownish pods with dark tips; root is a short tan taproot with fine rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "16": {
+      "label": "8r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "cordate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A single long thin stem bears one large triangular, pointed leaf with a deep heart-shaped base and shallow angular lobes at the top, and a small flat lens-shaped green leaf lower down. The root is a sprawl of long thin wavy branches.",
+          "candidates": []
+        }
+      ]
+    },
+    "17": {
+      "label": "8v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "red",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "naturalistic",
+          "description": "Erect stem with a side branch, bearing ovate-elliptic finely toothed leaves, the lowest pair large and paired. Branch tips carry tubular flowers whose lower part is striped blue (calyx) and whose upper part is a tuft of red petals; the root is a broad tan wedge-shaped mass.",
+          "candidates": []
+        }
+      ]
+    },
+    "18": {
+      "label": "9r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "rosette",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "basal",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "naturalistic",
+          "description": "Many rounded, crinkled, lobed leaves on long red stalks spring from the crown of a thick tan root; a tall red stem rises above them with several curving spike-like clusters densely dotted red and white. The root is a large conical taproot with hair-like rootlets along its length.",
+          "candidates": [
+            {
+              "name": "Rheum (rhubarb)",
+              "confidence": "low",
+              "basis": "basal lobed rounded leaves on red stalks, tall reddish stem with dense branched flower spikes, thick root"
+            }
+          ]
+        }
+      ]
+    },
+    "19": {
+      "label": "9v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Branched upright herb; lower leaves lanceolate with toothed margins, upper leaves deeply cut into narrow spreading segments. Long stalks carry flat five-petalled flowers, mostly blue, two of them with the lower petals yellow; roots are fibrous.",
+          "candidates": [
+            {
+              "name": "Viola (pansy)",
+              "confidence": "med",
+              "basis": "five-petalled flat flowers in blue with yellow lower petals on long stalks; deeply cut leafy structures along stem"
+            }
+          ]
+        }
+      ]
+    },
+    "20": {
+      "label": "10r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "other",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Stem with paired broad ovate leaves with wavy crenate edges, some painted green and some olive-brown; near the top a few small leaves, then a thin stalk arching over to hang a striped pale bud or pod above a blue many-rayed flower with a yellow dotted oval centre. The root is a horizontal bar ending in two red oval tubers.",
+          "candidates": []
+        }
+      ]
+    },
+    "21": {
+      "label": "10v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "A stem with broad drooping wavy leaves running down both sides, forking at the top into two arching stalks with knobbly joints, each ending in a nodding dark-blue lobed bell-like flower. The root is a tan swollen mass with a spray of roots trailing to the right.",
+          "candidates": [
+            {
+              "name": "Symphytum (comfrey)",
+              "confidence": "low",
+              "basis": "nodding blue bell-like flowers on curved stalks, broad leaves running down the stem, thick root"
+            }
+          ]
+        }
+      ]
+    },
+    "22": {
+      "label": "11r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "uncertain",
+          "leaf_shape": "other",
+          "leaf_arrangement": "unclear",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Three pale stalks rising from three hairy, scaly brown root sections join into a single dense dome of small overlapping scalloped leaves, painted in mixed greens, dotted with many small blue three-lobed flowers. Two small rounded green leaves hang between the stalks; the roots spread out sideways with jagged toothed edges.",
+          "candidates": []
+        }
+      ]
+    },
+    "23": {
+      "label": "11v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "shrub_tree",
+          "leaf_shape": "other",
+          "leaf_arrangement": "unclear",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A tall bare stalk, lined with red, supports a large rounded-conical crown built of overlapping scale-like leaves painted alternately green and brown. A small blue tufted flower with pale scalloped tips sits at the apex; the base is a pale collar of cut stumps with long wavy red-lined rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "24": {
+      "label": "13r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "rosette",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "basal",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "white_unpainted",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Large rounded leaves with finely toothed margins and radial notches, partly painted olive-brown, rise on stalks from the crown of a big red-brown twisted tuber topped by a bundle of cut stumps. A central stalk carries a compact cluster of small knobbed white heads set among blue-edged bracts.",
+          "candidates": []
+        }
+      ]
+    },
+    "25": {
+      "label": "13v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "other",
+          "leaf_arrangement": "unclear",
+          "inflorescence": "other",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Two pale stalks rise from one small brown tuber with fibrous roots, each ending in a long cone-like mass of overlapping scale leaves painted green and brown. The left cone is topped by three dark-blue oblong buds with curled white filaments; the right stalk continues upward to a second, smaller scaly cone.",
+          "candidates": []
+        }
+      ]
+    },
+    "26": {
+      "label": "14r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "red",
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "A red stem bears two tiers of long pointed lanceolate leaves on red stalks, radiating in tufts. At the top a single dark green-blue ovoid head is crowned by a small red many-petalled flower; the base is a pale split stump set on a horizontal ring-shaped, segmented tan root.",
+          "candidates": []
+        }
+      ]
+    },
+    "27": {
+      "label": "14v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "basal",
+          "inflorescence": "other",
+          "flower_colours": [
+            "white_unpainted",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "Two very large lanceolate leaves with sharp saw-tooth margins flank a central stalk. The stalk and two side stems lying over the leaves carry curled, scroll-like pale heads with beaded dotted rims and tiny blue dots; the root is a red-brown branched woody mass whose arms end in cut faces.",
+          "candidates": []
+        }
+      ]
+    },
+    "28": {
+      "label": "15r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "other",
+          "root": "taproot",
+          "style": "composite_fantastic",
+          "description": "Stem with alternate pinnately lobed leaves whose lower tips end in hanging strings of pale yellowish teardrop-shaped beads. Above, the stem forks into two pale blue-grey oblong capsule-like heads with pointed bracts; one is topped by a spiky starburst flower with a yellow-brown oval centre. The root is a red crown-shaped base with a horizontal red runner.",
+          "candidates": []
+        }
+      ]
+    },
+    "29": {
+      "label": "15v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Three large broad ovate leaves with curled drawn-out tips spread in a trefoil around a tall pale stalk. The stalk ends in a ribbed oval sheath from which a long coiling, curving stem emerges bearing a row of small yellowish drop-shaped florets; roots are a few spreading tan strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "30": {
+      "label": "16r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "naturalistic",
+          "description": "Erect stem with long-stalked leaves that are palmately divided into 5 to 9 narrow, finely serrate leaflets. The top is a branched cluster of dense curving spikes of small red-and-white chequered flowers mixed with small green leaflets; the root is a thick tan stock with hairy finger-like branches.",
+          "candidates": [
+            {
+              "name": "Cannabis (hemp)",
+              "confidence": "med",
+              "basis": "palmately compound leaves with 5-9 narrow serrate leaflets on long stalks and dense terminal flower clusters with small leaflets"
+            }
+          ]
+        }
+      ]
+    },
+    "31": {
+      "label": "16v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "none_visible",
+          "leaf_arrangement": "unclear",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "red",
+            "blue",
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Several bare stalks rise from a tan sheath-like root block. Four carry large red heads with many wavy pointed rays around a white feathery leaf-like centre; the tallest carries a large blue flower of four or five deeply fringed petals around a yellow dotted oval centre. No ordinary foliage leaves are drawn.",
+          "candidates": []
+        }
+      ]
+    },
+    "32": {
+      "label": "17r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "strap_tongue",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A straight stem with long narrow strap-like leaves spreading almost horizontally in alternate rows. At the top three stalks end in green cups holding dark blue-black heads fringed with pale petal tips; the fibrous root bears two red eye-shaped marks.",
+          "candidates": []
+        }
+      ]
+    },
+    "33": {
+      "label": "17v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "climber_vine",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "berry",
+          "root": "bulb_tuber",
+          "style": "naturalistic",
+          "description": "Stem with alternate ovate pointed leaves, each with a small hooked lobe or tooth near the base. The top arches over the page as a long stem bearing many short dense spikes of small red-centred berries or flowers, ending in a coiling tendril; the root is a chain of hairy tan swollen sections.",
+          "candidates": []
+        }
+      ]
+    },
+    "34": {
+      "label": "18r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Erect stout stem with alternate oblong to spatulate smooth-edged leaves, clustered near the top. It ends in one large flower of dark blue petal segments around a red dotted centre sitting in a cup of pale bracts; three smaller pale buds with red tips sit in upper leaf axils. Roots are fibrous.",
+          "candidates": []
+        }
+      ]
+    },
+    "35": {
+      "label": "18v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted",
+            "red"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Branched stem bearing rounded leaves with blunt finger-like lobes, plus one small teardrop leaf. A single large terminal head has an involucre of overlapping scales, a fringed rim and a flat dotted disc with a small cluster of red dots at its centre; the root is a tan tuber continuing as a long horizontal frilled runner ending in a tail.",
+          "candidates": []
+        }
+      ]
+    },
+    "36": {
+      "label": "19r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "composite_fantastic",
+          "description": "Stem rising from a funnel-shaped cup above a tangled fibrous root; two large arching comb-like (pectinate) lower leaves, narrower toothed lanceolate upper leaves on side branches, small blue grape-like clusters on short branchlets, and a large blue four-lobed flower on a leafy green base at the top.",
+          "candidates": []
+        }
+      ]
+    },
+    "37": {
+      "label": "19v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "capsule",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Tall pale stem from a red truncated root block with tentacle-like roots, carrying two dense tufts of spiky green foliage; three long stalks at the top end in small white rounded capsule-like bodies crowned with blue.",
+          "candidates": []
+        }
+      ]
+    },
+    "38": {
+      "label": "20r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue",
+            "red"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Many stems from a fibrous root, each with pinnate leaves of many small oval paired leaflets, some leaflets painted or outlined red; the stem tips end in loose racemes of small blue buds.",
+          "candidates": [
+            {
+              "name": "Astragalus / Vicia (legume, milk-vetch or vetch type)",
+              "confidence": "low",
+              "basis": "pinnate leaves with many small paired oval leaflets and terminal racemes of small blue flowers"
+            }
+          ]
+        }
+      ]
+    },
+    "39": {
+      "label": "20v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_branched",
+          "leaf_shape": "linear_grass",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "other",
+          "style": "stylised",
+          "description": "Branched green stem with bundles of long narrow grass-like leaves at the nodes; nine flower heads with fringed spiky bract cups (involucres) topped by blue florets, one nodding; root cut off by the page edge at the bottom.",
+          "candidates": [
+            {
+              "name": "Centaurea (cornflower/knapweed)",
+              "confidence": "low",
+              "basis": "blue florets emerging from a cup of fringed spiky bracts, narrow linear leaves"
+            }
+          ]
+        }
+      ]
+    },
+    "40": {
+      "label": "21r",
+      "plants": [
+        {
+          "where": "bottom",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "A low mound of foliage from which many slender stems radiate in all directions, each lined with small oval leaves and small yellow-brown coiled flower clusters in the leaf axils; thin fibrous root.",
+          "candidates": [
+            {
+              "name": "Polygonum aviculare (knotgrass)",
+              "confidence": "low",
+              "basis": "many radiating prostrate stems with small oval leaves and tiny axillary flower clusters"
+            }
+          ]
+        }
+      ]
+    },
+    "41": {
+      "label": "21v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "blue",
+            "red"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Straight stem from a small brown knotted root lump, with six leaves made of stacked crescent-shaped leaflets; a branched panicle at the top of tubular blue flowers with red-tipped lobes.",
+          "candidates": []
+        }
+      ]
+    },
+    "42": {
+      "label": "22r",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "red",
+            "blue"
+          ],
+          "fruit": "other",
+          "root": "fibrous",
+          "style": "composite_fantastic",
+          "description": "Several pale stems bundled together over a red spreading fibrous root, with rounded leaves having a scalloped, folded-back edge; above, a fan of many red bead-like spikes and three dark blue rounded heads on curved stalks at the top.",
+          "candidates": []
+        }
+      ]
+    },
+    "43": {
+      "label": "22v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "yellow_brown",
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Stem with paired, fan-like leaves built from stacked scalloped strips ending in a large rounded green blade; a large tulip-shaped terminal flower with yellow and blue lobes; beneath, a pale fluted crown over a long horizontal red-brown thorny rhizome with ring-like nodes.",
+          "candidates": []
+        }
+      ]
+    },
+    "44": {
+      "label": "23r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Two leafy stems rising from cup-like bases on a horizontal log-like rhizome drawn with cut ring ends and many small roots; hand-shaped palmately lobed leaves throughout, and small clusters of five- to six-petalled blue flowers with white centres at each stem tip.",
+          "candidates": []
+        }
+      ]
+    },
+    "45": {
+      "label": "23v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "naturalistic",
+          "description": "Pale stem with three clumps of broad ovate leaves with fringed or hairy margins, some painted olive-brown; a large star-shaped flower with six narrow blue petals around a central disc at the top and two smaller similar flowers on side clumps; red branched root.",
+          "candidates": [
+            {
+              "name": "Borago (borage)",
+              "confidence": "low",
+              "basis": "blue star-shaped flowers with narrow pointed petals and broad leaves with hairy-looking margins"
+            }
+          ]
+        }
+      ]
+    },
+    "46": {
+      "label": "24r",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_branched",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "composite_fantastic",
+          "description": "Two stems twisted together at the base over pale wavy roots, bearing many small irregularly lobed club-shaped leaves; each stem ends in a large green hooded leaf beside an unpainted many-rayed daisy-like flower with an elongated brownish centre.",
+          "candidates": []
+        }
+      ]
+    },
+    "47": {
+      "label": "24v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Stem with round leaves that each taper into a long curved tail (comma-shaped); five stalks at the top end in pale bulbous calyces bearing fringed blue flowers; root of several spindle-shaped tuber-like segments.",
+          "candidates": []
+        }
+      ]
+    },
+    "48": {
+      "label": "25r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "other",
+          "flower_colours": [
+            "red"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "naturalistic",
+          "description": "Single upright stem with opposite ovate finely toothed leaves and a crown of leaves at the top; small red paired buds or flowers sit at the leaf nodes; thin red root with side branches.",
+          "candidates": [
+            {
+              "name": "Lamium or a similar mint-family herb",
+              "confidence": "low",
+              "basis": "opposite ovate toothed leaves on a square-looking upright stem with small axillary flowers at the nodes"
+            }
+          ]
+        }
+      ]
+    },
+    "49": {
+      "label": "25v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "rosette",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "basal",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A large star-shaped rosette of long lanceolate pointed leaves on a short stem above a reddish fibrous root mass; a small dragon-like creature is drawn at lower right on a green strip.",
+          "candidates": []
+        }
+      ]
+    },
+    "50": {
+      "label": "26r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Stem forking into two, with roundish leaves on petioles whose margins carry small notches; each fork ends in a loose raceme of small blue rounded flowers or buds; red root splitting into a few long strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "51": {
+      "label": "26v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Stem with four large curving fronds bearing rows of rounded leaflets on short stalks; at the top a cluster of white dotted round heads with blue bases on short stalks; long red wandering roots.",
+          "candidates": []
+        }
+      ]
+    },
+    "52": {
+      "label": "27r",
+      "plants": [
+        {
+          "where": "centre (main plant)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Long bare stem from a fibrous root, ending in a cluster of three to four large broad lanceolate leaves with fine veins; above them a short shoot with small pinnate leaflets and two dark blue-grey cup flowers with fringed rims.",
+          "candidates": []
+        },
+        {
+          "where": "lower right",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Small separate plant: a thin forked stalk carrying three round green leaves (one with a small knob), over a brownish fibrous root.",
+          "candidates": []
+        }
+      ]
+    },
+    "53": {
+      "label": "27v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "red",
+            "white_unpainted",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Branched stem with toothed lanceolate to ovate leaves; long stalks end in unpainted heads of fine radiating lines around a red centre (puff-like), plus two pairs of small blue curled bud-like structures; root a lumpy stylised block with brown patches.",
+          "candidates": []
+        }
+      ]
+    },
+    "54": {
+      "label": "28r",
+      "plants": [
+        {
+          "where": "centre",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "yellow_brown",
+            "red"
+          ],
+          "fruit": "cone_like",
+          "root": "stylised_block",
+          "style": "composite_fantastic",
+          "description": "Thin pinkish stem through a collar of broad leaves with curled hooked tips (one small green bud in a notch); above, two cylindrical ring-banded cone-like bodies on the stem, the top one capped with a yellow hood and red spot; red knotted root with curling tentacles.",
+          "candidates": []
+        }
+      ]
+    },
+    "55": {
+      "label": "28v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Stout green stem with one pair of opposite lanceolate leaves, topped by a wide ring of about fifteen small curved lanceolate leaves on thin stalks arranged like a wheel; pale cross-hatched bulb-like base with tapering roots.",
+          "candidates": []
+        }
+      ]
+    },
+    "56": {
+      "label": "29r",
+      "plants": [
+        {
+          "where": "centre",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "red"
+          ],
+          "fruit": "berry",
+          "root": "other",
+          "style": "stylised",
+          "description": "Stem with stacked pairs of broad crescent-shaped leaves with small spines on the edges, shaded green, blue and brown; above, a tall cone-like structure with a hairy base bearing five red round bodies and a ringed upper part capped red; root only outlined as spreading lines.",
+          "candidates": []
+        }
+      ]
+    },
+    "57": {
+      "label": "29v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_branched",
+          "leaf_shape": "dissected_fine",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Stem with one pair of large arching comb-like deeply divided leaves; long branches above carry green ovoid heads with spiky bract tips, the topmost opening into blue florets; horizontal grey-brown rhizome with comb-like projections.",
+          "candidates": [
+            {
+              "name": "thistle (Carduus/Cirsium type)",
+              "confidence": "low",
+              "basis": "ovoid green bracted heads with spiky tips, one opening into blue florets, and deeply divided leaves"
+            }
+          ]
+        }
+      ]
+    },
+    "58": {
+      "label": "30r",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Slender stem from a fibrous root with fan-like groups of broad lanceolate leaves with lengthwise veins; the stem arches at the top into a one-sided raceme of pendant cup or bell flowers filled with blue and fringed at the rim.",
+          "candidates": [
+            {
+              "name": "Convallaria (lily of the valley)",
+              "confidence": "low",
+              "basis": "broad lanceolate leaves with parallel veins and an arching one-sided raceme of pendant bell flowers"
+            }
+          ]
+        }
+      ]
+    },
+    "59": {
+      "label": "30v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "yellow_brown"
+          ],
+          "fruit": "berry",
+          "root": "rhizome",
+          "style": "naturalistic",
+          "description": "Straight stem with three pairs of ovate sharply toothed leaves painted brown-olive; above, four curving branchlets bear rows of small round yellow-brown bodies on short stalks; root a long horizontal wavy brown mass.",
+          "candidates": []
+        }
+      ]
+    },
+    "60": {
+      "label": "31r",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "naturalistic",
+          "description": "Stout green stem with large broad ovate leaves on the lower left side; upper stem has side branches with leafy bracts, each ending in a daisy-like head with a dotted disc and pale or yellow-brown rays, more heads clustered at the top; long thick red horizontal root with many branching rootlets.",
+          "candidates": [
+            {
+              "name": "Inula (elecampane type)",
+              "confidence": "low",
+              "basis": "large broad lower leaves on a tall stem with several yellowish daisy-like heads on bracted branches"
+            }
+          ]
+        }
+      ]
+    },
+    "61": {
+      "label": "31v",
+      "plants": [
+        {
+          "where": "centre",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "composite_fantastic",
+          "description": "Stem from long pale fibrous roots; two left branches end in lanceolate leafy bracts holding dark blue cup-shaped flowers, the centre carries a dense round head of tiny circles on many fine rays (umbel-like), and to the right is a block of zigzag pointed green foliage with a brown lower band.",
+          "candidates": []
+        }
+      ]
+    },
+    "62": {
+      "label": "32r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue",
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "naturalistic",
+          "description": "Branched herb with opposite ovate leaves; branches end in dense cylindrical heads of small blue-and-white flowers, each topped by a small yellow cross-shaped tuft; root drawn as a rectangular block with green horizontal stripes.",
+          "candidates": [
+            {
+              "name": "Prunella (self-heal) or similar mint-family herb",
+              "confidence": "low",
+              "basis": "opposite ovate leaves and dense terminal heads of small blue flowers"
+            }
+          ]
+        }
+      ]
+    },
+    "63": {
+      "label": "32v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Green stem with many star-shaped five- to seven-pointed leaves on side stalks; three large dark blue trumpet flowers with white tubular bases and protruding stamens, plus small white bell buds on the upper stem; thick pale tapering root with brown crown and rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "64": {
+      "label": "33r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "green",
+            "white_unpainted"
+          ],
+          "fruit": "capsule",
+          "root": "zoomorphic_or_figurative",
+          "style": "composite_fantastic",
+          "description": "Branched stem with pointed ovate-lanceolate leaves that have odd hooked lobes near the base; three stalks end in large inflated, veined and dotted capsule-like bodies topped by a ring of green petal-like segments around a disc of small structures; horizontal orange root ending in two drawn animal-like heads.",
+          "candidates": [
+            {
+              "name": "Papaver (poppy capsule)",
+              "confidence": "low",
+              "basis": "large ribbed ovoid capsule topped by a flat radiating disc"
+            }
+          ]
+        }
+      ]
+    },
+    "65": {
+      "label": "33v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "composite_fantastic",
+          "description": "Two long slender stalks carry huge oval flower heads with a yellow scale-patterned centre ringed by blue heart-shaped rays; below, star-shaped clumps of spiky-lobed leaves in two greens; branched root with three brown round discs bearing projecting tubes.",
+          "candidates": [
+            {
+              "name": "Helianthus (sunflower-type composite head)",
+              "confidence": "low",
+              "basis": "very large disc head with scale/seed-patterned centre ringed by ray florets; blue ray colour and leaves do not match"
+            }
+          ]
+        }
+      ]
+    },
+    "66": {
+      "label": "34r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "green",
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Pale stem with broad leaves on long stalks whose edges are cut into long pointed teeth; three flower heads (one nodding) each a cup of green fringed bracts holding a pale oval body marked with blue; large pinkish-red root fanning out into many strap-like strands, with an oval opening at the stem base.",
+          "candidates": []
+        }
+      ]
+    },
+    "67": {
+      "label": "34v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "shrub_tree",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "other",
+          "root": "zoomorphic_or_figurative",
+          "style": "composite_fantastic",
+          "description": "Tree-like plant with horizontal branches hung with many round green or brown bodies each seated in a hatched cup; three unpainted cross-hatched bracted heads (cone- or thistle-like) at the top; a massive orange root sprawls sideways like an animal body, ending at right in a snake-like head.",
+          "candidates": []
+        }
+      ]
+    },
+    "68": {
+      "label": "35r",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "unclear",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "red"
+          ],
+          "fruit": "none",
+          "root": "other",
+          "style": "composite_fantastic",
+          "description": "Red-streaked stalk carrying one huge goblet-shaped olive-brown structure with a fringed green upper edge; from its top rises a single flower with curled blue petals around a red-striped centre on a pink stalk; the base splits into two flat pink leaf-like root lobes.",
+          "candidates": []
+        }
+      ]
+    },
+    "69": {
+      "label": "35v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "climber_vine",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "blue",
+            "red"
+          ],
+          "fruit": "berry",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Tall straight central stem with two thin pale stems twining around it, topped by a dense crown of wavy-lobed green foliage, with two separate oak-like lobed leaves lower down. Many small clusters of 3-6 round blue-green beads (one cluster red-brown) hang on curved stalks; roots are a long horizontal brown mass with clawed branches.",
+          "candidates": [
+            {
+              "name": "Vitis (grapevine)",
+              "confidence": "low",
+              "basis": "twining stems, lobed leaves and hanging clusters of small round berries"
+            }
+          ]
+        }
+      ]
+    },
+    "70": {
+      "label": "36r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "capsule",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Many palmately lobed leaves with crisped margins on long petioles (two painted yellow-brown, rest green) rising from a rounded crown; thin tall stalks carry pale dotted ovoid capsule-like bodies each tipped by a tiny blue-and-yellow flower. The root is a flat-topped tuber with many claw-like curved roots.",
+          "candidates": [
+            {
+              "name": "Geranium",
+              "confidence": "low",
+              "basis": "palmately lobed long-petioled leaves and small flowers on slender stalks above them"
+            }
+          ]
+        }
+      ]
+    },
+    "71": {
+      "label": "36v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "yellow_brown"
+          ],
+          "fruit": "cone_like",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Erect stem with alternate leaves each divided palmately into 7-10 narrow strap-like leaflets radiating from a point. Brown scaly catkin-like spikes droop at the top and from upper leaf axils; root is a branched brown taproot with many lateral roots.",
+          "candidates": [
+            {
+              "name": "Lupinus",
+              "confidence": "low",
+              "basis": "palmately compound leaves with narrow radiating leaflets on an erect stem"
+            }
+          ]
+        }
+      ]
+    },
+    "72": {
+      "label": "37r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "berry",
+          "root": "fibrous",
+          "style": "naturalistic",
+          "description": "Upright stem with many drooping lanceolate leaves along its length; top branches into a loose panicle of seven globular heads made of small round red-and-white beads (flowers or berries). Root is a small brown knob with spreading fibrous roots.",
+          "candidates": [
+            {
+              "name": "Persicaria (knotweed)",
+              "confidence": "low",
+              "basis": "erect stem with lanceolate drooping leaves and dense heads of small reddish flowers"
+            }
+          ]
+        }
+      ]
+    },
+    "73": {
+      "label": "37v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "capsule",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Single stem with paired broad crescent-shaped leaves with finely toothed edges, larger and rounder toward the base. Three dark blue ovoid heads on short stalks at the top, each tipped with a small red-and-white crown; root is a large brown forked taproot below a ringed collar.",
+          "candidates": []
+        }
+      ]
+    },
+    "74": {
+      "label": "38r",
+      "plants": [
+        {
+          "where": "whole page (left)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "basal",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A single enormous feather- or arrowhead-shaped green leaf with saw-toothed spiny margins and several white comma-shaped marks, on a reddish stalk. Two short side stalks near the base end in small pale cup-shaped flowers with yellowish rims; roots are thin reddish fibrous strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "75": {
+      "label": "38v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "shrub_tree",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "A tall bare reddish-striped stem carries a dense columnar mass of overlapping diamond/triangular leaves painted green, pale green and brown, with one blue many-rayed flower at the top. The root is a small two-armed brown curl.",
+          "candidates": [
+            {
+              "name": "Cichorium (chicory)",
+              "confidence": "low",
+              "basis": "only the blue flower with many narrow rays; the foliage does not match"
+            }
+          ]
+        }
+      ]
+    },
+    "76": {
+      "label": "39r",
+      "plants": [
+        {
+          "where": "whole page (row of shoots on one root)",
+          "habit": "rosette",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "basal",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue",
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "About ten leafy shoots, each with a few broad lanceolate dark-dotted leaves, rise in a row from one oblong slab-like root with many hanging roots. One taller shoot ends in a large dark blue tubular flower topped by a small yellow-and-white daisy-like corolla.",
+          "candidates": []
+        }
+      ]
+    },
+    "77": {
+      "label": "39v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Short stem with long oblong leaves whose margins have rounded lobes curled over to show pale undersides. Two long stalks each bear a dense head of small blue-and-white star/daisy flowers on pedicels from one point; root is a collared trunk spreading into streaked brown roots.",
+          "candidates": []
+        }
+      ]
+    },
+    "78": {
+      "label": "40r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "other",
+          "root": "fibrous",
+          "style": "composite_fantastic",
+          "description": "A forked stem rejoins into a spindle-shaped striated vase with a green banded collar, topped by a large blue many-petalled flower with a dotted white centre. Leaves are fan-shaped with many long finger-like lobes on side branches; roots are long thin fibrous strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "79": {
+      "label": "40v",
+      "plants": [
+        {
+          "where": "right",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "red",
+            "blue",
+            "green",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Tall stem with two large fan-shaped leaves with jagged edges, ending in a huge head: a red cone-shaped receptacle streaked with white scale marks, topped by a broad disc ringed with blue, green and white petals and curly filaments. Root is a cluster of round brown tubers.",
+          "candidates": []
+        },
+        {
+          "where": "left",
+          "habit": "rosette",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "basal",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Three fan-shaped leaves with jagged upper edges on short petioles rising from a cluster of rounded brown tubers. No flower.",
+          "candidates": []
+        }
+      ]
+    },
+    "80": {
+      "label": "41r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "cone_like",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Erect stem with alternate fan- or wedge-shaped leaves streaked green and white, their tips cut into frilly curled lobes. At the top is a pointed cone-like bud with fringed scales; root is a two-lobed brownish taproot with fine rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "81": {
+      "label": "41v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "rosette",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "basal",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Several deeply pinnatifid leaves with crisped, toothed lobes on long petioles from a root crown, and a broad dome of many tiny blue flowers on fine pedicels radiating from one point. Root is two large dark red spindle-shaped tubers twisted together at the neck.",
+          "candidates": []
+        }
+      ]
+    },
+    "82": {
+      "label": "42r",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "basal",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "A long thin stalk bears one large pointed ovate leaf with pale veins at the top; a second shoot from the same root carries three red rounded-lobed leaflets in a trefoil. Root is a long horizontal pale rhizome with branching rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "83": {
+      "label": "42v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "A thin stem carries a cluster of about six large elliptic leaves from one point midway up, then a bare stalk ending in a pale yellow spiky star-shaped flower with a dark central eye. Roots are three thin spreading brown strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "84": {
+      "label": "43r",
+      "plants": [
+        {
+          "where": "whole lower page (row of plants)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "About nine blue-lined stems rise from one long shared root mass with dense hanging brown roots, each ending in a dome of small overlapping crescent leaves that merge into a continuous canopy. Above it small flower heads with white petals and yellow dotted discs sit on bulbous sepalled receptacles.",
+          "candidates": []
+        }
+      ]
+    },
+    "85": {
+      "label": "43v",
+      "plants": [
+        {
+          "where": "left",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "Erect stem with tufts of 3-4 narrow lanceolate leaves at intervals, topped by a single dotted flower head in green sepals. Root is a sinuous brown coiled snake-like form with bristles.",
+          "candidates": []
+        },
+        {
+          "where": "right",
+          "habit": "herb_branched",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Many stalks from a large pale fibrous root bear hooked, curled crescent-shaped leaves; branched stems end in small elongated spikes with blue dots and hair-like projections. Roots are a loose pale fibrous mass.",
+          "candidates": []
+        }
+      ]
+    },
+    "86": {
+      "label": "44r",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "strap_tongue",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "A thick red-patterned stem carries one umbrella-like whorl of long spoon-shaped leaves painted green and dark blue, and above it a short stalk with a single tulip-like flower of white-yellow petals in green sepals. Root is a long curving reddish rhizome with claw-like rootlets, somewhat animal-like.",
+          "candidates": []
+        }
+      ]
+    },
+    "87": {
+      "label": "44v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "shrub_tree",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "basal",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "capsule",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "A thick brown trunk with knobbed leaf scars at its top bears a crown of about eight oblong leaves with crisped, lobed margins. Two red-veined ovoid buds or capsules with dotted crowns stand on a red stalk; the trunk splits into two thick root arms.",
+          "candidates": []
+        }
+      ]
+    },
+    "88": {
+      "label": "45r",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Three blue-lined stems from a stylised segmented horn-shaped reddish root, with drooping triangular pointed leaves (green and brown) on short knobbed petioles. Stems end in curving stalks bearing comb-like one-sided sprays of small blue flowers.",
+          "candidates": []
+        }
+      ]
+    },
+    "89": {
+      "label": "45v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Three stems rise from a trefoil-shaped crown on a long horizontal brown rhizome marked with red-and-white ring knots. Stems bear alternate narrow oblong leaves with crenate margins (green and some brownish) and end in short racemes of dark blue rounded flowers or buds.",
+          "candidates": []
+        }
+      ]
+    },
+    "90": {
+      "label": "46r",
+      "plants": [
+        {
+          "where": "whole lower page",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted",
+            "yellow_brown",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Three pale stems on a long horizontal block root with many fine pendant roots; side branches bear stacked drooping lanceolate green leaves. Each stem ends in a pair of flower heads with white petals, yellow dotted discs and green sepals.",
+          "candidates": []
+        }
+      ]
+    },
+    "91": {
+      "label": "46v",
+      "plants": [
+        {
+          "where": "whole page (left)",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Stem with two large lanceolate leaves with coarsely serrated margins, branching above into a loose cyme of about nine flower heads, some nodding, each with a yellow dotted disc, white rays and a blue cup of bracts. Root is a radiating tuft of brownish fibrous roots with two red curved marks at the crown.",
+          "candidates": []
+        }
+      ]
+    },
+    "92": {
+      "label": "47r",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "rosette",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "basal",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "A large mass of overlapping rounded scalloped leaves on a short stalk, with a second smaller rounded leaf mass held up on a long wavy petiole. Root is a small red ovoid tuber with fine rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "93": {
+      "label": "47v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "naturalistic",
+          "description": "Thick stem with about six large smooth ovate leaves, and three long slender stalks each ending in a blue six-petalled star-shaped flower with a brown centre. Root is a thick brown crown with five spreading arms and small pink tufts at the collar.",
+          "candidates": [
+            {
+              "name": "Borago (borage)",
+              "confidence": "low",
+              "basis": "blue star-shaped flowers with a dark centre held above broad ovate leaves"
+            }
+          ]
+        }
+      ]
+    },
+    "94": {
+      "label": "48r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "other",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Central stem with alternate branches ending in rounded green leaf bases with long finger-like projections, like small claws or tassels. At the top are three pale ovoid dotted heads with scalloped edges; roots are pale thin fibrous strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "95": {
+      "label": "48v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Bushy branched plant with many small oak-like pinnatifid leaves. Two long bare stalks rise above, each ending in a pair of cup-shaped flowers, blue below with yellow tops, set in narrow green bracts; roots are thin pale branching strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "96": {
+      "label": "49r",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "red",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "Pale central stem with long wavy side branches; two large rounded scalloped leaf masses (one on a long curving stalk), many small red bell-shaped flowers hanging along the wavy branches, and three terminal flowers with a red tube and a fringed blue-black corolla. The root is a looping brown horizontal mass with two pale worm- or snake-like figures with heads beside it.",
+          "candidates": []
+        }
+      ]
+    },
+    "97": {
+      "label": "49v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "A long thin stem rises from an unpainted round tuber outlined with dotted scale marks and ends in a flower-like rosette of about eight large coiled, hooked leaves in green, olive and pale tones, some with small brown-and-blue crescent marks. A small blue star-shaped flower sits on a thin stalk at the top right.",
+          "candidates": []
+        }
+      ]
+    },
+    "98": {
+      "label": "50r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "basal",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Single stem bearing a huge head: an elliptical yellow eye-like disc ringed by blue heart-shaped segments and frilly white outer bracts with curly filaments. Two clusters of oval leaves with curled scalloped margins and blue central blotches spring from the lower stem; roots are branched brown strands.",
+          "candidates": []
+        }
+      ]
+    },
+    "99": {
+      "label": "50v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "white_unpainted",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Stem with broad rounded leaves on each side (drawn as overlapping layers), topped by four stalks merging into a dense dark blue head with curled bract tips around a white dotted dome and a small green-and-white inclusion. Root is a brown branched taproot with crinkled, wavy margins.",
+          "candidates": []
+        }
+      ]
+    },
+    "100": {
+      "label": "51r",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "red",
+            "yellow_brown",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "Pale stem with four oval leaves, each with a pale toothed midrib stripe and leg-like curved projections that make them look like beetles. The top splits into an umbel of six stalks ending in cups bearing many-petalled red and cream flowers; the root is two thick red-brown strands twisted around each other like crossed legs.",
+          "candidates": []
+        }
+      ]
+    },
+    "101": {
+      "label": "51v",
+      "plants": [
+        {
+          "where": "whole page (right)",
+          "habit": "herb_single_stem",
+          "leaf_shape": "strap_tongue",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "berry",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "Erect stem with long recurved strap-shaped leaves, finely toothed, that curl back in S-loops along the stem. A terminal raceme and two drooping lateral racemes carry many small dark-blue round berries or buds on curved pedicels; the root is a pale branched mass with spreading arms.",
+          "candidates": []
+        }
+      ]
+    },
+    "102": {
+      "label": "52r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "Main stem with tufts of broad lanceolate leaves whose tips split into several pale points, topped by one blue tufted flower sitting in a cup of narrow green bracts. A smaller side shoot with similar leaves rises from the left end of a red-brown root that forms a horizontal bar with a looped, knobbed central mass.",
+          "candidates": [
+            {
+              "name": "Centaurea cyanus (cornflower)",
+              "confidence": "low",
+              "basis": "single blue fringed flower head sitting on a cup of green bracts"
+            }
+          ]
+        }
+      ]
+    },
+    "103": {
+      "label": "52v",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "none_visible",
+          "flower_colours": [],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Single upright stem with about nine alternate leaves, each rolled into a rounded curl with spiny, hooked margins. Pale tan forked taproot with several thinner side roots; no flowers.",
+          "candidates": []
+        }
+      ]
+    },
+    "104": {
+      "label": "53r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "white_unpainted",
+            "red"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Uncoloured stem branching into a curving upper stalk with many small daisy-like heads (red-striped bracts, ring of white petals) and one very large head with an elongated dotted disc. Elongated leaves painted brown, ochre or green have comb-like spines along the margins; root is a geometric brown block shape.",
+          "candidates": [
+            {
+              "name": "Asteraceae (daisy family)",
+              "confidence": "low",
+              "basis": "radiate heads with a ring of ray petals around a dotted disc"
+            }
+          ]
+        }
+      ]
+    },
+    "105": {
+      "label": "53v",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "red",
+            "white_unpainted",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Single stem with opposite pairs of lanceolate, finely serrated leaves arranged in crossing X shapes. Top bears three radiate heads with red ray petals around a white dotted disc, held on blue bracts; root is a tan cylindrical stock ending in fibrous roots.",
+          "candidates": [
+            {
+              "name": "Asteraceae (daisy family)",
+              "confidence": "low",
+              "basis": "radiate heads with ray petals around a dotted central disc"
+            }
+          ]
+        }
+      ]
+    },
+    "106": {
+      "label": "54r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "red",
+            "green",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "other",
+          "style": "stylised",
+          "description": "Stem forking at top into two ovoid heads covered in overlapping scale-like bracts, each topped by a tuft of red-tipped florets. Side branches carry many ovate-lanceolate leaves with bristly, hairy margins; the base has a fringed green collar and spreads into several hairy leaf-like root lobes.",
+          "candidates": [
+            {
+              "name": "Centaurea (knapweed)",
+              "confidence": "low",
+              "basis": "ovoid involucre of overlapping scale bracts topped by a tuft of florets"
+            }
+          ]
+        }
+      ]
+    },
+    "107": {
+      "label": "54v",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "other",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Red stem with alternate lanceolate leaves, each with small curled tendril-like appendages at the base. The top arches over into a long drooping raceme of blue cup-shaped flowers or fruits with dotted open tops; root is a chain of brown bulbous tubers.",
+          "candidates": []
+        }
+      ]
+    },
+    "108": {
+      "label": "55r",
+      "plants": [
+        {
+          "where": "bottom two thirds",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "red",
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Three stems from one crown with alternate fan-shaped leaves cut into finger-like lobes. Each stem ends in a large red flask-shaped calyx or bud tipped by a small blue-and-white four-petalled flower; root is a tan bulb with many fibrous roots.",
+          "candidates": []
+        }
+      ]
+    },
+    "109": {
+      "label": "55v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "basal",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue",
+            "green"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "A dense cup of large overlapping pointed leaves surrounds a brown stalk ending in radiating rays that bear a grid of small blue and green square florets. Brown branched root, one branch drawn like an animal head with an eye.",
+          "candidates": []
+        }
+      ]
+    },
+    "110": {
+      "label": "56r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "composite_fantastic",
+          "description": "Uncoloured stem rising from a plaited, braided base. Two lower branches each end in a dark blue mass ringed by spiky green linear bracts; above them a stalk coils into a spiral bearing radiating blue lanceolate segments, and two dark blue funnel-shaped flowers hang from the stem.",
+          "candidates": []
+        }
+      ]
+    },
+    "111": {
+      "label": "56v",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "other",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Short stem opening into two tiers of broad fan-shaped green leaves with comb-like toothed edges. A large uncoloured, hatched, hood-like structure arches over the top right and ends in a small dotted head ringed with blue spikes; root is red-brown with curling arms.",
+          "candidates": []
+        }
+      ]
+    },
+    "112": {
+      "label": "57r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "palmate_lobed",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "naturalistic",
+          "description": "Bushy branched herb with many palmately lobed leaves with crenate edges. Blue funnel- or bell-shaped flowers sit at the top and at branch ends, some pale; root is a thick hairy tan rootstock with lateral branches.",
+          "candidates": [
+            {
+              "name": "Geranium (cranesbill)",
+              "confidence": "low",
+              "basis": "palmately lobed crenate leaves on a branched herb with blue-violet flowers"
+            }
+          ]
+        }
+      ]
+    },
+    "116": {
+      "label": "65r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "basal",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "naturalistic",
+          "description": "Long-stalked deeply lobed, crenate-edged leaves rise from a small brown crown, around a central stalk that branches into a loose umbel-like cluster of uncoloured star-shaped six-pointed flowers. The root is a set of thin strands each carrying a chain of spindle-shaped brown tubers.",
+          "candidates": [
+            {
+              "name": "Filipendula vulgaris (dropwort)",
+              "confidence": "low",
+              "basis": "spindle tubers strung along thin roots, lobed basal leaves, branched cluster of small white flowers"
+            },
+            {
+              "name": "Oenanthe (water dropwort)",
+              "confidence": "low",
+              "basis": "spindle-shaped root tubers with an umbel-like flower cluster"
+            }
+          ]
+        }
+      ]
+    },
+    "117": {
+      "label": "65v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "linear_grass",
+          "leaf_arrangement": "basal",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "green",
+            "blue"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Thick green stem forking into many slender branches ending in clusters of small round green heads with fringed rims; the central branch ends in a tufted head with a blue top. A few narrow linear leaves near the base curl over into hooks; root is a tan branched mass of fibrous roots.",
+          "candidates": []
+        }
+      ]
+    },
+    "119": {
+      "label": "66v",
+      "plants": [
+        {
+          "where": "bottom half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "other",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "bell_tubular",
+          "flower_colours": [
+            "blue",
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "taproot",
+          "style": "stylised",
+          "description": "Short stem with three large fan-shaped leaves drawn as stacked curved green bands, the central one largest. Two small funnel flowers with blue and yellowish lobes sit on side stalks; root is red-brown and forked, with faint uncoloured roots below.",
+          "candidates": []
+        }
+      ]
+    },
+    "158": {
+      "label": "87r",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "Stem with two dense tiers of rounded spatulate leaves clustered like rosettes. Above them a branching stalk bears three heads with scaly overlapping bracts topped by a tuft of blue-tipped florets; brown knotted root spreads into several arms.",
+          "candidates": [
+            {
+              "name": "Asteraceae (daisy family)",
+              "confidence": "low",
+              "basis": "scaly imbricate involucre topped by a tuft of florets"
+            }
+          ]
+        }
+      ]
+    },
+    "159": {
+      "label": "87v",
+      "plants": [
+        {
+          "where": "left",
+          "habit": "rosette",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "basal",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "Basal tuft of rounded spatulate leaves with one curved leafless stalk bearing a single uncoloured daisy-like flower head. The tan root is drawn like an animal head with an eye.",
+          "candidates": [
+            {
+              "name": "Bellis perennis (daisy)",
+              "confidence": "low",
+              "basis": "basal rosette of spatulate leaves with one leafless scape carrying a single white radiate head"
+            }
+          ]
+        },
+        {
+          "where": "right",
+          "habit": "rosette",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "basal",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "Rosette of long pinnatifid leaves with rounded lobes, from which two tall bare stalks each end in an umbel of many white cup-shaped flowers banded in red. Thick brown root branches into many tapering arms.",
+          "candidates": []
+        }
+      ]
+    },
+    "164": {
+      "label": "90r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_single_stem",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "green",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "branched_woody",
+          "style": "naturalistic",
+          "description": "Upright stem with alternate side branches, each carrying many small narrow-elliptic leaflets in two rows like pinnate leaves. Three terminal heads each sit on a small green bract cup and open into a brush-like tuft of fine pale-green florets; the brown root splits into many tapering branches.",
+          "candidates": [
+            {
+              "name": "Asteraceae (thistle-type head)",
+              "confidence": "low",
+              "basis": "brush-like tuft of florets emerging from a cup of bracts"
+            }
+          ]
+        }
+      ]
+    },
+    "165": {
+      "label": "90v",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "toothed_spiny",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "zoomorphic_or_figurative",
+          "style": "stylised",
+          "description": "Branched stem with many wedge- or triangle-shaped leaves with serrated tips, set in rows along the branches. Three long blue-streaked stalks each end in a star-shaped flower of dark blue rays tipped with small boxy uncoloured lobes; the tan root is drawn as an animal body with clawed feet.",
+          "candidates": []
+        }
+      ]
+    },
+    "166": {
+      "label": "93r",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "strap_tongue",
+          "leaf_arrangement": "opposite",
+          "inflorescence": "composite_head",
+          "flower_colours": [
+            "yellow_brown"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Single red-veined stem with about eight pairs of broad, curved, strap-like leaves arching outward. On top is one very large ochre conical head covered in small circles, with a fringe of fine bristles round its rim; thin red fibrous roots.",
+          "candidates": [
+            {
+              "name": "Helianthus annuus (sunflower)",
+              "confidence": "low",
+              "basis": "one very large head with a dotted seed-like surface and bristly fringe, on a single stem with broad leaves"
+            }
+          ]
+        }
+      ]
+    },
+    "167": {
+      "label": "93v",
+      "plants": [
+        {
+          "where": "right half",
+          "habit": "herb_single_stem",
+          "leaf_shape": "linear_grass",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "red"
+          ],
+          "fruit": "berry",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Uncoloured stem with six tufts of long, curling, wavy linear leaves (green with some brownish) radiating like starbursts. The top branches into three short racemes of red round berries; the base is a cup-shaped pinkish crown over four large flat lobed tubers.",
+          "candidates": []
+        }
+      ]
+    },
+    "168": {
+      "label": "94r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "basal",
+          "inflorescence": "umbel",
+          "flower_colours": [
+            "blue"
+          ],
+          "fruit": "berry",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "Five stalks from one crown carry paired fan- or wedge-shaped crenate segments, like fern fronds. The central stalk ends in an umbel of six dark blue round fruits with pale tips; the brown branched root has short spiky rootlets.",
+          "candidates": [
+            {
+              "name": "Asplenium (spleenwort-type fern)",
+              "confidence": "low",
+              "basis": "frond-like stalks with paired fan-shaped crenate segments (the blue fruits do not fit a fern)"
+            }
+          ]
+        }
+      ]
+    },
+    "169": {
+      "label": "94v+95r1+95r2",
+      "plants": [
+        {
+          "where": "left (f94v)",
+          "habit": "rosette",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "basal",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "blue",
+            "green",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "bulb_tuber",
+          "style": "stylised",
+          "description": "Fan-shaped tuft of many lanceolate leaves, some streaked blue, on a bundle of thin stalks, with one tall stalk carrying a green ovoid calyx under a dark radiate flower with a pale centre. Below are four stalked tubers (brown and dark), two with small white curl marks.",
+          "candidates": []
+        },
+        {
+          "where": "middle (f95r1)",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue",
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "fibrous",
+          "style": "stylised",
+          "description": "Several arching stems from one crown, densely set with small rounded leaves (some green, some outlines only). Stem tips droop into clusters of dark blue tubular buds ending in tiny red-and-white star-shaped flowers; root is a red-brown mass of fibrous roots.",
+          "candidates": []
+        },
+        {
+          "where": "right (f95r2)",
+          "habit": "herb_branched",
+          "leaf_shape": "lanceolate",
+          "leaf_arrangement": "basal",
+          "inflorescence": "single_terminal",
+          "flower_colours": [
+            "green"
+          ],
+          "fruit": "capsule",
+          "root": "stylised_block",
+          "style": "stylised",
+          "description": "Dense clump of upright lanceolate leaves growing out of a flat olive-green cushion or disc edged with red roots. Many slender stalks carry green ovoid capsule-like heads with pale flat caps, some erect and some nodding.",
+          "candidates": [
+            {
+              "name": "Papaver (poppy capsule)",
+              "confidence": "low",
+              "basis": "ovoid capsules with flattened disc-like caps on slender stalks, some nodding"
+            }
+          ]
+        }
+      ]
+    },
+    "170": {
+      "label": "95v (part)",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "ovate_round",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "white_unpainted"
+          ],
+          "fruit": "other",
+          "root": "branched_woody",
+          "style": "stylised",
+          "description": "Uncoloured stem with clusters of oblong green leaves whose margins carry small curled hairs. Above, two branches spread into an uncoloured panicle of many small round buds or fruits with tiny caps on short stalks; the red-brown root branches widely with comb-like rootlets.",
+          "candidates": []
+        }
+      ]
+    },
+    "171": {
+      "label": "95v",
+      "plants": [
+        {
+          "where": "bottom two thirds",
+          "habit": "herb_branched",
+          "leaf_shape": "pinnate_compound",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "spike_raceme",
+          "flower_colours": [
+            "blue",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Two leafy stems with deeply lobed, pinnatifid leaves with rounded lobes, flanked by arching stalks bearing long racemes of round blue flowers with pale centres and scalloped rims. The root is a long horizontal red-brown rhizome with tapering downward lobes.",
+          "candidates": []
+        }
+      ]
+    },
+    "172": {
+      "label": "96r",
+      "plants": [
+        {
+          "where": "whole page",
+          "habit": "herb_branched",
+          "leaf_shape": "linear_grass",
+          "leaf_arrangement": "whorled",
+          "inflorescence": "other",
+          "flower_colours": [
+            "blue",
+            "green",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "other",
+          "style": "composite_fantastic",
+          "description": "Pale stem with a dotted section and a ring-marked swelling, carrying many starburst tufts of curling linear green leaves. A tall stalk ends in a large green-and-blue hood or bract partly enclosing a pale ribbed, fringed structure; the tan root spreads into broad, hatched, leaf-like lobes.",
+          "candidates": []
+        }
+      ]
+    },
+    "173": {
+      "label": "96v",
+      "plants": [
+        {
+          "where": "right two thirds",
+          "habit": "herb_branched",
+          "leaf_shape": "cordate",
+          "leaf_arrangement": "alternate",
+          "inflorescence": "cluster_panicle",
+          "flower_colours": [
+            "red",
+            "white_unpainted"
+          ],
+          "fruit": "none",
+          "root": "rhizome",
+          "style": "stylised",
+          "description": "Three stems (one upright, two arching outward) with alternate arrowhead-shaped leaves on short stalks. Lower down hang clusters of small round white florets or berries with red centres; the root is a tan, hairy, elongated rootstock.",
+          "candidates": [
+            {
+              "name": "Fagopyrum (buckwheat)",
+              "confidence": "low",
+              "basis": "arrowhead-shaped leaves with dense clusters of small whitish-red flowers"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+12019	DECISION (2026-12-03, Casey): the cipher solver option is delegated to Gemini	SKIP:decision
+12027	AUDIT (2026-12-03): Gemini's Phase 35 registration (collab/gemini 6d5934b9). **Approved**, with thre	7
+12042	RESULT (2026-12-03): joint generator test v1 (`reports/census_joint.json`, census_joint.log)	0
+12062	PRE-REGISTERED (2026-12-03): joint generator test v2, Dhab2 with a feasible junction (`scripts/censu	0
+12068	RESULT (2026-12-03): joint generator test v2 (Dhab2, feasible junction). **Fit not reached on W3 and	0
+12093	CORRECTIONS (2026-12-03, advisor) to the joint test v2 reading, and a registered check	0
+12108	PRE-REGISTERED (2026-12-03): do prefix-length agreement and the junction survive conditioning on eac	1
+12122	RESULT (2026-12-03): conditional check. **Both dependencies survive conditioning on each other: pref	1
+12134	AUDIT (2026-12-03): Gemini's phase35_runner.py (collab/gemini 6b74e19b). OK	7
+12143	DECISION (2026-12-03, lead): Gemini Phase 35 budget raised to about 20 GPU-hours, registration uncha	SKIP:decision
+12149	PRE-REGISTERED (2026-12-03, Casey's question "I thought you just built the combined generator?"): jo	2
+12172	RESULT (2026-12-03): joint test v3, Dhab3 (habits acting together + exact local reuse). **Fit not re	2
+12193	PRE-REGISTERED (2026-12-03, Casey: "Go ahead with joint generator v4"): joint test v4, Dhab4 = v3 + 	3
+12219	RESULT (2026-12-03): joint test v4, Dhab4. **Fit not reached (W6, W5, W2); held out 2/5; W9 missed i	3
+12257	CORRECTION + CHECK (2026-12-03, after advisor review): joint test v4 interpretation	3
+12277	AUDIT (2026-12-04): Gemini Phase 35 Stage A/B gates. **PASS; Stage C (VMS) cleared** (source: Gemini	7
+12313	AUDIT (2026-12-04): Gemini Phase 35 Stage C (frozen verbose/homophonic solver on the VMS). **NOTHING	7
+12344	CORRECTION (2026-12-04, after advisor review): Phase 35 Stage C audit. The scope statement was too b	7
+12372	PRE-REGISTERED (2026-12-04, Casey: "Yes, do v5"): joint test v5, Dhab5 = real VMS word types + edge 	4
+12405	AUDIT (2026-12-04): GPT's nomenclator W9/coverage test (collab/gpt 79cf6f1c; registration 4b5804b1, 	8
+12434	RESULT (2026-12-04): joint test v5, Dhab5 (VMS word types + habits + avoidance + previous-word copy-	4
+12473	CORRECTION + REGISTERED CHECK (2026-12-04, after advisor review): joint v5 interpretation	5
+12491	RESULT (2026-12-04): v5 copy-rate check (`reports/census_joint5_rcheck.json`, .log). **Literal regis	5
+12517	AUDIT (2026-12-04): GPT nomenclator follow-up (collab/gpt 27c261a5; registration 26fb3861, implement	9
+12543	PRE-REGISTERED (2026-12-04, Casey: "Go on v6, but we need to see substantial improvement here"): joi	6
+12570	RESULT (2026-12-04): joint test v6, Dhab6 = Timm + neighbour habits. **Registered verdict: FAIL (RMS	6
+12612	AUDIT (2026-12-04): Gemini Phase 36 (closing the two Phase 35 audit gaps; calibration only). **Gap 1	10
+12638	PRE-REGISTERED (2026-12-04, before any rating or word comparison): image-to-text grounding, step 0 =	11
+12715	PRE-REGISTERED AMENDMENT (2026-12-04, before any word comparison): grounding, pharma half. Page-leve	12
+12753	PRE-REGISTERED (2026-12-04, Casey: "go ahead with the A/B transducer test"; before any A-vs-B number	13
+12824	PRE-REGISTERED (2026-12-04, before running): A/B slot transducer v2 (`scripts/ab_transducer2.py` -> 	13
+12885	SYNTHESIS (2026-12-04): review update after the consultation ladder (`reports/review_update_2026-12-	SKIP:decision
+12900	CORRECTION + PRE-REGISTERED (2026-12-04, advisor, before running): grounding pharma half on ZL (`scr	12
+12925	DESCRIPTIVE (2026-12-04, Casey: "change tack ... The A/B spelling types. How much is of each, in whi	14
+12965	PRE-REGISTERED (2026-12-04, before running; my judgement under the conductor's instruction): does B-	15
+13029	EXPLORATORY (2026-12-04, judgement call under the conductor's instruction): the "key-like" sign sequ	16
+13069	EXPLORATORY (2026-12-04, Casey: "Go looking for other potential numeric sequences") (`scripts/explor	17
+13088	EXTERNAL (2026-12-04, Casey asked "any insights here?"): voynich-text-examination.netlify.app	18
+13132	PRE-REGISTERED (2026-12-05, Casey: "Do both"; the numbers-as-words half): a quantity-slot detector o	19
+13173	RESULT (2026-12-05): layout tests (Gemini Phase 37, final 04cd2715; registration 539d4a9a) with GPT'	20,21
+13202	PRE-REGISTERED (2026-12-05, Casey: "Is there any evidence that the gallows glyphs are larger version	22
+13225	RESULT (2026-12-05): gallows as capitals or display forms of ordinary letters. **NO EVIDENCE by the 	22
+13256	DECISION (2026-12-05, Casey): "No outside experts." Review option 3 is closed. Content tests must us	SKIP:casey
+13257	QUESTION (2026-12-05, Casey): "Have you back-tested against the i-ching encryption methods, where a 	23
+13261	RESULT (2026-12-05): GPT heavy-null nomenclator solver (review option 2). **GATE FAILED; the VMS was	24
+13295	PRE-REGISTERED (2026-12-05, Casey: "go ahead with the i-run tally test"): are i-runs tally strokes? 	25
+13311	RESULT (2026-12-05): i-runs as tally strokes. **MIXED/UNDETERMINED by the registered rule; no counti	25
+13323	NOTE (2026-12-05, Casey: "i ching i thought was a standard method covered in the cryptonomicon?")	23
+13340	NOTE (2026-12-05, Casey: "Not Neal Stephenson's Cryptonomicon, the older one from like 1700")	23
+13356	PRE-REGISTERED (2026-12-05, Casey: "Try bacon's biliteral cypher... try zillions of variations"): Ba	26
+13446	DELEGATED (2026-12-05, Casey's idea): key-sophistication yardstick -> GPT (brief reports/briefs/gpt_	27
+13455	PRELIMINARY (2026-12-05): key-sophistication yardstick, GPT curves at 0b56d096 (unaudited; final wri	27
+13504	DIAGNOSTIC (2026-12-06, descriptive, not registered): how much of W9 comes from near-copies? (genera	28,29,30
+13768	PRE-REGISTERED (2026-12-06, before scoring any unseen cell): corrected neighbour yardstick, re-scori	31
+13827	RESULT (2026-12-06): corrected neighbour yardstick. **Registered outcome: NEITHER side matches, so t	31
+13922	PLAN (2026-12-06, descriptive; judgement under the conductor's instruction): why does the VMS have W	32
+13956	NEEDS CASEY (2026-12-06): the Gemini agent has stopped on an authentication error	SKIP:admin
+13962	CASEY (2026-12-06): "Do a and b"	SKIP:casey
+13966	PRE-REGISTERED (2026-12-06, before building): (a) the minimal glyph-stream + line-cache generator, "	33
+13999	RESULT (2026-12-06): (a) Dstream minimal generator. **Registered verdict MISS (0/5 seeds); Latin con	33

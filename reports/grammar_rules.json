@@ -1,0 +1,2081 @@
+{
+ "XW": [
+  {
+   "rule": "When the previous word ends in ‹-y›, for this word's first glyph: ‹q› more often",
+   "key": [
+    "XW1",
+    "0",
+    "y"
+   ],
+   "glyph": "q",
+   "weight": 0.45,
+   "n": 8841,
+   "rate": 0.284,
+   "expected": 0.156,
+   "ratio": 1.82,
+   "val_n": 1900,
+   "val_rate": 0.252,
+   "val_expected": 0.148,
+   "val_ratio": 1.71,
+   "holds": true,
+   "bits": 2167.8
+  },
+  {
+   "rule": "When the previous word ends in ‹-dy›, for this word's first glyph: ‹q› more often",
+   "key": [
+    "XW2",
+    "0",
+    "dy"
+   ],
+   "glyph": "q",
+   "weight": 0.58,
+   "n": 3963,
+   "rate": 0.364,
+   "expected": 0.156,
+   "ratio": 2.34,
+   "val_n": 846,
+   "val_rate": 0.304,
+   "val_expected": 0.148,
+   "val_ratio": 2.06,
+   "holds": true,
+   "bits": 1768.3
+  },
+  {
+   "rule": "In the first word of a line, for its first glyph: ‹c› less often",
+   "key": [
+    "XW",
+    "0",
+    "|"
+   ],
+   "glyph": "c",
+   "weight": -0.94,
+   "n": 2891,
+   "rate": 0.036,
+   "expected": 0.188,
+   "ratio": 0.19,
+   "val_n": 571,
+   "val_rate": 0.046,
+   "val_expected": 0.187,
+   "val_ratio": 0.24,
+   "holds": true,
+   "bits": 1301.8
+  },
+  {
+   "rule": "When the previous word ends in ‹-y›, for this word's first glyph: ‹a› less often",
+   "key": [
+    "XW1",
+    "0",
+    "y"
+   ],
+   "glyph": "a",
+   "weight": -1.01,
+   "n": 8841,
+   "rate": 0.008,
+   "expected": 0.05,
+   "ratio": 0.15,
+   "val_n": 1900,
+   "val_rate": 0.013,
+   "val_expected": 0.054,
+   "val_ratio": 0.24,
+   "holds": true,
+   "bits": 1191.5
+  },
+  {
+   "rule": "When the previous word ends in ‹-r›, for this word's first glyph: ‹a› more often",
+   "key": [
+    "XW1",
+    "0",
+    "r"
+   ],
+   "glyph": "a",
+   "weight": 0.91,
+   "n": 3345,
+   "rate": 0.181,
+   "expected": 0.05,
+   "ratio": 3.63,
+   "val_n": 648,
+   "val_rate": 0.185,
+   "val_expected": 0.054,
+   "val_ratio": 3.42,
+   "holds": true,
+   "bits": 1126.6
+  },
+  {
+   "rule": "When the previous word ends in ‹-y›, for this word's third glyph: the word ends less often",
+   "key": [
+    "XW1",
+    "2",
+    "y"
+   ],
+   "glyph": " ",
+   "weight": -0.42,
+   "n": 8665,
+   "rate": 0.032,
+   "expected": 0.078,
+   "ratio": 0.42,
+   "val_n": 1855,
+   "val_rate": 0.04,
+   "val_expected": 0.078,
+   "val_ratio": 0.52,
+   "holds": true,
+   "bits": 849.2
+  }
+ ],
+ "LP": [
+  {
+   "rule": "In the first word of a paragraph-first line, at the word start: ‹p› more often",
+   "key": [
+    "LP",
+    "0",
+    "True",
+    "0"
+   ],
+   "glyph": "p",
+   "weight": 2.32,
+   "n": 508,
+   "rate": 0.47,
+   "expected": 0.016,
+   "ratio": 30.02,
+   "val_n": 97,
+   "val_rate": 0.412,
+   "val_expected": 0.012,
+   "val_ratio": 34.22,
+   "holds": true,
+   "bits": 1172.9
+  },
+  {
+   "rule": "In the fourth-or-later word of a non-first line, inside the word: the line ends more often",
+   "key": [
+    "LP",
+    "3",
+    "False",
+    "1"
+   ],
+   "glyph": "\n",
+   "weight": 1.54,
+   "n": 60585,
+   "rate": 0.037,
+   "expected": 0.026,
+   "ratio": 1.42,
+   "val_n": 13312,
+   "val_rate": 0.033,
+   "val_expected": 0.025,
+   "val_ratio": 1.34,
+   "holds": true,
+   "bits": 1138.5
+  },
+  {
+   "rule": "In the fourth-or-later word of a paragraph-first line, inside the word: ‹p› more often",
+   "key": [
+    "LP",
+    "3",
+    "True",
+    "1"
+   ],
+   "glyph": "p",
+   "weight": 1.32,
+   "n": 17025,
+   "rate": 0.024,
+   "expected": 0.005,
+   "ratio": 4.69,
+   "val_n": 2847,
+   "val_rate": 0.027,
+   "val_expected": 0.005,
+   "val_ratio": 5.03,
+   "holds": true,
+   "bits": 910.2
+  },
+  {
+   "rule": "In the first word of a non-first line, at the word start: ‹y› more often",
+   "key": [
+    "LP",
+    "0",
+    "False",
+    "0"
+   ],
+   "glyph": "y",
+   "weight": 1.22,
+   "n": 2383,
+   "rate": 0.186,
+   "expected": 0.05,
+   "ratio": 3.7,
+   "val_n": 474,
+   "val_rate": 0.143,
+   "val_expected": 0.047,
+   "val_ratio": 3.04,
+   "holds": true,
+   "bits": 836.4
+  },
+  {
+   "rule": "In the fourth-or-later word of a non-first line, at the word start: ‹p› less often",
+   "key": [
+    "LP",
+    "3",
+    "False",
+    "0"
+   ],
+   "glyph": "p",
+   "weight": -0.86,
+   "n": 12552,
+   "rate": 0.002,
+   "expected": 0.016,
+   "ratio": 0.1,
+   "val_n": 2802,
+   "val_rate": 0.002,
+   "val_expected": 0.012,
+   "val_ratio": 0.18,
+   "holds": true,
+   "bits": 663.5
+  },
+  {
+   "rule": "In the fourth-or-later word of a non-first line, inside the word: ‹p› less often",
+   "key": [
+    "LP",
+    "3",
+    "False",
+    "1"
+   ],
+   "glyph": "p",
+   "weight": -1.31,
+   "n": 60585,
+   "rate": 0.001,
+   "expected": 0.005,
+   "ratio": 0.27,
+   "val_n": 13312,
+   "val_rate": 0.002,
+   "val_expected": 0.005,
+   "val_ratio": 0.32,
+   "holds": true,
+   "bits": 625.5
+  }
+ ],
+ "LEN": [
+  {
+   "rule": "5–9 characters into a line, inside a word: the line ends less often",
+   "key": [
+    "LEN",
+    "1",
+    "True"
+   ],
+   "glyph": "\n",
+   "weight": -0.49,
+   "n": 11666,
+   "rate": 0.002,
+   "expected": 0.023,
+   "ratio": 0.08,
+   "val_n": 2311,
+   "val_rate": 0.0,
+   "val_expected": 0.022,
+   "val_ratio": 0.02,
+   "holds": true,
+   "bits": 982.3
+  },
+  {
+   "rule": "0–4 characters into a line, inside a word: ‹y› less often",
+   "key": [
+    "LEN",
+    "0",
+    "True"
+   ],
+   "glyph": "y",
+   "weight": -0.31,
+   "n": 11133,
+   "rate": 0.025,
+   "expected": 0.063,
+   "ratio": 0.4,
+   "val_n": 2206,
+   "val_rate": 0.021,
+   "val_expected": 0.06,
+   "val_ratio": 0.35,
+   "holds": true,
+   "bits": 921.6
+  },
+  {
+   "rule": "0–4 characters into a line, inside a word: ‹o› more often",
+   "key": [
+    "LEN",
+    "0",
+    "True"
+   ],
+   "glyph": "o",
+   "weight": 0.39,
+   "n": 11133,
+   "rate": 0.143,
+   "expected": 0.105,
+   "ratio": 1.36,
+   "val_n": 2206,
+   "val_rate": 0.15,
+   "val_expected": 0.099,
+   "val_ratio": 1.51,
+   "holds": true,
+   "bits": 709.1
+  },
+  {
+   "rule": "10–14 characters into a line, inside a word: the line ends less often",
+   "key": [
+    "LEN",
+    "2",
+    "True"
+   ],
+   "glyph": "\n",
+   "weight": -0.46,
+   "n": 11952,
+   "rate": 0.003,
+   "expected": 0.021,
+   "ratio": 0.14,
+   "val_n": 2340,
+   "val_rate": 0.007,
+   "val_expected": 0.021,
+   "val_ratio": 0.34,
+   "holds": true,
+   "bits": 701.4
+  },
+  {
+   "rule": "0–4 characters into a line, at a word start: ‹p› more often",
+   "key": [
+    "LEN",
+    "0",
+    "False"
+   ],
+   "glyph": "p",
+   "weight": 0.26,
+   "n": 3321,
+   "rate": 0.08,
+   "expected": 0.016,
+   "ratio": 5.11,
+   "val_n": 649,
+   "val_rate": 0.072,
+   "val_expected": 0.012,
+   "val_ratio": 6.01,
+   "holds": true,
+   "bits": 626.0
+  },
+  {
+   "rule": "0–4 characters into a line, inside a word: the line ends less often",
+   "key": [
+    "LEN",
+    "0",
+    "True"
+   ],
+   "glyph": "\n",
+   "weight": -0.72,
+   "n": 11133,
+   "rate": 0.0,
+   "expected": 0.009,
+   "ratio": 0.03,
+   "val_n": 2206,
+   "val_rate": 0.0,
+   "val_expected": 0.01,
+   "val_ratio": 0.05,
+   "holds": true,
+   "bits": 498.4
+  }
+ ],
+ "DIA": [
+  {
+   "rule": "In Currier A text, after ‹e›: ‹d› less often",
+   "key": [
+    "DIA",
+    "0",
+    "e"
+   ],
+   "glyph": "d",
+   "weight": -0.69,
+   "n": 2466,
+   "rate": 0.006,
+   "expected": 0.269,
+   "ratio": 0.02,
+   "val_n": 587,
+   "val_rate": 0.019,
+   "val_expected": 0.266,
+   "val_ratio": 0.07,
+   "holds": true,
+   "bits": 3620.7
+  },
+  {
+   "rule": "In Currier B text, after ‹h›: ‹o› less often",
+   "key": [
+    "DIA",
+    "1",
+    "h"
+   ],
+   "glyph": "o",
+   "weight": -0.27,
+   "n": 7096,
+   "rate": 0.093,
+   "expected": 0.225,
+   "ratio": 0.41,
+   "val_n": 1455,
+   "val_rate": 0.076,
+   "val_expected": 0.199,
+   "val_ratio": 0.38,
+   "holds": true,
+   "bits": 2035.0
+  },
+  {
+   "rule": "In Currier A text, after ‹h›: ‹o› more often",
+   "key": [
+    "DIA",
+    "0",
+    "h"
+   ],
+   "glyph": "o",
+   "weight": 0.45,
+   "n": 4416,
+   "rate": 0.437,
+   "expected": 0.225,
+   "ratio": 1.94,
+   "val_n": 831,
+   "val_rate": 0.407,
+   "val_expected": 0.199,
+   "val_ratio": 2.04,
+   "holds": true,
+   "bits": 1850.6
+  },
+  {
+   "rule": "In Currier A text, at a word start: ‹c› more often",
+   "key": [
+    "DIA",
+    "0",
+    "^"
+   ],
+   "glyph": "c",
+   "weight": 0.2,
+   "n": 7816,
+   "rate": 0.26,
+   "expected": 0.188,
+   "ratio": 1.38,
+   "val_n": 1532,
+   "val_rate": 0.262,
+   "val_expected": 0.187,
+   "val_ratio": 1.4,
+   "holds": true,
+   "bits": 937.4
+  },
+  {
+   "rule": "In Currier A text, after ‹h›: ‹d› less often",
+   "key": [
+    "DIA",
+    "0",
+    "h"
+   ],
+   "glyph": "d",
+   "weight": -0.54,
+   "n": 4416,
+   "rate": 0.005,
+   "expected": 0.058,
+   "ratio": 0.09,
+   "val_n": 831,
+   "val_rate": 0.008,
+   "val_expected": 0.055,
+   "val_ratio": 0.15,
+   "holds": true,
+   "bits": 874.2
+  },
+  {
+   "rule": "In Currier A text, at a word start: ‹l› less often",
+   "key": [
+    "DIA",
+    "0",
+    "^"
+   ],
+   "glyph": "l",
+   "weight": -0.45,
+   "n": 7816,
+   "rate": 0.007,
+   "expected": 0.04,
+   "ratio": 0.16,
+   "val_n": 1532,
+   "val_rate": 0.012,
+   "val_expected": 0.048,
+   "val_ratio": 0.24,
+   "holds": true,
+   "bits": 807.7
+  }
+ ],
+ "LEN2": [
+  {
+   "rule": "0–9 characters into a line, at a word start: ‹s› more often",
+   "key": [
+    "LEN2",
+    "0",
+    "^"
+   ],
+   "glyph": "s",
+   "weight": 0.22,
+   "n": 6048,
+   "rate": 0.158,
+   "expected": 0.118,
+   "ratio": 1.33,
+   "val_n": 1186,
+   "val_rate": 0.187,
+   "val_expected": 0.131,
+   "val_ratio": 1.43,
+   "holds": true,
+   "bits": 395.1
+  },
+  {
+   "rule": "0–9 characters into a line, after ‹h›: ‹o› more often",
+   "key": [
+    "LEN2",
+    "0",
+    "h"
+   ],
+   "glyph": "o",
+   "weight": 0.47,
+   "n": 2537,
+   "rate": 0.302,
+   "expected": 0.225,
+   "ratio": 1.34,
+   "val_n": 507,
+   "val_rate": 0.278,
+   "val_expected": 0.199,
+   "val_ratio": 1.4,
+   "holds": true,
+   "bits": 326.7
+  },
+  {
+   "rule": "0–9 characters into a line, after ‹e›: ‹o› more often",
+   "key": [
+    "LEN2",
+    "0",
+    "e"
+   ],
+   "glyph": "o",
+   "weight": 0.25,
+   "n": 2243,
+   "rate": 0.212,
+   "expected": 0.156,
+   "ratio": 1.36,
+   "val_n": 445,
+   "val_rate": 0.243,
+   "val_expected": 0.155,
+   "val_ratio": 1.56,
+   "holds": true,
+   "bits": 210.4
+  },
+  {
+   "rule": "0–9 characters into a line, after ‹d›: ‹c› more often",
+   "key": [
+    "LEN2",
+    "0",
+    "d"
+   ],
+   "glyph": "c",
+   "weight": 0.47,
+   "n": 1393,
+   "rate": 0.093,
+   "expected": 0.037,
+   "ratio": 2.5,
+   "val_n": 308,
+   "val_rate": 0.081,
+   "val_expected": 0.037,
+   "val_ratio": 2.2,
+   "holds": true,
+   "bits": 170.5
+  },
+  {
+   "rule": "70–79 characters into a line, after ‹a›: ‹m› more often",
+   "key": [
+    "LEN2",
+    "7",
+    "a"
+   ],
+   "glyph": "m",
+   "weight": 0.23,
+   "n": 179,
+   "rate": 0.335,
+   "expected": 0.053,
+   "ratio": 6.29,
+   "val_n": 47,
+   "val_rate": 0.298,
+   "val_expected": 0.057,
+   "val_ratio": 5.23,
+   "holds": true,
+   "bits": 159.1
+  },
+  {
+   "rule": "0–9 characters into a line, after ‹y›: ‹c› more often",
+   "key": [
+    "LEN2",
+    "0",
+    "y"
+   ],
+   "glyph": "c",
+   "weight": 0.24,
+   "n": 1668,
+   "rate": 0.092,
+   "expected": 0.046,
+   "ratio": 2.01,
+   "val_n": 285,
+   "val_rate": 0.063,
+   "val_expected": 0.024,
+   "val_ratio": 2.64,
+   "holds": true,
+   "bits": 154.0
+  }
+ ],
+ "LW": [
+  {
+   "rule": "When the line is 28 or more characters short of the previous line's length: the line ends less often",
+   "key": [
+    "LW",
+    "-10",
+    "2"
+   ],
+   "glyph": "\n",
+   "weight": -0.71,
+   "n": 44075,
+   "rate": 0.004,
+   "expected": 0.024,
+   "ratio": 0.17,
+   "val_n": 9383,
+   "val_rate": 0.003,
+   "val_expected": 0.022,
+   "val_ratio": 0.13,
+   "holds": true,
+   "bits": 2680.2
+  },
+  {
+   "rule": "When the line is 1–3 characters short of the previous line's length: the line ends more often",
+   "key": [
+    "LW",
+    "-1",
+    "2"
+   ],
+   "glyph": "\n",
+   "weight": 0.81,
+   "n": 3425,
+   "rate": 0.192,
+   "expected": 0.056,
+   "ratio": 3.42,
+   "val_n": 616,
+   "val_rate": 0.201,
+   "val_expected": 0.063,
+   "val_ratio": 3.2,
+   "holds": true,
+   "bits": 1169.0
+  },
+  {
+   "rule": "When the line is 1–3 characters short of the previous line's length: the word ends less often",
+   "key": [
+    "LW",
+    "-1",
+    "2"
+   ],
+   "glyph": " ",
+   "weight": -0.52,
+   "n": 3425,
+   "rate": 0.128,
+   "expected": 0.271,
+   "ratio": 0.47,
+   "val_n": 616,
+   "val_rate": 0.135,
+   "val_expected": 0.286,
+   "val_ratio": 0.47,
+   "holds": true,
+   "bits": 998.4
+  },
+  {
+   "rule": "When the line is 0–2 characters past the previous line's length: the line ends more often",
+   "key": [
+    "LW",
+    "0",
+    "2"
+   ],
+   "glyph": "\n",
+   "weight": 1.04,
+   "n": 1919,
+   "rate": 0.248,
+   "expected": 0.069,
+   "ratio": 3.58,
+   "val_n": 398,
+   "val_rate": 0.251,
+   "val_expected": 0.069,
+   "val_ratio": 3.64,
+   "holds": true,
+   "bits": 876.5
+  },
+  {
+   "rule": "When the line is 0–2 characters past the previous line's length: the word ends less often",
+   "key": [
+    "LW",
+    "0",
+    "2"
+   ],
+   "glyph": " ",
+   "weight": -0.56,
+   "n": 1919,
+   "rate": 0.121,
+   "expected": 0.294,
+   "ratio": 0.41,
+   "val_n": 398,
+   "val_rate": 0.118,
+   "val_expected": 0.299,
+   "val_ratio": 0.39,
+   "holds": true,
+   "bits": 721.8
+  },
+  {
+   "rule": "When the line is 1–3 characters short of the longest line so far on the page: the line ends more often",
+   "key": [
+    "LWM",
+    "-1",
+    "2"
+   ],
+   "glyph": "\n",
+   "weight": 0.6,
+   "n": 1123,
+   "rate": 0.328,
+   "expected": 0.088,
+   "ratio": 3.74,
+   "val_n": 180,
+   "val_rate": 0.389,
+   "val_expected": 0.112,
+   "val_ratio": 3.46,
+   "holds": true,
+   "bits": 700.3
+  }
+ ],
+ "NG": [
+  {
+   "rule": "After ‹y› inside a word: the word ends more often",
+   "key": [
+    "NG",
+    "y"
+   ],
+   "glyph": " ",
+   "weight": 0.97,
+   "n": 11336,
+   "rate": 0.78,
+   "expected": 0.193,
+   "ratio": 4.04,
+   "val_n": 2380,
+   "val_rate": 0.798,
+   "val_expected": 0.201,
+   "val_ratio": 3.98,
+   "holds": true,
+   "bits": 17818.6
+  },
+  {
+   "rule": "After ‹c› inside a word: ‹h› more often",
+   "key": [
+    "NG",
+    "c"
+   ],
+   "glyph": "h",
+   "weight": 1.97,
+   "n": 8658,
+   "rate": 0.83,
+   "expected": 0.159,
+   "ratio": 5.23,
+   "val_n": 1714,
+   "val_rate": 0.818,
+   "val_expected": 0.169,
+   "val_ratio": 4.85,
+   "holds": true,
+   "bits": 17152.1
+  },
+  {
+   "rule": "After ‹e› inside a word: the word ends less often",
+   "key": [
+    "NG",
+    "e"
+   ],
+   "glyph": " ",
+   "weight": -0.9,
+   "n": 12857,
+   "rate": 0.004,
+   "expected": 0.212,
+   "ratio": 0.02,
+   "val_n": 2762,
+   "val_rate": 0.005,
+   "val_expected": 0.218,
+   "val_ratio": 0.02,
+   "holds": true,
+   "bits": 15193.9
+  },
+  {
+   "rule": "After ‹h› inside a word: the word ends less often",
+   "key": [
+    "NG",
+    "h"
+   ],
+   "glyph": " ",
+   "weight": -0.89,
+   "n": 11627,
+   "rate": 0.004,
+   "expected": 0.213,
+   "ratio": 0.02,
+   "val_n": 2385,
+   "val_rate": 0.007,
+   "val_expected": 0.219,
+   "val_ratio": 0.03,
+   "holds": true,
+   "bits": 14646.4
+  },
+  {
+   "rule": "After ‹i› inside a word: ‹n› more often",
+   "key": [
+    "NG",
+    "i"
+   ],
+   "glyph": "n",
+   "weight": 1.67,
+   "n": 7785,
+   "rate": 0.514,
+   "expected": 0.042,
+   "ratio": 12.33,
+   "val_n": 1440,
+   "val_rate": 0.538,
+   "val_expected": 0.04,
+   "val_ratio": 13.39,
+   "holds": true,
+   "bits": 14501.0
+  },
+  {
+   "rule": "After ‹o› inside a word: ‹h› less often",
+   "key": [
+    "NG",
+    "o"
+   ],
+   "glyph": "h",
+   "weight": -1.66,
+   "n": 15624,
+   "rate": 0.001,
+   "expected": 0.118,
+   "ratio": 0.01,
+   "val_n": 3077,
+   "val_rate": 0.0,
+   "val_expected": 0.122,
+   "val_ratio": 0.0,
+   "holds": true,
+   "bits": 13574.5
+  },
+  {
+   "rule": "After ‹i› inside a word: the word ends less often",
+   "key": [
+    "NG",
+    "i"
+   ],
+   "glyph": " ",
+   "weight": -1.26,
+   "n": 7785,
+   "rate": 0.001,
+   "expected": 0.213,
+   "ratio": 0.0,
+   "val_n": 1440,
+   "val_rate": 0.001,
+   "val_expected": 0.219,
+   "val_ratio": 0.01,
+   "holds": true,
+   "bits": 13420.3
+  },
+  {
+   "rule": "After ‹a› inside a word: ‹i› more often",
+   "key": [
+    "NG",
+    "a"
+   ],
+   "glyph": "i",
+   "weight": 1.84,
+   "n": 8958,
+   "rate": 0.496,
+   "expected": 0.067,
+   "ratio": 7.42,
+   "val_n": 1809,
+   "val_rate": 0.463,
+   "val_expected": 0.06,
+   "val_ratio": 7.71,
+   "holds": true,
+   "bits": 12834.9
+  },
+  {
+   "rule": "After ‹d› inside a word: ‹y› more often",
+   "key": [
+    "NG",
+    "d"
+   ],
+   "glyph": "y",
+   "weight": 1.27,
+   "n": 8267,
+   "rate": 0.546,
+   "expected": 0.076,
+   "ratio": 7.14,
+   "val_n": 1818,
+   "val_rate": 0.526,
+   "val_expected": 0.079,
+   "val_ratio": 6.68,
+   "holds": true,
+   "bits": 12789.5
+  },
+  {
+   "rule": "After ‹y› inside a word: ‹e› less often",
+   "key": [
+    "NG",
+    "y"
+   ],
+   "glyph": "e",
+   "weight": -1.2,
+   "n": 11336,
+   "rate": 0.0,
+   "expected": 0.114,
+   "ratio": 0.0,
+   "val_n": 2380,
+   "val_rate": 0.0,
+   "val_expected": 0.122,
+   "val_ratio": 0.0,
+   "holds": true,
+   "bits": 10744.1
+  },
+  {
+   "rule": "After ‹h› inside a word: ‹e› more often",
+   "key": [
+    "NG",
+    "h"
+   ],
+   "glyph": "e",
+   "weight": 1.05,
+   "n": 11627,
+   "rate": 0.466,
+   "expected": 0.124,
+   "ratio": 3.75,
+   "val_n": 2385,
+   "val_rate": 0.488,
+   "val_expected": 0.133,
+   "val_ratio": 3.66,
+   "holds": true,
+   "bits": 10334.1
+  },
+  {
+   "rule": "After ‹q› inside a word: ‹h› less often",
+   "key": [
+    "NG",
+    "q"
+   ],
+   "glyph": "h",
+   "weight": -0.5,
+   "n": 3825,
+   "rate": 0.0,
+   "expected": 0.248,
+   "ratio": 0.0,
+   "val_n": 752,
+   "val_rate": 0.0,
+   "val_expected": 0.26,
+   "val_ratio": 0.0,
+   "holds": true,
+   "bits": 10332.5
+  }
+ ],
+ "IDX": [
+  {
+   "rule": "For the third glyph of a word, after ‹o›: ‹k› more often",
+   "key": [
+    "IDX",
+    "2",
+    "o"
+   ],
+   "glyph": "k",
+   "weight": 0.24,
+   "n": 4769,
+   "rate": 0.474,
+   "expected": 0.24,
+   "ratio": 1.97,
+   "val_n": 926,
+   "val_rate": 0.482,
+   "val_expected": 0.233,
+   "val_ratio": 2.06,
+   "holds": true,
+   "bits": 2217.6
+  },
+  {
+   "rule": "For the third glyph of a word, after ‹h›: ‹y› less often",
+   "key": [
+    "IDX",
+    "2",
+    "h"
+   ],
+   "glyph": "y",
+   "weight": -0.35,
+   "n": 6076,
+   "rate": 0.031,
+   "expected": 0.128,
+   "ratio": 0.24,
+   "val_n": 1323,
+   "val_rate": 0.037,
+   "val_expected": 0.134,
+   "val_ratio": 0.28,
+   "holds": true,
+   "bits": 1577.2
+  },
+  {
+   "rule": "For the 7th+ glyph of a word, after ‹h›: ‹y› more often",
+   "key": [
+    "IDX",
+    "6",
+    "h"
+   ],
+   "glyph": "y",
+   "weight": 0.77,
+   "n": 811,
+   "rate": 0.534,
+   "expected": 0.128,
+   "ratio": 4.18,
+   "val_n": 167,
+   "val_rate": 0.551,
+   "val_expected": 0.134,
+   "val_ratio": 4.12,
+   "holds": true,
+   "bits": 893.1
+  },
+  {
+   "rule": "For the third glyph of a word, after ‹o›: the word ends less often",
+   "key": [
+    "IDX",
+    "2",
+    "o"
+   ],
+   "glyph": " ",
+   "weight": -0.22,
+   "n": 4769,
+   "rate": 0.013,
+   "expected": 0.065,
+   "ratio": 0.2,
+   "val_n": 926,
+   "val_rate": 0.018,
+   "val_expected": 0.062,
+   "val_ratio": 0.3,
+   "holds": true,
+   "bits": 720.5
+  },
+  {
+   "rule": "For the 7th+ glyph of a word, after ‹o›: ‹k› less often",
+   "key": [
+    "IDX",
+    "6",
+    "o"
+   ],
+   "glyph": "k",
+   "weight": -0.27,
+   "n": 696,
+   "rate": 0.014,
+   "expected": 0.24,
+   "ratio": 0.06,
+   "val_n": 133,
+   "val_rate": 0.015,
+   "val_expected": 0.233,
+   "val_ratio": 0.06,
+   "holds": true,
+   "bits": 678.0
+  },
+  {
+   "rule": "For the sixth glyph of a word, after ‹h›: ‹y› more often",
+   "key": [
+    "IDX",
+    "5",
+    "h"
+   ],
+   "glyph": "y",
+   "weight": 0.38,
+   "n": 1283,
+   "rate": 0.355,
+   "expected": 0.128,
+   "ratio": 2.78,
+   "val_n": 277,
+   "val_rate": 0.397,
+   "val_expected": 0.134,
+   "val_ratio": 2.97,
+   "holds": true,
+   "bits": 672.9
+  }
+ ],
+ "DIA2": [
+  {
+   "rule": "In Currier B text, after ‹qo›: ‹k› more often",
+   "key": [
+    "DIA2",
+    "1",
+    "qo"
+   ],
+   "glyph": "k",
+   "weight": 0.24,
+   "n": 2986,
+   "rate": 0.631,
+   "expected": 0.24,
+   "ratio": 2.63,
+   "val_n": 558,
+   "val_rate": 0.633,
+   "val_expected": 0.233,
+   "val_ratio": 2.71,
+   "holds": true,
+   "bits": 2631.5
+  },
+  {
+   "rule": "In Currier A text, after ‹ii›: ‹i› less often",
+   "key": [
+    "DIA2",
+    "0",
+    "ii"
+   ],
+   "glyph": "i",
+   "weight": -0.24,
+   "n": 1080,
+   "rate": 0.027,
+   "expected": 0.398,
+   "ratio": 0.07,
+   "val_n": 221,
+   "val_rate": 0.045,
+   "val_expected": 0.382,
+   "val_ratio": 0.12,
+   "holds": true,
+   "bits": 1673.2
+  },
+  {
+   "rule": "In Currier A text, after ‹he›: ‹d› less often",
+   "key": [
+    "DIA2",
+    "0",
+    "he"
+   ],
+   "glyph": "d",
+   "weight": -0.23,
+   "n": 1114,
+   "rate": 0.008,
+   "expected": 0.273,
+   "ratio": 0.03,
+   "val_n": 256,
+   "val_rate": 0.02,
+   "val_expected": 0.269,
+   "val_ratio": 0.07,
+   "holds": true,
+   "bits": 1542.0
+  },
+  {
+   "rule": "In Currier B text, after ‹ke›: ‹e› more often",
+   "key": [
+    "DIA2",
+    "1",
+    "ke"
+   ],
+   "glyph": "e",
+   "weight": 0.2,
+   "n": 2096,
+   "rate": 0.591,
+   "expected": 0.26,
+   "ratio": 2.27,
+   "val_n": 458,
+   "val_rate": 0.592,
+   "val_expected": 0.245,
+   "val_ratio": 2.42,
+   "holds": true,
+   "bits": 1468.3
+  },
+  {
+   "rule": "In Currier B text, after ‹ck›: ‹h› more often",
+   "key": [
+    "DIA2",
+    "1",
+    "ck"
+   ],
+   "glyph": "h",
+   "weight": 0.34,
+   "n": 388,
+   "rate": 0.982,
+   "expected": 0.102,
+   "ratio": 9.6,
+   "val_n": 91,
+   "val_rate": 0.989,
+   "val_expected": 0.115,
+   "val_ratio": 8.62,
+   "holds": true,
+   "bits": 1243.0
+  },
+  {
+   "rule": "In Currier A text, after ‹ai›: ‹i› more often",
+   "key": [
+    "DIA2",
+    "0",
+    "ai"
+   ],
+   "glyph": "i",
+   "weight": 0.27,
+   "n": 1241,
+   "rate": 0.77,
+   "expected": 0.398,
+   "ratio": 1.93,
+   "val_n": 244,
+   "val_rate": 0.775,
+   "val_expected": 0.382,
+   "val_ratio": 2.03,
+   "holds": true,
+   "bits": 910.0
+  }
+ ],
+ "LENP": [
+  {
+   "rule": "When the previous word was 6 glyphs long, for this word's first glyph: ‹q› more often",
+   "key": [
+    "LENP",
+    "6",
+    "0",
+    "True"
+   ],
+   "glyph": "q",
+   "weight": 0.34,
+   "n": 4349,
+   "rate": 0.217,
+   "expected": 0.156,
+   "ratio": 1.39,
+   "val_n": 856,
+   "val_rate": 0.197,
+   "val_expected": 0.148,
+   "val_ratio": 1.34,
+   "holds": true,
+   "bits": 452.5
+  },
+  {
+   "rule": "When the previous word was 3 glyphs long, for this word's first glyph: ‹q› less often",
+   "key": [
+    "LENP",
+    "3",
+    "0",
+    "True"
+   ],
+   "glyph": "q",
+   "weight": -0.34,
+   "n": 1808,
+   "rate": 0.056,
+   "expected": 0.156,
+   "ratio": 0.36,
+   "val_n": 402,
+   "val_rate": 0.04,
+   "val_expected": 0.148,
+   "val_ratio": 0.27,
+   "holds": true,
+   "bits": 413.5
+  },
+  {
+   "rule": "When the previous word was 2 glyphs long, for this word's first glyph: ‹a› more often",
+   "key": [
+    "LENP",
+    "2",
+    "0",
+    "True"
+   ],
+   "glyph": "a",
+   "weight": 0.42,
+   "n": 1253,
+   "rate": 0.178,
+   "expected": 0.05,
+   "ratio": 3.56,
+   "val_n": 279,
+   "val_rate": 0.165,
+   "val_expected": 0.054,
+   "val_ratio": 3.05,
+   "holds": true,
+   "bits": 408.9
+  },
+  {
+   "rule": "When the previous word was 2 glyphs long, for this word's first glyph: ‹q› less often",
+   "key": [
+    "LENP",
+    "2",
+    "0",
+    "True"
+   ],
+   "glyph": "q",
+   "weight": -0.32,
+   "n": 1253,
+   "rate": 0.049,
+   "expected": 0.156,
+   "ratio": 0.31,
+   "val_n": 279,
+   "val_rate": 0.025,
+   "val_expected": 0.148,
+   "val_ratio": 0.17,
+   "holds": true,
+   "bits": 328.1
+  },
+  {
+   "rule": "When the previous word was 7 glyphs long, for this word's first glyph: ‹q› more often",
+   "key": [
+    "LENP",
+    "7",
+    "0",
+    "True"
+   ],
+   "glyph": "q",
+   "weight": 0.36,
+   "n": 2570,
+   "rate": 0.226,
+   "expected": 0.156,
+   "ratio": 1.45,
+   "val_n": 493,
+   "val_rate": 0.239,
+   "val_expected": 0.148,
+   "val_ratio": 1.62,
+   "holds": true,
+   "bits": 313.4
+  },
+  {
+   "rule": "When the previous word was 1 glyph long, for this word's first glyph: ‹q› less often",
+   "key": [
+    "LENP",
+    "1",
+    "0",
+    "True"
+   ],
+   "glyph": "q",
+   "weight": -0.32,
+   "n": 669,
+   "rate": 0.022,
+   "expected": 0.156,
+   "ratio": 0.14,
+   "val_n": 163,
+   "val_rate": 0.006,
+   "val_expected": 0.148,
+   "val_ratio": 0.04,
+   "holds": true,
+   "bits": 291.9
+  }
+ ],
+ "XG": [
+  {
+   "rule": "When the previous word contains ‹k›, for this word's third glyph: ‹k› more often",
+   "key": [
+    "XG",
+    "k",
+    "2"
+   ],
+   "glyph": "k",
+   "weight": 0.21,
+   "n": 6327,
+   "rate": 0.147,
+   "expected": 0.062,
+   "ratio": 2.37,
+   "val_n": 1231,
+   "val_rate": 0.144,
+   "val_expected": 0.059,
+   "val_ratio": 2.44,
+   "holds": true,
+   "bits": 1161.1
+  },
+  {
+   "rule": "When the previous word contains ‹e›, for this word's third glyph: ‹y› less often",
+   "key": [
+    "XG",
+    "e",
+    "2"
+   ],
+   "glyph": "y",
+   "weight": -0.22,
+   "n": 8350,
+   "rate": 0.015,
+   "expected": 0.058,
+   "ratio": 0.26,
+   "val_n": 1842,
+   "val_rate": 0.022,
+   "val_expected": 0.062,
+   "val_ratio": 0.35,
+   "holds": true,
+   "bits": 955.6
+  },
+  {
+   "rule": "When the previous word contains ‹e›, for this word's third glyph: ‹e› more often",
+   "key": [
+    "XG",
+    "e",
+    "2"
+   ],
+   "glyph": "e",
+   "weight": 0.26,
+   "n": 8350,
+   "rate": 0.225,
+   "expected": 0.167,
+   "ratio": 1.35,
+   "val_n": 1842,
+   "val_rate": 0.261,
+   "val_expected": 0.194,
+   "val_ratio": 1.35,
+   "holds": true,
+   "bits": 811.9
+  },
+  {
+   "rule": "When the previous word contains ‹a›, for this word's third glyph: ‹k› more often",
+   "key": [
+    "XG",
+    "a",
+    "2"
+   ],
+   "glyph": "k",
+   "weight": 0.24,
+   "n": 6929,
+   "rate": 0.079,
+   "expected": 0.037,
+   "ratio": 2.13,
+   "val_n": 1389,
+   "val_rate": 0.067,
+   "val_expected": 0.034,
+   "val_ratio": 1.94,
+   "holds": true,
+   "bits": 595.9
+  },
+  {
+   "rule": "When the previous word contains ‹t›, for this word's third glyph: ‹k› more often",
+   "key": [
+    "XG",
+    "t",
+    "2"
+   ],
+   "glyph": "k",
+   "weight": 0.22,
+   "n": 3604,
+   "rate": 0.108,
+   "expected": 0.061,
+   "ratio": 1.78,
+   "val_n": 639,
+   "val_rate": 0.081,
+   "val_expected": 0.052,
+   "val_ratio": 1.55,
+   "holds": true,
+   "bits": 323.9
+  },
+  {
+   "rule": "When the previous word contains ‹t›, for this word's second glyph: ‹t› more often",
+   "key": [
+    "XG",
+    "t",
+    "1"
+   ],
+   "glyph": "t",
+   "weight": 0.29,
+   "n": 3714,
+   "rate": 0.134,
+   "expected": 0.089,
+   "ratio": 1.51,
+   "val_n": 665,
+   "val_rate": 0.143,
+   "val_expected": 0.087,
+   "val_ratio": 1.63,
+   "holds": true,
+   "bits": 295.8
+  }
+ ],
+ "XS": [
+  {
+   "rule": "For this word's 7th+ glyph, when the word so far differs from the previous word's start: ‹y› more often",
+   "key": [
+    "XSM",
+    "6",
+    "False"
+   ],
+   "glyph": "y",
+   "weight": 0.3,
+   "n": 13762,
+   "rate": 0.156,
+   "expected": 0.104,
+   "ratio": 1.5,
+   "val_n": 2588,
+   "val_rate": 0.154,
+   "val_expected": 0.108,
+   "val_ratio": 1.43,
+   "holds": true,
+   "bits": 1252.5
+  },
+  {
+   "rule": "For this word's sixth glyph, when the word so far differs from the previous word's start: ‹y› more often",
+   "key": [
+    "XSM",
+    "5",
+    "False"
+   ],
+   "glyph": "y",
+   "weight": 0.26,
+   "n": 13221,
+   "rate": 0.17,
+   "expected": 0.12,
+   "ratio": 1.41,
+   "val_n": 2634,
+   "val_rate": 0.183,
+   "val_expected": 0.13,
+   "val_ratio": 1.41,
+   "holds": true,
+   "bits": 1108.6
+  },
+  {
+   "rule": "For this word's 7th+ glyph, when the word so far differs from the previous word's start: ‹k› less often",
+   "key": [
+    "XSM",
+    "6",
+    "False"
+   ],
+   "glyph": "k",
+   "weight": -0.27,
+   "n": 13762,
+   "rate": 0.003,
+   "expected": 0.019,
+   "ratio": 0.14,
+   "val_n": 2588,
+   "val_rate": 0.003,
+   "val_expected": 0.018,
+   "val_ratio": 0.15,
+   "holds": true,
+   "bits": 730.2
+  },
+  {
+   "rule": "For this word's 7th+ glyph, when the word so far differs from the previous word's start: ‹o› less often",
+   "key": [
+    "XSM",
+    "6",
+    "False"
+   ],
+   "glyph": "o",
+   "weight": -0.21,
+   "n": 13762,
+   "rate": 0.012,
+   "expected": 0.03,
+   "ratio": 0.41,
+   "val_n": 2588,
+   "val_rate": 0.009,
+   "val_expected": 0.03,
+   "val_ratio": 0.29,
+   "holds": true,
+   "bits": 532.3
+  },
+  {
+   "rule": "For this word's 7th+ glyph, after ‹i›, when the previous word had already ended at this position: ‹n› more often",
+   "key": [
+    "XS",
+    "6",
+    "#",
+    "i"
+   ],
+   "glyph": "n",
+   "weight": 0.24,
+   "n": 1109,
+   "rate": 0.717,
+   "expected": 0.515,
+   "ratio": 1.39,
+   "val_n": 151,
+   "val_rate": 0.715,
+   "val_expected": 0.539,
+   "val_ratio": 1.33,
+   "holds": true,
+   "bits": 379.8
+  },
+  {
+   "rule": "For this word's 7th+ glyph, when the word so far differs from the previous word's start: ‹c› less often",
+   "key": [
+    "XSM",
+    "6",
+    "False"
+   ],
+   "glyph": "c",
+   "weight": -0.27,
+   "n": 13762,
+   "rate": 0.002,
+   "expected": 0.011,
+   "ratio": 0.22,
+   "val_n": 2588,
+   "val_rate": 0.003,
+   "val_expected": 0.013,
+   "val_ratio": 0.2,
+   "holds": true,
+   "bits": 322.7
+  }
+ ],
+ "XW3": [
+  {
+   "rule": "When the previous word is ‹s›, for this word's first glyph: ‹a› more often",
+   "key": [
+    "XW3",
+    "0",
+    "s"
+   ],
+   "glyph": "a",
+   "weight": 0.2,
+   "n": 183,
+   "rate": 0.448,
+   "expected": 0.05,
+   "ratio": 8.97,
+   "val_n": 47,
+   "val_rate": 0.383,
+   "val_expected": 0.054,
+   "val_ratio": 7.08,
+   "holds": true,
+   "bits": 259.6
+  },
+  {
+   "rule": "When the previous word is ‹or›, for this word's first glyph: ‹a› more often",
+   "key": [
+    "XW3",
+    "0",
+    "or"
+   ],
+   "glyph": "a",
+   "weight": 0.25,
+   "n": 240,
+   "rate": 0.358,
+   "expected": 0.05,
+   "ratio": 7.18,
+   "val_n": 38,
+   "val_rate": 0.342,
+   "val_expected": 0.054,
+   "val_ratio": 6.32,
+   "holds": true,
+   "bits": 244.5
+  },
+  {
+   "rule": "When the previous word ends in ‹-eol›, for this word's third glyph: ‹o› more often",
+   "key": [
+    "XW3",
+    "2",
+    "eol"
+   ],
+   "glyph": "o",
+   "weight": 0.22,
+   "n": 492,
+   "rate": 0.154,
+   "expected": 0.091,
+   "ratio": 1.69,
+   "val_n": 108,
+   "val_rate": 0.148,
+   "val_expected": 0.087,
+   "val_ratio": 1.71,
+   "holds": true,
+   "bits": 57.6
+  },
+  {
+   "rule": "When the previous word ends in ‹-chy›, for this word's first glyph: ‹t› more often",
+   "key": [
+    "XW3",
+    "0",
+    "chy"
+   ],
+   "glyph": "t",
+   "weight": 0.31,
+   "n": 554,
+   "rate": 0.065,
+   "expected": 0.029,
+   "ratio": 2.27,
+   "val_n": 104,
+   "val_rate": 0.038,
+   "val_expected": 0.021,
+   "val_ratio": 1.8,
+   "holds": true,
+   "bits": 42.5
+  },
+  {
+   "rule": "When the previous word ends in ‹-hor›, for this word's second glyph: ‹t› more often",
+   "key": [
+    "XW3",
+    "1",
+    "hor"
+   ],
+   "glyph": "t",
+   "weight": 0.24,
+   "n": 450,
+   "rate": 0.136,
+   "expected": 0.087,
+   "ratio": 1.56,
+   "val_n": 71,
+   "val_rate": 0.169,
+   "val_expected": 0.09,
+   "val_ratio": 1.88,
+   "holds": true,
+   "bits": 39.0
+  },
+  {
+   "rule": "When the previous word ends in ‹-kal›, for this word's first glyph: ‹d› more often",
+   "key": [
+    "XW3",
+    "0",
+    "kal"
+   ],
+   "glyph": "d",
+   "weight": 0.2,
+   "n": 294,
+   "rate": 0.163,
+   "expected": 0.093,
+   "ratio": 1.76,
+   "val_n": 54,
+   "val_rate": 0.111,
+   "val_expected": 0.102,
+   "val_ratio": 1.09,
+   "holds": false,
+   "bits": 39.0
+  }
+ ],
+ "XWD": [
+  {
+   "rule": "In Currier B text, when the previous word ends in ‹-n›, for this word's first glyph: ‹o› more often",
+   "key": [
+    "XWD",
+    "0",
+    "n",
+    "1"
+   ],
+   "glyph": "o",
+   "weight": 0.33,
+   "n": 2595,
+   "rate": 0.336,
+   "expected": 0.203,
+   "ratio": 1.66,
+   "val_n": 470,
+   "val_rate": 0.311,
+   "val_expected": 0.2,
+   "val_ratio": 1.55,
+   "holds": true,
+   "bits": 634.0
+  },
+  {
+   "rule": "In Currier B text, when the previous word ends in ‹-y›, for this word's first glyph: ‹l› more often",
+   "key": [
+    "XWD",
+    "0",
+    "y",
+    "1"
+   ],
+   "glyph": "l",
+   "weight": 0.31,
+   "n": 6651,
+   "rate": 0.082,
+   "expected": 0.04,
+   "ratio": 2.07,
+   "val_n": 1399,
+   "val_rate": 0.102,
+   "val_expected": 0.048,
+   "val_ratio": 2.11,
+   "holds": true,
+   "bits": 572.7
+  },
+  {
+   "rule": "In Currier B text, when the previous word ends in ‹-s›, for this word's first glyph: ‹a› more often",
+   "key": [
+    "XWD",
+    "0",
+    "s",
+    "1"
+   ],
+   "glyph": "a",
+   "weight": 0.42,
+   "n": 358,
+   "rate": 0.427,
+   "expected": 0.05,
+   "ratio": 8.56,
+   "val_n": 60,
+   "val_rate": 0.4,
+   "val_expected": 0.054,
+   "val_ratio": 7.39,
+   "holds": true,
+   "bits": 473.9
+  },
+  {
+   "rule": "In Currier B text, when the previous word ends in ‹-r›, for this word's first glyph: ‹d› less often",
+   "key": [
+    "XWD",
+    "0",
+    "r",
+    "1"
+   ],
+   "glyph": "d",
+   "weight": -0.28,
+   "n": 2078,
+   "rate": 0.018,
+   "expected": 0.093,
+   "ratio": 0.19,
+   "val_n": 408,
+   "val_rate": 0.012,
+   "val_expected": 0.102,
+   "val_ratio": 0.12,
+   "holds": true,
+   "bits": 461.1
+  },
+  {
+   "rule": "In Currier B text, when the previous word ends in ‹-n›, for this word's first glyph: ‹k› less often",
+   "key": [
+    "XWD",
+    "0",
+    "n",
+    "1"
+   ],
+   "glyph": "k",
+   "weight": -0.2,
+   "n": 2595,
+   "rate": 0.003,
+   "expected": 0.036,
+   "ratio": 0.08,
+   "val_n": 470,
+   "val_rate": 0.002,
+   "val_expected": 0.029,
+   "val_ratio": 0.07,
+   "holds": true,
+   "bits": 343.0
+  },
+  {
+   "rule": "In Currier A text, when the previous word ends in ‹-l›, for this word's first glyph: ‹d› more often",
+   "key": [
+    "XWD",
+    "0",
+    "l",
+    "0"
+   ],
+   "glyph": "d",
+   "weight": 0.36,
+   "n": 1313,
+   "rate": 0.212,
+   "expected": 0.093,
+   "ratio": 2.28,
+   "val_n": 257,
+   "val_rate": 0.214,
+   "val_expected": 0.102,
+   "val_ratio": 2.1,
+   "holds": true,
+   "bits": 329.9
+  }
+ ],
+ "XP": [
+  {
+   "rule": "When the previous word begins ‹s-›, for this word's first glyph: ‹q› more often",
+   "key": [
+    "XP",
+    "0",
+    "s"
+   ],
+   "glyph": "q",
+   "weight": 0.47,
+   "n": 2656,
+   "rate": 0.248,
+   "expected": 0.156,
+   "ratio": 1.59,
+   "val_n": 617,
+   "val_rate": 0.261,
+   "val_expected": 0.148,
+   "val_ratio": 1.77,
+   "holds": true,
+   "bits": 439.5
+  },
+  {
+   "rule": "When the previous word begins ‹l-›, for this word's first glyph: ‹l› more often",
+   "key": [
+    "XP",
+    "0",
+    "l"
+   ],
+   "glyph": "l",
+   "weight": 0.26,
+   "n": 797,
+   "rate": 0.123,
+   "expected": 0.04,
+   "ratio": 3.1,
+   "val_n": 210,
+   "val_rate": 0.133,
+   "val_expected": 0.048,
+   "val_ratio": 2.77,
+   "holds": true,
+   "bits": 159.9
+  },
+  {
+   "rule": "When the previous word begins ‹q-›, for this word's first glyph: ‹p› less often",
+   "key": [
+    "XP",
+    "0",
+    "q"
+   ],
+   "glyph": "p",
+   "weight": -0.22,
+   "n": 3547,
+   "rate": 0.003,
+   "expected": 0.016,
+   "ratio": 0.18,
+   "val_n": 708,
+   "val_rate": 0.0,
+   "val_expected": 0.012,
+   "val_ratio": 0.06,
+   "holds": true,
+   "bits": 137.6
+  },
+  {
+   "rule": "When the previous word begins ‹l-›, for this word's first glyph: ‹r› more often",
+   "key": [
+    "XP",
+    "0",
+    "l"
+   ],
+   "glyph": "r",
+   "weight": 0.31,
+   "n": 797,
+   "rate": 0.041,
+   "expected": 0.014,
+   "ratio": 2.92,
+   "val_n": 210,
+   "val_rate": 0.033,
+   "val_expected": 0.014,
+   "val_ratio": 2.41,
+   "holds": true,
+   "bits": 51.1
+  },
+  {
+   "rule": "When the previous word begins ‹q-›, for this word's first glyph: ‹r› more often",
+   "key": [
+    "XP",
+    "0",
+    "q"
+   ],
+   "glyph": "r",
+   "weight": 0.24,
+   "n": 3547,
+   "rate": 0.021,
+   "expected": 0.014,
+   "ratio": 1.49,
+   "val_n": 708,
+   "val_rate": 0.02,
+   "val_expected": 0.014,
+   "val_ratio": 1.43,
+   "holds": true,
+   "bits": 43.4
+  },
+  {
+   "rule": "When the previous word begins ‹s-›, for this word's first glyph: ‹r› less often",
+   "key": [
+    "XP",
+    "0",
+    "s"
+   ],
+   "glyph": "r",
+   "weight": -0.38,
+   "n": 2656,
+   "rate": 0.006,
+   "expected": 0.014,
+   "ratio": 0.45,
+   "val_n": 617,
+   "val_rate": 0.01,
+   "val_expected": 0.014,
+   "val_ratio": 0.7,
+   "holds": true,
+   "bits": 43.1
+  }
+ ],
+ "XWA": [
+  {
+   "rule": "From the fourth glyph on, after ‹e›, when the previous word ended ‹-al›: ‹d› more often",
+   "key": [
+    "XWA",
+    "al",
+    "e"
+   ],
+   "glyph": "d",
+   "weight": 0.39,
+   "n": 468,
+   "rate": 0.451,
+   "expected": 0.273,
+   "ratio": 1.65,
+   "val_n": 116,
+   "val_rate": 0.414,
+   "val_expected": 0.269,
+   "val_ratio": 1.54,
+   "holds": true,
+   "bits": 153.1
+  },
+  {
+   "rule": "From the fourth glyph on, after ‹o›, when the previous word ended ‹-or›: ‹l› more often",
+   "key": [
+    "XWA",
+    "or",
+    "o"
+   ],
+   "glyph": "l",
+   "weight": 0.22,
+   "n": 451,
+   "rate": 0.346,
+   "expected": 0.235,
+   "ratio": 1.47,
+   "val_n": 79,
+   "val_rate": 0.316,
+   "val_expected": 0.241,
+   "val_ratio": 1.31,
+   "holds": true,
+   "bits": 87.2
+  },
+  {
+   "rule": "From the fourth glyph on, after ‹e›, in a line-first word: ‹k› less often",
+   "key": [
+    "XWA",
+    "|",
+    "e"
+   ],
+   "glyph": "k",
+   "weight": -0.21,
+   "n": 1528,
+   "rate": 0.004,
+   "expected": 0.022,
+   "ratio": 0.18,
+   "val_n": 287,
+   "val_rate": 0.007,
+   "val_expected": 0.025,
+   "val_ratio": 0.28,
+   "holds": true,
+   "bits": 82.1
+  },
+  {
+   "rule": "From the fourth glyph on, after ‹i›, in a line-first word: ‹r› more often",
+   "key": [
+    "XWA",
+    "|",
+    "i"
+   ],
+   "glyph": "r",
+   "weight": 0.22,
+   "n": 1101,
+   "rate": 0.092,
+   "expected": 0.059,
+   "ratio": 1.57,
+   "val_n": 236,
+   "val_rate": 0.068,
+   "val_expected": 0.061,
+   "val_ratio": 1.12,
+   "holds": true,
+   "bits": 65.4
+  },
+  {
+   "rule": "From the fourth glyph on, after ‹i›, when the previous word ended ‹-s›: ‹n› more often",
+   "key": [
+    "XWA",
+    "s",
+    "i"
+   ],
+   "glyph": "n",
+   "weight": 0.24,
+   "n": 72,
+   "rate": 0.833,
+   "expected": 0.515,
+   "ratio": 1.62,
+   "val_n": 18,
+   "val_rate": 0.833,
+   "val_expected": 0.539,
+   "val_ratio": 1.55,
+   "holds": true,
+   "bits": 41.7
+  },
+  {
+   "rule": "From the fourth glyph on, after ‹h›, when the previous word ended ‹-ar›: ‹a› more often",
+   "key": [
+    "XWA",
+    "ar",
+    "h"
+   ],
+   "glyph": "a",
+   "weight": 0.29,
+   "n": 240,
+   "rate": 0.121,
+   "expected": 0.045,
+   "ratio": 2.67,
+   "val_n": 27,
+   "val_rate": 0.148,
+   "val_expected": 0.036,
+   "val_ratio": 4.06,
+   "holds": true,
+   "bits": 41.0
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "dev:Italian": {
+  "lm": "Italian",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -6.3303,
+    "bigram": -7.905
+   },
+   "chain: truth (cold)": {
+    "acc": 0.5855,
+    "neural": -6.3305,
+    "bigram": -6.8652
+   },
+   "chain: half-truth A (cold) [bigram-best]": {
+    "acc": 0.4407,
+    "neural": -6.4079,
+    "bigram": -6.8149
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.4749,
+    "neural": -6.2727,
+    "bigram": -6.9692
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.2494,
+    "neural": -6.3623,
+    "bigram": -7.0623
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8933,
+    "neural": -6.4458,
+    "bigram": -8.6977
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.911,
+    "neural": -6.4782,
+    "bigram": -8.5786
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.9368,
+    "neural": -6.5401,
+    "bigram": -8.0968
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.7993,
+    "neural": -6.5292,
+    "bigram": -8.8759
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7334,
+    "neural": -6.7841,
+    "bigram": -8.8628
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.6017,
+    "neural": -6.7603,
+    "bigram": -9.4778
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.5919,
+    "neural": -6.8363,
+    "bigram": -9.1706
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.509,
+    "neural": -7.0736,
+    "bigram": -10.6626
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.5883,
+    "neural": -6.9911,
+    "bigram": -9.1917
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.2316,
+    "neural": -7.5369,
+    "bigram": -11.3614
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.2541,
+    "neural": -7.1218,
+    "bigram": -10.1029
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.3489,
+    "neural": -7.1378,
+    "bigram": -10.1234
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.0676,
+    "neural": -7.3936,
+    "bigram": -11.2455
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.1818,
+    "neural": -7.2287,
+    "bigram": -10.4139
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.0631,
+    "neural": -7.4251,
+    "bigram": -11.9427
+   }
+  },
+  "neural_truth_beats_all_chains": false,
+  "bigram_truth_beats_all_chains": false,
+  "spearman_neural": 0.956,
+  "spearman_bigram": 0.956,
+  "equiv_acc_neural": {
+   "chain: truth (cold)": 1.053,
+   "chain: half-truth A (cold) [bigram-best]": 0.986,
+   "chain: half-truth B (cold)": 1.104,
+   "chain: rank-match (cold)": 1.026
+  },
+  "equiv_acc_bigram": {
+   "chain: truth (cold)": 1.334,
+   "chain: half-truth A (cold) [bigram-best]": 1.348,
+   "chain: half-truth B (cold)": 1.304,
+   "chain: rank-match (cold)": 1.278
+  }
+ },
+ "dev:Latin": {
+  "lm": "Latin",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -7.8128,
+    "bigram": -7.5323
+   },
+   "chain: truth (cold) [bigram-best]": {
+    "acc": 0.3848,
+    "neural": -7.6095,
+    "bigram": -6.4673
+   },
+   "chain: half-truth A (cold)": {
+    "acc": 0.3451,
+    "neural": -7.6229,
+    "bigram": -6.5148
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.2612,
+    "neural": -7.6416,
+    "bigram": -6.7725
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.2811,
+    "neural": -7.8482,
+    "bigram": -6.8426
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8669,
+    "neural": -8.0118,
+    "bigram": -8.1517
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.8473,
+    "neural": -8.0285,
+    "bigram": -7.3917
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.8694,
+    "neural": -7.8316,
+    "bigram": -7.7135
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.7334,
+    "neural": -8.1082,
+    "bigram": -8.1765
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7634,
+    "neural": -8.1823,
+    "bigram": -8.1512
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.7043,
+    "neural": -8.0087,
+    "bigram": -7.855
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.4534,
+    "neural": -8.1463,
+    "bigram": -8.7722
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.5989,
+    "neural": -8.0385,
+    "bigram": -8.4436
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.5107,
+    "neural": -8.5362,
+    "bigram": -9.027
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.3573,
+    "neural": -8.6006,
+    "bigram": -9.4756
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.3485,
+    "neural": -8.3299,
+    "bigram": -9.4757
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.2811,
+    "neural": -8.4736,
+    "bigram": -9.2521
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.0771,
+    "neural": -8.6482,
+    "bigram": -9.6762
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.0731,
+    "neural": -9.0524,
+    "bigram": -9.9841
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.1202,
+    "neural": -8.8457,
+    "bigram": -9.8667
+   }
+  },
+  "neural_truth_beats_all_chains": false,
+  "bigram_truth_beats_all_chains": false,
+  "spearman_neural": 0.903,
+  "spearman_bigram": 0.941,
+  "equiv_acc_neural": {
+   "chain: truth (cold) [bigram-best]": 1.161,
+   "chain: half-truth A (cold)": 1.149,
+   "chain: half-truth B (cold)": 1.131,
+   "chain: rank-match (cold)": 0.943
+  },
+  "equiv_acc_bigram": {
+   "chain: truth (cold) [bigram-best]": 1.348,
+   "chain: half-truth A (cold)": 1.331,
+   "chain: half-truth B (cold)": 1.236,
+   "chain: rank-match (cold)": 1.211
+  }
+ },
+ "gate:Latin": {
+  "lm": "Latin",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -7.031,
+    "bigram": -7.2435
+   },
+   "chain: truth (cold)": {
+    "acc": 0.4554,
+    "neural": -6.9526,
+    "bigram": -6.7023
+   },
+   "chain: half-truth A (cold) [bigram-best]": {
+    "acc": 0.4049,
+    "neural": -7.2041,
+    "bigram": -6.8197
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.2132,
+    "neural": -7.234,
+    "bigram": -6.8251
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.0274,
+    "neural": -7.4462,
+    "bigram": -6.9451
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8521,
+    "neural": -7.1212,
+    "bigram": -7.9012
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.9078,
+    "neural": -7.1318,
+    "bigram": -7.475
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.9154,
+    "neural": -7.0797,
+    "bigram": -7.8839
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.6467,
+    "neural": -7.6047,
+    "bigram": -8.4729
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7771,
+    "neural": -7.228,
+    "bigram": -7.6261
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.7509,
+    "neural": -7.2738,
+    "bigram": -8.5814
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.6071,
+    "neural": -7.4203,
+    "bigram": -8.6548
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.4685,
+    "neural": -7.569,
+    "bigram": -9.1505
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.6114,
+    "neural": -7.3245,
+    "bigram": -8.3876
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.3778,
+    "neural": -7.5917,
+    "bigram": -9.3769
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.3022,
+    "neural": -7.5159,
+    "bigram": -9.19
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.2652,
+    "neural": -7.4475,
+    "bigram": -9.2659
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.0662,
+    "neural": -7.9097,
+    "bigram": -9.7383
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.1018,
+    "neural": -7.9038,
+    "bigram": -9.5844
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.1386,
+    "neural": -8.0096,
+    "bigram": -9.8726
+   }
+  },
+  "neural_truth_beats_all_chains": false,
+  "bigram_truth_beats_all_chains": false,
+  "spearman_neural": 0.9,
+  "spearman_bigram": 0.956,
+  "equiv_acc_neural": {
+   "chain: truth (cold)": 1.091,
+   "chain: half-truth A (cold) [bigram-best]": 0.816,
+   "chain: half-truth B (cold)": 0.783,
+   "chain: rank-match (cold)": 0.551
+  },
+  "equiv_acc_bigram": {
+   "chain: truth (cold)": 1.298,
+   "chain: half-truth A (cold) [bigram-best]": 1.253,
+   "chain: half-truth B (cold)": 1.251,
+   "chain: rank-match (cold)": 1.205
+  }
+ },
+ "dev:German": {
+  "lm": "German",
+  "rows": {
+   "truth": {
+    "acc": 1.0,
+    "neural": -8.8199,
+    "bigram": -6.3129
+   },
+   "chain: truth (cold) [bigram-best]": {
+    "acc": 0.9569,
+    "neural": -8.7353,
+    "bigram": -6.3303
+   },
+   "chain: half-truth A (cold)": {
+    "acc": 0.8573,
+    "neural": -8.7302,
+    "bigram": -6.5195
+   },
+   "chain: half-truth B (cold)": {
+    "acc": 0.8527,
+    "neural": -8.4846,
+    "bigram": -6.3677
+   },
+   "chain: rank-match (cold)": {
+    "acc": 0.5093,
+    "neural": -8.894,
+    "bigram": -6.9682
+   },
+   "perturb 0.9 #0": {
+    "acc": 0.8925,
+    "neural": -8.9595,
+    "bigram": -6.6373
+   },
+   "perturb 0.9 #1": {
+    "acc": 0.9093,
+    "neural": -9.086,
+    "bigram": -6.5882
+   },
+   "perturb 0.9 #2": {
+    "acc": 0.9285,
+    "neural": -8.8537,
+    "bigram": -6.7103
+   },
+   "perturb 0.7 #0": {
+    "acc": 0.776,
+    "neural": -9.1295,
+    "bigram": -7.065
+   },
+   "perturb 0.7 #1": {
+    "acc": 0.7382,
+    "neural": -9.0643,
+    "bigram": -7.1993
+   },
+   "perturb 0.7 #2": {
+    "acc": 0.6119,
+    "neural": -9.1917,
+    "bigram": -7.7931
+   },
+   "perturb 0.5 #0": {
+    "acc": 0.5537,
+    "neural": -9.3907,
+    "bigram": -8.0301
+   },
+   "perturb 0.5 #1": {
+    "acc": 0.5207,
+    "neural": -9.3452,
+    "bigram": -8.1684
+   },
+   "perturb 0.5 #2": {
+    "acc": 0.5442,
+    "neural": -9.1962,
+    "bigram": -7.7223
+   },
+   "perturb 0.3 #0": {
+    "acc": 0.275,
+    "neural": -9.2305,
+    "bigram": -8.6033
+   },
+   "perturb 0.3 #1": {
+    "acc": 0.3491,
+    "neural": -9.3029,
+    "bigram": -8.397
+   },
+   "perturb 0.3 #2": {
+    "acc": 0.3437,
+    "neural": -9.483,
+    "bigram": -8.4215
+   },
+   "perturb 0.1 #0": {
+    "acc": 0.114,
+    "neural": -9.7452,
+    "bigram": -8.7974
+   },
+   "perturb 0.1 #1": {
+    "acc": 0.0979,
+    "neural": -9.9613,
+    "bigram": -8.8494
+   },
+   "perturb 0.1 #2": {
+    "acc": 0.1386,
+    "neural": -9.292,
+    "bigram": -8.5992
+   }
+  },
+  "neural_truth_beats_all_chains": false,
+  "bigram_truth_beats_all_chains": true,
+  "spearman_neural": 0.888,
+  "spearman_bigram": 0.979,
+  "equiv_acc_neural": {
+   "chain: truth (cold) [bigram-best]": 1.168,
+   "chain: half-truth A (cold)": 1.174,
+   "chain: half-truth B (cold)": 1.467,
+   "chain: rank-match (cold)": 0.978
+  },
+  "equiv_acc_bigram": {
+   "chain: truth (cold) [bigram-best]": 1.057,
+   "chain: half-truth A (cold)": 0.989,
+   "chain: half-truth B (cold)": 1.044,
+   "chain: rank-match (cold)": 0.828
+  }
+ },
+ "accepted": false,
+ "model": "data/models/qwen3-1.7b-base"
+}

@@ -1,0 +1,170 @@
+{
+ "positive: Indonesian (Genesis on)": {
+  "pages": 196,
+  "pairs": 29334,
+  "repeat_rate": 2.062,
+  "words_used": 231,
+  "IE1": 9.458,
+  "IE2": 1.756,
+  "AI": 5.386,
+  "CI": [
+   3.512,
+   8.558
+  ],
+  "triples": {
+   "observed": 0,
+   "expected_chaining": 132.1,
+   "ratio": 0.0,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.373,
+   "n_splits": 20
+  }
+ },
+ "positive: Indonesian (from middle)": {
+  "pages": 204,
+  "pairs": 29084,
+  "repeat_rate": 2.176,
+  "words_used": 214,
+  "IE1": 16.344,
+  "IE2": 1.624,
+  "AI": 10.064,
+  "CI": [
+   6.363,
+   16.868
+  ],
+  "triples": {
+   "observed": 2,
+   "expected_chaining": 125.89,
+   "ratio": 0.02,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.402,
+   "n_splits": 20
+  }
+ },
+ "plant: Latin herbal, content words doubled": {
+  "pages": 194,
+  "pairs": 28920,
+  "repeat_rate": 0.875,
+  "words_used": 192,
+  "IE1": 7.43,
+  "IE2": 1.862,
+  "AI": 3.992,
+  "CI": [
+   2.298,
+   7.576
+  ],
+  "triples": {
+   "observed": 0,
+   "expected_chaining": 28.36,
+   "ratio": 0.0,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.12,
+   "n_splits": 20
+  },
+  "q": 0.01835951209068299
+ },
+ "reference: Latin herbal, no plant": {
+  "pages": 193,
+  "pairs": 28666,
+  "repeat_rate": 0.01,
+  "words_used": 189,
+  "IE1": 0.0,
+  "IE2": 2.158,
+  "AI": 0.0,
+  "CI": [
+   0.0,
+   0.0
+  ],
+  "triples": {
+   "observed": 0,
+   "expected_chaining": 0.5,
+   "ratio": 0.0,
+   "usable": false
+  },
+  "split_half": {
+   "mean_rho": 0.087,
+   "n_splits": 20
+  }
+ },
+ "negative: VMS shuffled within lines": {
+  "pages": 202,
+  "pairs": 28906,
+  "repeat_rate": 0.868,
+  "words_used": 226,
+  "IE1": 2.531,
+  "IE2": 2.751,
+  "AI": 0.92,
+  "CI": [
+   0.7,
+   1.201
+  ],
+  "triples": {
+   "observed": 7,
+   "expected_chaining": 7.39,
+   "ratio": 0.95,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.093,
+   "n_splits": 20
+  }
+ },
+ "negative: gen:Timm": {
+  "pages": 121,
+  "pairs": 29201,
+  "repeat_rate": 1.62,
+  "words_used": 233,
+  "IE1": 1.703,
+  "IE2": 1.873,
+  "AI": 0.909,
+  "CI": [
+   0.734,
+   1.128
+  ],
+  "triples": {
+   "observed": 31,
+   "expected_chaining": 37.32,
+   "ratio": 0.83,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.084,
+   "n_splits": 20
+  }
+ },
+ "negative: gen:Gemini": {
+  "pages": 103,
+  "pairs": 15313,
+  "repeat_rate": 1.208,
+  "words_used": 138,
+  "IE1": 1.735,
+  "IE2": 1.467,
+  "AI": 1.183,
+  "CI": [
+   0.822,
+   1.711
+  ],
+  "triples": {
+   "observed": 6,
+   "expected_chaining": 16.74,
+   "ratio": 0.36,
+   "usable": true
+  },
+  "split_half": {
+   "mean_rho": 0.049,
+   "n_splits": 20
+  }
+ },
+ "tau": 2.173,
+ "gate": {
+  "positive_ok": true,
+  "plant_ok": true,
+  "negatives_ok": true
+ }
+}

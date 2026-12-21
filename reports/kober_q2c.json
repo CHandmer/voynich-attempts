@@ -1,0 +1,68 @@
+{
+ "e3_k2_D0": {
+  "drop_within_edits": 0,
+  "n_pairs": 5478,
+  "excess_real": 0.0657,
+  "excess_shuffled": [
+   0.0409,
+   0.0058
+  ],
+  "adjacent_specific": 0.0248,
+  "z_vs_shuffles": 4.3
+ },
+ "e3_k2_D1": {
+  "drop_within_edits": 1,
+  "n_pairs": 5261,
+  "excess_real": 0.0523,
+  "excess_shuffled": [
+   0.0307,
+   0.0051
+  ],
+  "adjacent_specific": 0.0216,
+  "z_vs_shuffles": 4.2
+ },
+ "e3_k2_D2": {
+  "drop_within_edits": 2,
+  "n_pairs": 4818,
+  "excess_real": 0.037,
+  "excess_shuffled": [
+   0.0215,
+   0.007
+  ],
+  "adjacent_specific": 0.0155,
+  "z_vs_shuffles": 2.2
+ },
+ "e2_k1_D0": {
+  "drop_within_edits": 0,
+  "n_pairs": 11426,
+  "excess_real": 0.0394,
+  "excess_shuffled": [
+   0.0231,
+   0.0058
+  ],
+  "adjacent_specific": 0.0163,
+  "z_vs_shuffles": 2.8
+ },
+ "e2_k1_D1": {
+  "drop_within_edits": 1,
+  "n_pairs": 10983,
+  "excess_real": 0.0297,
+  "excess_shuffled": [
+   0.0173,
+   0.0056
+  ],
+  "adjacent_specific": 0.0124,
+  "z_vs_shuffles": 2.2
+ },
+ "e2_k1_D2": {
+  "drop_within_edits": 2,
+  "n_pairs": 9974,
+  "excess_real": 0.0208,
+  "excess_shuffled": [
+   0.0116,
+   0.0063
+  ],
+  "adjacent_specific": 0.0092,
+  "z_vs_shuffles": 1.5
+ }
+}

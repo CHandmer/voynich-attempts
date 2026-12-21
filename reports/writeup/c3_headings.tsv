@@ -1,0 +1,125 @@
+14024	APPROVED (2026-12-06): (b) GPT heavy-filler solver, Step 0 (collab/gpt 4b413288)	0
+14042	AUDITED by GPT (2026-12-06): Gemini Phase 38A image search for margin sign columns (gemini 80db7853;	1
+14051	RESULT (2026-12-06): (b) heavy-filler codebook solver. **Plant gate FAILED, so there was no VMS run*	0
+14067	CASEY (2026-12-06): "Do 1" (generator v2, word shape), plus a map of trading ports and languages aro	SKIP:casey
+14069	PRE-REGISTERED (2026-12-06, before building): generator v2 "Dshape" (scripts/dshape.py -> reports/ds	2
+14093	RESULT (2026-12-06): generator v2 "Dshape". **Registered verdict MISS: 0/5 seeds MATCH (all 5 PARTIA	2
+14124	AUDITED by GPT (2026-12-06): Dstream and Dshape (collab/gpt 3c31d099, reports/gpt_generator_audit.md	2
+14138	CASEY (2026-12-06): "We're overthinking this. It can't be that complicated." Then: "Add to the numbe	5
+14148	RESULT (2026-12-06, subagent; reports/smallrules.md, commits 4cf27aa3 registration, 67a577c1 result)	3
+14160	RESULT (2026-12-06, subagent; reports/abbrev.md, commits bbb02211 registration, 21b32125 / 037df138 	4
+14172	CASEY (2026-12-06): f57v decoder, 17 signs	5
+14184	CASEY (2026-12-06): "Does the joined sign re-appear anywhere?" (the f57v ring 3 sign 10, @169+v)	6
+14196	CASEY (2026-12-06): "5 is an inverted v and 10 is two vs together, which matches the etymology of th	7
+14207	PRE-REGISTERED (2026-12-06, before running; Casey: "Run a ring 1 order test"): does ring 1's number 	8
+14226	RESULT (2026-12-06): ring 1 order test. **No sign of the key's order** (reports/ring1_order.json)	8
+14235	PRE-REGISTERED (2026-12-07, before running; Casey: "Proceed on the numbers lead"): are f57v ring 1 a	9
+14256	RESULT (2026-12-07): Greek-style numerals test. **Not supported** (reports/greek_numerals.json)	9
+14269	OBSERVATION (2026-12-07, lead): the later-hand Latin alphabet in the f1r margin has 17 letters, the 	10
+14279	CASEY (2026-12-07): "Find all cases of characters matching the numbers appearing as single words in 	11
+14290	CHECK (2026-12-07, Casey: "check"): single-letter runs on the scans	11
+14299	CHECK, cont. (2026-12-07): the remaining runs, against the other transcriptions (RF1b, IT2a, VT0e)	11
+14306	CASEY (2026-12-08): letter frequencies, one-letter words, other rare signs standing alone (scripts/e	12
+14318	PRE-REGISTERED (2026-12-09, Casey: "assuming most single-letter words are numerals, the frequencies 	13
+14342	RESULT (2026-12-09): single-letter words as numerals. **Not supported on all three registered tests*	13
+14362	CASEY CORRECTION + PRE-REGISTERED (2026-12-09): alphabetic numerals (scripts/explore/rings/alpha_num	14
+14387	RESULT (2026-12-09): alphabetic numerals. **Not supported; best is Armenian, short of the bar** (rep	14
+14411	PRE-REGISTERED (2026-12-09, Casey: "Every language you have reference for"): ring 3 as the first 17 	15
+14425	RESULT (2026-12-09): ring 3 vs every reference alphabet. **Not supported** (reports/alpha_all.json)	15
+14432	DESCRIPTIVE (2026-12-09, Casey asked: is the high word repetition confined to certain words or gener	16
+14461	DESCRIPTIVE (2026-12-09): adjacent same-word rate across 103 Bible translations (scripts/explore/rep	17
+14476	PRE-REGISTERED (2026-12-09, Casey): are VMS adjacent repeats a plural-by-doubling device? (scripts/e	18
+14523	PLURAL TEST: controls run, threshold fixed BEFORE the VMS run (2026-12-09, reports/plural_doubling_c	18
+14540	RESULT (2026-12-09): plural by doubling. **Disfavoured, both transcriptions** (reports/plural_doubli	18
+14558	DESCRIPTIVE (2026-12-10, Casey asked which languages have the freest word order): adjacent-word depe	19
+14569	CORRECTION (2026-12-10): Gemini's tall-letter v2 retest was never running	20
+14577	DELEGATED (2026-12-10, Casey: "Have gemini run the tall letter retest"): Gemini Phase 38B	20
+14584	PROGRESS (2026-12-10 13:45): Gemini Phase 38B	20
+14592	LEAD INSTRUCTION to Gemini (2026-12-10 14:50): 38B detector iteration	20
+14602	RESULT (2026-12-10): Gemini Phase 38B, tall-letter test v2. **UNDERPOWERED by the registered rule** 	20
+14620	AUDITED by GPT (2026-12-10): Gemini Phase 38B. **UNDERPOWERED confirmed; the VMS tail labels are rea	20
+14640	RESULT (2026-12-10, owed since 12-06): held-out bits/word for DMark (scripts/explore/dmark_heldout.p	21
+14653	CORRECTION (2026-12-10, advisor, same day): the DMark held-out entry mixed splits	21
+14663	CORRECTION (2026-12-10, advisor): the word-order headline overclaimed	19
+14667	AMENDMENT (2026-12-10, advisor): the plural-doubling headline overclaimed; the registered verdict st	18
+14673	STATUS (2026-12-10): entropy scoreboard unchanged since 12-02/03; naming programme at its registered	SKIP:admin
+14685	CASEY (2026-12-10): "Guess a word-to-word translation and iterate, MCMC-like, with randomly selected	SKIP:casey
+14686	PRE-REGISTERED (2026-12-10, before any build): MCMC word dictionary, plain rung (scripts/mcmc_dict.p	22
+14741	DEVIATIONS + DEV RESULTS (2026-12-10, before any gate run): MCMC word dictionary (scripts/explore/mc	22
+14773	DEV RESULTS 2 + AMENDMENT 2 (2026-12-10, before the gate run): MCMC dictionary (reports/mcmc_dict_de	22
+14809	RESULT (2026-12-10): MCMC word dictionary, plain rung. **GATE FAILED (0/12 plants); UNDERPOWERED; th	22
+14840	CASEY (2026-12-10): "Your assumption is incorrect. If a key decoded 50% of the text it would be blin	22
+14848	REGISTERED (2026-12-10, before running): orderly descent and recognition (scripts/explore/mcmc_dict.	23
+14871	RESULT (2026-12-10): orderly descent holds only with a same-work LM; with a cross-text Bible LM the 	23
+14885	RESULT (2026-12-10): recognition. **A blind LLM reader picked the true key in 4 of 4 plant sets** (d	24
+14909	REGISTERED (2026-12-10, before running): neural scorer acceptance test (scripts/explore/neural_score	25
+14930	RESULT (2026-12-10): neural likelihood scorer (Qwen3-1.7B-Base) **NOT ACCEPTED** (reports/neural_sco	25
+14944	RESULT (2026-12-10, amended scorer test, advisor): **the blanked rendering is the problem.** The neu	25
+14964	AMENDMENT (2026-12-10, advisor): the 4/4 blind-reader recognition result is narrowed	24
+14969	NOTE (2026-12-10): the language screen Casey asks for already exists for one-to-one keys	SKIP:decision
+14976	CASEY (2026-12-10): "Redo the six statistics test. It is probably a very arcane text and would have 	SKIP:casey
+14977	REGISTERED (2026-12-10, before running): six word-identity statistics on Leviticus (and Leviticus + 	26
+14997	RESULT (2026-12-10): Leviticus six-statistic screen. **No language passes; law/list text moves AWAY 	26
+15022	RESULT (2026-12-10): neural scorer, Qwen3-8B-Base (registered single retry). **NOT ACCEPTED** (repor	25
+15031	CORRECTION (2026-12-10, same day): the Leviticus screen scored four unusable files; rerun with the b	26
+15041	CORRECTION (2026-12-10, advisor): the "format problem" diagnosis is withdrawn pending a rerun	25
+15046	CASEY (2026-12-10): "You need a better and more continuous estimator of nonsense."	SKIP:casey
+15047	REGISTERED (2026-12-10, before running): nonsense estimator v1, context gain (scripts/explore/nonsen	27
+15078	RESULT (2026-12-10): nonsense estimator v1 (context gain vs no-context prior) **FAILS, wrong sign.**	27
+15084	REGISTERED (2026-12-10, before running): nonsense estimator v2, ORDER gain (same script, NE_EST=orde	28
+15091	RESULT (2026-12-10): nonsense estimator v2 (order gain, Qwen3-8B). **Right sign and continuous, but 	28
+15116	REGISTERED (2026-12-10, before running): nonsense estimator v3 = v2 with noise reduced (NE_EST=order	28
+15125	RESULT (2026-12-11): nonsense estimator v3 (order gain, all blocks, 6 permutations). **Passes 3 of 4	28
+15157	CONDUCTOR (2026-12-11): "continue with your plan; use your judgment on open choices and note them."	SKIP:decision
+15160	REGISTERED (2026-12-11, before running): policy + value climb from a poor start (scripts/explore/cli	29
+15197	RESULT (2026-12-11): policy + value climb from the rank start. **FAILED 0/4** (reports/climb.json, r	29
+15222	AMENDMENT (2026-12-11, advisor): "the value side works" overclaims; the value has NO SLOPE from a po	29
+15237	REGISTERED (2026-12-11, before running): oracle-policy climb (CL_ORACLE=1 CL_NB=40 -> reports/climb_	30
+15247	RESULT (2026-12-11): oracle-policy climb (true word always among the 4 candidates, 40 value blocks).	30
+15260	RESULT (2026-12-11): weak-word-order check. **At VMS-level word order, the TRUE key's order gain fal	31
+15279	CORRECTION (2026-12-11, advisor, same hour): the weak-order conclusion compared different texts. **W	31
+15290	REGISTERED (2026-12-11, before running): matched weak-order arm (climb.py with CL_SHUF=0.75 -> repor	31
+15299	RESULT (2026-12-11): matched weak-order arm. **FAILED as registered (6/8 comparisons at >= 3 SE; 8/8	31
+15341	CASEY (2026-12-11): "Do all four in order." (a) picture coherence, (b) dictionary search valued on a	SKIP:casey
+15343	PRE-REGISTERED (2026-12-11, before running): (a) section-coherence gate (scripts/explore/section_coh	32
+15368	RESULT (2026-12-11): (a) section-coherence gate. **FAILED as predicted: section coherence is gameabl	32
+15383	REGISTERED (2026-12-11, before running): (c) the new entropy angle, round 14 KNB: a smoothed word-pa	33
+15400	PRE-REGISTERED (2026-12-11, before any download): (d) six key-invariant statistics on every open Wik	34
+15414	RESULT (2026-12-11): (b) precheck. On the FULL fit objective (all fit blocks, q = 0.75 shuffled plan	35
+15426	REGISTERED (2026-12-11, before running): (b) climb valued on ALL fit blocks (`climb.py`, CL_SHUF=0.7	35
+15439	NOTED (2026-12-11, FYI from GPT, collab/gpt 43f1a21e, REPORT_gpt.md + reports/gpt_findings.md; not a	36
+15450	RESULT (2026-12-11): (d) six key-invariant statistics on every open Wikipedia. **0 of 323 fit, as pr	34
+15485	RESULT (2026-12-11): (b) climb valued on ALL fit blocks. **FAILED: the bar cannot be met after 2 of 	35
+15506	RESULT (2026-12-11): (c) round 14 KNB. **Adds nothing to CP5: -0.002 bits/word (CI -0.007 to 0.003);	33
+15524	SUMMARY (2026-12-11): Casey's four, done in order	SKIP:admin
+15532	CORRECTION + DEVIATION (2026-12-11, advisor): (d) fetch bugs; v2 refetch before the result is final	34
+15547	AMENDMENT (2026-12-11, advisor): wording of the (a) result	32
+15554	RESULT (2026-12-11): (b) Latin full-objective climb (advisor follow-up; reports/climb_full_lat.json)	35
+15564	RESULT (2026-12-11): (d) v2. **0 of 324 fit; this replaces v1** (reports/wiki_invariant_v2.json)	34
+15588	CASEY (2026-12-11): "When I learned Russian, I only knew a few dozen words and could pick them out o	SKIP:casey
+15590	CORRECTION (2026-12-11, advisor): what the low-accuracy runs did and did not test	35
+15597	PRE-REGISTERED (2026-12-11, before running): sparse-key marginal test (`scripts/explore/sparse_key.p	37
+15616	CASEY (2026-12-11): "This is actually an ideal problem for a genetic algorithm. You're dealing with 	SKIP:casey
+15624	NOTED (2026-12-11, FYI from GPT, collab/gpt 789e6797; no action requested; not audited)	38
+15631	RESULT (2026-12-11): sparse-key marginal test (reports/sparse_key.json). Literal verdict "passes"; h	37
+15659	PRE-REGISTERED (2026-12-11, before running): sparse-key v2. Deranged controls on all plants, and dec	39
+15678	NOTED (2026-12-12, FYI from GPT, collab/gpt c9a2949c; no action requested; not audited)	40
+15690	RESULT (2026-12-12): sparse-key v2. **GA NOT released: no scorer separates the true mapping from a d	39
+15715	AMENDMENT (2026-12-12, advisor) to the sparse-key v2 reading	39
+15728	PRE-REGISTERED (2026-12-12, before running): whole-key fitness curve, the quantity a GA selects on (	41
+15743	RESULT (2026-12-12): whole-key fitness curve. **FAILS as registered: the Dstream control has a trend	41
+15761	PRE-REGISTERED (2026-12-12, before running): fitness curve v2, frequency-neutral, with attractor key	42
+15776	RESULT (2026-12-12): fitness curve v2. **FAILS all four registered conditions; GA plant gate NOT bui	42
+15802	CONDUCTOR (2026-12-12): "continue with your plan." **Choice noted: option 1, one more fitness, befor	SKIP:decision
+15807	PRE-REGISTERED (2026-12-12, before running): fitness curve v3, sparse-key order gain (`scripts/explo	43
+15818	RESULT (2026-12-12): fitness curve v3 (sparse-key order gain). **FAILS (i) and (ii); passes (iii) an	43
+15839	AMENDMENT (2026-12-12, advisor) to the v3 reading. "Valid verifier" and "optimum region is the truth	43
+15856	PRE-REGISTERED (2026-12-12, before running): powered C/D rerun, the direct test of Casey's known-wor	44
+15865	RESULT (2026-12-12): powered C/D rerun. **VALID; a small edge for the true mapping at k = 30 on ctx 	44
+15880	AMENDMENT (2026-12-12, advisor) to the v2 heading and the C/D reading	44
+15889	CONDUCTOR CHOICE (2026-12-12): move on; the grow-from-gaps reopening is left to Casey	SKIP:decision
+15896	PRE-REGISTERED (2026-12-12, before building): blind-reader recognition controls, owed since 12-10 (`	45
+15926	RESULT (2026-12-12): blind-reader recognition controls. **FAILS as registered (25% > 0% on only 2 of	45
+15959	CASEY (2026-12-12): "Just try the dictionary permutations search and turn any unknown word into a ne	SKIP:casey
+15962	PRE-REGISTERED (2026-12-12, before running): filler-rendered permutation search (`scripts/explore/fi	46
+15983	RESULT (2026-12-12): filler-rendered permutation search (Casey). **Gate FAILED, 0 of 4 plants: the s	46

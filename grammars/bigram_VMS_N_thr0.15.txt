@@ -1,0 +1,26 @@
+STATE G10 : emits ⏎=1.0 ; next G121=0.15
+STATE G97 : emits a=1.0 ; next G105=0.5 G108=0.2 G114=0.2
+STATE G98 : emits b=1.0 ; next G99=0.3 G121=0.3
+STATE G99 : emits c=1.0 ; next G104=0.85
+STATE G100 : emits d=1.0 ; next G97=0.3 G121=0.55
+STATE G101 : emits e=1.0 ; next G100=0.25 G101=0.25 G111=0.15 G121=0.2
+STATE G102 : emits f=1.0 ; next G97=0.15 G99=0.45 G104=0.2
+STATE G103 : emits g=1.0 ; next G10=0.75
+STATE G104 : emits h=1.0 ; next G101=0.45 G111=0.25
+STATE G105 : emits i=1.0 ; next G105=0.4 G110=0.5
+STATE G106 : emits j=1.0 ; next G97=0.3 G111=0.2 G121=0.4
+STATE G107 : emits k=1.0 ; next G97=0.3 G101=0.35
+STATE G108 : emits l=1.0 ; next G99=0.2
+STATE G109 : emits m=1.0 ; next G10=0.7
+STATE G110 : emits n=1.0 ; next G99=0.25 G111=0.25
+STATE G111 : emits o=1.0 ; next G107=0.25 G108=0.25
+STATE G112 : emits p=1.0 ; next G99=0.5 G111=0.15
+STATE G113 : emits q=1.0 ; next G111=1.0
+STATE G114 : emits r=1.0 ; next G97=0.2 G99=0.2 G111=0.25
+STATE G115 : emits s=1.0 ; next G104=0.65
+STATE G116 : emits t=1.0 ; next G97=0.25 G99=0.15 G101=0.25
+STATE G117 : emits u=1.0 ; next G10=0.75 G113=0.25
+STATE G118 : emits v=1.0 ; next G111=1.0
+STATE G120 : emits x=1.0 ; next G97=0.45 G111=0.5
+STATE G121 : emits y=1.0 ; next G113=0.2
+STATE G122 : emits z=1.0 ; next G97=1.0

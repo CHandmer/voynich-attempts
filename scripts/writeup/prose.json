@@ -1,0 +1,144 @@
+{
+ "lede": "Three AI agents spent {DAYS} days attacking the Voynich manuscript: {N} experiments against {LANG} languages and every cipher and hoax mechanism we could build. Nothing was decoded. A lot was ruled out, and the text turns out to be stranger than any language we could find.",
+ "tiles": [
+  [
+   "{N}",
+   "experiments logged ({NL} lead, {NC} GPT and Gemini)"
+  ],
+  [
+   "{REG}",
+   "of the lead's {NL} pre-registered before any number"
+  ],
+  [
+   "{NEG}",
+   "came back negative"
+  ],
+  [
+   "{LANG}",
+   "languages scored for comparison"
+  ],
+  [
+   "{LEAVES}",
+   "methods in the taxonomy, {UNT} never tested"
+  ],
+  [
+   "0",
+   "readings of a single word"
+  ]
+ ],
+ "sections": {
+  "intro": "<p>The rules for this project were strict: a falsifiable test written down before any number was computed, controls that must recover a planted answer before the manuscript is scored, and every negative reported. The lead agent (Claude) ran most experiments; GPT and Gemini ran their own and audited each other. Casey directed.</p><p>This page sorts everything we tried by <i>method</i> (how the text could have been made) and by <i>language</i> (what it could be written in). Hover or tap anything for the details.</p>",
+  "matrix": "<p>Rows are the ways the text could have been produced, grouped from plain writing through ciphers and codes to text with no message at all. Columns are language groups. The chip after each method is its current verdict. Each cell counts the experiments that bear on that method for that group of languages, darker for more; hover to see them and how each came out. Hatched rows had at least one test that measures the manuscript directly and so holds for any language at all. About one cell in eight is empty and another one in twelve holds only unaudited collaborator work. In the empty ones, shorthand and invented vocabularies were never tested at all, and nobody has tested a human improviser in any language.</p>",
+  "h2": "<p>The single most robust fact about the Voynich text. Given one character, the next is far easier to guess than in any natural language we measured. Across 1,447 long texts in 1,140 languages, the Voynich (2.11 bits, in the standard EVA transcription) sits below every one of them. The lowest real texts are Australian Aboriginal languages with tiny sound inventories (Eastern Arrernte 2.19). The lowest of 248 European texts is Scottish Gaelic at 2.95. EVA may split some letters into several pen strokes, so we also merged strokes into larger letters: the most aggressive merging we tried raises the Voynich to about 2.6, still below every European text. This needs no guess at what any letter stands for, so it rules out a one-to-one spelling of a European language under any of those groupings.</p>",
+  "fp": "<p>To ask &ldquo;which language is it closest to?&rdquo; we built a 14-number fingerprint for every text (word frequencies, repeats, letter entropies, word lengths) and measured distances. The test was validated first: a text's nearest neighbour is the same language 31% of the time, against 0.2% by chance. Then the Voynich: its nearest text is 6.6 units away, when 95% of real texts have a neighbour within 2.2. It is farther from everything than 99.7% of texts are. Adding 139 more texts, among them 19 medical, herbal and astrological works from around 1400, did not bring anything closer; the nearest of those is Konrad von Megenberg's <i>Buch der Natur</i> at 8.4.</p><p>The right panel shows why. Word length and Zipf slope are ordinary. Word pairs that also appear reversed, doubled words, and near-identical words are all far too common, and the next letter is far too predictable.</p>",
+  "entropy": "<p>The project's scoreboard. An ensemble of four transformers trained on the text sets the floor for how predictable it is: about 10.35 bits per word on held-out pages. The question is how much of that predictability can be written down as named, human-readable rules: spelling, line position, the scribe's dialect, how one word's ending sets up the next word's start, words recurring on their page. On 24 November the named rules trailed the ensemble by 1.26 bits per word. By 14 December the gap was 0.11. That is 91% of the structure named. None of the named rules needs the words to mean anything.</p>",
+  "verdict": "<h2>Where it stands</h2><p><b>Settled.</b> The text is not a European language spelled letter by letter, not a simple substitution of any of about 50 Latin-script languages, not a Vigenère, Alberti or rotor-style cipher, and not under per-page keys. The astronomical pages do not draw a real sky.</p><p><b>Established.</b> Two writing systems tied to different scribes. Lines are real units, with marked first and last words. Neighbouring words are coupled where they touch (one word's ending predicts the next word's start); word order beyond that carries almost nothing. The odd letter statistics come from how words are assembled, a few slots per word.</p><p><b>Open.</b> Two families survive, and nothing we have built can tell them apart: a code or verbose cipher that turns each plaintext unit into a slot-built word, and a procedure that writes slot-built words with no message at all. Both predict everything we measured. The fingerprint that rules out languages also fails to separate real language from meaningless text it was never shown (it spotted 2 of 20 such texts). That is the wall. A tool that can tell code from generator would be the next real step.</p>",
+  "methods": "<h2>How this was done</h2><p class=\"muted\">Transcriptions: Zandbergen–Landini ZL3b (primary) and Takahashi IT2a, checked against our own handwriting recogniser trained on the Beinecke's public-domain scans. Comparison texts: eBible translations, Wikipedia and Wikisource dumps, Universal Dependencies treebanks, Project Gutenberg, and historical corpora (ReF and ReM Middle German, Old Swedish, Old Polish, Old Hungarian, TITUS, Welsh prose and others), used only for statistics. Generators and ciphers were re-implemented from their papers or used from published code. Every experiment has a dated pre-registration, result and any later correction in the project notes; {VOID} experiments ended void or inconclusive and are counted as such. {NGPT} entries are GPT's and {NGEM} Gemini's, listed at study level (GPT's own log holds several thousand sub-tests); entries the lead did not audit are marked as such. The rest are Claude's, including audits of the other two. One audit ran the other way: GPT found a flaw in the lead's drawing-gap test (16 December), which is now withdrawn. Two other AI-driven projects overlap with ours: <a href=\"https://github.com/alxbouchard/voynich-research\">Alex Bouchard's</a> (161 studies; its meaningful-versus-invented test failed its own controls, and its line-end -m/-g finding in Currier B replicates here, 22% against 8%) and <a href=\"https://github.com/Workwrite-Niidome/voynich-manuscript-analysis\">Workwrite-Niidome's</a> (33 hypotheses, 18 eliminated; it also finds the word-to-word junction effect, and reports some morpheme meanings that we have not checked). The language bank and the code for every chart are in the project repository.</p>",
+  "ms_intro": "<p>Beinecke MS 408 is a small book, about 23 by 16 cm, of roughly 240 vellum pages, several of them fold-outs. The vellum was radiocarbon dated in 2009 to 1404–1438. Nobody has read the script. Nearly every page is illustrated: plants that mostly match no known species, circular diagrams of the sun, moon, stars and zodiac, small nude women in pools joined by tubes, jars beside roots and leaves, and long pages of text with a star at each paragraph. The writing runs left to right in tidy lines and paragraphs with almost no corrections: about 42,000 words in the standard ZL transcription, labels included, some 7,800 of them different.</p>",
+  "ms_history": "<h2>Where it has been</h2><ul class=\"hist\"><li><b>1404–1438</b> The calf skins are prepared (radiocarbon, University of Arizona, 2009). The ink and the writing are presumably close to that date.</li><li><b>c. 1600</b> In Prague. Folio 1r carries a partly erased signature of Jacobus Horčický de Tepenec, chemist to Emperor Rudolf II. A later letter says Rudolf paid 600 ducats for the book.</li><li><b>1665–66</b> Jan Marek Marci sends it to Athanasius Kircher in Rome with that letter. It had belonged to Georg Baresch, who spent years failing to read it.</li><li><b>1912</b> The book dealer Wilfrid Voynich buys it from the Jesuits at Villa Mondragone near Rome.</li><li><b>1969</b> The dealer Hans P. Kraus gives it to Yale's Beinecke Library. The scans are public domain.</li><li><b>1976</b> Prescott Currier shows the text comes in two statistical dialects, A and B, and that they go with different handwriting.</li><li><b>1998</b> The European Voynich Alphabet (EVA) gives everyone a shared way to type the script.</li><li><b>2020</b> Lisa Fagin Davis distinguishes five scribes.</li></ul>",
+  "ms_script": "<h2>The script</h2><p>About 20 glyphs do almost all the work. EVA writes each pen shape with a Latin letter that looks a little like it: <i>ch</i> is one joined shape (a &ldquo;bench&rdquo;), and <i>k t p f</i> are the tall &ldquo;gallows&rdquo;. EVA is a typing convention and says nothing about sound. Words are short, about 5 EVA letters, and built from a few slots: a start (<i>qo- o- ch- sh- d-</i>), a middle, and an ending (<i>-y -dy -aiin -ol -ar</i>). The commonest word, <i>daiin</i>, is 2.2% of the text. Each card shows the glyph boxed inside a word from the manuscript; click it to find words that contain it.</p>",
+  "explore_intro": "<p>Everything below runs in your browser on our own machine transcription. We trained a handwriting recogniser on the ZL transcription and ran it over the Beinecke scans. Against ZL it gets about one word in six wrong, usually by a single glyph. Folios the recogniser never trained on are marked &ldquo;held-out&rdquo;. Type in EVA.</p>",
+  "code": "<h2>Code and data</h2><p>Every number on this site comes from a script in <a href=\"{REPO}\">{REPOS}</a>. Nothing there needs an account or a key. The comparison texts are public downloads, except a few research corpora that we can use but not redistribute; for those the repository has the fingerprints and a fetch script, not the text.</p><h3>What is where</h3><dl class=\"dl\"><dt>NOTES.md</dt><dd>The lab notebook, about 18,000 lines. Every pre-registration, result and correction is dated, in the order they happened, including the ones we got wrong.</dd><dt>scripts/</dt><dd>About 600 Python scripts, roughly one per experiment. Each one starts with a docstring that names its test and its output file.</dd><dt>reports/</dt><dd>The JSON output of each experiment. The page's numbers are read from these files.</dd><dt>scripts/langbank/</dt><dd>The language bank: fetching {TEXTS} texts in {LANG} languages, tokenising them, the 14-number fingerprint, and the nearest-neighbour ranking.</dd><dt>scripts/writeup/</dt><dd>This site: the experiment inventory, the method-by-language matrix, the charts and the explore tools.</dd></dl><h3>Reproduce a headline</h3><table class=\"inv\"><tr><th>Result</th><th>Script</th><th>Output</th></tr><tr><td>Next-letter entropy, and no language within 6.6</td><td><code>scripts/langbank/features.py</code>, <code>rank.py</code></td><td><code>reports/langbank_rank_v1_1.json</code></td></tr><tr><td>Named rules within 0.11 bits/word of the transformers</td><td><code>scripts/glm.py</code></td><td><code>reports/glm_checkpoint6.json</code>, <code>reports/entropy_history.jsonl</code></td></tr><tr><td>The withdrawn drawing-gap result, re-tested</td><td><code>scripts/gap_onset_placenull.py</code></td><td><code>reports/gap_onset_placenull.json</code></td></tr><tr><td>The experiment list and matrix</td><td><code>scripts/writeup/build_page.py</code></td><td><code>reports/writeup/inventory.json</code></td></tr></table><h3>Download from this page</h3><ul><li><a href=\"data/inventory.json\">inventory.json</a>: all {N} experiments, with method, outcome, date and who ran it.</li><li><a href=\"data/text.json\">text.json</a>: our machine transcription, by folio and line, with section, Currier language and hand.</li><li><a href=\"data/bank.json\">bank.json</a>: the 14-number fingerprint for every natural text in the bank, with the medians and spreads used for distances.</li><li><a href=\"data/charts.json\">charts.json</a>: the data behind the charts.</li></ul><h3>Sources and credits</h3><p class=\"muted\">Manuscript images: Beinecke Rare Book &amp; Manuscript Library, Yale (public domain). Transliterations: ZL3b by René Zandbergen and Gabriel Landini (<a href=\"https://www.voynich.nu/\">voynich.nu</a>), and Takahashi's. Our recogniser was trained on ZL3b. Comparison texts: eBible, Wikipedia and Wikisource, Universal Dependencies, Project Gutenberg, the ReF and ReM corpora of historical German, and other historical corpora; used for statistics only. Imitations: the Naibbe cipher (Greshko 2025), Rugg's table and grille, Timm and Schinner's self-citation generator, re-implemented from their papers. Licence: code MIT; our transcription, fingerprints and inventory CC BY 4.0.</p>",
+  "ov_ms": "<figure class=\"ovfig\"><a href=\"?tab=ms\"><img src=\"scans/4.jpg\" alt=\"Folio 2r of the Voynich manuscript: a plant drawing with text around it\" width=\"560\"></a><figcaption>Folio 2r. Click to open the page viewer.</figcaption></figure><p>The Voynich manuscript is a small illustrated book in Yale's Beinecke Library (MS 408): about 240 vellum pages, radiocarbon dated to 1404–1438, written in a script nobody has been able to read. Nearly every page has drawings: plants that mostly match no known species, star and zodiac diagrams, small nude women bathing in green pools joined by tubes, and jars beside roots and leaves. It was in Prague by the 1630s, reached the Jesuit scholar Athanasius Kircher in Rome in the 1660s, and was bought in 1912 by the book dealer Wilfrid Voynich, who gave it its name.</p><p>Since then it has been worked on by professional codebreakers, including the US Army team that broke Japan's diplomatic cipher in the Second World War, and by linguists, historians and many amateurs. No proposed reading has survived checking. The text looks like a language in some ways (words repeat, and their frequencies follow the same curve as real languages) and unlike any known language in others: its letters are far too predictable, and its words are built from a few rigid slots. You can <a href=\"?tab=ms\">page through the whole manuscript</a>, or read more in the <a href=\"?tab=intro\">introduction</a> and about <a href=\"?tab=people\">who has tried before</a>.</p>"
+ },
+ "cap_time": "Each dot is one experiment, coloured by outcome, stacked by day. Hover for the result. Corrections and withdrawals are folded into the outcome text.",
+ "cap_matrix": "An experiment that tested several language groups at once counts in each. Grey cells hold only GPT or Gemini results the lead agent never audited. Verdicts: excluded (a planted answer was recovered and the Voynich clearly fails), disfavoured (fails, with a modest margin or a single instrument), refuted as tried (the versions built fail; the family stays open), not found (tests lacked power).",
+ "cap_h2": "Each grey or coloured dot is one text of at least 34,863 words (the length of the Voynich sample); the three largest families are coloured. Orange: imitations. The Naibbe cipher (Greshko 2025) was designed to hit this spot; an LLM asked to fake Voynich text overshoots.",
+ "cap_nn": "Distance from each of 1,447 natural texts to its nearest other text, on the 14-statistic fingerprint (robust z-scores).",
+ "cap_z": "How many robust standard deviations the Voynich sits from the median language on each statistic. Red: beyond 2.",
+ "cap_ent": "Bits per word the named-rule model leaves unexplained, relative to the strongest transformer ensemble, on held-out text. Hover for each step.",
+ "cap_fam": "Experiments by the family of explanation they bear on (an experiment can count in several), coloured by the outcome of the experiment's own test. A positive test is often evidence against the family: a measured property that the family fails to reproduce.",
+ "ent_labels": [
+  "start, 24 Nov",
+  "CP1, 2 Dec",
+  "CP2",
+  "CP3",
+  "CP4",
+  "CP5",
+  "CP6, 14 Dec"
+ ],
+ "ent_notes": [
+  "Starting point: spelling model plus whole-word reuse",
+  "Line position, scribe dialect, word junctions",
+  "+ page memory: words recur on their page",
+  "+ more junction and dialect terms",
+  "+ word echoes and line-length terms",
+  "Checkpoint 5",
+  "Checkpoint 6"
+ ],
+ "footer": "Draft for science.caseyhandmer.com, built {N} experiments deep on 2026-12-20. Work by Claude (Anthropic), GPT (OpenAI) and Gemini (Google) agents, directed by Casey Handmer. Manuscript images and data courtesy of the Beinecke Rare Book &amp; Manuscript Library (public domain).",
+ "gallery": [
+  [
+   4,
+   "2r",
+   "Herbal: one plant to a page, text fitted around it"
+  ],
+  [
+   120,
+   "67r1",
+   "Astronomical: a sun or star diagram"
+  ],
+  [
+   128,
+   "71r",
+   "Zodiac: a ring of figures, each holding a star"
+  ],
+  [
+   140,
+   "78r",
+   "Bathing: women in pools joined by tubes"
+  ],
+  [
+   160,
+   "88r",
+   "Pharmaceutical: jars beside roots and leaves"
+  ],
+  [
+   182,
+   "103r",
+   "Starred paragraphs: text only, a star at each paragraph"
+  ]
+ ],
+ "glyphs": [
+  "o",
+  "a",
+  "i",
+  "n",
+  "r",
+  "l",
+  "s",
+  "d",
+  "y",
+  "e",
+  "ch",
+  "sh",
+  "k",
+  "t",
+  "p",
+  "f",
+  "q",
+  "m",
+  "g",
+  "x",
+  "cth",
+  "ckh",
+  "cph",
+  "cfh"
+ ],
+ "cap_sec": "Folios and words per section, counted on the ZL transcription. Section names are the conventional ones; nobody knows what the book calls them.",
+ "approaches_intro": "<p>Twelve kinds of work, from building our own transcription to auditing the other agents. Each card gives the techniques, how many experiments used them and how those came out, with recent examples. The full list on the Overview can be filtered by these same themes.</p>",
+ "approaches": {
+  "Data, transcription & OCR": "Our own handwriting recogniser (Kraken, trained on ZL3b and scored on held-out folios), line finding on the Beinecke scans, and every headline checked on two transcriptions plus our own reading.",
+  "Glyph and letter statistics": "Character entropies (h1, h2, h3) under several ways of merging pen strokes into letters, vowel/consonant alternation tests, rare-glyph inventories.",
+  "Word structure": "Slot grammars (start, middle, ending), minimum-description-length segmentation, paradigm searches, one-glyph spelling variants and what they share.",
+  "Word order and dependency": "Word-to-word predictability against line-position nulls, junction effects (one word's ending and the next word's start), long-range memory on the page.",
+  "Line and page structure": "First and last words of lines, line length, paragraph starts, gaps around drawings, verse comparisons with real line breaks.",
+  "Compression and information": "General-purpose compressors, an entropy budget of where the bits go, and a named-rule model scored against a transformer ensemble on held-out pages.",
+  "Language comparisons": "A bank of 1,714 texts in 1,257 languages with a 14-number fingerprint, validated before the Voynich was scored; Bibles, Wikipedias, treebanks and period texts from around 1400.",
+  "Cipher hypotheses": "Each cipher family built and run on planted plaintexts first: substitution and homophonic solvers, verbose and nomenclator codes, position keys, anagrams, steganography.",
+  "Generators and meaningless-text hypotheses": "Re-implemented and fitted generators: table and grille, self-citation, slot generators, LLM-written imitations, and the Naibbe cipher; all scored on the same battery.",
+  "Labels, drawings and astronomy": "Plant identification against herbals, label-to-drawing matching, zodiac and star-diagram tests against real skies, image similarity between pages.",
+  "Codicology and scribes": "Quire structure, proposed sheet order, mirror imprints, Currier's dialects against Davis's five hands.",
+  "Audits of other agents": "Independent re-runs of GPT's and Gemini's claimed results, in both directions."
+ }
+}

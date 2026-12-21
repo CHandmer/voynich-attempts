@@ -1,0 +1,43 @@
+{
+ "crib": 218,
+ "examples_ok": {
+  "okam": true,
+  "otaly": true,
+  "okaly": true,
+  "oky": true,
+  "ched": true,
+  "otald": true,
+  "orara": true,
+  "salal": true,
+  "opalg": true,
+  "otainy": true
+ },
+ "calendar_fitness": 62,
+ "calendar_hits": 14,
+ "heldout_fitness": 20,
+ "heldout_hits": 6,
+ "heldout_share": 0.012578616352201259,
+ "perm_p99": 15.0,
+ "p_perm": 0.002,
+ "iid_p99": 15.0,
+ "p_iid": 0.0021,
+ "transfers": true,
+ "controls": {
+  "VMS paragraph words": {
+   "mean": 0.013230607966457024,
+   "p975": 0.023060796645702306,
+   "p": 0.606
+  },
+  "Timm port words": {
+   "mean": 0.00610482180293501,
+   "p975": 0.012578616352201259,
+   "p": 0.071
+  },
+  "Gemini generator words": {
+   "mean": 0.01347589098532495,
+   "p975": 0.023060796645702306,
+   "p": 0.625
+  }
+ },
+ "label_specific": false
+}

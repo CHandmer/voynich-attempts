@@ -1,0 +1,233 @@
+{
+ "celsus5": {
+  "plain": [
+   "omnes medicinae partes ita innexae sunt ut ex toto separari non possint sed",
+   "ab eo nomen trahant a quo plurimum petunt ergo ut",
+   "aliquando medicamentum adhibet ita illa quae praecipue medicamentis pugnat adhibere",
+   "rationem uictus debet quae multum admodum in omnibus malis corporis proficit",
+   "sed quum omnia medicamenta proprias facultates habeant ac"
+  ],
+  "light": [
+   "omnes medicinae partes ita innexae <w:sunt> ut ex toto separari <w:non> possint <w:sed>",
+   "ab eo nomen trahant a quo plurim<m:u> petunt <w:ergo> ut",
+   "aliquando medicament<m:u> adhibet ita illa <w:quae> <p:prae>cipue medicamentis pugnat adhibere",
+   "ration<m:e> uict<e:us> debet <w:quae> mult<m:u> admod<m:u> in omni<e:bus> malis corporis <p:pro>ficit",
+   "<w:sed> qu<m:u> <w:omnia> medicamenta <p:pro>prias facultates habeant ac"
+  ],
+  "heavy": [
+   "omn<x:contr><e:es> mdc<x:contr><e:ae> par<e:es> ita inn<e:ae> <w:sunt> ut ex toto sep<e:i> <w:non> pos<e:int> <w:sed>",
+   "ab eo nomen tra<e:ant> a quo plu<e:um> pet<e:unt> <w:ergo> ut",
+   "alq<x:contr><e:o> mdc<x:contr><e:um> adh<e:et> ita ill<x:contr><e:a> <w:quae> <p:prae>cip<e:e> mdc<x:contr><e:is> pug<e:at> adh<e:e>",
+   "rat<e:em> uic<e:us> debet <w:quae> mul<e:um> adm<e:um> in omn<x:contr><e:ibus> malis crp<x:contr><e:is> <p:pro>fic<e:it>",
+   "<w:sed> qu<m:u> omn<x:contr><e:a> mdc<x:contr><e:a> <p:pro>pri<e:as> fac<e:es> hab<e:ant> ac"
+  ],
+  "heavy-class": [
+   "omn<x:contr><c:K1_sm> mdc<x:contr><c:K4_vow> par<c:K1_sm> ita inn<c:K4_vow> <w:sunt> ut ex toto sep<c:K4_vow> <w:non> pos<c:K5_verb> <w:sed>",
+   "ab eo nomen tra<c:K5_verb> a quo plu<c:K1_sm> pet<c:K5_verb> <w:ergo> ut",
+   "alq<x:contr><c:K4_vow> mdc<x:contr><c:K1_sm> adh<c:K5_verb> ita ill<x:contr><c:K4_vow> <w:quae> <p:prae>cip<c:K4_vow> mdc<x:contr><c:K1_sm> pug<c:K5_verb> adh<c:K4_vow>",
+   "rat<c:K1_sm> uic<c:K1_sm> debet <w:quae> mul<c:K1_sm> adm<c:K1_sm> in omn<x:contr><c:K3_bus> malis crp<x:contr><c:K1_sm> <p:pro>fic<c:K5_verb>",
+   "<w:sed> qu<m:u> omn<x:contr><c:K4_vow> mdc<x:contr><c:K4_vow> <p:pro>pri<c:K1_sm> fac<c:K1_sm> hab<c:K5_verb> ac"
+  ],
+  "extreme": [
+   "omn<e:es> m<e:ae> p<e:es> it<e:a> inn<e:ae> s<e:unt> ut<e:none> ex<e:none> t<e:o> s<e:i> n<e:none> p<e:int> s<e:none>",
+   "ab<e:none> e<e:o> n<e:none> tr<e:ant> a<e:none> qu<e:o> pl<e:um> p<e:unt> erg<e:o> ut<e:none>",
+   "al<e:o> m<e:um> adh<e:et> it<e:a> ill<e:a> qu<e:ae> pr<e:e> m<e:is> p<e:at> adh<e:e>",
+   "r<e:em> u<e:us> d<e:et> qu<e:ae> m<e:um> adm<e:um> in<e:none> omn<e:ibus> m<e:is> c<e:is> pr<e:it>",
+   "s<e:none> qu<e:um> omn<e:a> m<e:a> pr<e:ias> f<e:es> h<e:ant> ac<e:none>"
+  ],
+  "extreme-class": [
+   "omn<c:K1_sm> m<c:K4_vow> p<c:K1_sm> it<c:K4_vow> inn<c:K4_vow> s<c:K5_verb> ut<e:none> ex<e:none> t<c:K4_vow> s<c:K4_vow> n<e:none> p<c:K5_verb> s<e:none>",
+   "ab<e:none> e<c:K4_vow> n<e:none> tr<c:K5_verb> a<e:none> qu<c:K4_vow> pl<c:K1_sm> p<c:K5_verb> erg<c:K4_vow> ut<e:none>",
+   "al<c:K4_vow> m<c:K1_sm> adh<c:K5_verb> it<c:K4_vow> ill<c:K4_vow> qu<c:K4_vow> pr<c:K4_vow> m<c:K1_sm> p<c:K5_verb> adh<c:K4_vow>",
+   "r<c:K1_sm> u<c:K1_sm> d<c:K5_verb> qu<c:K4_vow> m<c:K1_sm> adm<c:K1_sm> in<e:none> omn<c:K3_bus> m<c:K1_sm> c<c:K1_sm> pr<c:K5_verb>",
+   "s<e:none> qu<c:K1_sm> omn<c:K4_vow> m<c:K4_vow> pr<c:K1_sm> f<c:K1_sm> h<c:K5_verb> ac<e:none>"
+  ]
+ },
+ "apicius": {
+  "plain": [
+   "in cupellam mittis conditi loco et ad momentum quantum sit bibendum tantum aut",
+   "mellis proferas aut uini misceas sed si maius uas erit",
+   "adiciendum propter mellis exitum solutiorem apsinthium romanum sic facies conditi",
+   "praeceptis utique pro apsinthio cessante in cuius uicem apsinthi pontici purgati",
+   "terebinthique uncias singulas et unam thebaicam dabis masticis"
+  ],
+  "light": [
+   "in cupell<m:a> mittis <p:con>diti loco <w:et> ad moment<m:u> quant<m:u> sit bibend<m:u> tant<m:u> aut",
+   "mellis <p:pro>feras aut uini misceas <w:sed> si mai<e:us> uas erit",
+   "adiciend<m:u> <p:pro>pter mellis exit<m:u> solutior<m:e> apsinthi<m:u> roman<m:u> sic facies <p:con>diti",
+   "<p:prae>ceptis uti<e:que> <w:pro> apsinthio cessante in cui<e:us> uic<m:e> apsinthi pontici purgati",
+   "terebinthi<e:que> uncias singulas <w:et> un<m:a> thebaic<m:a> dabis masticis"
+  ],
+  "heavy": [
+   "in cup<e:am> mit<e:is> <p:con>dit<e:i> loco <w:et> ad mom<e:um> qnt<x:contr><e:um> sit bib<e:um> tnt<x:contr><e:um> aut",
+   "mel<e:is> <p:pro>fer<e:as> aut un<x:contr><e:i> mis<e:as> <w:sed> si mai<e:us> uas erit",
+   "adi<e:um> <p:pro>pte<e:none> mel<e:is> exi<e:um> sol<e:em> aps<e:ium> rom<e:um> sic fac<e:ies> <p:con>dit<e:i>",
+   "<p:prae>cep<e:is> uti<e:que> <w:pro> aps<e:o> ces<e:e> in cui<e:us> uic<m:e> aps<e:i> pon<e:i> pur<e:i>",
+   "ter<e:que> unc<e:ias> sin<e:as> <w:et> un<m:a> the<e:am> dabis mas<e:is>"
+  ],
+  "heavy-class": [
+   "in cup<c:K1_sm> mit<c:K1_sm> <p:con>dit<c:K4_vow> loco <w:et> ad mom<c:K1_sm> qnt<x:contr><c:K1_sm> sit bib<c:K1_sm> tnt<x:contr><c:K1_sm> aut",
+   "mel<c:K1_sm> <p:pro>fer<c:K1_sm> aut un<x:contr><c:K4_vow> mis<c:K1_sm> <w:sed> si mai<e:us> uas erit",
+   "adi<c:K1_sm> <p:pro>pte<e:none> mel<c:K1_sm> exi<c:K1_sm> sol<c:K1_sm> aps<c:K1_sm> rom<c:K1_sm> sic fac<c:K1_sm> <p:con>dit<c:K4_vow>",
+   "<p:prae>cep<c:K1_sm> uti<c:K7_que> <w:pro> aps<c:K4_vow> ces<c:K4_vow> in cui<e:us> uic<m:e> aps<c:K4_vow> pon<c:K4_vow> pur<c:K4_vow>",
+   "ter<c:K7_que> unc<c:K1_sm> sin<c:K1_sm> <w:et> un<m:a> the<c:K1_sm> dabis mas<c:K1_sm>"
+  ],
+  "extreme": [
+   "in<e:none> c<e:am> m<e:is> c<e:i> l<e:o> et<e:none> ad<e:none> m<e:um> qu<e:um> s<e:it> b<e:um> t<e:um> a<e:none>",
+   "m<e:is> pr<e:as> a<e:none> u<e:i> m<e:as> s<e:none> s<e:i> m<e:ius> u<e:as> er<e:it>",
+   "ad<e:um> pr<e:er> m<e:is> ex<e:um> s<e:em> aps<e:ium> r<e:um> s<e:none> f<e:ies> c<e:i>",
+   "pr<e:is> ut<e:que> pr<e:o> aps<e:o> c<e:e> in<e:none> c<e:ius> u<e:em> aps<e:i> p<e:i> p<e:i>",
+   "t<e:que> unc<e:ias> s<e:as> et<e:none> un<e:am> th<e:am> d<e:is> m<e:is>"
+  ],
+  "extreme-class": [
+   "in<e:none> c<c:K1_sm> m<c:K1_sm> c<c:K4_vow> l<c:K4_vow> et<e:none> ad<e:none> m<c:K1_sm> qu<c:K1_sm> s<c:K5_verb> b<c:K1_sm> t<c:K1_sm> a<e:none>",
+   "m<c:K1_sm> pr<c:K1_sm> a<e:none> u<c:K4_vow> m<c:K1_sm> s<e:none> s<c:K4_vow> m<c:K1_sm> u<c:K1_sm> er<c:K5_verb>",
+   "ad<c:K1_sm> pr<c:K6_r> m<c:K1_sm> ex<c:K1_sm> s<c:K1_sm> aps<c:K1_sm> r<c:K1_sm> s<e:none> f<c:K1_sm> c<c:K4_vow>",
+   "pr<c:K1_sm> ut<c:K7_que> pr<c:K4_vow> aps<c:K4_vow> c<c:K4_vow> in<e:none> c<c:K1_sm> u<c:K1_sm> aps<c:K4_vow> p<c:K4_vow> p<c:K4_vow>",
+   "t<c:K7_que> unc<c:K1_sm> s<c:K1_sm> et<e:none> un<c:K1_sm> th<c:K1_sm> d<c:K1_sm> m<c:K1_sm>"
+  ]
+ },
+ "herbprose": {
+  "plain": [
+   "habent quae homini ad comedendum inutilia sunt ita ut si quis illa comederit",
+   "ei non multum prosunt etiamsi eum non multum laedunt et",
+   "uero in arboribus et lignis est unde funes fiunt assimilatur",
+   "hominis lapides etiam terrae ossibus hominis comparantur et humiditas lapidum medullae",
+   "ossium quia lapis cum humiditatem habeat calorem etiam"
+  ],
+  "light": [
+   "habent <w:quae> homini ad <p:con>edend<m:u> inutilia <w:sunt> ita ut si quis illa <p:con>ederit",
+   "ei <w:non> mult<m:u> <p:pro>sunt etiamsi e<m:u> <w:non> mult<m:u> laedunt <w:et>",
+   "<w:uero> in arbori<e:bus> <w:et> lignis <w:est> unde funes fiunt assimila<e:tur>",
+   "hominis lapides <w:etiam> terrae ossi<e:bus> hominis <p:con>paran<e:tur> <w:et> humiditas lapid<m:u> medullae",
+   "ossi<m:u> <w:quia> lapis <w:cum> humiditat<m:e> habeat calor<m:e> <w:etiam>"
+  ],
+  "heavy": [
+   "hab<e:ent> <w:quae> hmn<x:contr><e:i> ad <p:con>ede<e:um> inu<e:a> <w:sunt> ita ut si quis ill<x:contr><e:a> <p:con>ede<e:it>",
+   "ei <w:non> mul<e:um> <p:pro>sun<e:none> eti<e:i> e<m:u> <w:non> mul<e:um> lae<e:unt> <w:et>",
+   "<w:uero> in arb<e:ibus> <w:et> lig<e:is> <w:est> unde funes fiunt ass<e:tur>",
+   "hmn<x:contr><e:is> lap<e:es> <w:etiam> ter<e:ae> oss<e:ibus> hmn<x:contr><e:is> <p:con>par<e:ntur> <w:et> hmd<x:contr><e:as> lap<e:um> med<e:ae>",
+   "oss<e:ium> <w:quia> lapis <w:cum> hmd<x:contr><e:em> hab<e:at> cal<e:em> <w:etiam>"
+  ],
+  "heavy-class": [
+   "hab<c:K5_verb> <w:quae> hmn<x:contr><c:K4_vow> ad <p:con>ede<c:K1_sm> inu<c:K4_vow> <w:sunt> ita ut si quis ill<x:contr><c:K4_vow> <p:con>ede<c:K5_verb>",
+   "ei <w:non> mul<c:K1_sm> <p:pro>sun<e:none> eti<c:K4_vow> e<m:u> <w:non> mul<c:K1_sm> lae<c:K5_verb> <w:et>",
+   "<w:uero> in arb<c:K3_bus> <w:et> lig<c:K1_sm> <w:est> unde funes fiunt ass<c:K6_r>",
+   "hmn<x:contr><c:K1_sm> lap<c:K1_sm> <w:etiam> ter<c:K4_vow> oss<c:K3_bus> hmn<x:contr><c:K1_sm> <p:con>par<c:K6_r> <w:et> hmd<x:contr><c:K1_sm> lap<c:K1_sm> med<c:K4_vow>",
+   "oss<c:K1_sm> <w:quia> lapis <w:cum> hmd<x:contr><c:K1_sm> hab<c:K5_verb> cal<c:K1_sm> <w:etiam>"
+  ],
+  "extreme": [
+   "h<e:ent> qu<e:ae> h<e:i> ad<e:none> c<e:um> in<e:a> s<e:unt> it<e:a> ut<e:none> s<e:i> qu<e:is> ill<e:a> c<e:it>",
+   "e<e:i> n<e:none> m<e:um> pr<e:unt> et<e:i> e<e:um> n<e:none> m<e:um> l<e:unt> et<e:none>",
+   "u<e:o> in<e:none> arb<e:ibus> et<e:none> l<e:is> est<e:none> und<e:e> f<e:es> f<e:unt> ass<e:tur>",
+   "h<e:is> l<e:es> et<e:am> t<e:ae> oss<e:ibus> h<e:is> c<e:ntur> et<e:none> h<e:as> l<e:um> m<e:ae>",
+   "oss<e:ium> qu<e:a> l<e:is> c<e:um> h<e:em> h<e:at> c<e:em> et<e:am>"
+  ],
+  "extreme-class": [
+   "h<c:K5_verb> qu<c:K4_vow> h<c:K4_vow> ad<e:none> c<c:K1_sm> in<c:K4_vow> s<c:K5_verb> it<c:K4_vow> ut<e:none> s<c:K4_vow> qu<c:K1_sm> ill<c:K4_vow> c<c:K5_verb>",
+   "e<c:K4_vow> n<e:none> m<c:K1_sm> pr<c:K5_verb> et<c:K4_vow> e<c:K1_sm> n<e:none> m<c:K1_sm> l<c:K5_verb> et<e:none>",
+   "u<c:K4_vow> in<e:none> arb<c:K3_bus> et<e:none> l<c:K1_sm> est<e:none> und<c:K4_vow> f<c:K1_sm> f<c:K5_verb> ass<c:K6_r>",
+   "h<c:K1_sm> l<c:K1_sm> et<c:K1_sm> t<c:K4_vow> oss<c:K3_bus> h<c:K1_sm> c<c:K6_r> et<e:none> h<c:K1_sm> l<c:K1_sm> m<c:K4_vow>",
+   "oss<c:K1_sm> qu<c:K4_vow> l<c:K1_sm> c<c:K1_sm> h<c:K1_sm> h<c:K5_verb> c<c:K1_sm> et<c:K1_sm>"
+  ]
+ },
+ "VMS_ZL": [
+  "dain oiin chol odaiin chodain chdy okain cthy kod",
+  "daiin shckhey ckeo r char shey kol chol chol kor chal",
+  "sho chol shodan kshy kchy d or chodaiin sho koeam",
+  "ycho tchey chekain sheo pshol dydyd cthy daictoy",
+  "yto shol she kodshey cphealy dar ain dain ckhyds"
+ ],
+ "signs": {
+  "e:bus": "U+E000",
+  "e:us": "U+E001",
+  "w:nunc": "U+E002",
+  "m:u": "U+E003",
+  "w:est": "U+E004",
+  "m:a": "U+E005",
+  "m:e": "U+E006",
+  "w:quae": "U+E007",
+  "w:et": "U+E008",
+  "w:qui": "U+E009",
+  "p:prae": "U+E00A",
+  "w:tamen": "U+E00B",
+  "e:que": "U+E00C",
+  "w:etiam": "U+E00D",
+  "e:rum": "U+E00E",
+  "p:pro": "U+E00F",
+  "w:sunt": "U+E010",
+  "w:uel": "U+E011",
+  "w:autem": "U+E012",
+  "w:non": "U+E013",
+  "w:omnia": "U+E014",
+  "p:con": "U+E015",
+  "p:per": "U+E016",
+  "w:quod": "U+E017",
+  "w:sed": "U+E018",
+  "w:ergo": "U+E019",
+  "e:tur": "U+E01A",
+  "w:cum": "U+E01B",
+  "w:uero": "U+E01C",
+  "w:esse": "U+E01D",
+  "w:per": "U+E01E",
+  "m:i": "U+E01F",
+  "w:item": "U+E020",
+  "w:omnis": "U+E021",
+  "w:enim": "U+E022",
+  "w:quia": "U+E023",
+  "w:pro": "U+E024",
+  "w:sicut": "U+E025",
+  "w:aliter": "U+E026",
+  "x:contr": "U+E027",
+  "e:is": "U+E028",
+  "e:e": "U+E029",
+  "e:it": "U+E02A",
+  "e:um": "U+E02B",
+  "e:ae": "U+E02C",
+  "e:em": "U+E02D",
+  "e:at": "U+E02E",
+  "e:i": "U+E02F",
+  "e:es": "U+E030",
+  "e:unt": "U+E031",
+  "e:o": "U+E032",
+  "e:ent": "U+E033",
+  "e:ibus": "U+E034",
+  "e:orum": "U+E035",
+  "e:a": "U+E036",
+  "e:ant": "U+E037",
+  "e:ius": "U+E038",
+  "e:et": "U+E039",
+  "e:int": "U+E03A",
+  "e:as": "U+E03B",
+  "e:ntur": "U+E03C",
+  "e:ium": "U+E03D",
+  "e:none": "U+E03E",
+  "e:ies": "U+E03F",
+  "e:x": "U+E040",
+  "e:ur": "U+E041",
+  "e:am": "U+E042",
+  "e:arum": "U+E043",
+  "e:im": "U+E044",
+  "e:u": "U+E045",
+  "e:ias": "U+E046",
+  "e:os": "U+E047",
+  "e:er": "U+E048",
+  "e:or": "U+E049",
+  "e:ns": "U+E04A",
+  "e:nt": "U+E04B",
+  "c:K1_sm": "U+E04C",
+  "c:K3_bus": "U+E04D",
+  "c:K4_vow": "U+E04E",
+  "c:K5_verb": "U+E04F",
+  "c:K7_que": "U+E050",
+  "c:K2_rum": "U+E051",
+  "c:K6_r": "U+E052",
+  "e:abus": "U+E053",
+  "e:ebus": "U+E054"
+ },
+ "n_tokens": {
+  "celsus5": 17428,
+  "apicius": 12075,
+  "herbprose": 15896
+ }
+}

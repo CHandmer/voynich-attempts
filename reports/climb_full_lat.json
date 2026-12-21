@@ -1,0 +1,481 @@
+{
+ "fresh:lat": {
+  "truth_offered": {
+   "already_correct": 5,
+   "rejected": 48
+  },
+  "offer_log": [
+   {
+    "step": 24,
+    "tokens": 365,
+    "d_true": -0.10363,
+    "d_best_other": -0.03384
+   },
+   {
+    "step": 30,
+    "tokens": 365,
+    "d_true": -0.10712,
+    "d_best_other": -0.07659
+   },
+   {
+    "step": 32,
+    "tokens": 365,
+    "d_true": -0.10557,
+    "d_best_other": -0.07452
+   },
+   {
+    "step": 49,
+    "tokens": 365,
+    "d_true": -0.10023,
+    "d_best_other": -0.01058
+   },
+   {
+    "step": 51,
+    "tokens": 365,
+    "d_true": -0.1039,
+    "d_best_other": -0.0125
+   },
+   {
+    "step": 65,
+    "tokens": 365,
+    "d_true": -0.10433,
+    "d_best_other": -0.03384
+   },
+   {
+    "step": 70,
+    "tokens": 220,
+    "d_true": -0.03534,
+    "d_best_other": -0.03047
+   },
+   {
+    "step": 80,
+    "tokens": 220,
+    "d_true": -0.03859,
+    "d_best_other": -0.03357
+   },
+   {
+    "step": 89,
+    "tokens": 365,
+    "d_true": -0.11437,
+    "d_best_other": -0.07142
+   },
+   {
+    "step": 96,
+    "tokens": 220,
+    "d_true": -0.038,
+    "d_best_other": -0.06456
+   },
+   {
+    "step": 98,
+    "tokens": 220,
+    "d_true": -0.04005,
+    "d_best_other": -0.06532
+   },
+   {
+    "step": 100,
+    "tokens": 365,
+    "d_true": -0.10912,
+    "d_best_other": -0.07453
+   },
+   {
+    "step": 103,
+    "tokens": 220,
+    "d_true": -0.03947,
+    "d_best_other": -0.06454
+   },
+   {
+    "step": 108,
+    "tokens": 365,
+    "d_true": -0.10579,
+    "d_best_other": -0.07035
+   },
+   {
+    "step": 112,
+    "tokens": 365,
+    "d_true": -0.10643,
+    "d_best_other": -0.06985
+   },
+   {
+    "step": 113,
+    "tokens": 365,
+    "d_true": -0.10643,
+    "d_best_other": -0.06985
+   },
+   {
+    "step": 114,
+    "tokens": 220,
+    "d_true": -0.04095,
+    "d_best_other": -0.06348
+   },
+   {
+    "step": 130,
+    "tokens": 365,
+    "d_true": -0.10492,
+    "d_best_other": -0.06807
+   },
+   {
+    "step": 131,
+    "tokens": 365,
+    "d_true": -0.10492,
+    "d_best_other": -0.06807
+   },
+   {
+    "step": 132,
+    "tokens": 220,
+    "d_true": -0.04101,
+    "d_best_other": -0.06597
+   },
+   {
+    "step": 135,
+    "tokens": 365,
+    "d_true": -0.10492,
+    "d_best_other": -0.06807
+   },
+   {
+    "step": 152,
+    "tokens": 19,
+    "d_true": -0.01795,
+    "d_best_other": -0.00469
+   },
+   {
+    "step": 156,
+    "tokens": 365,
+    "d_true": -0.10594,
+    "d_best_other": -0.07108
+   },
+   {
+    "step": 157,
+    "tokens": 365,
+    "d_true": -0.10594,
+    "d_best_other": -0.07108
+   },
+   {
+    "step": 161,
+    "tokens": 365,
+    "d_true": -0.10594,
+    "d_best_other": -0.07108
+   },
+   {
+    "step": 165,
+    "tokens": 19,
+    "d_true": -0.01795,
+    "d_best_other": -0.00469
+   },
+   {
+    "step": 173,
+    "tokens": 220,
+    "d_true": -0.04077,
+    "d_best_other": -0.06783
+   },
+   {
+    "step": 180,
+    "tokens": 365,
+    "d_true": -0.10594,
+    "d_best_other": -0.07108
+   },
+   {
+    "step": 181,
+    "tokens": 365,
+    "d_true": -0.10594,
+    "d_best_other": -0.07108
+   },
+   {
+    "step": 184,
+    "tokens": 220,
+    "d_true": -0.04244,
+    "d_best_other": -0.06691
+   },
+   {
+    "step": 187,
+    "tokens": 365,
+    "d_true": -0.10562,
+    "d_best_other": -0.07052
+   },
+   {
+    "step": 188,
+    "tokens": 220,
+    "d_true": -0.04244,
+    "d_best_other": -0.06691
+   },
+   {
+    "step": 199,
+    "tokens": 220,
+    "d_true": -0.04244,
+    "d_best_other": -0.06691
+   },
+   {
+    "step": 201,
+    "tokens": 365,
+    "d_true": -0.10562,
+    "d_best_other": -0.07052
+   },
+   {
+    "step": 204,
+    "tokens": 220,
+    "d_true": -0.04244,
+    "d_best_other": -0.06691
+   },
+   {
+    "step": 205,
+    "tokens": 365,
+    "d_true": -0.10562,
+    "d_best_other": -0.07052
+   },
+   {
+    "step": 206,
+    "tokens": 365,
+    "d_true": -0.10562,
+    "d_best_other": -0.07052
+   },
+   {
+    "step": 215,
+    "tokens": 365,
+    "d_true": -0.10562,
+    "d_best_other": -0.07052
+   },
+   {
+    "step": 222,
+    "tokens": 365,
+    "d_true": -0.10676,
+    "d_best_other": -0.07079
+   },
+   {
+    "step": 233,
+    "tokens": 365,
+    "d_true": -0.10987,
+    "d_best_other": -0.07962
+   },
+   {
+    "step": 235,
+    "tokens": 120,
+    "d_true": -0.01172,
+    "d_best_other": -0.03281
+   },
+   {
+    "step": 236,
+    "tokens": 365,
+    "d_true": -0.10987,
+    "d_best_other": -0.07962
+   },
+   {
+    "step": 239,
+    "tokens": 365,
+    "d_true": -0.10987,
+    "d_best_other": -0.07962
+   },
+   {
+    "step": 240,
+    "tokens": 220,
+    "d_true": -0.04541,
+    "d_best_other": -0.07265
+   },
+   {
+    "step": 242,
+    "tokens": 220,
+    "d_true": -0.04814,
+    "d_best_other": -0.07391
+   },
+   {
+    "step": 245,
+    "tokens": 365,
+    "d_true": -0.11089,
+    "d_best_other": -0.07868
+   },
+   {
+    "step": 248,
+    "tokens": 365,
+    "d_true": -0.11089,
+    "d_best_other": -0.07868
+   },
+   {
+    "step": 249,
+    "tokens": 365,
+    "d_true": -0.11089,
+    "d_best_other": -0.07868
+   }
+  ],
+  "full_fit_value": {
+   "truth": 0.1875,
+   "climb": 0.2105
+  },
+  "final_key": {
+   "x879": "est",
+   "x984": "dominus",
+   "x327": "de",
+   "x1925": "et",
+   "x2214": "non",
+   "x650": "vos",
+   "x1954": "me",
+   "x646": "autem",
+   "x2296": "ego",
+   "x1715": "qui",
+   "x225": "omnes",
+   "x1448": "eum",
+   "x857": "super",
+   "x927": "sunt",
+   "x1317": "ut",
+   "x528": "quae",
+   "x1123": "nomen",
+   "x1354": "eius",
+   "x218": "quia",
+   "x100": "sed",
+   "x1210": "a",
+   "x1594": "te",
+   "x410": "enim",
+   "x1984": "domini",
+   "x234": "deus",
+   "x1423": "ei",
+   "x17": "si",
+   "x85": "per",
+   "x272": "eorum",
+   "x483": "populus",
+   "x663": "filii",
+   "x1378": "deo",
+   "x1213": "israhel",
+   "x341": "haec",
+   "x267": "erat",
+   "x1452": "in",
+   "x1666": "quasi",
+   "x725": "illis",
+   "x1961": "eis",
+   "x2005": "vobis",
+   "x1419": "dixit",
+   "x1422": "dei",
+   "x2179": "eo",
+   "x810": "mihi",
+   "x2112": "ait",
+   "x1874": "tibi",
+   "x1068": "terra",
+   "x1608": "ergo",
+   "x274": "viri",
+   "x971": "david",
+   "x1036": "aut",
+   "x189": "sicut",
+   "x1940": "se",
+   "x2131": "nunc",
+   "x1400": "terram",
+   "x1761": "quibus",
+   "x1789": "omnia",
+   "x851": "dicit",
+   "x1656": "ecce",
+   "x1007": "rex",
+   "x1502": "ex",
+   "x490": "erit",
+   "x175": "fecit",
+   "x801": "dedit",
+   "x1216": "quod",
+   "x67": "ad",
+   "x1347": "nec",
+   "x1506": "locutus",
+   "x905": "dicens",
+   "x1212": "ne",
+   "x468": "hoc",
+   "x1604": "filiis",
+   "x1788": "tu",
+   "x2015": "contra",
+   "x521": "nos",
+   "x1379": "meum",
+   "x1842": "meus",
+   "x816": "sic",
+   "x127": "domus",
+   "x2238": "tuum",
+   "x731": "quoniam",
+   "x1631": "suis",
+   "x206": "hierusalem",
+   "x1720": "eam",
+   "x415": "neque",
+   "x366": "ipse",
+   "x1475": "suo",
+   "x285": "coram",
+   "x1719": "omnis",
+   "x1177": "manu",
+   "x1913": "domine",
+   "x640": "esset",
+   "x1702": "dominum",
+   "x1718": "terrae",
+   "x1162": "quis",
+   "x1549": "eos",
+   "x207": "quam",
+   "x1544": "sua",
+   "x1464": "ea"
+  },
+  "shuf": 0.75,
+  "truth_minus_bigram": [
+   0.1513,
+   0.0471
+  ],
+  "truth_minus_climb": [
+   0.1355,
+   0.0443
+  ],
+  "oracle": false,
+  "n_blocks": "all",
+  "lm": "Latin",
+  "types_mapped": 99,
+  "fit_tokens": 5662,
+  "held_tokens": 6413,
+  "held_coverage": 0.5214,
+  "rank_start_held_acc": 0.2016,
+  "bigram_only_held_acc": 0.2147,
+  "climb_held_acc": 0.0,
+  "history": [
+   {
+    "step": 0,
+    "value": 0.0357,
+    "held_acc": 0.2016,
+    "held_gain": 0.0844
+   },
+   {
+    "step": 50,
+    "value": 0.1115,
+    "held_acc": 0.0,
+    "held_gain": 0.0795,
+    "accepted": 25,
+    "minutes": 9.7
+   },
+   {
+    "step": 100,
+    "value": 0.1551,
+    "held_acc": 0.0,
+    "held_gain": 0.0907,
+    "accepted": 40,
+    "minutes": 18.2
+   },
+   {
+    "step": 150,
+    "value": 0.1951,
+    "held_acc": 0.0,
+    "held_gain": 0.1056,
+    "accepted": 47,
+    "minutes": 27.7
+   },
+   {
+    "step": 200,
+    "value": 0.196,
+    "held_acc": 0.0,
+    "held_gain": 0.1066,
+    "accepted": 48,
+    "minutes": 37.9
+   },
+   {
+    "step": 250,
+    "value": 0.2105,
+    "held_acc": 0.0,
+    "held_gain": 0.1183,
+    "accepted": 54,
+    "minutes": 48.7
+   }
+  ],
+  "held_order_gain": {
+   "truth": 0.2538,
+   "rank_start": 0.0844,
+   "bigram_only": 0.1026,
+   "climb": 0.1183
+  }
+ },
+ "verdict": {
+  "gain_ge_015": 0,
+  "beats_bigram": 0,
+  "success": false
+ }
+}

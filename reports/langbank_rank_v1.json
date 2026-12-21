@@ -1,0 +1,3044 @@
+{
+ "full": {
+  "WC": {
+   "n_pool": 1361,
+   "gate": {
+    "n": 334,
+    "same_language": 0.2994011976047904,
+    "same_language_or_family": 0.7395209580838323,
+    "same_genre_other_family": 0.1497005988023952,
+    "chance_same_language": 0.0019461077844311375,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "gate_strict_secondary": {
+    "n": 334,
+    "same_language": 0.11676646706586827,
+    "same_language_or_family": 0.7125748502994012,
+    "same_genre_other_family": 0.17664670658682635,
+    "chance_same_language": 0.001616537414929951,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "vms": {
+    "VMS:zl": {
+     "nearest": [
+      {
+       "id": "ebible:bsj",
+       "name": "Bangwinji",
+       "iso3": "bsj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 6.663
+      },
+      {
+       "id": "ebible:jid",
+       "name": "Bu",
+       "iso3": "jid",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 6.669
+      },
+      {
+       "id": "ebible:sbs",
+       "name": "Kuhane",
+       "iso3": "sbs",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 6.821
+      },
+      {
+       "id": "wikipedia:cdowiki",
+       "name": "Min Dong Chinese",
+       "iso3": "cdo",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 6.958
+      },
+      {
+       "id": "ebible:kyc",
+       "name": "Kyaka Enga",
+       "iso3": "kyc",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.16
+      },
+      {
+       "id": "ebible:wja",
+       "name": "Waja",
+       "iso3": "wja",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.185
+      },
+      {
+       "id": "ebible:reg",
+       "name": "Kara",
+       "iso3": "reg",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.224
+      },
+      {
+       "id": "wikipedia:zh_min_nanwiki",
+       "name": "Min Nan Chinese",
+       "iso3": "nan",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 7.309
+      },
+      {
+       "id": "ebible:asj",
+       "name": "Sari",
+       "iso3": "asj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.336
+      },
+      {
+       "id": "ebible:yaf",
+       "name": "Yaka",
+       "iso3": "yaf",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.354
+      },
+      {
+       "id": "ebible:amx",
+       "name": "Anmatyerre",
+       "iso3": "amx",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.376
+      },
+      {
+       "id": "ebible:aer",
+       "name": "Arrernte, Eastern",
+       "iso3": "aer",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.44
+      },
+      {
+       "id": "ebible:tyx",
+       "name": "Teke-Tyee",
+       "iso3": "tyx",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.467
+      },
+      {
+       "id": "ebible:kmo",
+       "name": "Kwoma",
+       "iso3": "kmo",
+       "family": "Sepik",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.498
+      },
+      {
+       "id": "ebible:chq",
+       "name": "Chinantec, Quiotepec",
+       "iso3": "chq",
+       "family": "Otomanguean",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.513
+      },
+      {
+       "id": "ebible:puu",
+       "name": "Yipunu",
+       "iso3": "puu",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.517
+      },
+      {
+       "id": "ebible:zat",
+       "name": "Zapotec, Tabaa",
+       "iso3": "zat",
+       "family": "Otomanguean",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.551
+      },
+      {
+       "id": "ebible:ncr",
+       "name": "Ncane",
+       "iso3": "ncr",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.556
+      },
+      {
+       "id": "ebible:ian",
+       "name": "Iatmul",
+       "iso3": "ian",
+       "family": "Ndu",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.584
+      },
+      {
+       "id": "ebible:gvf",
+       "name": "Golin",
+       "iso3": "gvf",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.59
+      }
+     ],
+     "nn_distance": 6.66278760527615,
+     "nn_percentile": 99.7060984570169,
+     "nn_percentile_vs_difflang": 99.7060984570169,
+     "z": {
+      "R2": 4.72,
+      "types": 0.96,
+      "hapax": 1.4,
+      "zipf": -0.0,
+      "top1": -1.12,
+      "top10": -1.27,
+      "redup": 3.63,
+      "h1": -0.3,
+      "h2": -2.94,
+      "h3": -1.85,
+      "h2_over_h1": -4.13,
+      "wlen": 0.22,
+      "wlen_sd": -1.09,
+      "density": 3.31
+     },
+     "family_top20": [
+      [
+       "Atlantic-Congo",
+       10
+      ],
+      [
+       "Sino-Tibetan",
+       2
+      ],
+      [
+       "Nuclear Trans New Guinea",
+       2
+      ],
+      [
+       "Pama-Nyungan",
+       2
+      ],
+      [
+       "Otomanguean",
+       2
+      ],
+      [
+       "Sepik",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       18
+      ],
+      [
+       "encyclopedia",
+       2
+      ]
+     ]
+    },
+    "VMS:ocr": {
+     "nearest": [
+      {
+       "id": "ebible:bsj",
+       "name": "Bangwinji",
+       "iso3": "bsj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 6.491
+      },
+      {
+       "id": "ebible:jid",
+       "name": "Bu",
+       "iso3": "jid",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 6.585
+      },
+      {
+       "id": "ebible:sbs",
+       "name": "Kuhane",
+       "iso3": "sbs",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 6.641
+      },
+      {
+       "id": "wikipedia:cdowiki",
+       "name": "Min Dong Chinese",
+       "iso3": "cdo",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 6.924
+      },
+      {
+       "id": "ebible:reg",
+       "name": "Kara",
+       "iso3": "reg",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.058
+      },
+      {
+       "id": "ebible:kyc",
+       "name": "Kyaka Enga",
+       "iso3": "kyc",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.082
+      },
+      {
+       "id": "ebible:wja",
+       "name": "Waja",
+       "iso3": "wja",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.132
+      },
+      {
+       "id": "ebible:yaf",
+       "name": "Yaka",
+       "iso3": "yaf",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.235
+      },
+      {
+       "id": "wikipedia:zh_min_nanwiki",
+       "name": "Min Nan Chinese",
+       "iso3": "nan",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 7.262
+      },
+      {
+       "id": "ebible:asj",
+       "name": "Sari",
+       "iso3": "asj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.296
+      },
+      {
+       "id": "ebible:amx",
+       "name": "Anmatyerre",
+       "iso3": "amx",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.34
+      },
+      {
+       "id": "ebible:puu",
+       "name": "Yipunu",
+       "iso3": "puu",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.381
+      },
+      {
+       "id": "ebible:tyx",
+       "name": "Teke-Tyee",
+       "iso3": "tyx",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.383
+      },
+      {
+       "id": "ebible:aer",
+       "name": "Arrernte, Eastern",
+       "iso3": "aer",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.396
+      },
+      {
+       "id": "ebible:kmo",
+       "name": "Kwoma",
+       "iso3": "kmo",
+       "family": "Sepik",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.426
+      },
+      {
+       "id": "ebible:zat",
+       "name": "Zapotec, Tabaa",
+       "iso3": "zat",
+       "family": "Otomanguean",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.505
+      },
+      {
+       "id": "ebible:chq",
+       "name": "Chinantec, Quiotepec",
+       "iso3": "chq",
+       "family": "Otomanguean",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.506
+      },
+      {
+       "id": "ebible:gvf",
+       "name": "Golin",
+       "iso3": "gvf",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.526
+      },
+      {
+       "id": "ebible:yns",
+       "name": "Yansi",
+       "iso3": "yns",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.527
+      },
+      {
+       "id": "ebible:ncr",
+       "name": "Ncane",
+       "iso3": "ncr",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.564
+      }
+     ],
+     "nn_distance": 6.491109998961983,
+     "nn_percentile": 99.7060984570169,
+     "nn_percentile_vs_difflang": 99.7060984570169,
+     "z": {
+      "R2": 4.67,
+      "types": 1.07,
+      "hapax": 1.48,
+      "zipf": 0.01,
+      "top1": -1.15,
+      "top10": -1.31,
+      "redup": 3.48,
+      "h1": -0.33,
+      "h2": -2.88,
+      "h3": -1.76,
+      "h2_over_h1": -4.03,
+      "wlen": 0.24,
+      "wlen_sd": -1.11,
+      "density": 3.29
+     },
+     "family_top20": [
+      [
+       "Atlantic-Congo",
+       11
+      ],
+      [
+       "Sino-Tibetan",
+       2
+      ],
+      [
+       "Nuclear Trans New Guinea",
+       2
+      ],
+      [
+       "Pama-Nyungan",
+       2
+      ],
+      [
+       "Otomanguean",
+       2
+      ],
+      [
+       "Sepik",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       18
+      ],
+      [
+       "encyclopedia",
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "W": {
+   "n_pool": 1452,
+   "gate": {
+    "n": 374,
+    "same_language": 0.16844919786096257,
+    "same_language_or_family": 0.5401069518716578,
+    "same_genre_other_family": 0.26737967914438504,
+    "chance_same_language": 0.0018095578560977676,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "gate_strict_secondary": {
+    "n": 374,
+    "same_language": 0.0374331550802139,
+    "same_language_or_family": 0.45989304812834225,
+    "same_genre_other_family": 0.3422459893048128,
+    "chance_same_language": 0.0014894930339353744,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "vms": {
+    "VMS:zl": {
+     "nearest": [
+      {
+       "id": "wikisource:pawikisource",
+       "name": "Panjabi",
+       "iso3": "pan",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 2.185
+      },
+      {
+       "id": "wikisource:orwikisource",
+       "name": "Odia",
+       "iso3": "ory",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 2.208
+      },
+      {
+       "id": "wikipedia:koiwiki",
+       "name": "Komi-Permyak",
+       "iso3": "koi",
+       "family": "Uralic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.468
+      },
+      {
+       "id": "ud:UD_Sanskrit-Vedic",
+       "name": "Sanskrit",
+       "iso3": "san",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 2.824
+      },
+      {
+       "id": "wikipedia:roa_rupwiki",
+       "name": "Macedo-Romanian",
+       "iso3": "rup",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.009
+      },
+      {
+       "id": "wikipedia:lezwiki",
+       "name": "Lezghian",
+       "iso3": "lez",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.057
+      },
+      {
+       "id": "wikipedia:btmwiki",
+       "name": "Batak Mandailing",
+       "iso3": "btm",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.086
+      },
+      {
+       "id": "wikisource:skwikisource",
+       "name": "Slovak",
+       "iso3": "slk",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.395
+      },
+      {
+       "id": "wikipedia:suwiki",
+       "name": "Sundanese",
+       "iso3": "sun",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.487
+      },
+      {
+       "id": "wikipedia:abwiki",
+       "name": "Abkhazian",
+       "iso3": "abk",
+       "family": "Abkhaz-Adyge",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.559
+      },
+      {
+       "id": "wikipedia:wowiki",
+       "name": "Wolof",
+       "iso3": "wol",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.627
+      },
+      {
+       "id": "wikipedia:csbwiki",
+       "name": "Kashubian",
+       "iso3": "csb",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.676
+      },
+      {
+       "id": "wikisource:bewikisource",
+       "name": "Belarusian",
+       "iso3": "bel",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.684
+      },
+      {
+       "id": "wikipedia:quwiki",
+       "name": "Ayacucho Quechua",
+       "iso3": "quy",
+       "family": "Quechuan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.725
+      },
+      {
+       "id": "wikipedia:inhwiki",
+       "name": "Ingush",
+       "iso3": "inh",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.747
+      },
+      {
+       "id": "wikipedia:sahwiki",
+       "name": "Yakut",
+       "iso3": "sah",
+       "family": "Turkic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.788
+      },
+      {
+       "id": "wikipedia:ltgwiki",
+       "name": "Latgalian",
+       "iso3": "ltg",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.807
+      },
+      {
+       "id": "wikipedia:myvwiki",
+       "name": "Erzya",
+       "iso3": "myv",
+       "family": "Uralic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.829
+      },
+      {
+       "id": "wikipedia:bbcwiki",
+       "name": "Batak Toba",
+       "iso3": "bbc",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.852
+      },
+      {
+       "id": "wikipedia:avwiki",
+       "name": "Avaric",
+       "iso3": "ava",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.877
+      }
+     ],
+     "nn_distance": 2.185022225197736,
+     "nn_percentile": 98.96694214876032,
+     "nn_percentile_vs_difflang": 98.89807162534436,
+     "z": {
+      "R2": 4.72,
+      "types": 0.9,
+      "hapax": 1.38,
+      "zipf": -0.04,
+      "top1": -1.08,
+      "top10": -1.17,
+      "redup": 3.73
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       8
+      ],
+      [
+       "Nakh-Daghestanian",
+       3
+      ],
+      [
+       "Austronesian",
+       3
+      ],
+      [
+       "Uralic",
+       2
+      ],
+      [
+       "Abkhaz-Adyge",
+       1
+      ],
+      [
+       "Atlantic-Congo",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "encyclopedia",
+       15
+      ],
+      [
+       "literary",
+       4
+      ],
+      [
+       "treebank",
+       1
+      ]
+     ]
+    },
+    "VMS:ocr": {
+     "nearest": [
+      {
+       "id": "wikisource:orwikisource",
+       "name": "Odia",
+       "iso3": "ory",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 2.095
+      },
+      {
+       "id": "wikisource:pawikisource",
+       "name": "Panjabi",
+       "iso3": "pan",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 2.178
+      },
+      {
+       "id": "wikipedia:koiwiki",
+       "name": "Komi-Permyak",
+       "iso3": "koi",
+       "family": "Uralic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.302
+      },
+      {
+       "id": "ud:UD_Sanskrit-Vedic",
+       "name": "Sanskrit",
+       "iso3": "san",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 2.683
+      },
+      {
+       "id": "wikipedia:roa_rupwiki",
+       "name": "Macedo-Romanian",
+       "iso3": "rup",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.925
+      },
+      {
+       "id": "wikipedia:lezwiki",
+       "name": "Lezghian",
+       "iso3": "lez",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.968
+      },
+      {
+       "id": "wikipedia:btmwiki",
+       "name": "Batak Mandailing",
+       "iso3": "btm",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.098
+      },
+      {
+       "id": "wikisource:skwikisource",
+       "name": "Slovak",
+       "iso3": "slk",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.232
+      },
+      {
+       "id": "wikipedia:abwiki",
+       "name": "Abkhazian",
+       "iso3": "abk",
+       "family": "Abkhaz-Adyge",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.409
+      },
+      {
+       "id": "wikipedia:suwiki",
+       "name": "Sundanese",
+       "iso3": "sun",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.443
+      },
+      {
+       "id": "wikipedia:csbwiki",
+       "name": "Kashubian",
+       "iso3": "csb",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.518
+      },
+      {
+       "id": "wikisource:bewikisource",
+       "name": "Belarusian",
+       "iso3": "bel",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.521
+      },
+      {
+       "id": "wikipedia:quwiki",
+       "name": "Ayacucho Quechua",
+       "iso3": "quy",
+       "family": "Quechuan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.587
+      },
+      {
+       "id": "wikipedia:inhwiki",
+       "name": "Ingush",
+       "iso3": "inh",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.599
+      },
+      {
+       "id": "wikipedia:wowiki",
+       "name": "Wolof",
+       "iso3": "wol",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.607
+      },
+      {
+       "id": "wikipedia:sahwiki",
+       "name": "Yakut",
+       "iso3": "sah",
+       "family": "Turkic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.61
+      },
+      {
+       "id": "wikipedia:myvwiki",
+       "name": "Erzya",
+       "iso3": "myv",
+       "family": "Uralic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.664
+      },
+      {
+       "id": "wikipedia:ltgwiki",
+       "name": "Latgalian",
+       "iso3": "ltg",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.695
+      },
+      {
+       "id": "wikipedia:avwiki",
+       "name": "Avaric",
+       "iso3": "ava",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.708
+      },
+      {
+       "id": "wikipedia:krcwiki",
+       "name": "Karachay-Balkar",
+       "iso3": "krc",
+       "family": "Turkic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.767
+      }
+     ],
+     "nn_distance": 2.094966560215961,
+     "nn_percentile": 98.7603305785124,
+     "nn_percentile_vs_difflang": 98.7603305785124,
+     "z": {
+      "R2": 4.67,
+      "types": 1.02,
+      "hapax": 1.46,
+      "zipf": -0.02,
+      "top1": -1.12,
+      "top10": -1.21,
+      "redup": 3.59
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       8
+      ],
+      [
+       "Nakh-Daghestanian",
+       3
+      ],
+      [
+       "Uralic",
+       2
+      ],
+      [
+       "Austronesian",
+       2
+      ],
+      [
+       "Turkic",
+       2
+      ],
+      [
+       "Abkhaz-Adyge",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "encyclopedia",
+       15
+      ],
+      [
+       "literary",
+       4
+      ],
+      [
+       "treebank",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  "W_clean": {
+   "n_pool": 1444,
+   "gate": {
+    "n": 373,
+    "same_language": 0.16890080428954424,
+    "same_language_or_family": 0.5442359249329759,
+    "same_genre_other_family": 0.2680965147453083,
+    "chance_same_language": 0.0018170366695835867,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "gate_strict_secondary": {
+    "n": 373,
+    "same_language": 0.03753351206434316,
+    "same_language_or_family": 0.46380697050938335,
+    "same_genre_other_family": 0.34048257372654156,
+    "chance_same_language": 0.0014943377547242882,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "vms": {
+    "VMS:zl": {
+     "nearest": [
+      {
+       "id": "wikisource:orwikisource",
+       "name": "Odia",
+       "iso3": "ory",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 2.213
+      },
+      {
+       "id": "ud:UD_Sanskrit-Vedic",
+       "name": "Sanskrit",
+       "iso3": "san",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 2.829
+      },
+      {
+       "id": "wikipedia:roa_rupwiki",
+       "name": "Macedo-Romanian",
+       "iso3": "rup",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.02
+      },
+      {
+       "id": "wikipedia:lezwiki",
+       "name": "Lezghian",
+       "iso3": "lez",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.068
+      },
+      {
+       "id": "wikipedia:btmwiki",
+       "name": "Batak Mandailing",
+       "iso3": "btm",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.097
+      },
+      {
+       "id": "wikisource:skwikisource",
+       "name": "Slovak",
+       "iso3": "slk",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.399
+      },
+      {
+       "id": "wikipedia:suwiki",
+       "name": "Sundanese",
+       "iso3": "sun",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.501
+      },
+      {
+       "id": "wikipedia:abwiki",
+       "name": "Abkhazian",
+       "iso3": "abk",
+       "family": "Abkhaz-Adyge",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.571
+      },
+      {
+       "id": "wikipedia:wowiki",
+       "name": "Wolof",
+       "iso3": "wol",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.641
+      },
+      {
+       "id": "wikipedia:csbwiki",
+       "name": "Kashubian",
+       "iso3": "csb",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.686
+      },
+      {
+       "id": "wikisource:bewikisource",
+       "name": "Belarusian",
+       "iso3": "bel",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.69
+      },
+      {
+       "id": "wikipedia:quwiki",
+       "name": "Ayacucho Quechua",
+       "iso3": "quy",
+       "family": "Quechuan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.74
+      },
+      {
+       "id": "wikipedia:inhwiki",
+       "name": "Ingush",
+       "iso3": "inh",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.757
+      },
+      {
+       "id": "wikipedia:sahwiki",
+       "name": "Yakut",
+       "iso3": "sah",
+       "family": "Turkic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.796
+      },
+      {
+       "id": "wikipedia:myvwiki",
+       "name": "Erzya",
+       "iso3": "myv",
+       "family": "Uralic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.84
+      },
+      {
+       "id": "wikipedia:bbcwiki",
+       "name": "Batak Toba",
+       "iso3": "bbc",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.866
+      },
+      {
+       "id": "wikipedia:hakwiki",
+       "name": "Hakka Chinese",
+       "iso3": "hak",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.902
+      },
+      {
+       "id": "ebible:myw",
+       "name": "Muyuw",
+       "iso3": "myw",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.916
+      },
+      {
+       "id": "ebible:bsj",
+       "name": "Bangwinji",
+       "iso3": "bsj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.928
+      },
+      {
+       "id": "wikipedia:nsowiki",
+       "name": "Pedi",
+       "iso3": "nso",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.933
+      }
+     ],
+     "nn_distance": 2.2133285681767374,
+     "nn_percentile": 99.03047091412742,
+     "nn_percentile_vs_difflang": 98.9612188365651,
+     "z": {
+      "R2": 4.75,
+      "types": 0.92,
+      "hapax": 1.41,
+      "zipf": -0.03,
+      "top1": -1.09,
+      "top10": -1.18,
+      "redup": 3.73
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       6
+      ],
+      [
+       "Austronesian",
+       4
+      ],
+      [
+       "Atlantic-Congo",
+       3
+      ],
+      [
+       "Nakh-Daghestanian",
+       2
+      ],
+      [
+       "Abkhaz-Adyge",
+       1
+      ],
+      [
+       "Quechuan",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "encyclopedia",
+       14
+      ],
+      [
+       "literary",
+       3
+      ],
+      [
+       "bible",
+       2
+      ],
+      [
+       "treebank",
+       1
+      ]
+     ]
+    },
+    "VMS:ocr": {
+     "nearest": [
+      {
+       "id": "wikisource:orwikisource",
+       "name": "Odia",
+       "iso3": "ory",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 2.1
+      },
+      {
+       "id": "ud:UD_Sanskrit-Vedic",
+       "name": "Sanskrit",
+       "iso3": "san",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 2.688
+      },
+      {
+       "id": "wikipedia:roa_rupwiki",
+       "name": "Macedo-Romanian",
+       "iso3": "rup",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.936
+      },
+      {
+       "id": "wikipedia:lezwiki",
+       "name": "Lezghian",
+       "iso3": "lez",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.979
+      },
+      {
+       "id": "wikipedia:btmwiki",
+       "name": "Batak Mandailing",
+       "iso3": "btm",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.109
+      },
+      {
+       "id": "wikisource:skwikisource",
+       "name": "Slovak",
+       "iso3": "slk",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.236
+      },
+      {
+       "id": "wikipedia:abwiki",
+       "name": "Abkhazian",
+       "iso3": "abk",
+       "family": "Abkhaz-Adyge",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.421
+      },
+      {
+       "id": "wikipedia:suwiki",
+       "name": "Sundanese",
+       "iso3": "sun",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.458
+      },
+      {
+       "id": "wikisource:bewikisource",
+       "name": "Belarusian",
+       "iso3": "bel",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.527
+      },
+      {
+       "id": "wikipedia:csbwiki",
+       "name": "Kashubian",
+       "iso3": "csb",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.528
+      },
+      {
+       "id": "wikipedia:quwiki",
+       "name": "Ayacucho Quechua",
+       "iso3": "quy",
+       "family": "Quechuan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.601
+      },
+      {
+       "id": "wikipedia:inhwiki",
+       "name": "Ingush",
+       "iso3": "inh",
+       "family": "Nakh-Daghestanian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.608
+      },
+      {
+       "id": "wikipedia:sahwiki",
+       "name": "Yakut",
+       "iso3": "sah",
+       "family": "Turkic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.618
+      },
+      {
+       "id": "wikipedia:wowiki",
+       "name": "Wolof",
+       "iso3": "wol",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.621
+      },
+      {
+       "id": "wikipedia:myvwiki",
+       "name": "Erzya",
+       "iso3": "myv",
+       "family": "Uralic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.675
+      },
+      {
+       "id": "wikipedia:krcwiki",
+       "name": "Karachay-Balkar",
+       "iso3": "krc",
+       "family": "Turkic",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.778
+      },
+      {
+       "id": "wikipedia:hakwiki",
+       "name": "Hakka Chinese",
+       "iso3": "hak",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.807
+      },
+      {
+       "id": "ebible:bsj",
+       "name": "Bangwinji",
+       "iso3": "bsj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.821
+      },
+      {
+       "id": "ebible:sbs",
+       "name": "Kuhane",
+       "iso3": "sbs",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.827
+      },
+      {
+       "id": "wikipedia:bbcwiki",
+       "name": "Batak Toba",
+       "iso3": "bbc",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.904
+      }
+     ],
+     "nn_distance": 2.100378274864815,
+     "nn_percentile": 98.75346260387812,
+     "nn_percentile_vs_difflang": 98.75346260387812,
+     "z": {
+      "R2": 4.7,
+      "types": 1.03,
+      "hapax": 1.49,
+      "zipf": -0.01,
+      "top1": -1.12,
+      "top10": -1.22,
+      "redup": 3.59
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       6
+      ],
+      [
+       "Austronesian",
+       3
+      ],
+      [
+       "Atlantic-Congo",
+       3
+      ],
+      [
+       "Nakh-Daghestanian",
+       2
+      ],
+      [
+       "Turkic",
+       2
+      ],
+      [
+       "Abkhaz-Adyge",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "encyclopedia",
+       14
+      ],
+      [
+       "literary",
+       3
+      ],
+      [
+       "bible",
+       2
+      ],
+      [
+       "treebank",
+       1
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "short": {
+  "WC": {
+   "n_pool": 103,
+   "gate": {
+    "n": 21,
+    "same_language": 0.47619047619047616,
+    "same_language_or_family": 0.7619047619047619,
+    "same_genre_other_family": 0.047619047619047616,
+    "chance_same_language": 0.02334267040149393,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "gate_strict_secondary": {
+    "n": 21,
+    "same_language": 0.2857142857142857,
+    "same_language_or_family": 0.6666666666666666,
+    "same_genre_other_family": 0.047619047619047616,
+    "chance_same_language": 0.01781466381932311,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "vms": {
+    "VMS:zl": {
+     "nearest": [
+      {
+       "id": "ebible:hru",
+       "name": "Hruso",
+       "iso3": "hru",
+       "family": "Hruso",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.195
+      },
+      {
+       "id": "ebible:awk",
+       "name": "Awabakal",
+       "iso3": "awk",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.597
+      },
+      {
+       "id": "ud:UD_Gheg-GPS",
+       "name": "Gheg",
+       "iso3": "aln",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 7.63
+      },
+      {
+       "id": "ebible:buj",
+       "name": "Basa-Gurmana",
+       "iso3": "buj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.631
+      },
+      {
+       "id": "ebible:aqk",
+       "name": "Aninka",
+       "iso3": "aqk",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.879
+      },
+      {
+       "id": "ebible:khj",
+       "name": "Kuturmi",
+       "iso3": "khj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.927
+      },
+      {
+       "id": "ebible:wro",
+       "name": "Worrorra",
+       "iso3": "wro",
+       "family": "Worrorran",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.437
+      },
+      {
+       "id": "ud:UD_Ligurian-GLT",
+       "name": "Ligurian",
+       "iso3": "lij",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 8.492
+      },
+      {
+       "id": "ebible:njd",
+       "name": "Ndonde Hamba",
+       "iso3": "njd",
+       "family": "Bookkeeping",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.637
+      },
+      {
+       "id": "ud:UD_Greek-Lesbian",
+       "name": "Greek",
+       "iso3": "ell",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 8.657
+      },
+      {
+       "id": "wikipedia:sgwiki",
+       "name": "Sango",
+       "iso3": "sag",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 8.667
+      },
+      {
+       "id": "ebible:mwc",
+       "name": "Are",
+       "iso3": "mwc",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.689
+      },
+      {
+       "id": "ebible:tke",
+       "name": "Takwane",
+       "iso3": "tke",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.739
+      },
+      {
+       "id": "ebible:mzq",
+       "name": "Mori Atas",
+       "iso3": "mzq",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.823
+      },
+      {
+       "id": "ebible:urw",
+       "name": "Sop",
+       "iso3": "urw",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.823
+      },
+      {
+       "id": "ebible:fad",
+       "name": "Wagi",
+       "iso3": "fad",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.873
+      },
+      {
+       "id": "ebible:kiw",
+       "name": "Kiwai, Northeast",
+       "iso3": "kiw",
+       "family": "Kiwaian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.881
+      },
+      {
+       "id": "genre:gmh_bgs",
+       "name": "Middle High German (East Franconian)",
+       "iso3": "gmh",
+       "family": "Indo-European",
+       "genre": "recipe",
+       "period": "historical",
+       "d": 8.906
+      },
+      {
+       "id": "ebible:nmw",
+       "name": "Nimoa",
+       "iso3": "nmw",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 9.027
+      },
+      {
+       "id": "ebible:bwc",
+       "name": "Bwile",
+       "iso3": "bwc",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 9.04
+      }
+     ],
+     "nn_distance": 7.195022954278498,
+     "nn_percentile": 99.02912621359224,
+     "nn_percentile_vs_difflang": 99.02912621359224,
+     "z": {
+      "R2": 2.72,
+      "types": 0.19,
+      "hapax": 0.31,
+      "zipf": -0.47,
+      "top1": -0.22,
+      "top10": -0.52,
+      "redup": 4.5,
+      "h1": -1.09,
+      "h2": -3.35,
+      "h3": -2.63,
+      "h2_over_h1": -5.29,
+      "wlen": -0.1,
+      "wlen_sd": -1.71,
+      "density": 4.06
+     },
+     "family_top20": [
+      [
+       "Atlantic-Congo",
+       6
+      ],
+      [
+       "Indo-European",
+       4
+      ],
+      [
+       "Austronesian",
+       3
+      ],
+      [
+       "Nuclear Trans New Guinea",
+       2
+      ],
+      [
+       "Hruso",
+       1
+      ],
+      [
+       "Pama-Nyungan",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       15
+      ],
+      [
+       "treebank",
+       3
+      ],
+      [
+       "encyclopedia",
+       1
+      ],
+      [
+       "recipe",
+       1
+      ]
+     ]
+    },
+    "VMS:ocr": {
+     "nearest": [
+      {
+       "id": "ebible:hru",
+       "name": "Hruso",
+       "iso3": "hru",
+       "family": "Hruso",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.006
+      },
+      {
+       "id": "ebible:buj",
+       "name": "Basa-Gurmana",
+       "iso3": "buj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.357
+      },
+      {
+       "id": "ud:UD_Gheg-GPS",
+       "name": "Gheg",
+       "iso3": "aln",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 7.37
+      },
+      {
+       "id": "ebible:awk",
+       "name": "Awabakal",
+       "iso3": "awk",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.419
+      },
+      {
+       "id": "ebible:khj",
+       "name": "Kuturmi",
+       "iso3": "khj",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.817
+      },
+      {
+       "id": "ebible:aqk",
+       "name": "Aninka",
+       "iso3": "aqk",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 7.942
+      },
+      {
+       "id": "ud:UD_Ligurian-GLT",
+       "name": "Ligurian",
+       "iso3": "lij",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 8.244
+      },
+      {
+       "id": "ud:UD_Greek-Lesbian",
+       "name": "Greek",
+       "iso3": "ell",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 8.392
+      },
+      {
+       "id": "ebible:wro",
+       "name": "Worrorra",
+       "iso3": "wro",
+       "family": "Worrorran",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.419
+      },
+      {
+       "id": "ebible:mwc",
+       "name": "Are",
+       "iso3": "mwc",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.42
+      },
+      {
+       "id": "ebible:njd",
+       "name": "Ndonde Hamba",
+       "iso3": "njd",
+       "family": "Bookkeeping",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.437
+      },
+      {
+       "id": "wikipedia:sgwiki",
+       "name": "Sango",
+       "iso3": "sag",
+       "family": "Atlantic-Congo",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 8.487
+      },
+      {
+       "id": "genre:gmh_bgs",
+       "name": "Middle High German (East Franconian)",
+       "iso3": "gmh",
+       "family": "Indo-European",
+       "genre": "recipe",
+       "period": "historical",
+       "d": 8.545
+      },
+      {
+       "id": "ebible:kiw",
+       "name": "Kiwai, Northeast",
+       "iso3": "kiw",
+       "family": "Kiwaian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.556
+      },
+      {
+       "id": "ebible:tke",
+       "name": "Takwane",
+       "iso3": "tke",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.557
+      },
+      {
+       "id": "ebible:urw",
+       "name": "Sop",
+       "iso3": "urw",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.58
+      },
+      {
+       "id": "ebible:fad",
+       "name": "Wagi",
+       "iso3": "fad",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.65
+      },
+      {
+       "id": "ebible:mzq",
+       "name": "Mori Atas",
+       "iso3": "mzq",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.677
+      },
+      {
+       "id": "ebible:shj",
+       "name": "Shatt",
+       "iso3": "shj",
+       "family": "Dajuic",
+       "genre": "bible",
+       "period": "modern",
+       "d": 8.694
+      },
+      {
+       "id": "genre:enm_henslow",
+       "name": "Middle English (with a few Latin rubrics)",
+       "iso3": "enm",
+       "family": "Indo-European",
+       "genre": "receipt",
+       "period": "historical",
+       "d": 8.788
+      }
+     ],
+     "nn_distance": 7.005625982526273,
+     "nn_percentile": 99.02912621359224,
+     "nn_percentile_vs_difflang": 99.02912621359224,
+     "z": {
+      "R2": 2.12,
+      "types": 0.26,
+      "hapax": 0.37,
+      "zipf": -0.45,
+      "top1": -0.19,
+      "top10": -0.57,
+      "redup": 4.16,
+      "h1": -1.1,
+      "h2": -3.32,
+      "h3": -2.61,
+      "h2_over_h1": -5.24,
+      "wlen": -0.05,
+      "wlen_sd": -1.74,
+      "density": 4.11
+     },
+     "family_top20": [
+      [
+       "Atlantic-Congo",
+       5
+      ],
+      [
+       "Indo-European",
+       5
+      ],
+      [
+       "Austronesian",
+       2
+      ],
+      [
+       "Nuclear Trans New Guinea",
+       2
+      ],
+      [
+       "Hruso",
+       1
+      ],
+      [
+       "Pama-Nyungan",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       14
+      ],
+      [
+       "treebank",
+       3
+      ],
+      [
+       "encyclopedia",
+       1
+      ],
+      [
+       "recipe",
+       1
+      ],
+      [
+       "receipt",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  "W": {
+   "n_pool": 111,
+   "gate": {
+    "n": 21,
+    "same_language": 0.09523809523809523,
+    "same_language_or_family": 0.8095238095238095,
+    "same_genre_other_family": 0.047619047619047616,
+    "chance_same_language": 0.021645021645021648,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "gate_strict_secondary": {
+    "n": 21,
+    "same_language": 0.09523809523809523,
+    "same_language_or_family": 0.8095238095238095,
+    "same_genre_other_family": 0.047619047619047616,
+    "chance_same_language": 0.016513982110312384,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "vms": {
+    "VMS:zl": {
+     "nearest": [
+      {
+       "id": "wikipedia:bugwiki",
+       "name": "Buginese",
+       "iso3": "bug",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.438
+      },
+      {
+       "id": "ebible:tke",
+       "name": "Takwane",
+       "iso3": "tke",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.158
+      },
+      {
+       "id": "ebible:njd",
+       "name": "Ndonde Hamba",
+       "iso3": "njd",
+       "family": "Bookkeeping",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.341
+      },
+      {
+       "id": "ebible:wro",
+       "name": "Worrorra",
+       "iso3": "wro",
+       "family": "Worrorran",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.364
+      },
+      {
+       "id": "ud:UD_Greek-Lesbian",
+       "name": "Greek",
+       "iso3": "ell",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.398
+      },
+      {
+       "id": "ebible:mzq",
+       "name": "Mori Atas",
+       "iso3": "mzq",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.41
+      },
+      {
+       "id": "wikipedia:dtywiki",
+       "name": "Dotyali",
+       "iso3": "dty",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.436
+      },
+      {
+       "id": "wikipedia:bdrwiki",
+       "name": "West Coast Bajau",
+       "iso3": "bdr",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.459
+      },
+      {
+       "id": "ebible:hru",
+       "name": "Hruso",
+       "iso3": "hru",
+       "family": "Hruso",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.508
+      },
+      {
+       "id": "wikisource:aswikisource",
+       "name": "Assamese",
+       "iso3": "asm",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.512
+      },
+      {
+       "id": "ud:UD_Old_East_Slavic-Birchbark",
+       "name": "Old East Slavic",
+       "iso3": "orv",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 3.554
+      },
+      {
+       "id": "ebible:urw",
+       "name": "Sop",
+       "iso3": "urw",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.724
+      },
+      {
+       "id": "wikipedia:chwiki",
+       "name": "Chamorro",
+       "iso3": "cha",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.759
+      },
+      {
+       "id": "wikisource:mlwikisource",
+       "name": "Malayalam",
+       "iso3": "mal",
+       "family": "Dravidian",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.829
+      },
+      {
+       "id": "wikipedia:pntwiki",
+       "name": "Pontic",
+       "iso3": "pnt",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.836
+      },
+      {
+       "id": "ebible:wmt",
+       "name": "Walmajarri",
+       "iso3": "wmt",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.963
+      },
+      {
+       "id": "ebible:awk",
+       "name": "Awabakal",
+       "iso3": "awk",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.974
+      },
+      {
+       "id": "ud:UD_Ligurian-GLT",
+       "name": "Ligurian",
+       "iso3": "lij",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.993
+      },
+      {
+       "id": "ud:UD_Gheg-GPS",
+       "name": "Gheg",
+       "iso3": "aln",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 4.025
+      },
+      {
+       "id": "wikipedia:bowiki",
+       "name": "Tibetan",
+       "iso3": "bod",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 4.073
+      }
+     ],
+     "nn_distance": 2.437724897196289,
+     "nn_percentile": 89.1891891891892,
+     "nn_percentile_vs_difflang": 89.1891891891892,
+     "z": {
+      "R2": 2.65,
+      "types": 0.09,
+      "hapax": 0.28,
+      "zipf": -0.48,
+      "top1": -0.18,
+      "top10": -0.48,
+      "redup": 4.5
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       7
+      ],
+      [
+       "Austronesian",
+       4
+      ],
+      [
+       "Pama-Nyungan",
+       2
+      ],
+      [
+       "Atlantic-Congo",
+       1
+      ],
+      [
+       "Bookkeeping",
+       1
+      ],
+      [
+       "Worrorran",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       8
+      ],
+      [
+       "encyclopedia",
+       6
+      ],
+      [
+       "treebank",
+       4
+      ],
+      [
+       "literary",
+       2
+      ]
+     ]
+    },
+    "VMS:ocr": {
+     "nearest": [
+      {
+       "id": "wikipedia:bugwiki",
+       "name": "Buginese",
+       "iso3": "bug",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 1.927
+      },
+      {
+       "id": "ebible:tke",
+       "name": "Takwane",
+       "iso3": "tke",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 2.679
+      },
+      {
+       "id": "ud:UD_Greek-Lesbian",
+       "name": "Greek",
+       "iso3": "ell",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 2.747
+      },
+      {
+       "id": "ebible:njd",
+       "name": "Ndonde Hamba",
+       "iso3": "njd",
+       "family": "Bookkeeping",
+       "genre": "bible",
+       "period": "modern",
+       "d": 2.792
+      },
+      {
+       "id": "wikipedia:bdrwiki",
+       "name": "West Coast Bajau",
+       "iso3": "bdr",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.966
+      },
+      {
+       "id": "ud:UD_Old_East_Slavic-Birchbark",
+       "name": "Old East Slavic",
+       "iso3": "orv",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 3.018
+      },
+      {
+       "id": "ebible:mzq",
+       "name": "Mori Atas",
+       "iso3": "mzq",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.046
+      },
+      {
+       "id": "ebible:hru",
+       "name": "Hruso",
+       "iso3": "hru",
+       "family": "Hruso",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.135
+      },
+      {
+       "id": "ebible:urw",
+       "name": "Sop",
+       "iso3": "urw",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.157
+      },
+      {
+       "id": "wikisource:mlwikisource",
+       "name": "Malayalam",
+       "iso3": "mal",
+       "family": "Dravidian",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.16
+      },
+      {
+       "id": "ebible:wro",
+       "name": "Worrorra",
+       "iso3": "wro",
+       "family": "Worrorran",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.353
+      },
+      {
+       "id": "wikipedia:dtywiki",
+       "name": "Dotyali",
+       "iso3": "dty",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.391
+      },
+      {
+       "id": "wikipedia:bowiki",
+       "name": "Tibetan",
+       "iso3": "bod",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.447
+      },
+      {
+       "id": "ud:UD_Ligurian-GLT",
+       "name": "Ligurian",
+       "iso3": "lij",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.485
+      },
+      {
+       "id": "wikipedia:chwiki",
+       "name": "Chamorro",
+       "iso3": "cha",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.503
+      },
+      {
+       "id": "ud:UD_Gheg-GPS",
+       "name": "Gheg",
+       "iso3": "aln",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.578
+      },
+      {
+       "id": "ebible:awk",
+       "name": "Awabakal",
+       "iso3": "awk",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.636
+      },
+      {
+       "id": "ebible:wmt",
+       "name": "Walmajarri",
+       "iso3": "wmt",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.691
+      },
+      {
+       "id": "wikipedia:rkiwiki",
+       "name": "Rakhine",
+       "iso3": "rki",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.74
+      },
+      {
+       "id": "wikisource:aswikisource",
+       "name": "Assamese",
+       "iso3": "asm",
+       "family": "Indo-European",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.76
+      }
+     ],
+     "nn_distance": 1.926750729085774,
+     "nn_percentile": 84.68468468468468,
+     "nn_percentile_vs_difflang": 83.78378378378379,
+     "z": {
+      "R2": 2.06,
+      "types": 0.15,
+      "hapax": 0.35,
+      "zipf": -0.46,
+      "top1": -0.15,
+      "top10": -0.53,
+      "redup": 4.16
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       6
+      ],
+      [
+       "Austronesian",
+       4
+      ],
+      [
+       "Sino-Tibetan",
+       2
+      ],
+      [
+       "Pama-Nyungan",
+       2
+      ],
+      [
+       "Atlantic-Congo",
+       1
+      ],
+      [
+       "Bookkeeping",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       8
+      ],
+      [
+       "encyclopedia",
+       6
+      ],
+      [
+       "treebank",
+       4
+      ],
+      [
+       "literary",
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "W_clean": {
+   "n_pool": 105,
+   "gate": {
+    "n": 21,
+    "same_language": 0.09523809523809523,
+    "same_language_or_family": 0.7619047619047619,
+    "same_genre_other_family": 0.047619047619047616,
+    "chance_same_language": 0.022893772893772896,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "gate_strict_secondary": {
+    "n": 21,
+    "same_language": 0.09523809523809523,
+    "same_language_or_family": 0.7619047619047619,
+    "same_genre_other_family": 0.047619047619047616,
+    "chance_same_language": 0.01747065517767974,
+    "a": true,
+    "b": true,
+    "pass": true
+   },
+   "vms": {
+    "VMS:zl": {
+     "nearest": [
+      {
+       "id": "wikipedia:bugwiki",
+       "name": "Buginese",
+       "iso3": "bug",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.537
+      },
+      {
+       "id": "ebible:tke",
+       "name": "Takwane",
+       "iso3": "tke",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.284
+      },
+      {
+       "id": "ebible:njd",
+       "name": "Ndonde Hamba",
+       "iso3": "njd",
+       "family": "Bookkeeping",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.384
+      },
+      {
+       "id": "ebible:wro",
+       "name": "Worrorra",
+       "iso3": "wro",
+       "family": "Worrorran",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.405
+      },
+      {
+       "id": "ud:UD_Greek-Lesbian",
+       "name": "Greek",
+       "iso3": "ell",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.472
+      },
+      {
+       "id": "ebible:mzq",
+       "name": "Mori Atas",
+       "iso3": "mzq",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.491
+      },
+      {
+       "id": "ud:UD_Old_East_Slavic-Birchbark",
+       "name": "Old East Slavic",
+       "iso3": "orv",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 3.581
+      },
+      {
+       "id": "wikipedia:bdrwiki",
+       "name": "West Coast Bajau",
+       "iso3": "bdr",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.584
+      },
+      {
+       "id": "ebible:hru",
+       "name": "Hruso",
+       "iso3": "hru",
+       "family": "Hruso",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.656
+      },
+      {
+       "id": "ebible:urw",
+       "name": "Sop",
+       "iso3": "urw",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.853
+      },
+      {
+       "id": "wikipedia:chwiki",
+       "name": "Chamorro",
+       "iso3": "cha",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.921
+      },
+      {
+       "id": "wikisource:mlwikisource",
+       "name": "Malayalam",
+       "iso3": "mal",
+       "family": "Dravidian",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.925
+      },
+      {
+       "id": "ebible:wmt",
+       "name": "Walmajarri",
+       "iso3": "wmt",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.955
+      },
+      {
+       "id": "ebible:awk",
+       "name": "Awabakal",
+       "iso3": "awk",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 4.059
+      },
+      {
+       "id": "ud:UD_Ligurian-GLT",
+       "name": "Ligurian",
+       "iso3": "lij",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 4.085
+      },
+      {
+       "id": "ud:UD_Gheg-GPS",
+       "name": "Gheg",
+       "iso3": "aln",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 4.102
+      },
+      {
+       "id": "ud:UD_Faroese-OFT",
+       "name": "Faroese",
+       "iso3": "fao",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 4.198
+      },
+      {
+       "id": "wikipedia:bowiki",
+       "name": "Tibetan",
+       "iso3": "bod",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 4.234
+      },
+      {
+       "id": "wikipedia:cuwiki",
+       "name": "Church Slavic",
+       "iso3": "chu",
+       "family": "Indo-European",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 4.428
+      },
+      {
+       "id": "wikipedia:rkiwiki",
+       "name": "Rakhine",
+       "iso3": "rki",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 4.484
+      }
+     ],
+     "nn_distance": 2.537180726059248,
+     "nn_percentile": 93.33333333333333,
+     "nn_percentile_vs_difflang": 93.33333333333333,
+     "z": {
+      "R2": 2.87,
+      "types": 0.21,
+      "hapax": 0.31,
+      "zipf": -0.47,
+      "top1": -0.22,
+      "top10": -0.51,
+      "redup": 4.5
+     },
+     "family_top20": [
+      [
+       "Indo-European",
+       6
+      ],
+      [
+       "Austronesian",
+       4
+      ],
+      [
+       "Pama-Nyungan",
+       2
+      ],
+      [
+       "Sino-Tibetan",
+       2
+      ],
+      [
+       "Atlantic-Congo",
+       1
+      ],
+      [
+       "Bookkeeping",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       8
+      ],
+      [
+       "encyclopedia",
+       6
+      ],
+      [
+       "treebank",
+       5
+      ],
+      [
+       "literary",
+       1
+      ]
+     ]
+    },
+    "VMS:ocr": {
+     "nearest": [
+      {
+       "id": "wikipedia:bugwiki",
+       "name": "Buginese",
+       "iso3": "bug",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 2.007
+      },
+      {
+       "id": "ebible:tke",
+       "name": "Takwane",
+       "iso3": "tke",
+       "family": "Atlantic-Congo",
+       "genre": "bible",
+       "period": "modern",
+       "d": 2.778
+      },
+      {
+       "id": "ud:UD_Greek-Lesbian",
+       "name": "Greek",
+       "iso3": "ell",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 2.801
+      },
+      {
+       "id": "ebible:njd",
+       "name": "Ndonde Hamba",
+       "iso3": "njd",
+       "family": "Bookkeeping",
+       "genre": "bible",
+       "period": "modern",
+       "d": 2.816
+      },
+      {
+       "id": "ud:UD_Old_East_Slavic-Birchbark",
+       "name": "Old East Slavic",
+       "iso3": "orv",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "historical",
+       "d": 3.03
+      },
+      {
+       "id": "wikipedia:bdrwiki",
+       "name": "West Coast Bajau",
+       "iso3": "bdr",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.064
+      },
+      {
+       "id": "ebible:mzq",
+       "name": "Mori Atas",
+       "iso3": "mzq",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.097
+      },
+      {
+       "id": "wikisource:mlwikisource",
+       "name": "Malayalam",
+       "iso3": "mal",
+       "family": "Dravidian",
+       "genre": "literary",
+       "period": "modern",
+       "d": 3.235
+      },
+      {
+       "id": "ebible:hru",
+       "name": "Hruso",
+       "iso3": "hru",
+       "family": "Hruso",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.262
+      },
+      {
+       "id": "ebible:urw",
+       "name": "Sop",
+       "iso3": "urw",
+       "family": "Nuclear Trans New Guinea",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.264
+      },
+      {
+       "id": "ebible:wro",
+       "name": "Worrorra",
+       "iso3": "wro",
+       "family": "Worrorran",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.369
+      },
+      {
+       "id": "ud:UD_Ligurian-GLT",
+       "name": "Ligurian",
+       "iso3": "lij",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.56
+      },
+      {
+       "id": "wikipedia:bowiki",
+       "name": "Tibetan",
+       "iso3": "bod",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.585
+      },
+      {
+       "id": "ud:UD_Gheg-GPS",
+       "name": "Gheg",
+       "iso3": "aln",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.631
+      },
+      {
+       "id": "wikipedia:chwiki",
+       "name": "Chamorro",
+       "iso3": "cha",
+       "family": "Austronesian",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.647
+      },
+      {
+       "id": "ebible:wmt",
+       "name": "Walmajarri",
+       "iso3": "wmt",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.685
+      },
+      {
+       "id": "ebible:awk",
+       "name": "Awabakal",
+       "iso3": "awk",
+       "family": "Pama-Nyungan",
+       "genre": "bible",
+       "period": "modern",
+       "d": 3.705
+      },
+      {
+       "id": "wikipedia:rkiwiki",
+       "name": "Rakhine",
+       "iso3": "rki",
+       "family": "Sino-Tibetan",
+       "genre": "encyclopedia",
+       "period": "modern",
+       "d": 3.871
+      },
+      {
+       "id": "ud:UD_Faroese-OFT",
+       "name": "Faroese",
+       "iso3": "fao",
+       "family": "Indo-European",
+       "genre": "treebank",
+       "period": "modern",
+       "d": 3.994
+      },
+      {
+       "id": "ebible:pdo",
+       "name": "Padoe",
+       "iso3": "pdo",
+       "family": "Austronesian",
+       "genre": "bible",
+       "period": "modern",
+       "d": 4.044
+      }
+     ],
+     "nn_distance": 2.007317798901797,
+     "nn_percentile": 88.57142857142857,
+     "nn_percentile_vs_difflang": 87.61904761904762,
+     "z": {
+      "R2": 2.25,
+      "types": 0.27,
+      "hapax": 0.37,
+      "zipf": -0.45,
+      "top1": -0.19,
+      "top10": -0.56,
+      "redup": 4.16
+     },
+     "family_top20": [
+      [
+       "Austronesian",
+       5
+      ],
+      [
+       "Indo-European",
+       5
+      ],
+      [
+       "Sino-Tibetan",
+       2
+      ],
+      [
+       "Pama-Nyungan",
+       2
+      ],
+      [
+       "Atlantic-Congo",
+       1
+      ],
+      [
+       "Bookkeeping",
+       1
+      ]
+     ],
+     "genre_top20": [
+      [
+       "bible",
+       9
+      ],
+      [
+       "encyclopedia",
+       5
+      ],
+      [
+       "treebank",
+       5
+      ],
+      [
+       "literary",
+       1
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

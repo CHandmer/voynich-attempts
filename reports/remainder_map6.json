@@ -1,0 +1,186 @@
+{
+ "n_words": 2235,
+ "by_state": {
+  "LF/new/in": -0.0107,
+  "LF/new/sep": 0.0019,
+  "LF/seen/in": -0.0086,
+  "LF/seen/sep": -0.0087,
+  "mid/new/in": 0.1239,
+  "mid/new/sep": -0.0151,
+  "mid/seen/in": -0.0057,
+  "mid/seen/sep": -0.0058
+ },
+ "top_behind": [
+  {
+   "glyph": "h",
+   "pos": "1",
+   "bits_per_word": 0.0154,
+   "n": 563,
+   "mean": 0.061
+  },
+  {
+   "glyph": "c",
+   "pos": "0",
+   "bits_per_word": 0.0138,
+   "n": 394,
+   "mean": 0.078
+  },
+  {
+   "glyph": "y",
+   "pos": "4",
+   "bits_per_word": 0.0137,
+   "n": 241,
+   "mean": 0.127
+  },
+  {
+   "glyph": "o",
+   "pos": "3",
+   "bits_per_word": 0.0134,
+   "n": 197,
+   "mean": 0.152
+  },
+  {
+   "glyph": "c",
+   "pos": "2",
+   "bits_per_word": 0.0104,
+   "n": 92,
+   "mean": 0.252
+  },
+  {
+   "glyph": "i",
+   "pos": "3",
+   "bits_per_word": 0.0086,
+   "n": 169,
+   "mean": 0.113
+  },
+  {
+   "glyph": "k",
+   "pos": "0",
+   "bits_per_word": 0.0083,
+   "n": 74,
+   "mean": 0.25
+  },
+  {
+   "glyph": "a",
+   "pos": "5",
+   "bits_per_word": 0.008,
+   "n": 55,
+   "mean": 0.325
+  },
+  {
+   "glyph": "o",
+   "pos": "2",
+   "bits_per_word": 0.0078,
+   "n": 205,
+   "mean": 0.085
+  },
+  {
+   "glyph": "c",
+   "pos": "3",
+   "bits_per_word": 0.0076,
+   "n": 66,
+   "mean": 0.256
+  },
+  {
+   "glyph": "s",
+   "pos": "0",
+   "bits_per_word": 0.0071,
+   "n": 272,
+   "mean": 0.059
+  },
+  {
+   "glyph": "i",
+   "pos": "2",
+   "bits_per_word": 0.0069,
+   "n": 171,
+   "mean": 0.09
+  }
+ ],
+ "top_ahead": [
+  {
+   "glyph": "y",
+   "pos": "0",
+   "bits_per_word": -0.0053,
+   "n": 87,
+   "mean": -0.136
+  },
+  {
+   "glyph": "p",
+   "pos": "0",
+   "bits_per_word": -0.008,
+   "n": 24,
+   "mean": -0.747
+  },
+  {
+   "glyph": "l",
+   "pos": "2",
+   "bits_per_word": -0.0097,
+   "n": 89,
+   "mean": -0.244
+  },
+  {
+   "glyph": "a",
+   "pos": "0",
+   "bits_per_word": -0.0102,
+   "n": 84,
+   "mean": -0.27
+  },
+  {
+   "glyph": "o",
+   "pos": "0",
+   "bits_per_word": -0.0106,
+   "n": 363,
+   "mean": -0.065
+  },
+  {
+   "glyph": "e",
+   "pos": "2",
+   "bits_per_word": -0.0186,
+   "n": 523,
+   "mean": -0.08
+  }
+ ],
+ "alternations": {
+  "new/ch/sh choice": {
+   "n": 617,
+   "bits_per_word": 0.0328,
+   "mean": 0.119
+  },
+  "new/k/t choice": {
+   "n": 663,
+   "bits_per_word": 0.0402,
+   "mean": 0.136
+  },
+  "new/other": {
+   "n": 5607,
+   "bits_per_word": 0.0596,
+   "mean": 0.024
+  },
+  "new/p/f choice": {
+   "n": 79,
+   "bits_per_word": -0.0087,
+   "mean": -0.247
+  },
+  "seen/ch/sh choice": {
+   "n": 213,
+   "bits_per_word": 0.0043,
+   "mean": 0.045
+  },
+  "seen/k/t choice": {
+   "n": 240,
+   "bits_per_word": 0.0007,
+   "mean": 0.007
+  },
+  "seen/other": {
+   "n": 2471,
+   "bits_per_word": -0.012,
+   "mean": -0.011
+  },
+  "seen/p/f choice": {
+   "n": 2,
+   "bits_per_word": 0.0013,
+   "mean": 1.474
+  }
+ },
+ "in_word_mid_total": 0.1182
+}

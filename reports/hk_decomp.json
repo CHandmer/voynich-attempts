@@ -1,0 +1,293 @@
+{
+ "validity_accuracy": 1.0,
+ "validity_pass": true,
+ "texts": {
+  "VMS-B": {
+   "n": 17597,
+   "EVA": {
+    "nearest": "med:ara_cla",
+    "top5": [
+     [
+      "med:ara_cla",
+      0.0418
+     ],
+     [
+      "med:lat_med_herbal",
+      0.0505
+     ],
+     [
+      "med:ces_old",
+      0.0525
+     ],
+     [
+      "bible:Indonesian",
+      0.0573
+     ],
+     [
+      "med:dum",
+      0.0586
+     ]
+    ],
+    "hebrew_rank": 9,
+    "hebrew_dist": 0.0715
+   },
+   "Currier-like": {
+    "nearest": "med:heb_med",
+    "top5": [
+     [
+      "med:heb_med",
+      0.0248
+     ],
+     [
+      "med:heb_med_pd",
+      0.0269
+     ],
+     [
+      "bible:Arabic",
+      0.0403
+     ],
+     [
+      "bible:Hebrew",
+      0.0495
+     ],
+     [
+      "med:ara_cla",
+      0.0549
+     ]
+    ],
+    "hebrew_rank": 1,
+    "hebrew_dist": 0.0248
+   }
+  },
+  "Timm seed1": {
+   "n": 17597,
+   "EVA": {
+    "nearest": "med:heb_med",
+    "top5": [
+     [
+      "med:heb_med",
+      0.0391
+     ],
+     [
+      "med:dum",
+      0.043
+     ],
+     [
+      "med:ces_old",
+      0.0453
+     ],
+     [
+      "bible:Arabic",
+      0.0486
+     ],
+     [
+      "med:heb_med_pd",
+      0.0487
+     ]
+    ],
+    "hebrew_rank": 1,
+    "hebrew_dist": 0.0391
+   },
+   "Currier-like": {
+    "nearest": "med:heb_med",
+    "top5": [
+     [
+      "med:heb_med",
+      0.0247
+     ],
+     [
+      "med:heb_med_pd",
+      0.0248
+     ],
+     [
+      "med:fas_cla",
+      0.0253
+     ],
+     [
+      "bible:Hebrew",
+      0.0394
+     ],
+     [
+      "genre:eng_simples",
+      0.042
+     ]
+    ],
+    "hebrew_rank": 1,
+    "hebrew_dist": 0.0247
+   }
+  },
+  "Timm seed3": {
+   "n": 17597,
+   "EVA": {
+    "nearest": "med:dum",
+    "top5": [
+     [
+      "med:dum",
+      0.0369
+     ],
+     [
+      "med:ces_old",
+      0.0483
+     ],
+     [
+      "med:heb_med",
+      0.0487
+     ],
+     [
+      "med:non",
+      0.0513
+     ],
+     [
+      "med:ara_cla",
+      0.0523
+     ]
+    ],
+    "hebrew_rank": 3,
+    "hebrew_dist": 0.0487
+   },
+   "Currier-like": {
+    "nearest": "med:fas_cla",
+    "top5": [
+     [
+      "med:fas_cla",
+      0.029
+     ],
+     [
+      "med:heb_med",
+      0.0301
+     ],
+     [
+      "med:heb_med_pd",
+      0.0312
+     ],
+     [
+      "genre:eng_simples",
+      0.045
+     ],
+     [
+      "bible:English",
+      0.0466
+     ]
+    ],
+    "hebrew_rank": 2,
+    "hebrew_dist": 0.0301
+   }
+  },
+  "Timm seed11": {
+   "n": 17597,
+   "EVA": {
+    "nearest": "med:dum",
+    "top5": [
+     [
+      "med:dum",
+      0.0402
+     ],
+     [
+      "bible:Arabic",
+      0.0424
+     ],
+     [
+      "med:heb_med",
+      0.0431
+     ],
+     [
+      "med:ara_cla",
+      0.0435
+     ],
+     [
+      "med:heb_med_pd",
+      0.0517
+     ]
+    ],
+    "hebrew_rank": 3,
+    "hebrew_dist": 0.0431
+   },
+   "Currier-like": {
+    "nearest": "med:heb_med_pd",
+    "top5": [
+     [
+      "med:heb_med_pd",
+      0.0214
+     ],
+     [
+      "med:heb_med",
+      0.0214
+     ],
+     [
+      "bible:Arabic",
+      0.0303
+     ],
+     [
+      "bible:Hebrew",
+      0.0326
+     ],
+     [
+      "med:fas_cla",
+      0.0361
+     ]
+    ],
+    "hebrew_rank": 1,
+    "hebrew_dist": 0.0214
+   }
+  },
+  "Gemini gen": {
+   "n": 17382,
+   "EVA": {
+    "nearest": "med:ces_old",
+    "top5": [
+     [
+      "med:ces_old",
+      0.0338
+     ],
+     [
+      "med:lat_med_herbal",
+      0.0447
+     ],
+     [
+      "bible:Latin",
+      0.0477
+     ],
+     [
+      "med:dum",
+      0.0481
+     ],
+     [
+      "bible:Indonesian",
+      0.0515
+     ]
+    ],
+    "hebrew_rank": 32,
+    "hebrew_dist": 0.1066
+   },
+   "Currier-like": {
+    "nearest": "med:ces_old",
+    "top5": [
+     [
+      "med:ces_old",
+      0.0276
+     ],
+     [
+      "genre:eng_simples",
+      0.0305
+     ],
+     [
+      "med:heb_med",
+      0.0421
+     ],
+     [
+      "bible:English",
+      0.0441
+     ],
+     [
+      "med:gmh",
+      0.0444
+     ]
+    ],
+    "hebrew_rank": 3,
+    "hebrew_dist": 0.0421
+   }
+  }
+ },
+ "verdict_EVA": "not reproduced",
+ "verdict_Currier-like": "language-free word shape"
+}

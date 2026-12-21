@@ -1,0 +1,2561 @@
+{
+ "total": 178,
+ "distinct": 86,
+ "rows": [
+  {
+   "code": 133,
+   "n": 11,
+   "pages": [
+    "fRos",
+    "f30v",
+    "f80r",
+    "f99v",
+    "f100v",
+    "f101r",
+    "f68r2",
+    "f86v6",
+    "f90v2",
+    "f95v1",
+    "f102r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 10
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 5
+    },
+    {
+     "r": "c",
+     "n": 1
+    },
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "c@132hsc■hain sho",
+    "o@167olchc■hy",
+    "c@132hc■hey rche"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r133_0.jpg",
+     "where": "f30v.1"
+    },
+    {
+     "img": "data/script/rare/r133_1.jpg",
+     "where": "f68r2.7"
+    },
+    {
+     "img": "data/script/rare/r133_2.jpg",
+     "where": "f80r.34"
+    },
+    {
+     "img": "data/script/rare/r133_6.jpg",
+     "where": "f95v1.1"
+    }
+   ]
+  },
+  {
+   "code": 132,
+   "n": 10,
+   "pages": [
+    "f8r",
+    "f30v",
+    "f35r",
+    "f80r",
+    "f99v",
+    "f100r",
+    "f100v",
+    "f86v6",
+    "f95v1",
+    "f102r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 9
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 2
+    }
+   ],
+   "ctx": [
+    "c■ho c@196hey",
+    "c■hsc@133hain",
+    "c■hoo r ch"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r132_0.jpg",
+     "where": "f8r.14"
+    },
+    {
+     "img": "data/script/rare/r132_7.jpg",
+     "where": "f100r.12"
+    }
+   ]
+  },
+  {
+   "code": 175,
+   "n": 7,
+   "pages": [
+    "f52r",
+    "f76v",
+    "f111r",
+    "f112v",
+    "f86v3"
+   ],
+   "zl": [
+    {
+     "r": "m",
+     "n": 3
+    }
+   ],
+   "it": [
+    {
+     "r": "m",
+     "n": 7
+    }
+   ],
+   "ocr": [
+    {
+     "r": "r",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "y daig a■",
+    "hl loiii■",
+    "cheokaii■"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r175_6.jpg",
+     "where": "f112v.14"
+    }
+   ]
+  },
+  {
+   "code": 172,
+   "n": 6,
+   "pages": [
+    "f57v",
+    "f66r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 4
+    },
+    {
+     "r": "n",
+     "n": 1
+    },
+    {
+     "r": "r",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "@170 @171 y I ■ o l d r",
+    "@170 @171 y c ■ o l d r",
+    "@170 @171 y c ■ o l d r"
+   ],
+   "examples": []
+  },
+  {
+   "code": 169,
+   "n": 5,
+   "pages": [
+    "f57v",
+    "f66r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 4
+    },
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "x k m f ■v t r @170 ",
+    "x k m f ■v t r @170 ",
+    "x k m p ■v t r @170 "
+   ],
+   "examples": []
+  },
+  {
+   "code": 170,
+   "n": 5,
+   "pages": [
+    "f57v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 5
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    " @169v t r ■ @171 y I @172",
+    " @169v t r ■ @171 y c @172",
+    " @169v t r ■ @171 y c @172"
+   ],
+   "examples": []
+  },
+  {
+   "code": 171,
+   "n": 5,
+   "pages": [
+    "f57v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 5
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "v t r @170 ■ y I @172 o",
+    "v t r @170 ■ y c @172 o",
+    "v t r @170 ■ y c @172 o"
+   ],
+   "examples": []
+  },
+  {
+   "code": 196,
+   "n": 5,
+   "pages": [
+    "f8r",
+    "f8v",
+    "f35r",
+    "f42r",
+    "f68r1"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 5
+    }
+   ],
+   "ocr": [
+    {
+     "r": "p",
+     "n": 1
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    },
+    {
+     "r": "h",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "c@132ho c■hey shol",
+    "hod sooc■h sol sh",
+    " choly c■hy choty"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r196_0.jpg",
+     "where": "f8r.14"
+    },
+    {
+     "img": "data/script/rare/r196_3.jpg",
+     "where": "f42r.1"
+    },
+    {
+     "img": "data/script/rare/r196_4.jpg",
+     "where": "f68r1.30"
+    }
+   ]
+  },
+  {
+   "code": 140,
+   "n": 4,
+   "pages": [
+    "f18v",
+    "f49v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 3
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "aiin shy■ okshy q",
+    "■",
+    "■"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r140_0.jpg",
+     "where": "f18v.2"
+    }
+   ]
+  },
+  {
+   "code": 162,
+   "n": 4,
+   "pages": [
+    "f22r",
+    "f48r",
+    "f115r",
+    "f70v2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "k",
+     "n": 4
+    }
+   ],
+   "ocr": [
+    {
+     "r": "f",
+     "n": 1
+    },
+    {
+     "r": "t",
+     "n": 1
+    },
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "dsheor c■@136 chdoly",
+    "opchey c■hy dal s",
+    "eodaly c■ho aiin "
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r162_0.jpg",
+     "where": "f22r.7"
+    },
+    {
+     "img": "data/script/rare/r162_1.jpg",
+     "where": "f48r.1"
+    },
+    {
+     "img": "data/script/rare/r162_3.jpg",
+     "where": "f115r.22"
+    }
+   ]
+  },
+  {
+   "code": 191,
+   "n": 4,
+   "pages": [
+    "f42r",
+    "f47r",
+    "f58v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "h",
+     "n": 2
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    },
+    {
+     "r": "e",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "h",
+     "n": 2
+    },
+    {
+     "r": "e",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "t sho ck■hy cty s",
+    " chor ck■hey",
+    "in sho@246k■■hy qoke"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r191_0.jpg",
+     "where": "f42r.19"
+    },
+    {
+     "img": "data/script/rare/r191_2.jpg",
+     "where": "f58v.3"
+    },
+    {
+     "img": "data/script/rare/r191_3.jpg",
+     "where": "f58v.3"
+    }
+   ]
+  },
+  {
+   "code": 192,
+   "n": 4,
+   "pages": [
+    "f1r",
+    "f49v",
+    "f72r3"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 2
+    },
+    {
+     "r": "r",
+     "n": 1
+    },
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 1
+    },
+    {
+     "r": "k",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "ir chey ■chy @130tol",
+    "■",
+    "■"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r192_0.jpg",
+     "where": "f1r.19"
+    },
+    {
+     "img": "data/script/rare/r192_3.jpg",
+     "where": "f72r3.6"
+    }
+   ]
+  },
+  {
+   "code": 206,
+   "n": 4,
+   "pages": [
+    "f78r",
+    "f104v",
+    "f113v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "r",
+     "n": 3
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "y",
+     "n": 1
+    },
+    {
+     "r": "k",
+     "n": 1
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "kaiin d ■ol",
+    "yshey ■ar a kai",
+    "hs ar y ■ ais alo"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r206_0.jpg",
+     "where": "f78r.40"
+    },
+    {
+     "img": "data/script/rare/r206_1.jpg",
+     "where": "f104v.39"
+    },
+    {
+     "img": "data/script/rare/r206_2.jpg",
+     "where": "f104v.39"
+    },
+    {
+     "img": "data/script/rare/r206_3.jpg",
+     "where": "f113v.15"
+    }
+   ]
+  },
+  {
+   "code": 246,
+   "n": 4,
+   "pages": [
+    "f18r",
+    "f45r",
+    "f58v",
+    "f102v1"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "c",
+     "n": 4
+    }
+   ],
+   "ocr": [
+    {
+     "r": "c",
+     "n": 4
+    }
+   ],
+   "ctx": [
+    "chor c@139h■key or c",
+    "hy dain ■thhey ot",
+    "tain sho■k@191@191hy qo"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r246_0.jpg",
+     "where": "f18r.3"
+    },
+    {
+     "img": "data/script/rare/r246_1.jpg",
+     "where": "f45r.8"
+    },
+    {
+     "img": "data/script/rare/r246_2.jpg",
+     "where": "f58v.3"
+    },
+    {
+     "img": "data/script/rare/r246_3.jpg",
+     "where": "f102v1.12"
+    }
+   ]
+  },
+  {
+   "code": 138,
+   "n": 3,
+   "pages": [
+    "f15v",
+    "f26r",
+    "f101v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 3
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 1
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "■chor or ",
+    "dchey ■aiin ade",
+    "in keeol■ rch qok"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r138_1.jpg",
+     "where": "f26r.2"
+    },
+    {
+     "img": "data/script/rare/r138_2.jpg",
+     "where": "f101v.23"
+    }
+   ]
+  },
+  {
+   "code": 152,
+   "n": 3,
+   "pages": [
+    "f11v",
+    "f36r",
+    "f82v"
+   ],
+   "zl": [
+    {
+     "r": "d",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "g",
+     "n": 2
+    },
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "d",
+     "n": 1
+    },
+    {
+     "r": "sh",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "hy tchy ■ar qokch",
+    "y daiin ■aiin dol",
+    "ytar y l■l"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r152_0.jpg",
+     "where": "f11v.3"
+    },
+    {
+     "img": "data/script/rare/r152_1.jpg",
+     "where": "f36r.3"
+    }
+   ]
+  },
+  {
+   "code": 167,
+   "n": 3,
+   "pages": [
+    "f56r",
+    "f68r1",
+    "f68r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 3
+    }
+   ],
+   "ocr": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "o■chal chc",
+    "■oeeodc@196h",
+    "o■olchc@133hy"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r167_2.jpg",
+     "where": "f68r2.7"
+    }
+   ]
+  },
+  {
+   "code": 176,
+   "n": 3,
+   "pages": [
+    "f26v",
+    "f78r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "k",
+     "n": 2
+    },
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "k",
+     "n": 2
+    }
+   ],
+   "ctx": [
+    " otedy c■hdy odar",
+    "okedy s ■am",
+    "■orain ol"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r176_0.jpg",
+     "where": "f26v.3"
+    },
+    {
+     "img": "data/script/rare/r176_1.jpg",
+     "where": "f78r.7"
+    }
+   ]
+  },
+  {
+   "code": 204,
+   "n": 3,
+   "pages": [
+    "f69v",
+    "f68r3"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "y",
+     "n": 2
+    },
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "qoeeectc■g dcheeo",
+    " doiir c■teeo y c",
+    "ykac■ chol yk"
+   ],
+   "examples": []
+  },
+  {
+   "code": 243,
+   "n": 3,
+   "pages": [
+    "f19r",
+    "f20r",
+    "f49v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "r",
+     "n": 3
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "y daiin ■",
+    "hosaiin ■",
+    "n cheky ■ cho rch"
+   ],
+   "examples": []
+  },
+  {
+   "code": 135,
+   "n": 2,
+   "pages": [
+    "f10r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "r",
+     "n": 2
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■otchosho",
+    "■odaiin d"
+   ],
+   "examples": []
+  },
+  {
+   "code": 136,
+   "n": 2,
+   "pages": [
+    "f22r",
+    "f46r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "a",
+     "n": 2
+    }
+   ],
+   "ocr": [
+    {
+     "r": "y",
+     "n": 1
+    },
+    {
+     "r": "o",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "sheor c@162■ chdoly ",
+    "rshdy s ■yfchedy"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r136_0.jpg",
+     "where": "f22r.7"
+    },
+    {
+     "img": "data/script/rare/r136_1.jpg",
+     "where": "f46r.11"
+    }
+   ]
+  },
+  {
+   "code": 145,
+   "n": 2,
+   "pages": [
+    "f24r",
+    "f105r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "e",
+     "n": 1
+    },
+    {
+     "r": "l",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "o",
+     "n": 2
+    }
+   ],
+   "ctx": [
+    "q■kar chta",
+    " okedy q■ky"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r145_0.jpg",
+     "where": "f24r.7"
+    },
+    {
+     "img": "data/script/rare/r145_1.jpg",
+     "where": "f105r.17"
+    }
+   ]
+  },
+  {
+   "code": 146,
+   "n": 2,
+   "pages": [
+    "f24v",
+    "f84r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "k",
+     "n": 1
+    },
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "f",
+     "n": 2
+    }
+   ],
+   "ctx": [
+    "in o k o■am",
+    "palchd ■chedy sh"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r146_0.jpg",
+     "where": "f24v.1"
+    },
+    {
+     "img": "data/script/rare/r146_1.jpg",
+     "where": "f84r.27"
+    }
+   ]
+  },
+  {
+   "code": 148,
+   "n": 2,
+   "pages": [
+    "f11r",
+    "f27r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "cp",
+     "n": 1
+    },
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "f",
+     "n": 1
+    },
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "r dky ch■hy daiin",
+    "ho shy c■har y da"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r148_0.jpg",
+     "where": "f11r.5"
+    },
+    {
+     "img": "data/script/rare/r148_1.jpg",
+     "where": "f27r.5"
+    }
+   ]
+  },
+  {
+   "code": 150,
+   "n": 2,
+   "pages": [
+    "f32r",
+    "f68v2"
+   ],
+   "zl": [
+    {
+     "r": "ch",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "c",
+     "n": 1
+    },
+    {
+     "r": "c?",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "ch",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "hodaiin ■tol",
+    "chedady ■eectheey"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r150_0.jpg",
+     "where": "f32r.12"
+    }
+   ]
+  },
+  {
+   "code": 154,
+   "n": 2,
+   "pages": [
+    "f17r",
+    "f40r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 1
+    },
+    {
+     "r": "r",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 1
+    },
+    {
+     "r": "r",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "tcho■ shol qo",
+    "ychey ka■ar oky y"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r154_0.jpg",
+     "where": "f17r.4"
+    },
+    {
+     "img": "data/script/rare/r154_1.jpg",
+     "where": "f40r.10"
+    }
+   ]
+  },
+  {
+   "code": 164,
+   "n": 2,
+   "pages": [
+    "f49v",
+    "f67r2"
+   ],
+   "zl": [
+    {
+     "r": "c",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "?",
+     "n": 1
+    },
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■",
+    "■ey shs o"
+   ],
+   "examples": []
+  },
+  {
+   "code": 166,
+   "n": 2,
+   "pages": [
+    "f55r",
+    "f78v"
+   ],
+   "zl": [
+    {
+     "r": "ee",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "d",
+     "n": 1
+    },
+    {
+     "r": "h",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "d",
+     "n": 1
+    },
+    {
+     "r": "l",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "n sho ke■y kedy o",
+    "edy qoke■dy okedy"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r166_0.jpg",
+     "where": "f55r.6"
+    },
+    {
+     "img": "data/script/rare/r166_1.jpg",
+     "where": "f78v.10"
+    }
+   ]
+  },
+  {
+   "code": 168,
+   "n": 2,
+   "pages": [
+    "f56r",
+    "f100r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 1
+    },
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "al chchs■y oty es",
+    "l c@132hda ■oto cho?"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r168_1.jpg",
+     "where": "f100r.12"
+    }
+   ]
+  },
+  {
+   "code": 178,
+   "n": 2,
+   "pages": [
+    "f69r",
+    "f85r1"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 2
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "s aiin c■ar choet",
+    "dy qotdc■y ofar"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r178_0.jpg",
+     "where": "f69r.3"
+    }
+   ]
+  },
+  {
+   "code": 185,
+   "n": 2,
+   "pages": [
+    "f112r",
+    "f86v6"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "x",
+     "n": 2
+    }
+   ],
+   "ocr": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    " qodar o■y",
+    "y ykair ■arally o"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r185_1.jpg",
+     "where": "f112r.1"
+    }
+   ]
+  },
+  {
+   "code": 194,
+   "n": 2,
+   "pages": [
+    "f1r",
+    "f55v"
+   ],
+   "zl": [
+    {
+     "r": "cto",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "cth",
+     "n": 2
+    }
+   ],
+   "ocr": [
+    {
+     "r": "cto",
+     "n": 1
+    },
+    {
+     "r": "cth",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "cthy dai■y",
+    "otar cho■ar talod"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r194_0.jpg",
+     "where": "f1r.17"
+    },
+    {
+     "img": "data/script/rare/r194_1.jpg",
+     "where": "f55v.8"
+    }
+   ]
+  },
+  {
+   "code": 197,
+   "n": 2,
+   "pages": [
+    "f70v2",
+    "f89r1"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    },
+    {
+     "r": "m",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "daii■amdy ota",
+    "m chtaii■"
+   ],
+   "examples": []
+  },
+  {
+   "code": 208,
+   "n": 2,
+   "pages": [
+    "f83r",
+    "f104v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "n",
+     "n": 1
+    },
+    {
+     "r": "r",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "r",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "oky saii■",
+    "ar qotai■ ?l"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r208_1.jpg",
+     "where": "f104v.23"
+    }
+   ]
+  },
+  {
+   "code": 240,
+   "n": 2,
+   "pages": [
+    "f69v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "y",
+     "n": 2
+    }
+   ],
+   "ocr": [
+    {
+     "r": "l",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "al dair ■ chdy ot",
+    "toar ar ■ chy qot"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r240_0.jpg",
+     "where": "f69v.3"
+    }
+   ]
+  },
+  {
+   "code": 130,
+   "n": 1,
+   "pages": [
+    "f1r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "po",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "qcho",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "ey @192chy ■tol ctho"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r130_0.jpg",
+     "where": "f1r.19"
+    }
+   ]
+  },
+  {
+   "code": 131,
+   "n": 1,
+   "pages": [
+    "f5r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "chey oka■os otol"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r131_0.jpg",
+     "where": "f5r.2"
+    }
+   ]
+  },
+  {
+   "code": 134,
+   "n": 1,
+   "pages": [
+    "f9r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "okaiir c■hodoral "
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r134_0.jpg",
+     "where": "f9r.6"
+    }
+   ]
+  },
+  {
+   "code": 137,
+   "n": 1,
+   "pages": [
+    "f14r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "k",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "soshy ■chol sho"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r137_0.jpg",
+     "where": "f14r.8"
+    }
+   ]
+  },
+  {
+   "code": 139,
+   "n": 1,
+   "pages": [
+    "f18r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "r chor c■h@246key or"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r139_0.jpg",
+     "where": "f18r.3"
+    }
+   ]
+  },
+  {
+   "code": 147,
+   "n": 1,
+   "pages": [
+    "f25v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "t",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "ral cho ■ chain d"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r147_0.jpg",
+     "where": "f25v.6"
+    }
+   ]
+  },
+  {
+   "code": 149,
+   "n": 1,
+   "pages": [
+    "f31r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "fcy",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "fcho",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "in qokee■ chepake"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r149_0.jpg",
+     "where": "f31r.1"
+    }
+   ]
+  },
+  {
+   "code": 151,
+   "n": 1,
+   "pages": [
+    "f36r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "k",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "pcha■dan qora"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r151_0.jpg",
+     "where": "f36r.1"
+    }
+   ]
+  },
+  {
+   "code": 153,
+   "n": 1,
+   "pages": [
+    "f38v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "hy dain ■ or daii"
+   ],
+   "examples": []
+  },
+  {
+   "code": 155,
+   "n": 1,
+   "pages": [
+    "f42r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "c■ho ofaii"
+   ],
+   "examples": []
+  },
+  {
+   "code": 156,
+   "n": 1,
+   "pages": [
+    "f42v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■cho cto "
+   ],
+   "examples": []
+  },
+  {
+   "code": 159,
+   "n": 1,
+   "pages": [
+    "f47r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■chair ol"
+   ],
+   "examples": []
+  },
+  {
+   "code": 161,
+   "n": 1,
+   "pages": [
+    "f47r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    " chtchy ■char cth"
+   ],
+   "examples": []
+  },
+  {
+   "code": 163,
+   "n": 1,
+   "pages": [
+    "f4r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    " chaiin ■s chorai"
+   ],
+   "examples": []
+  },
+  {
+   "code": 165,
+   "n": 1,
+   "pages": [
+    "f54r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "m",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "y",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "chor cho■ dam or "
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r165_0.jpg",
+     "where": "f54r.11"
+    }
+   ]
+  },
+  {
+   "code": 174,
+   "n": 1,
+   "pages": [
+    "f76r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "ch",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "pchedy ■ sal dol"
+   ],
+   "examples": []
+  },
+  {
+   "code": 177,
+   "n": 1,
+   "pages": [
+    "f78v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■ykedy ol"
+   ],
+   "examples": []
+  },
+  {
+   "code": 179,
+   "n": 1,
+   "pages": [
+    "f86v6"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "ar oporc■hy ches "
+   ],
+   "examples": []
+  },
+  {
+   "code": 180,
+   "n": 1,
+   "pages": [
+    "f87v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■cheey da"
+   ],
+   "examples": []
+  },
+  {
+   "code": 181,
+   "n": 1,
+   "pages": [
+    "f90v2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "c■hdai@133hy "
+   ],
+   "examples": []
+  },
+  {
+   "code": 182,
+   "n": 1,
+   "pages": [
+    "f90v1"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "c",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "dy podai■hey"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r182_0.jpg",
+     "where": "f90v1.7"
+    }
+   ]
+  },
+  {
+   "code": 183,
+   "n": 1,
+   "pages": [
+    "f101r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "et",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■olc@133heol"
+   ],
+   "examples": []
+  },
+  {
+   "code": 184,
+   "n": 1,
+   "pages": [
+    "f101r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "folaiin ■cheolain"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r184_0.jpg",
+     "where": "f101r.7"
+    }
+   ]
+  },
+  {
+   "code": 186,
+   "n": 1,
+   "pages": [
+    "f113r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "f",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "pches■chy ypch"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r186_0.jpg",
+     "where": "f113r.1"
+    }
+   ]
+  },
+  {
+   "code": 187,
+   "n": 1,
+   "pages": [
+    "f113v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■ar ar ok"
+   ],
+   "examples": []
+  },
+  {
+   "code": 188,
+   "n": 1,
+   "pages": [
+    "f114r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "teeodl o■aiin oka"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r188_0.jpg",
+     "where": "f114r.1"
+    }
+   ]
+  },
+  {
+   "code": 189,
+   "n": 1,
+   "pages": [
+    "f114v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "al",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "dy qoto ■shxam"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r189_0.jpg",
+     "where": "f114v.18"
+    }
+   ]
+  },
+  {
+   "code": 190,
+   "n": 1,
+   "pages": [
+    "f44r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "o",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "l",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "l shy o ■cheekchy"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r190_0.jpg",
+     "where": "f44r.6"
+    }
+   ]
+  },
+  {
+   "code": 193,
+   "n": 1,
+   "pages": [
+    "f55r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "ai",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "an",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "ar or or■ o ar od"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r193_0.jpg",
+     "where": "f55r.10"
+    }
+   ]
+  },
+  {
+   "code": 195,
+   "n": 1,
+   "pages": [
+    "f66r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "?",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■"
+   ],
+   "examples": []
+  },
+  {
+   "code": 199,
+   "n": 1,
+   "pages": [
+    "f105r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■aiin dar"
+   ],
+   "examples": []
+  },
+  {
+   "code": 200,
+   "n": 1,
+   "pages": [
+    "f20v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "c",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "c",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "in chey ■phol cho"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r200_0.jpg",
+     "where": "f20v.11"
+    }
+   ]
+  },
+  {
+   "code": 201,
+   "n": 1,
+   "pages": [
+    "f45r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "d",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "■or or ch"
+   ],
+   "examples": []
+  },
+  {
+   "code": 203,
+   "n": 1,
+   "pages": [
+    "f22r"
+   ],
+   "zl": [
+    {
+     "r": "l",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "i",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "(nothing)",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "octhy do■iin dcho"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r203_0.jpg",
+     "where": "f22r.8"
+    }
+   ]
+  },
+  {
+   "code": 207,
+   "n": 1,
+   "pages": [
+    "f80r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "o",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "o",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "fshedy q■polkain "
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r207_0.jpg",
+     "where": "f80r.11"
+    }
+   ]
+  },
+  {
+   "code": 209,
+   "n": 1,
+   "pages": [
+    "f1v"
+   ],
+   "zl": [
+    {
+     "r": "sh",
+     "n": 1
+    }
+   ],
+   "it": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "cho dar ■hody"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r209_0.jpg",
+     "where": "f1v.9"
+    }
+   ]
+  },
+  {
+   "code": 210,
+   "n": 1,
+   "pages": [
+    "f58r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "m",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    " sholala■"
+   ],
+   "examples": []
+  },
+  {
+   "code": 211,
+   "n": 1,
+   "pages": [
+    "f72r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "d",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    " olaiin ■y"
+   ],
+   "examples": []
+  },
+  {
+   "code": 212,
+   "n": 1,
+   "pages": [
+    "f72r3"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "m",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "eeer che■shees op"
+   ],
+   "examples": []
+  },
+  {
+   "code": 213,
+   "n": 1,
+   "pages": [
+    "fRos"
+   ],
+   "zl": [],
+   "it": [],
+   "ocr": [],
+   "ctx": [
+    "cfair o■olc@133hy"
+   ],
+   "examples": []
+  },
+  {
+   "code": 214,
+   "n": 1,
+   "pages": [
+    "fRos"
+   ],
+   "zl": [],
+   "it": [],
+   "ocr": [],
+   "ctx": [
+    "o■alda"
+   ],
+   "examples": []
+  },
+  {
+   "code": 216,
+   "n": 1,
+   "pages": [
+    "f8v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "t",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "c■hod sooc"
+   ],
+   "examples": []
+  },
+  {
+   "code": 231,
+   "n": 1,
+   "pages": [
+    "f68r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "ko",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    " cheo o ■@232@233@234"
+   ],
+   "examples": []
+  },
+  {
+   "code": 232,
+   "n": 1,
+   "pages": [
+    "f68r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "i",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "cheo o @231■@233@234"
+   ],
+   "examples": []
+  },
+  {
+   "code": 233,
+   "n": 1,
+   "pages": [
+    "f68r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "i",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "heo o @231@232■@234"
+   ],
+   "examples": []
+  },
+  {
+   "code": 234,
+   "n": 1,
+   "pages": [
+    "f68r2"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "n",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "eo o @231@232@233■"
+   ],
+   "examples": []
+  },
+  {
+   "code": 241,
+   "n": 1,
+   "pages": [
+    "f19r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "in dyty ■ cho@242"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r241_0.jpg",
+     "where": "f19r.2"
+    }
+   ]
+  },
+  {
+   "code": 242,
+   "n": 1,
+   "pages": [
+    "f19r"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "y",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "ty @241 cho■"
+   ],
+   "examples": []
+  },
+  {
+   "code": 244,
+   "n": 1,
+   "pages": [
+    "f20v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "s",
+     "n": 1
+    }
+   ],
+   "ocr": [],
+   "ctx": [
+    "d qoty d■"
+   ],
+   "examples": []
+  },
+  {
+   "code": 245,
+   "n": 1,
+   "pages": [
+    "f42v"
+   ],
+   "zl": [],
+   "it": [
+    {
+     "r": "p",
+     "n": 1
+    }
+   ],
+   "ocr": [
+    {
+     "r": "k",
+     "n": 1
+    }
+   ],
+   "ctx": [
+    "chtchy c■hy dan d"
+   ],
+   "examples": [
+    {
+     "img": "data/script/rare/r245_0.jpg",
+     "where": "f42v.2"
+    }
+   ]
+  }
+ ],
+ "note": "Every numbered rare sign (@NNN;) in the running text of the ZL transcription (ZL3b), excluding codes inside ZL's comments. Closest reading: ZL = ZL's own alternative where it gives one; Takahashi = what the Takahashi transcription writes in the same place (found by aligning the two lines letter by letter); our OCR = what our own recogniser read there. The crop position also comes from that alignment, so a few crops may sit one glyph off."
+}

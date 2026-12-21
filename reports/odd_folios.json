@@ -1,0 +1,305 @@
+{
+ "pages": {
+  "herbal": 20,
+  "bio": 19
+ },
+ "words": {
+  "herbal": 2345,
+  "bio": 6240
+ },
+ "9a_word": {
+  "jsd": 0.21008856373082008,
+  "null_mean": 0.03554090289828702,
+  "null_max": 0.07729706994760713,
+  "ratio": 5.911176886306561,
+  "p": 0.0004997501249375312
+ },
+ "9a_ending": {
+  "jsd": 0.0737831158313842,
+  "null_mean": 0.01207821734990976,
+  "null_max": 0.0311032446949798,
+  "ratio": 6.108775301343244,
+  "p": 0.0004997501249375312
+ },
+ "9a_stem": {
+  "jsd": 0.13567427116687678,
+  "null_mean": 0.02701595008550557,
+  "null_max": 0.05605910967943434,
+  "ratio": 5.022006286562837,
+  "p": 0.0004997501249375312
+ },
+ "9a_herbal_heavy": [
+  {
+   "word": "ar",
+   "log2_ratio": 3.14,
+   "herbal": 54,
+   "bio": 16,
+   "ci": [
+    2.62,
+    3.77
+   ]
+  },
+  {
+   "word": "kar",
+   "log2_ratio": 2.55,
+   "herbal": 16,
+   "bio": 7,
+   "ci": [
+    1.09,
+    3.95
+   ]
+  },
+  {
+   "word": "chdy",
+   "log2_ratio": 2.22,
+   "herbal": 32,
+   "bio": 18,
+   "ci": [
+    1.3,
+    3.19
+   ]
+  },
+  {
+   "word": "aiin",
+   "log2_ratio": 2.18,
+   "herbal": 60,
+   "bio": 35,
+   "ci": [
+    1.55,
+    3.02
+   ]
+  },
+  {
+   "word": "cheky",
+   "log2_ratio": 2.15,
+   "herbal": 17,
+   "bio": 10,
+   "ci": [
+    0.99,
+    3.28
+   ]
+  },
+  {
+   "word": "dam",
+   "log2_ratio": 2.03,
+   "herbal": 11,
+   "bio": 7,
+   "ci": [
+    0.55,
+    3.78
+   ]
+  },
+  {
+   "word": "oky",
+   "log2_ratio": 1.93,
+   "herbal": 16,
+   "bio": 11,
+   "ci": [
+    0.61,
+    3.3
+   ]
+  },
+  {
+   "word": "ytedy",
+   "log2_ratio": 1.9,
+   "herbal": 10,
+   "bio": 7,
+   "ci": [
+    -0.1,
+    4.37
+   ]
+  },
+  {
+   "word": "okar",
+   "log2_ratio": 1.9,
+   "herbal": 24,
+   "bio": 17,
+   "ci": [
+    0.75,
+    3.05
+   ]
+  },
+  {
+   "word": "s",
+   "log2_ratio": 1.81,
+   "herbal": 33,
+   "bio": 25,
+   "ci": [
+    0.91,
+    2.61
+   ]
+  },
+  {
+   "word": "qokchdy",
+   "log2_ratio": 1.66,
+   "herbal": 12,
+   "bio": 10,
+   "ci": [
+    -0.05,
+    3.3
+   ]
+  },
+  {
+   "word": "chy",
+   "log2_ratio": 1.41,
+   "herbal": 8,
+   "bio": 8,
+   "ci": [
+    0.21,
+    2.95
+   ]
+  }
+ ],
+ "9a_bio_heavy": [
+  {
+   "word": "sol",
+   "log2_ratio": -4.82,
+   "herbal": 0,
+   "bio": 37,
+   "ci": [
+    -5.25,
+    -4.21
+   ]
+  },
+  {
+   "word": "qol",
+   "log2_ratio": -4.71,
+   "herbal": 1,
+   "bio": 104,
+   "ci": [
+    -6.57,
+    -3.22
+   ]
+  },
+  {
+   "word": "dol",
+   "log2_ratio": -4.42,
+   "herbal": 0,
+   "bio": 28,
+   "ci": [
+    -5.07,
+    -3.74
+   ]
+  },
+  {
+   "word": "olkain",
+   "log2_ratio": -4.32,
+   "herbal": 0,
+   "bio": 26,
+   "ci": [
+    -5.09,
+    -3.08
+   ]
+  },
+  {
+   "word": "qokain",
+   "log2_ratio": -4.11,
+   "herbal": 3,
+   "bio": 160,
+   "ci": [
+    -5.88,
+    -2.88
+   ]
+  },
+  {
+   "word": "sain",
+   "log2_ratio": -4.01,
+   "herbal": 0,
+   "bio": 21,
+   "ci": [
+    -4.7,
+    -3.05
+   ]
+  },
+  {
+   "word": "lol",
+   "log2_ratio": -3.95,
+   "herbal": 0,
+   "bio": 20,
+   "ci": [
+    -4.55,
+    -3.06
+   ]
+  },
+  {
+   "word": "qotain",
+   "log2_ratio": -3.95,
+   "herbal": 0,
+   "bio": 20,
+   "ci": [
+    -4.5,
+    -3.09
+   ]
+  },
+  {
+   "word": "olkeey",
+   "log2_ratio": -3.72,
+   "herbal": 0,
+   "bio": 17,
+   "ci": [
+    -4.3,
+    -2.75
+   ]
+  },
+  {
+   "word": "sal",
+   "log2_ratio": -3.54,
+   "herbal": 0,
+   "bio": 15,
+   "ci": [
+    -4.13,
+    -2.74
+   ]
+  },
+  {
+   "word": "olshedy",
+   "log2_ratio": -3.54,
+   "herbal": 0,
+   "bio": 15,
+   "ci": [
+    -4.11,
+    -2.57
+   ]
+  },
+  {
+   "word": "qokal",
+   "log2_ratio": -3.1,
+   "herbal": 4,
+   "bio": 102,
+   "ci": [
+    -5.24,
+    -2.07
+   ]
+  }
+ ],
+ "9b_rosettes": {
+  "ros_tokens": 528,
+  "shared": {
+   "stars": {
+    "mean": 0.515,
+    "lo": 0.481,
+    "hi": 0.559,
+    "tokens": 11586
+   },
+   "herbal": {
+    "mean": 0.506,
+    "lo": 0.445,
+    "hi": 0.549,
+    "tokens": 11499
+   },
+   "biological": {
+    "mean": 0.461,
+    "lo": 0.426,
+    "hi": 0.5,
+    "tokens": 6366
+   }
+  },
+  "small_sections_skipped": {
+   "text-only": 2346,
+   "cosmo": 1674,
+   "astro": 875,
+   "zodiac": 1291,
+   "pharma": 2547
+  }
+ }
+}

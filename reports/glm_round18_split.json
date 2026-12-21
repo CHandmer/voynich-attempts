@@ -1,0 +1,17 @@
+{
+ "n_words": 2235,
+ "CP5": {
+  "linefinal/inword": 0.0027,
+  "linefinal/sep": 0.0496,
+  "other/inword": 0.1401,
+  "other/sep": 0.0101,
+  "total": 0.2025
+ },
+ "CP5+LW+LWM": {
+  "linefinal/inword": -0.019,
+  "linefinal/sep": -0.0075,
+  "other/inword": 0.1256,
+  "other/sep": -0.02,
+  "total": 0.0791
+ }
+}

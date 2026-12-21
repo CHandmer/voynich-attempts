@@ -1,0 +1,42 @@
+{
+ "D1 stage4 BPE m=20": {
+  "m": 20,
+  "units": 42,
+  "obj_found": -5.277894115120275,
+  "obj_true": 4.538091982288411,
+  "word_acc": 0.51008151008151,
+  "L": 0.2913391943858195,
+  "sample": "urticam fiaiis timatlantiaaus alto uertice aergtratum aate laritus odorem haec uariis iaim moratorum accommoda curis noa etrema aliias inter decernitur",
+  "secs": 5963.377948999405
+ },
+ "D2 oracle units, no noise": {
+  "m": 0,
+  "units": 29,
+  "obj_found": 4.541816388292982,
+  "obj_true": 4.537753554357152,
+  "word_acc": 0.9984679495036156,
+  "L": 0.5750312109862672,
+  "sample": "urticam foliis simulantibus alto uertice pergratum late largitus odorem haec uariis olim morborum accommoda curis non extrema alias inter decernitur",
+  "secs": 6536.286273479462
+ },
+ "D2 oracle units + noise": {
+  "m": 0,
+  "units": 31,
+  "obj_found": -2.256076814615007,
+  "obj_true": 4.538534324241495,
+  "word_acc": 0.668362343711694,
+  "L": 0.379279324937283,
+  "sample": "eit surculus urticam goliis sbimulantibus alto uertie pergratum late laigietus odorem haec uariis ogim morborum accommoda cucis nn engtrema alis",
+  "secs": 7336.147475719452
+ },
+ "D3 glyphs no noise m=20": {
+  "m": 20,
+  "units": 36,
+  "obj_found": 2.2925234432458934,
+  "obj_true": 4.537753554357152,
+  "word_acc": 0.8968623605834048,
+  "L": 0.5080845694209049,
+  "sample": "urticam foliaiis simulantibus alto uertice pergrbum late largitus odorem haec upiis oliaim morborum accommoda curis non extrema alias tetter decernitur",
+  "secs": 6142.794553995132
+ }
+}

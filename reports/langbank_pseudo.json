@@ -1,0 +1,335 @@
+{
+ "pool": 1361,
+ "p95": 2.2744110871719143,
+ "untuned": {
+  "M1shuffle_eng": {
+   "tokens": 34863,
+   "d_nat": 5.14,
+   "d_pseudo_other_mech": 5.79,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:fonwiki"
+  },
+  "M1shuffle_hun": {
+   "tokens": 34863,
+   "d_nat": 3.85,
+   "d_pseudo_other_mech": 4.63,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:btmwiki"
+  },
+  "M1shuffle_ita": {
+   "tokens": 34863,
+   "d_nat": 4.08,
+   "d_pseudo_other_mech": 3.02,
+   "called_pseudo": true,
+   "outlier": true,
+   "nn_natural": "ud:UD_Sanskrit-Vedic"
+  },
+  "M1shuffle_lat": {
+   "tokens": 34863,
+   "d_nat": 4.08,
+   "d_pseudo_other_mech": 4.29,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:btmwiki"
+  },
+  "M2bigram_eng": {
+   "tokens": 34863,
+   "d_nat": 1.17,
+   "d_pseudo_other_mech": 6.09,
+   "called_pseudo": false,
+   "outlier": false,
+   "nn_natural": "medieval:cat_med"
+  },
+  "M2bigram_hun": {
+   "tokens": 34863,
+   "d_nat": 0.67,
+   "d_pseudo_other_mech": 5.34,
+   "called_pseudo": false,
+   "outlier": false,
+   "nn_natural": "ebible:hun"
+  },
+  "M2bigram_ita": {
+   "tokens": 34863,
+   "d_nat": 0.84,
+   "d_pseudo_other_mech": 4.77,
+   "called_pseudo": false,
+   "outlier": false,
+   "nn_natural": "gutenberg:pg1012"
+  },
+  "M2bigram_lat": {
+   "tokens": 34863,
+   "d_nat": 0.96,
+   "d_pseudo_other_mech": 4.68,
+   "called_pseudo": false,
+   "outlier": false,
+   "nn_natural": "bible100:Latin"
+  },
+  "M3char3_eng": {
+   "tokens": 34863,
+   "d_nat": 3.37,
+   "d_pseudo_other_mech": 3.02,
+   "called_pseudo": true,
+   "outlier": true,
+   "nn_natural": "ebible:jid"
+  },
+  "M3char3_hun": {
+   "tokens": 34863,
+   "d_nat": 3.44,
+   "d_pseudo_other_mech": 5.13,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:bat_smgwiki"
+  },
+  "M3char3_ita": {
+   "tokens": 34863,
+   "d_nat": 2.81,
+   "d_pseudo_other_mech": 4.32,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:dinwiki"
+  },
+  "M3char3_lat": {
+   "tokens": 34863,
+   "d_nat": 3.6,
+   "d_pseudo_other_mech": 4.29,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:bat_smgwiki"
+  },
+  "M4selfcite_eng": {
+   "tokens": 34863,
+   "d_nat": 15.14,
+   "d_pseudo_other_mech": 22.0,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:mlwiki"
+  },
+  "M4selfcite_hun": {
+   "tokens": 34863,
+   "d_nat": 12.77,
+   "d_pseudo_other_mech": 19.46,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:mlwiki"
+  },
+  "M4selfcite_ita": {
+   "tokens": 34863,
+   "d_nat": 17.68,
+   "d_pseudo_other_mech": 24.19,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:mlwiki"
+  },
+  "M4selfcite_lat": {
+   "tokens": 34863,
+   "d_nat": 16.06,
+   "d_pseudo_other_mech": 22.36,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikipedia:mlwiki"
+  },
+  "M5grille_eng": {
+   "tokens": 34863,
+   "d_nat": 5.48,
+   "d_pseudo_other_mech": 7.46,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikisource:hewikisource"
+  },
+  "M5grille_hun": {
+   "tokens": 34863,
+   "d_nat": 5.72,
+   "d_pseudo_other_mech": 7.52,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikisource:hewikisource"
+  },
+  "M5grille_ita": {
+   "tokens": 34863,
+   "d_nat": 5.62,
+   "d_pseudo_other_mech": 7.44,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikisource:hewikisource"
+  },
+  "M5grille_lat": {
+   "tokens": 34863,
+   "d_nat": 5.72,
+   "d_pseudo_other_mech": 7.59,
+   "called_pseudo": false,
+   "outlier": true,
+   "nn_natural": "wikisource:hewikisource"
+  }
+ },
+ "tuned": {
+  "T1selfcite_vms": {
+   "tokens": 34863,
+   "d_vms_zl": 34.89,
+   "reproduces": false,
+   "d_nat": 24.75,
+   "z_minus_vms": {
+    "R2": 5.91,
+    "types": 2.61,
+    "hapax": -0.98,
+    "zipf": 3.65,
+    "top1": -0.89,
+    "top10": -1.38,
+    "redup": 18.85,
+    "h1": 0.58,
+    "h2": 5.73,
+    "h3": 3.61,
+    "h2_over_h1": 7.58,
+    "wlen": 13.56,
+    "wlen_sd": 22.59,
+    "density": -2.24
+   }
+  },
+  "T2grille_vms": {
+   "tokens": 34863,
+   "d_vms_zl": 12.0,
+   "reproduces": false,
+   "d_nat": 5.21,
+   "z_minus_vms": {
+    "R2": -7.1,
+    "types": 2.65,
+    "hapax": -0.75,
+    "zipf": 3.32,
+    "top1": -0.89,
+    "top10": -1.24,
+    "redup": -4.72,
+    "h1": -0.22,
+    "h2": 3.5,
+    "h3": 3.3,
+    "h2_over_h1": 5.15,
+    "wlen": -0.51,
+    "wlen_sd": -0.6,
+    "density": 0.0
+   }
+  },
+  "T3naibbe_pliny": {
+   "tokens": 34764,
+   "d_vms_zl": 4.51,
+   "reproduces": false,
+   "d_nat": 6.55,
+   "z_minus_vms": {
+    "R2": -0.36,
+    "types": -0.5,
+    "hapax": -2.06,
+    "zipf": 0.73,
+    "top1": -0.04,
+    "top10": 0.33,
+    "redup": -3.85,
+    "h1": 0.06,
+    "h2": -0.1,
+    "h3": -0.19,
+    "h2_over_h1": -0.18,
+    "wlen": 0.21,
+    "wlen_sd": -0.25,
+    "density": -0.25
+   }
+  },
+  "T4llm_vms": {
+   "tokens": 38005,
+   "d_vms_zl": 6.93,
+   "reproduces": false,
+   "d_nat": 6.28,
+   "z_minus_vms": {
+    "R2": -2.6,
+    "types": -1.62,
+    "hapax": -1.21,
+    "zipf": -1.74,
+    "top1": 1.13,
+    "top10": 1.57,
+    "redup": -4.69,
+    "h1": -0.21,
+    "h2": -1.36,
+    "h3": -1.65,
+    "h2_over_h1": -1.84,
+    "wlen": -0.01,
+    "wlen_sd": -0.6,
+    "density": -0.19
+   }
+  }
+ },
+ "constructed": {
+  "ebible:epo": {
+   "d_nat": 0.91,
+   "outlier": false
+  },
+  "wikipedia:avkwiki": {
+   "d_nat": 1.79,
+   "outlier": false
+  },
+  "wikisource:eowikisource": {
+   "d_nat": 1.24,
+   "outlier": false
+  },
+  "wikipedia:iawiki": {
+   "d_nat": 1.0,
+   "outlier": false
+  },
+  "wikipedia:iewiki": {
+   "d_nat": 1.27,
+   "outlier": false
+  },
+  "wikipedia:isvwiki": {
+   "d_nat": 2.27,
+   "outlier": false
+  },
+  "wikipedia:eowiki": {
+   "d_nat": 1.49,
+   "outlier": false
+  },
+  "wikipedia:iowiki": {
+   "d_nat": 1.2,
+   "outlier": false
+  },
+  "wikipedia:jbowiki": {
+   "d_nat": 1.98,
+   "outlier": false
+  },
+  "wikipedia:lfnwiki": {
+   "d_nat": 1.47,
+   "outlier": false
+  },
+  "wikipedia:novwiki": {
+   "d_nat": 1.03,
+   "outlier": false
+  },
+  "wikipedia:tokwiki": {
+   "d_nat": 4.06,
+   "outlier": true
+  },
+  "wikipedia:vowiki": {
+   "d_nat": 1.1,
+   "outlier": false
+  },
+  "bible100:Esperanto": {
+   "d_nat": 1.13,
+   "outlier": false
+  }
+ },
+ "D1": {
+  "pseudo_recall": 0.1,
+  "natural_recall": 0.994121969140338,
+  "natural_called_pseudo": 8,
+  "balanced_accuracy": 0.547060984570169,
+  "pass_": false
+ },
+ "VMS:zl": {
+  "d_nat": 6.66,
+  "nn_nat": "ebible:bsj",
+  "d_pseudo": 7.19,
+  "nn_pseudo": "M3char3_eng",
+  "D2_label": "not assigned (D1 failed)"
+ },
+ "VMS:ocr": {
+  "d_nat": 6.49,
+  "nn_nat": "ebible:bsj",
+  "d_pseudo": 7.08,
+  "nn_pseudo": "M3char3_eng",
+  "D2_label": "not assigned (D1 failed)"
+ }
+}

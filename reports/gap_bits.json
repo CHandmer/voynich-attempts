@@ -1,0 +1,12 @@
+{
+ "lam_fit": 0.685,
+ "n_gap_held": 290,
+ "bits_per_gap_word": 0.489,
+ "ci": [
+  0.333,
+  0.642
+ ],
+ "words_held": 13415,
+ "bits_per_word_all": 0.01056,
+ "share_of_scoreboard_gap_0198": 0.053
+}

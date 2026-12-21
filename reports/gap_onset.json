@@ -1,0 +1,76 @@
+{
+ "ZL": {
+  "C0": {
+   "n": 1932,
+   "matches": 165,
+   "null_mean": 404.89,
+   "ratio": 0.408,
+   "p_low": 0.0004997501249375312,
+   "avoid": true
+  },
+  "Q1": {
+   "n": 466,
+   "matches": 74,
+   "null_mean": 63.44,
+   "ratio": 1.166,
+   "p_low": 0.9535232383808095,
+   "avoid": false
+  },
+  "Q2": {
+   "n": 368,
+   "matches": 47,
+   "null_mean": 52.01,
+   "ratio": 0.904,
+   "p_low": 0.2098950524737631,
+   "avoid": false
+  },
+  "Q3": {
+   "n": 331,
+   "matches": 65,
+   "null_mean": 91.72,
+   "ratio": 0.709,
+   "p_low": 0.0004997501249375312,
+   "avoid": true
+  },
+  "gap_lines": 463,
+  "pages": 150
+ },
+ "IT2a": {
+  "C0": {
+   "n": 1895,
+   "matches": 159,
+   "null_mean": 395.02,
+   "ratio": 0.403,
+   "p_low": 0.0004997501249375312,
+   "avoid": true
+  },
+  "Q1": {
+   "n": 481,
+   "matches": 74,
+   "null_mean": 66.16,
+   "ratio": 1.118,
+   "p_low": 0.9080459770114943,
+   "avoid": false
+  },
+  "Q2": {
+   "n": 377,
+   "matches": 50,
+   "null_mean": 53.57,
+   "ratio": 0.933,
+   "p_low": 0.29485257371314344,
+   "avoid": false
+  },
+  "Q3": {
+   "n": 342,
+   "matches": 67,
+   "null_mean": 94.71,
+   "ratio": 0.707,
+   "p_low": 0.0004997501249375312,
+   "avoid": true
+  },
+  "gap_lines": 475,
+  "pages": 149
+ },
+ "void": false,
+ "reading": "column (Q3)"
+}

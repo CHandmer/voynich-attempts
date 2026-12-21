@@ -1,0 +1,779 @@
+{
+ "floor": {
+  "W3": 0.01904,
+  "W4": 0.01036,
+  "W6": 0.00923,
+  "W8": 0.00923,
+  "W5pp": 0.00069,
+  "W1": 0.00088,
+  "W2": 0.00125,
+  "W7": 0.01307,
+  "W9": 0.009510000000000001,
+  "W9b": 0.01106
+ },
+ "vms_held": {
+  "W3": 0.18993,
+  "W4": 0.06927,
+  "W6": 0.06577,
+  "W8": 0.03344,
+  "W5pp": 0.00325,
+  "W1": -0.00139,
+  "W2": 0.00383,
+  "W7": -0.00681,
+  "W9": -0.00244,
+  "W9b": 0.00179
+ },
+ "tak_held": {
+  "W3": 0.17089,
+  "W4": 0.07314,
+  "W6": 0.05674,
+  "W8": 0.03439,
+  "W5pp": 0.0026,
+  "W1": -0.00062,
+  "W2": 0.00358,
+  "W7": 0.00626,
+  "W9": -0.01195,
+  "W9b": -0.00927
+ },
+ "texts": {
+  "Small:1": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "vals": {
+    "W3": 0.02925,
+    "W4": -0.00234,
+    "W6": 0.01032,
+    "W8": -0.00495,
+    "W5pp": 0.00163,
+    "W1": 0.00058,
+    "W2": 0.00025,
+    "W7": 0.00298,
+    "W9": -0.00131,
+    "W9b": -0.00339
+   },
+   "lenstats": {
+    "wlen_mean": 3.928,
+    "wlen_var": 1.6,
+    "prelen_var": 0.356,
+    "suflen_var": 0.991,
+    "types": 1801,
+    "tokens": 17754
+   }
+  },
+  "Small:2": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.03124,
+    "W4": 0.01106,
+    "W6": 0.0044,
+    "W8": 0.00743,
+    "W5pp": 0.00115,
+    "W1": 0.00021,
+    "W2": -0.00045,
+    "W7": -0.00963,
+    "W9": -0.00031,
+    "W9b": -0.00142
+   },
+   "lenstats": {
+    "wlen_mean": 3.934,
+    "wlen_var": 1.639,
+    "prelen_var": 0.361,
+    "suflen_var": 1.015,
+    "types": 1774,
+    "tokens": 17754
+   }
+  },
+  "Small:3": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "vals": {
+    "W3": 0.02499,
+    "W4": 0.0002,
+    "W6": -0.00233,
+    "W8": -0.00532,
+    "W5pp": 0.00177,
+    "W1": 0.00044,
+    "W2": -0.00258,
+    "W7": 0.00262,
+    "W9": -0.00042,
+    "W9b": -0.00196
+   },
+   "lenstats": {
+    "wlen_mean": 3.93,
+    "wlen_var": 1.613,
+    "prelen_var": 0.366,
+    "suflen_var": 0.991,
+    "types": 1795,
+    "tokens": 17754
+   }
+  },
+  "Small:4": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.03434,
+    "W4": 0.00242,
+    "W6": 0.01425,
+    "W8": -0.0099,
+    "W5pp": 0.00206,
+    "W1": 0.0001,
+    "W2": 0.0004,
+    "W7": 0.0054,
+    "W9": -0.00266,
+    "W9b": -0.00345
+   },
+   "lenstats": {
+    "wlen_mean": 3.932,
+    "wlen_var": 1.587,
+    "prelen_var": 0.357,
+    "suflen_var": 1.006,
+    "types": 1817,
+    "tokens": 17754
+   }
+  },
+  "Small:5": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "vals": {
+    "W3": 0.03364,
+    "W4": -0.00784,
+    "W6": -0.00186,
+    "W8": -0.0028,
+    "W5pp": 0.00186,
+    "W1": 0.00058,
+    "W2": 0.00058,
+    "W7": -0.00045,
+    "W9": 0.0008,
+    "W9b": 0.00057
+   },
+   "lenstats": {
+    "wlen_mean": 3.947,
+    "wlen_var": 1.616,
+    "prelen_var": 0.36,
+    "suflen_var": 0.997,
+    "types": 1774,
+    "tokens": 17754
+   }
+  },
+  "Small-norepeat:1": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.02895,
+    "W4": 0.01526,
+    "W6": 0.00321,
+    "W8": 0.00616,
+    "W5pp": 0.0003,
+    "W1": -0.0003,
+    "W2": -0.00075,
+    "W7": -0.00669,
+    "W9": -0.00391,
+    "W9b": -0.00445
+   },
+   "lenstats": {
+    "wlen_mean": 3.927,
+    "wlen_var": 1.59,
+    "prelen_var": 0.358,
+    "suflen_var": 0.988,
+    "types": 1783,
+    "tokens": 17754
+   }
+  },
+  "Small-norepeat:2": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W5pp"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.03261,
+    "W4": 0.02539,
+    "W6": 0.01355,
+    "W8": 0.01707,
+    "W5pp": -0.00021,
+    "W1": 3e-05,
+    "W2": 0.00245,
+    "W7": 0.00137,
+    "W9": 0.0044,
+    "W9b": 0.00329
+   },
+   "lenstats": {
+    "wlen_mean": 3.923,
+    "wlen_var": 1.617,
+    "prelen_var": 0.364,
+    "suflen_var": 0.986,
+    "types": 1770,
+    "tokens": 17754
+   }
+  },
+  "Small-norepeat:3": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.03214,
+    "W4": 0.0131,
+    "W6": -0.00233,
+    "W8": 0.00629,
+    "W5pp": 0.00053,
+    "W1": -0.00038,
+    "W2": -0.00289,
+    "W7": 0.01334,
+    "W9": -0.00293,
+    "W9b": -0.00296
+   },
+   "lenstats": {
+    "wlen_mean": 3.92,
+    "wlen_var": 1.619,
+    "prelen_var": 0.36,
+    "suflen_var": 0.998,
+    "types": 1793,
+    "tokens": 17754
+   }
+  },
+  "Small-norepeat:4": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.02775,
+    "W4": 0.00506,
+    "W6": 0.01004,
+    "W8": -0.00388,
+    "W5pp": -7e-05,
+    "W1": 0.00016,
+    "W2": -0.00157,
+    "W7": -0.002,
+    "W9": -0.00559,
+    "W9b": -0.00616
+   },
+   "lenstats": {
+    "wlen_mean": 3.92,
+    "wlen_var": 1.626,
+    "prelen_var": 0.363,
+    "suflen_var": 1.005,
+    "types": 1829,
+    "tokens": 17754
+   }
+  },
+  "Small-norepeat:5": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": [
+     "W1"
+    ]
+   },
+   "vals": {
+    "W3": 0.03638,
+    "W4": 0.01522,
+    "W6": 0.00507,
+    "W8": 0.0098,
+    "W5pp": -0.00031,
+    "W1": 0.00058,
+    "W2": 0.00163,
+    "W7": 0.00146,
+    "W9": 0.01412,
+    "W9b": 0.01408
+   },
+   "lenstats": {
+    "wlen_mean": 3.934,
+    "wlen_var": 1.621,
+    "prelen_var": 0.369,
+    "suflen_var": 0.994,
+    "types": 1773,
+    "tokens": 17754
+   }
+  },
+  "Small-nojunction:1": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 1e-05,
+    "W4": -0.00381,
+    "W6": -0.00556,
+    "W8": 0.0009,
+    "W5pp": 0.00219,
+    "W1": 0.00031,
+    "W2": -0.00248,
+    "W7": -0.00481,
+    "W9": 0.01015,
+    "W9b": 0.00796
+   },
+   "lenstats": {
+    "wlen_mean": 3.876,
+    "wlen_var": 1.619,
+    "prelen_var": 0.356,
+    "suflen_var": 0.988,
+    "types": 1775,
+    "tokens": 17754
+   }
+  },
+  "Small-nojunction:2": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": -0.00014,
+    "W4": -0.00061,
+    "W6": -0.00911,
+    "W8": 0.00163,
+    "W5pp": 0.00239,
+    "W1": 0.00017,
+    "W2": 0.00244,
+    "W7": -0.00732,
+    "W9": -0.00155,
+    "W9b": -0.00087
+   },
+   "lenstats": {
+    "wlen_mean": 3.892,
+    "wlen_var": 1.62,
+    "prelen_var": 0.359,
+    "suflen_var": 1.004,
+    "types": 1795,
+    "tokens": 17754
+   }
+  },
+  "Small-nojunction:3": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.00136,
+    "W4": 0.00083,
+    "W6": 0.00305,
+    "W8": -0.00349,
+    "W5pp": 0.00237,
+    "W1": 0.00027,
+    "W2": -0.00229,
+    "W7": -0.00449,
+    "W9": 0.00223,
+    "W9b": 0.00326
+   },
+   "lenstats": {
+    "wlen_mean": 3.883,
+    "wlen_var": 1.587,
+    "prelen_var": 0.357,
+    "suflen_var": 0.976,
+    "types": 1773,
+    "tokens": 17754
+   }
+  },
+  "Small-nojunction:4": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": [
+     "W7"
+    ]
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": [
+     "W7"
+    ]
+   },
+   "vals": {
+    "W3": -9e-05,
+    "W4": 0.00224,
+    "W6": -0.00618,
+    "W8": 0.01323,
+    "W5pp": 0.00146,
+    "W1": 0.0002,
+    "W2": -0.00062,
+    "W7": 0.02263,
+    "W9": 0.00438,
+    "W9b": 0.0031
+   },
+   "lenstats": {
+    "wlen_mean": 3.87,
+    "wlen_var": 1.596,
+    "prelen_var": 0.355,
+    "suflen_var": 0.992,
+    "types": 1809,
+    "tokens": 17754
+   }
+  },
+  "Small-nojunction:5": {
+   "registered": {
+    "verdict": "MISS",
+    "missed": [
+     "W3",
+     "W4",
+     "W6",
+     "W8",
+     "W5pp"
+    ],
+    "overshoot": []
+   },
+   "informative": {
+    "verdict": "MISS",
+    "missed": [
+     "W4",
+     "W6",
+     "W8"
+    ],
+    "overshoot": []
+   },
+   "vals": {
+    "W3": 0.0001,
+    "W4": -3e-05,
+    "W6": -0.00859,
+    "W8": -0.00491,
+    "W5pp": 0.00174,
+    "W1": 0.00024,
+    "W2": -0.0009,
+    "W7": 0.00241,
+    "W9": -0.01088,
+    "W9b": -0.01082
+   },
+   "lenstats": {
+    "wlen_mean": 3.885,
+    "wlen_var": 1.614,
+    "prelen_var": 0.363,
+    "suflen_var": 0.994,
+    "types": 1776,
+    "tokens": 17754
+   }
+  }
+ },
+ "counts": {
+  "Small": {
+   "registered": {
+    "MISS": 5
+   },
+   "informative": {
+    "MISS": 5
+   },
+   "row_hits": {
+    "W3": 0,
+    "W4": 0,
+    "W6": 0,
+    "W8": 0,
+    "W5pp": 1
+   },
+   "null_overshoots": {
+    "W1": 3,
+    "W2": 0,
+    "W7": 0,
+    "W9": 0,
+    "W9b": 0
+   }
+  },
+  "Small-norepeat": {
+   "registered": {
+    "MISS": 5
+   },
+   "informative": {
+    "MISS": 5
+   },
+   "row_hits": {
+    "W3": 0,
+    "W4": 0,
+    "W6": 0,
+    "W8": 1,
+    "W5pp": 0
+   },
+   "null_overshoots": {
+    "W1": 1,
+    "W2": 0,
+    "W7": 0,
+    "W9": 0,
+    "W9b": 0
+   }
+  },
+  "Small-nojunction": {
+   "registered": {
+    "MISS": 5
+   },
+   "informative": {
+    "MISS": 5
+   },
+   "row_hits": {
+    "W3": 0,
+    "W4": 0,
+    "W6": 0,
+    "W8": 0,
+    "W5pp": 3
+   },
+   "null_overshoots": {
+    "W1": 0,
+    "W2": 0,
+    "W7": 1,
+    "W9": 0,
+    "W9b": 0
+   }
+  }
+ },
+ "verdict": "MISS",
+ "lenstats_vms_held": {
+  "wlen_mean": 4.471,
+  "wlen_var": 2.734,
+  "prelen_var": 0.346,
+  "suflen_var": 1.229,
+  "types": 4607,
+  "tokens": 17754
+ },
+ "samples": {
+  "gen": [
+   "ot qoein qoteey okedy chetr qotedy qokchey chlin",
+   "daiin cheo sheckhar aaiin okl oain qokedy shey chody",
+   "dain oaar dair qokeey qokeor shey qokedy tr",
+   "otol dain qoky chcth",
+   "chol qockhey qokchdy qockhey chair ly ain chein shol"
+  ],
+  "gen_folio": "f2v",
+  "real": [
+   "kooiin cheo pchor otaiin odain chor dair shty",
+   "kcho kchy sho shol qotcho loeees qoty chor daiin",
+   "otchy chor lshy chol chody chodain chcthy daiin",
+   "sho cholo cheor chodaiin",
+   "kchor shy daiiin chckom s shey dor chol daiin"
+  ],
+  "real_folio": "f2v"
+ }
+}

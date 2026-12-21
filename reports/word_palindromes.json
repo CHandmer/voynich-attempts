@@ -1,0 +1,116 @@
+{
+ "tokens": 34863,
+ "by_n": {
+  "2": {
+   "vms": 1497,
+   "vms_null": 1753.85,
+   "vms_pal": 0,
+   "vms_pal_null": 0.0,
+   "vms_pal_with_repeat": 0,
+   "eng": 765,
+   "eng_null": 2015.15,
+   "eng_pal": 0,
+   "vms_ex": [
+    "chol daiin  <->  daiin chol",
+    "daiin chol  <->  chol daiin",
+    "qokain chedy  <->  chedy qokain",
+    "chedy qokain  <->  qokain chedy",
+    "chedy qol  <->  qol chedy",
+    "qol chedy  <->  chedy qol"
+   ],
+   "vms_pal_ex": [],
+   "eng_ex": [
+    "it was",
+    "was it",
+    "revolution the"
+   ]
+  },
+  "3": {
+   "vms": 55,
+   "vms_null": 38.2,
+   "vms_pal": 325,
+   "vms_pal_null": 240.0,
+   "vms_pal_with_repeat": 0,
+   "eng": 27,
+   "eng_null": 453.9,
+   "eng_pal": 195,
+   "vms_ex": [
+    "qokeey qokeey chedy  <->  chedy qokeey qokeey",
+    "chedy qokeey qokeey  <->  qokeey qokeey chedy",
+    "qokeedy qokedy shedy  <->  shedy qokedy qokeedy",
+    "shedy qokedy qokeedy  <->  qokeedy qokedy shedy",
+    "qokeedy qokeedy qokedy  <->  qokedy qokeedy qokeedy",
+    "cho s chol  <->  chol s cho"
+   ],
+   "vms_pal_ex": [
+    "chol ky chol",
+    "dan ytchaiin dan",
+    "chol chor chol",
+    "chol odaiin chol",
+    "daiin otchor daiin",
+    "od she od"
+   ],
+   "eng_ex": [
+    "tory and whig",
+    "whig and tory",
+    "the england of"
+   ]
+  },
+  "4": {
+   "vms": 1,
+   "vms_null": 0.1,
+   "vms_pal": 9,
+   "vms_pal_null": 1.7,
+   "vms_pal_with_repeat": 9,
+   "eng": 0,
+   "eng_null": 39.6,
+   "eng_pal": 0,
+   "vms_ex": [
+    "chol chol chol cthaiin  <->  cthaiin chol chol chol",
+    "cthaiin chol chol chol  <->  chol chol chol cthaiin"
+   ],
+   "vms_pal_ex": [
+    "cthain daiin daiin cthain",
+    "shor cthol cthol shor",
+    "shol chol chol shol",
+    "qokeedy qokedy qokedy qokeedy",
+    "qokar shedy shedy qokar",
+    "chedy qol qol chedy"
+   ],
+   "eng_ex": []
+  },
+  "5": {
+   "vms": 0,
+   "vms_null": 0.0,
+   "vms_pal": 9,
+   "vms_pal_null": 2.65,
+   "vms_pal_with_repeat": 1,
+   "eng": 0,
+   "eng_null": 1.15,
+   "eng_pal": 0,
+   "vms_ex": [],
+   "vms_pal_ex": [
+    "chol shol chal shol chol",
+    "shy chedy rain chedy shy",
+    "shedy qokeedy qotedy qokeedy shedy",
+    "qokedy qokedy dal qokedy qokedy",
+    "ol or sheckhedy or ol",
+    "raiin qokeey lkeey qokeey raiin"
+   ],
+   "eng_ex": []
+  },
+  "6": {
+   "vms": 0,
+   "vms_null": 0.0,
+   "vms_pal": 0,
+   "vms_pal_null": 0.0,
+   "vms_pal_with_repeat": 0,
+   "eng": 0,
+   "eng_null": 0.05,
+   "eng_pal": 0,
+   "vms_ex": [],
+   "vms_pal_ex": [],
+   "eng_ex": []
+  }
+ }
+}
