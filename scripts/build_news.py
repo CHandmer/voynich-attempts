@@ -4,6 +4,8 @@ kind: result (registered test outcome), negative, dev (development, not a test),
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 NEWS = [
+    dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: \"Where it stands\" now says we tried to generate the text both ways",
+         body="New paragraph on the Overview, also in the blog: cipher schemes bred by a genetic algorithm over 17 real plaintexts reach 2-7 of 12 statistics (a planted scheme reaches 11), no better than shuffled or gibberish input; fitted meaningless-text generators need 572 settings (Gemini) or 36,000-88,000 bits of tables (ours), a tenth to a fifth of the text's roughly 410,000 bits, and still miss. The sentence \"both predict everything we measured\" became \"neither is ruled out by anything we measured\"."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: census grid on the front page, retitled \"What we tried so far\"",
          body="The Overview now carries a compact census grid: 32 patterns, each with whether the Voynich shows it and whether Bible prose, verse and eleven meaningless-text generators share it (only two, both paragraph-start patterns, are shared by languages and no generator). The Findings and Census pages are off the public site; the herbal plant table moved under Manuscript."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft, revision 2: the manuscript up front, credits, and a way to suggest ideas",
