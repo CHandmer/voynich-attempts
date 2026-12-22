@@ -37,7 +37,7 @@ leaf("B5", "B", "Nomenclator, codebook or slot-table code", "underpowered", "Ita
 leaf("B6", "B", "Whole-word code (one Voynich word = one plaintext word)", "disfavoured", "")
 leaf("B7", "B", "Abbreviation or truncation code", "param", "abbreviation is everywhere c.1400")
 leaf("B8", "B", "Word spaces placed by the cipher", "param", "")
-leaf("B9", "B", "Per-page or position keys", "excluded", "")
+leaf("B9", "B", "Per-page or position keys", "disfavoured", "")
 leaf("B10", "B", "Numbers: enciphered tables or numerals in the text", "disfavoured", "astronomical tables common")
 leaf("B11", "B", "Words or lines written backwards", "disfavoured", "")
 leaf("B12", "B", "Steganography: message in a few features, rest filler", "param", "Trithemius c.1499; Bacon 1605")

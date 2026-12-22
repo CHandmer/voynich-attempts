@@ -4,6 +4,8 @@ kind: result (registered test outcome), negative, dev (development, not a test),
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 NEWS = [
+    dict(date="2026-12-21", kind="correction", tab="notes", title="Public page: three claims narrowed to what the notebook supports",
+         body="After release we re-read the page against the notebook. (1) Gemini's 572-setting generator was said to match 5 of 6 statistics held out; the stricter 23 November test, with settings chosen on half the pages, gave 5 of 9 at best and wrong line-edge patterns in every version. (2) Per-page keys were listed as excluded; only a completely new key per page is disfavoured, by an unregistered test, and partial changes are open. (3) '91% of the structure' is 91% of our starting gap to a transformer ensemble trained on this one text, an estimate and not a true floor. A leftover 'Draft' line in the page source is also gone. The newsletter's three paragraphs carry none of these claims."),
     dict(date="2026-12-21", kind="site", tab="numbers", title="Numbers: the Roman V/X panel now says what came of it",
          body="Casey's 12-06 observation (f57v ring 3 signs 5, 6 and 10 shaped like Roman V, VI and X) now carries its status on the Numbers tab: an observation that fits 5, 6 and 10 but not 1-4 or 7-9, and GPT's 12-12 scan of 203 other pages found no numeral use elsewhere (not audited). It is also credited in the public draft's next-steps list."),
     dict(date="2026-12-21", kind="site", tab="notes", title="Public draft: \"How far this gets, and what is left\" near the top",
